@@ -67,7 +67,8 @@ Deadline-like entries for a fund are calendar entries whose `fund_ids` include i
 
    | Rank | Judgment | Why |
    | --- | --- | --- |
-   | 1 | fail from a rule about the cost (`already_purchased`, `category_in`, `vendor_country_in`, `amount_above`, `lead_time_days`), `no_window`, `over_cap`, `not_combined` | A hard stop tied to this cost is what the builder must hear first ("Already purchased. SGA does not reimburse."). |
+   | 0 | fail from a rule about the cost (`already_purchased`, `category_in`, `vendor_country_in`, `amount_above`, `lead_time_days`) | A quoted hard stop tied to this cost is what the builder must hear first ("Already purchased. SGA does not reimburse."). |
+   | 1 | `no_window`, `over_cap`, `not_combined` | Plan-level stops. Added after review: they used to tie with rank 0 and won on fund order, which showed "Over the $1,000 cap" instead of the quoted rule. |
    | 2 | unknown, conflicting or stale | Two sources disagree, so ask the office. |
    | 3 | unknown, missing input | Fixable on the Confirm screen. |
    | 4 | fail from a rule about the team (`team_fact`, `always`) | This fund is not for this team, which is less specific than the above. |

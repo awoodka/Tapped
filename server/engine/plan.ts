@@ -63,12 +63,12 @@ function banningRule(ds: Dataset, fund_id: string, used: ReadonlySet<string>): R
 
 function rank(j: Judgment): number {
   switch (j.reason) {
+    case "rule":
+      return specOf(j.rule.condition).about === "cost" ? 0 : 4;
     case "no_window":
     case "over_cap":
     case "not_combined":
       return 1;
-    case "rule":
-      return specOf(j.rule.condition).about === "cost" ? 1 : 4;
     case "conflicting":
     case "stale":
       return 2;
