@@ -13,4 +13,4 @@
 Not encoded, on purpose:
 
 - Food is funded only when "essential to the mission statement and purpose of that group" (9A). Tapped has no team fact for that, so food stays unknown with a note on the caps.
-- The `lead_time_days` condition counts days from `as_of`. SGA counts from the budget deadline. Our two lead-time rules are `requires` rules, so they only fail costs that are too soon under either reading. See request 1 in `docs/requests.md`.
+- `lead_time_days` counts from the fund's next deadline since request 1 was accepted on 2026-12-05, which matches SGA rule 1B. Before that it counted from `as_of`, which could give false greens.
