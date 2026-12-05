@@ -1,0 +1,26 @@
+[
+  {
+    "id": "dingman",
+    "name": "Dingman-Lamone Center for Entrepreneurship",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center",
+    "fund_ids": [
+      "dingman_efund"
+    ]
+  },
+  {
+    "id": "sga_cofa",
+    "name": "SGA Committee on Financial Affairs",
+    "email": "SGAfinancecommittee@umd.edu",
+    "url": "https://umdsgafinance.weebly.com/faqs.html",
+    "fund_ids": [
+      "sga_funding"
+    ]
+  },
+  {
+    "id": "sorc_finance",
+    "name": "SORC Finance (Student Org Resource Center)",
+    "email": "sorcfinance@umd.edu",
+    "url": "https://stamp.umd.edu/get_involved/student_org_resource_center_sorc/sorc_finance",
+    "fund_ids": []
+  }
+]

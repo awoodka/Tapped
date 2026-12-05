@@ -1,0 +1,211 @@
+[
+  {
+    "id": "efund_covers_listed_uses",
+    "fund_id": "dingman_efund",
+    "effect": "covers",
+    "condition": {
+      "type": "category_in",
+      "categories": [
+        "equipment",
+        "hosting_cloud",
+        "prototyping_fabrication",
+        "incorporation_legal"
+      ]
+    },
+    "message": "Dingman E-Fund names this use: equipment, website hosting, rapid prototyping or incorporation fees.",
+    "confidence": "confirmed",
+    "quote": {
+      "text": "Funding typically goes towards equipment purchases, website hosting, rapid prototyping, incorporation fees or any other costs that you see a barrier to getting an idea to market.",
+      "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+      "page_title": "Dingman-Lamone Center Resources & Giving | Robert H. Smith School of Business",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "sga_no_reimbursement",
+    "fund_id": "sga_funding",
+    "effect": "excludes",
+    "condition": {
+      "type": "already_purchased"
+    },
+    "message": "Already purchased. SGA does not reimburse.",
+    "fix": "Next time, get SGA funding approved and let SORC Finance pay before you buy.",
+    "confidence": "confirmed",
+    "quote": {
+      "text": "Can SGA funding be used to reimburse someone who has already made a purchase? No. SGA funding cannot be used for reimbursements. Organizations should not make purchases before completing the SORC Finance payment process.",
+      "url": "https://umdsgafinance.weebly.com/faqs.html",
+      "page_title": "FAQs - UNIVERSITY OF MARYLAND SGA COMMITTEE ON FINANCIAL AFFAIRS",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "sga_us_vendors_only",
+    "fund_id": "sga_funding",
+    "effect": "requires",
+    "condition": {
+      "type": "vendor_country_in",
+      "countries": [
+        "US"
+      ]
+    },
+    "message": "SGA only pays U.S.-based vendors.",
+    "fix": "Buy the same item from a US vendor.",
+    "confidence": "confirmed",
+    "quote": {
+      "text": "Only payments to U.S. based vendors will be funded. (2T)",
+      "url": "https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf",
+      "page_title": "Finance Manual Support Document",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "sga_needs_recognized_group",
+    "fund_id": "sga_funding",
+    "effect": "requires",
+    "condition": {
+      "type": "team_fact",
+      "fact": "club_route",
+      "equals": true
+    },
+    "message": "SGA money only goes through an SGA-recognized student group.",
+    "fix": "Ask the President or Treasurer of an SGA-recognized club you belong to to file the request.",
+    "confidence": "confirmed",
+    "quote": {
+      "text": "Funding applications may only be submitted by an Executive Board Officer (President or Treasurer) of an SGA recognized student group.",
+      "url": "https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf",
+      "page_title": "Finance Manual Support Document",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "sga_lead_time_30",
+    "fund_id": "sga_funding",
+    "effect": "requires",
+    "condition": {
+      "type": "lead_time_days",
+      "days": 30
+    },
+    "message": "Needed too soon. SGA pays only for dates at least 30 days after a budget deadline.",
+    "fix": "Move the purchase to at least 30 days after the next SGA budget deadline.",
+    "confidence": "confirmed",
+    "quote": {
+      "text": "Funding requests of $1,500.00 or less must have a date of payment/ program at least 30 days after the budget deadline. Funding requests over $1,500.00 must have a date of program at least 60 days after the budget deadline.",
+      "url": "https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf",
+      "page_title": "Finance Manual Support Document",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "sga_lead_time_60",
+    "fund_id": "sga_funding",
+    "effect": "requires",
+    "condition": {
+      "type": "lead_time_days",
+      "days": 60,
+      "amount_above": 1500
+    },
+    "message": "Needed too soon. SGA requests over $1,500 need a date at least 60 days after a budget deadline.",
+    "fix": "Move the date to at least 60 days after the next SGA budget deadline, or split the request.",
+    "confidence": "confirmed",
+    "quote": {
+      "text": "Funding requests of $1,500.00 or less must have a date of payment/ program at least 30 days after the budget deadline. Funding requests over $1,500.00 must have a date of program at least 60 days after the budget deadline.",
+      "url": "https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf",
+      "page_title": "Finance Manual Support Document",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "sga_no_online_software",
+    "fund_id": "sga_funding",
+    "effect": "excludes",
+    "condition": {
+      "type": "category_in",
+      "categories": [
+        "software_subscription"
+      ]
+    },
+    "message": "SGA does not fund online software or subscriptions that need an account managed by SORC.",
+    "confidence": "confirmed",
+    "quote": {
+      "text": "Online software and subscription services that require a separate account and management by SORC are not funded. (2M-ii)",
+      "url": "https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf",
+      "page_title": "Finance Manual Support Document",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "sga_covers_supplies",
+    "fund_id": "sga_funding",
+    "effect": "covers",
+    "condition": {
+      "type": "category_in",
+      "categories": [
+        "hardware_parts",
+        "equipment"
+      ]
+    },
+    "message": "Club route: SGA funds electronics and tools as Miscellaneous Supplies. Buy only after approval.",
+    "confidence": "confirmed",
+    "quote": {
+      "text": "Miscellaneous Supplies Typical Expenses ● Office supplies ● Tools ● Electronics ● Sports Equipment ● Event-specific supplies",
+      "url": "https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf",
+      "page_title": "Finance Manual Support Document",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "sga_note_physical_item_cap",
+    "fund_id": "sga_funding",
+    "effect": "notes",
+    "condition": {
+      "type": "category_in",
+      "categories": [
+        "hardware_parts",
+        "equipment"
+      ]
+    },
+    "message": "Physical items are capped at $80 per undergraduate member of the group on TerpLink.",
+    "confidence": "confirmed",
+    "quote": {
+      "text": "Groups buying uncapped, non-single-use (decorations, cutlery), physical items shall be capped at $80 per undergraduate member (on Terplink by the first allocation period submission deadline of the semester)",
+      "url": "https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf",
+      "page_title": "Finance Manual Support Document",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "sga_note_group_benefit",
+    "fund_id": "sga_funding",
+    "effect": "notes",
+    "condition": {
+      "type": "always"
+    },
+    "message": "The purchase has to serve the group's program. Items only for individual members are not funded.",
+    "confidence": "confirmed",
+    "quote": {
+      "text": "Free items, giveaways, non-uniform wearing apparel, products/services that are only for the material benefit of individuals are not funded. (2E)",
+      "url": "https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf",
+      "page_title": "Finance Manual Support Document",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "sga_note_food_caps",
+    "fund_id": "sga_funding",
+    "effect": "notes",
+    "condition": {
+      "type": "category_in",
+      "categories": [
+        "food"
+      ]
+    },
+    "message": "Food is capped at $15 breakfast, $18 lunch and $30 dinner per expected UMD undergrad.",
+    "confidence": "confirmed",
+    "quote": {
+      "text": "Based on University per diem guidelines ○ Breakfast: $15 per anticipated UMD undergraduate attendance ○ Lunch: $18 per anticipated UMD undergraduate attendance ○ Dinner: $30 per anticipated UMD undergraduate attendance",
+      "url": "https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf",
+      "page_title": "Finance Manual Support Document",
+      "verified_on": "2026-12-05"
+    }
+  }
+]

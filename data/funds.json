@@ -1,0 +1,84 @@
+[
+  {
+    "id": "dingman_efund",
+    "name": "Dingman E-Fund",
+    "office_id": "dingman",
+    "level": "umd",
+    "kind": "grant",
+    "status": "encoded",
+    "amount_min": 250,
+    "amount_max": 1000,
+    "takes_equity": false,
+    "summary": "Ad-hoc, non-dilutive seed grants of $250 to $1,000 from the Dingman-Lamone Center for University of Maryland startups.",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+    "strings_attached": [
+      {
+        "text": "No equity. The Center only asks you to think of it when you take your company public.",
+        "quote": {
+          "text": "This funding is given in the form of non-dilutive grants. All we ask is that you think of us when you take your company public.",
+          "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+          "page_title": "Dingman-Lamone Center Resources & Giving | Robert H. Smith School of Business",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "Can be stacked with Fearless Founders grants.",
+        "quote": {
+          "text": "This funding can be in addition to any grants received through Fearless Founders funding.",
+          "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+          "page_title": "Dingman-Lamone Center Resources & Giving | Robert H. Smith School of Business",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ],
+    "verified_on": "2026-12-05"
+  },
+  {
+    "id": "sga_funding",
+    "name": "SGA student group funding",
+    "office_id": "sga_cofa",
+    "level": "umd",
+    "kind": "club_funding",
+    "status": "encoded",
+    "amount_max": 60000,
+    "takes_equity": false,
+    "summary": "Student Activities Fee money that SGA allocates to SGA-recognized student groups for their programs, paid to vendors by SORC Finance.",
+    "url": "https://umdsgafinance.weebly.com/",
+    "payout": {
+      "method": "SORC Finance pays the vendor after the group's President or Treasurer files a payment request on TerpLink",
+      "prerequisites": [
+        "SGA-recognized student group",
+        "Submitter passed SGA budget training",
+        "SPEND training",
+        "Budget approved by the SGA Legislature"
+      ],
+      "quote": {
+        "text": "Groups must complete SPEND (SORC Payment Education and Noteworthy Deadlines) Training before getting access to funds.",
+        "url": "https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf",
+        "page_title": "Finance Manual Support Document",
+        "verified_on": "2026-12-05"
+      }
+    },
+    "strings_attached": [
+      {
+        "text": "Physical items belong to the group and must be stored securely on campus, never at a private residence.",
+        "quote": {
+          "text": "The organization must also demonstrate that the items will be stored securely on campus. A private residence is not an acceptable storage location.",
+          "url": "https://umdsgafinance.weebly.com/faqs.html",
+          "page_title": "FAQs - UNIVERSITY OF MARYLAND SGA COMMITTEE ON FINANCIAL AFFAIRS",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "UMD College Park undergraduates must be the primary beneficiaries.",
+        "quote": {
+          "text": "The primary beneficiaries must be University of Maryland, College Park undergraduate students. At least 51% of the primary beneficiaries must be undergraduate students.",
+          "url": "https://umdsgafinance.weebly.com/faqs.html",
+          "page_title": "FAQs - UNIVERSITY OF MARYLAND SGA COMMITTEE ON FINANCIAL AFFAIRS",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ],
+    "verified_on": "2026-12-05"
+  }
+]

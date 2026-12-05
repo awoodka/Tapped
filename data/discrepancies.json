@@ -1,0 +1,52 @@
+[
+  {
+    "id": "sga_product_screenshots",
+    "topic": "Whether SGA accepts screenshots as product documentation",
+    "fund_id": "sga_funding",
+    "claims": [
+      {
+        "value": "Uncropped screenshots are accepted",
+        "quote": {
+          "text": "For products: ○ Uncropped screenshot of email/webpage/document/invoice/quote/estimate authored by the product provider and ○ Direct URL to the product (when available)",
+          "url": "https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf",
+          "page_title": "Finance Manual Support Document",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "value": "Screenshots are not accepted; save webpages as PDFs",
+        "quote": {
+          "text": "Screenshots are not accepted; webpages should be saved and submitted as PDFs.",
+          "url": "https://umdsgafinance.weebly.com/faqs.html",
+          "page_title": "FAQs - UNIVERSITY OF MARYLAND SGA COMMITTEE ON FINANCIAL AFFAIRS",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ]
+  },
+  {
+    "id": "sorc_winter_dates_year",
+    "topic": "Which winter break the SORC end-of-semester dates are for",
+    "fund_id": "sga_funding",
+    "claims": [
+      {
+        "value": "Fall 2026, per the section heading",
+        "quote": {
+          "text": "Fall 2026 End-of-Semester Updates",
+          "url": "https://stamp.umd.edu/get_involved/student_org_resource_center_sorc/sorc_finance",
+          "page_title": "SORC Finance | Adele H. Stamp Student Union",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "value": "Winter 2025 to 2026, per the closure dates",
+        "quote": {
+          "text": "December 24, 2025 through January 1, 2026 – The University is closed.",
+          "url": "https://stamp.umd.edu/get_involved/student_org_resource_center_sorc/sorc_finance",
+          "page_title": "SORC Finance | Adele H. Stamp Student Union",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ]
+  }
+]

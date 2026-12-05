@@ -1,0 +1,16 @@
+[
+  { "id": "hardware_parts", "label": "Hardware parts and electronics", "description": "Components that go into the thing you are building: boards, sensors, motors, cables, enclosures.", "examples": ["motor driver board", "Arduino", "sensor kit", "LiPo battery", "3D-printed enclosure parts"] },
+  { "id": "equipment", "label": "Equipment and tools", "description": "Durable tools or machines you buy and keep using, not parts that go into the product.", "examples": ["soldering station", "oscilloscope", "3D printer", "camera", "laptop"] },
+  { "id": "software_subscription", "label": "Software subscriptions", "description": "Paid software licenses or SaaS seats, other than hosting.", "examples": ["Figma", "Adobe Creative Cloud", "GitHub Copilot", "Notion"] },
+  { "id": "hosting_cloud", "label": "Hosting and cloud services", "description": "Servers, cloud compute, storage or website hosting that keeps the product running.", "examples": ["AWS", "Vercel", "Google Cloud", "Heroku", "website hosting"] },
+  { "id": "domain", "label": "Domain names", "description": "Registering or renewing a web domain.", "examples": ["domain registration", "domain renewal", ".com from Namecheap"] },
+  { "id": "prototyping_fabrication", "label": "Prototyping and fabrication services", "description": "Paying a shop or service to make a prototype: printing, machining, PCB fabrication.", "examples": ["PCB fabrication", "CNC machining", "3D printing service", "laser cutting"] },
+  { "id": "incorporation_legal", "label": "Incorporation and legal", "description": "Forming a company and related legal or filing fees.", "examples": ["LLC filing fee", "Delaware incorporation", "trademark filing", "registered agent"] },
+  { "id": "travel", "label": "Travel", "description": "Getting somewhere: flights, trains, buses, rental cars, mileage.", "examples": ["flight to a pitch competition", "Amtrak ticket", "rental car"] },
+  { "id": "lodging", "label": "Lodging", "description": "Places to stay while traveling.", "examples": ["hotel", "Airbnb", "summer housing in SF"] },
+  { "id": "food", "label": "Food", "description": "Meals, catering or snacks for a team, meeting or event.", "examples": ["catering for a demo day", "pizza for a meeting", "boxed lunches"] },
+  { "id": "event_costs", "label": "Event costs", "description": "Running an event: room or venue rental, AV, tables, registration fees.", "examples": ["venue rental", "AV equipment rental", "conference registration fee"] },
+  { "id": "marketing", "label": "Marketing and printing", "description": "Ads, flyers, posters, banners and other promotion.", "examples": ["Instagram ads", "flyers", "posters", "banner"] },
+  { "id": "living_stipend", "label": "Living stipend or pay", "description": "Paying yourself or teammates to work on the project, or living costs while you do.", "examples": ["summer stipend", "founder salary", "rent while working on the startup"] },
+  { "id": "other", "label": "Other", "description": "Anything that fits none of the other categories.", "examples": ["shipping fees", "bank fees"] }
+]

@@ -1,0 +1,586 @@
+[
+  {
+    "id": "efund_hosting",
+    "rule_id": "efund_covers_listed_uses",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Hosting, 6 months",
+      "amount": 360,
+      "category": "hosting_cloud",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15",
+      "vendor": "Vercel"
+    },
+    "team": {},
+    "expected": "pass"
+  },
+  {
+    "id": "efund_equipment",
+    "rule_id": "efund_covers_listed_uses",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Oscilloscope",
+      "amount": 400,
+      "category": "equipment",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {},
+    "expected": "pass"
+  },
+  {
+    "id": "efund_incorporation",
+    "rule_id": "efund_covers_listed_uses",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Maryland LLC filing fee",
+      "amount": 100,
+      "category": "incorporation_legal",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {},
+    "expected": "pass"
+  },
+  {
+    "id": "efund_parts_not_named",
+    "rule_id": "efund_covers_listed_uses",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Sensors and enclosure",
+      "amount": 188,
+      "category": "hardware_parts",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {},
+    "expected": "unknown"
+  },
+  {
+    "id": "efund_travel_not_named",
+    "rule_id": "efund_covers_listed_uses",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Summer in SF",
+      "amount": 2400,
+      "category": "travel",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {},
+    "expected": "unknown"
+  },
+  {
+    "id": "efund_no_category",
+    "rule_id": "efund_covers_listed_uses",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Something from a receipt",
+      "amount": 188,
+      "category": null,
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {},
+    "expected": "unknown"
+  },
+  {
+    "id": "sga_reimb_bought",
+    "rule_id": "sga_no_reimbursement",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Motor driver boards x4",
+      "amount": 212,
+      "category": "hardware_parts",
+      "vendor_country": "US",
+      "bought": true,
+      "needed_by": "2027-04-15",
+      "bought_on": "2026-10-14"
+    },
+    "team": {
+      "club_route": true
+    },
+    "expected": "fail"
+  },
+  {
+    "id": "sga_reimb_not_bought",
+    "rule_id": "sga_no_reimbursement",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Sensors and enclosure",
+      "amount": 188,
+      "category": "hardware_parts",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "club_route": true
+    },
+    "expected": "pass"
+  },
+  {
+    "id": "sga_reimb_unknown_bought",
+    "rule_id": "sga_no_reimbursement",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Sensors and enclosure",
+      "amount": 188,
+      "category": "hardware_parts",
+      "vendor_country": "US",
+      "bought": null,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "club_route": true
+    },
+    "expected": "unknown"
+  },
+  {
+    "id": "sga_vendor_non_us",
+    "rule_id": "sga_us_vendors_only",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Sensors and enclosure",
+      "amount": 188,
+      "category": "hardware_parts",
+      "vendor_country": "CN",
+      "bought": false,
+      "needed_by": "2027-04-15",
+      "vendor": "AliExpress"
+    },
+    "team": {
+      "club_route": true
+    },
+    "expected": "fail"
+  },
+  {
+    "id": "sga_vendor_us",
+    "rule_id": "sga_us_vendors_only",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Sensors and enclosure",
+      "amount": 188,
+      "category": "hardware_parts",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15",
+      "vendor": "Adafruit"
+    },
+    "team": {
+      "club_route": true
+    },
+    "expected": "pass"
+  },
+  {
+    "id": "sga_vendor_unknown",
+    "rule_id": "sga_us_vendors_only",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Sensors and enclosure",
+      "amount": 188,
+      "category": "hardware_parts",
+      "vendor_country": null,
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "club_route": true
+    },
+    "expected": "unknown"
+  },
+  {
+    "id": "sga_group_none",
+    "rule_id": "sga_needs_recognized_group",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Sensors and enclosure",
+      "amount": 188,
+      "category": "hardware_parts",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "club_route": false
+    },
+    "expected": "fail"
+  },
+  {
+    "id": "sga_group_yes",
+    "rule_id": "sga_needs_recognized_group",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Sensors and enclosure",
+      "amount": 188,
+      "category": "hardware_parts",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "club_route": true
+    },
+    "expected": "pass"
+  },
+  {
+    "id": "sga_group_unknown",
+    "rule_id": "sga_needs_recognized_group",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Sensors and enclosure",
+      "amount": 188,
+      "category": "hardware_parts",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {},
+    "expected": "unknown"
+  },
+  {
+    "id": "sga_lead30_too_soon",
+    "rule_id": "sga_lead_time_30",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Sensors and enclosure",
+      "amount": 188,
+      "category": "hardware_parts",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2026-12-20"
+    },
+    "team": {
+      "club_route": true
+    },
+    "expected": "fail"
+  },
+  {
+    "id": "sga_lead30_enough",
+    "rule_id": "sga_lead_time_30",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Sensors and enclosure",
+      "amount": 188,
+      "category": "hardware_parts",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "club_route": true
+    },
+    "expected": "pass"
+  },
+  {
+    "id": "sga_lead30_no_date",
+    "rule_id": "sga_lead_time_30",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Sensors and enclosure",
+      "amount": 188,
+      "category": "hardware_parts",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": null
+    },
+    "team": {
+      "club_route": true
+    },
+    "expected": "unknown"
+  },
+  {
+    "id": "sga_lead60_big_too_soon",
+    "rule_id": "sga_lead_time_60",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "3D printer and filament",
+      "amount": 2000,
+      "category": "equipment",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-01-20"
+    },
+    "team": {
+      "club_route": true
+    },
+    "expected": "fail"
+  },
+  {
+    "id": "sga_lead60_big_enough",
+    "rule_id": "sga_lead_time_60",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "3D printer and filament",
+      "amount": 2000,
+      "category": "equipment",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "club_route": true
+    },
+    "expected": "pass"
+  },
+  {
+    "id": "sga_lead60_small_skips",
+    "rule_id": "sga_lead_time_60",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Sensors and enclosure",
+      "amount": 188,
+      "category": "hardware_parts",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-01-20"
+    },
+    "team": {
+      "club_route": true
+    },
+    "expected": "pass"
+  },
+  {
+    "id": "sga_software_excluded",
+    "rule_id": "sga_no_online_software",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Figma team plan",
+      "amount": 180,
+      "category": "software_subscription",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "club_route": true
+    },
+    "expected": "fail"
+  },
+  {
+    "id": "sga_software_not_software",
+    "rule_id": "sga_no_online_software",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Sensors and enclosure",
+      "amount": 188,
+      "category": "hardware_parts",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "club_route": true
+    },
+    "expected": "pass"
+  },
+  {
+    "id": "sga_covers_electronics",
+    "rule_id": "sga_covers_supplies",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Sensors and enclosure",
+      "amount": 188,
+      "category": "hardware_parts",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "club_route": true
+    },
+    "expected": "pass"
+  },
+  {
+    "id": "sga_covers_tools",
+    "rule_id": "sga_covers_supplies",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Soldering station",
+      "amount": 120,
+      "category": "equipment",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "club_route": true
+    },
+    "expected": "pass"
+  },
+  {
+    "id": "sga_covers_not_hosting",
+    "rule_id": "sga_covers_supplies",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Hosting, 6 months",
+      "amount": 360,
+      "category": "hosting_cloud",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "club_route": true
+    },
+    "expected": "unknown"
+  },
+  {
+    "id": "sga_covers_no_category",
+    "rule_id": "sga_covers_supplies",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Sensors and enclosure",
+      "amount": 188,
+      "category": null,
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "club_route": true
+    },
+    "expected": "unknown"
+  },
+  {
+    "id": "sga_cap_note_hardware",
+    "rule_id": "sga_note_physical_item_cap",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Sensors and enclosure",
+      "amount": 188,
+      "category": "hardware_parts",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "club_route": true
+    },
+    "expected": "pass"
+  },
+  {
+    "id": "sga_cap_note_marketing",
+    "rule_id": "sga_note_physical_item_cap",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Flyers",
+      "amount": 40,
+      "category": "marketing",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "club_route": true
+    },
+    "expected": "unknown"
+  },
+  {
+    "id": "sga_benefit_note_pass",
+    "rule_id": "sga_note_group_benefit",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Sensors and enclosure",
+      "amount": 188,
+      "category": "hardware_parts",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "club_route": true
+    },
+    "expected": "pass"
+  },
+  {
+    "id": "sga_benefit_note_fail",
+    "rule_id": "sga_note_group_benefit",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Sensors and enclosure",
+      "amount": 188,
+      "category": "hardware_parts",
+      "vendor_country": "US",
+      "bought": true,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "club_route": true
+    },
+    "expected": "fail"
+  },
+  {
+    "id": "sga_food_note_food",
+    "rule_id": "sga_note_food_caps",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Catering for demo night",
+      "amount": 300,
+      "category": "food",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "club_route": true
+    },
+    "expected": "unknown"
+  },
+  {
+    "id": "sga_food_note_not_food",
+    "rule_id": "sga_note_food_caps",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Sensors and enclosure",
+      "amount": 188,
+      "category": "hardware_parts",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "club_route": true
+    },
+    "expected": "pass"
+  }
+]

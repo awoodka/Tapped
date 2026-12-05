@@ -1,0 +1,201 @@
+{
+  "checked_on": "2026-12-05",
+  "pages": 7,
+  "totals": {
+    "checked": 27,
+    "matched": 27,
+    "changed": 0,
+    "unreachable": 0
+  },
+  "results": [
+    {
+      "where": "rule efund_covers_listed_uses",
+      "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+      "verified_on": "2026-12-05",
+      "text": "Funding typically goes towards equipment purchases, website hosting, rapid prototyping, incorporation fees or any other costs that you see a barrier to getting an idea to market.",
+      "status": "matched"
+    },
+    {
+      "where": "rule sga_no_reimbursement",
+      "url": "https://umdsgafinance.weebly.com/faqs.html",
+      "verified_on": "2026-12-05",
+      "text": "Can SGA funding be used to reimburse someone who has already made a purchase? No. SGA funding cannot be used for reimbursements. Organizations should not make purchases before completing the SORC Finance payment process.",
+      "status": "matched"
+    },
+    {
+      "where": "rule sga_us_vendors_only",
+      "url": "https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf",
+      "verified_on": "2026-12-05",
+      "text": "Only payments to U.S. based vendors will be funded. (2T)",
+      "status": "matched"
+    },
+    {
+      "where": "rule sga_needs_recognized_group",
+      "url": "https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf",
+      "verified_on": "2026-12-05",
+      "text": "Funding applications may only be submitted by an Executive Board Officer (President or Treasurer) of an SGA recognized student group.",
+      "status": "matched"
+    },
+    {
+      "where": "rule sga_lead_time_30",
+      "url": "https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf",
+      "verified_on": "2026-12-05",
+      "text": "Funding requests of $1,500.00 or less must have a date of payment/ program at least 30 days after the budget deadline. Funding requests over $1,500.00 must have a date of program at least 60 days after the budget deadline.",
+      "status": "matched"
+    },
+    {
+      "where": "rule sga_lead_time_60",
+      "url": "https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf",
+      "verified_on": "2026-12-05",
+      "text": "Funding requests of $1,500.00 or less must have a date of payment/ program at least 30 days after the budget deadline. Funding requests over $1,500.00 must have a date of program at least 60 days after the budget deadline.",
+      "status": "matched"
+    },
+    {
+      "where": "rule sga_no_online_software",
+      "url": "https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf",
+      "verified_on": "2026-12-05",
+      "text": "Online software and subscription services that require a separate account and management by SORC are not funded. (2M-ii)",
+      "status": "matched"
+    },
+    {
+      "where": "rule sga_covers_supplies",
+      "url": "https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf",
+      "verified_on": "2026-12-05",
+      "text": "Miscellaneous Supplies Typical Expenses ● Office supplies ● Tools ● Electronics ● Sports Equipment ● Event-specific supplies",
+      "status": "matched"
+    },
+    {
+      "where": "rule sga_note_physical_item_cap",
+      "url": "https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf",
+      "verified_on": "2026-12-05",
+      "text": "Groups buying uncapped, non-single-use (decorations, cutlery), physical items shall be capped at $80 per undergraduate member (on Terplink by the first allocation period submission deadline of the semester)",
+      "status": "matched"
+    },
+    {
+      "where": "rule sga_note_group_benefit",
+      "url": "https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf",
+      "verified_on": "2026-12-05",
+      "text": "Free items, giveaways, non-uniform wearing apparel, products/services that are only for the material benefit of individuals are not funded. (2E)",
+      "status": "matched"
+    },
+    {
+      "where": "rule sga_note_food_caps",
+      "url": "https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf",
+      "verified_on": "2026-12-05",
+      "text": "Based on University per diem guidelines ○ Breakfast: $15 per anticipated UMD undergraduate attendance ○ Lunch: $18 per anticipated UMD undergraduate attendance ○ Dinner: $30 per anticipated UMD undergraduate attendance",
+      "status": "matched"
+    },
+    {
+      "where": "calendar sorc_spending_cutoff_2026_12_07",
+      "url": "https://stamp.umd.edu/get_involved/student_org_resource_center_sorc/sorc_finance",
+      "verified_on": "2026-12-05",
+      "text": "December 7 - Spending requests received after this day are not guaranteed to be processed before the spring semester.",
+      "status": "matched"
+    },
+    {
+      "where": "calendar sga_spring1_opens_2027",
+      "url": "https://calendar.google.com/calendar/htmlembed?src=sgafinancecommittee%40umd.edu&ctz=America/New_York&mode=AGENDA&dates=20270201/20270301",
+      "verified_on": "2026-12-05",
+      "text": "Wed Feb 3, 2027 Spring 1: Funding application open",
+      "status": "matched"
+    },
+    {
+      "where": "calendar sga_spring1_deadline_2027",
+      "url": "https://calendar.google.com/calendar/htmlembed?src=sgafinancecommittee%40umd.edu&ctz=America/New_York&mode=AGENDA&dates=20270201/20270301",
+      "verified_on": "2026-12-05",
+      "text": "Wed Feb 10, 2027 Spring 1: Funding application open",
+      "status": "matched"
+    },
+    {
+      "where": "calendar sga_march_opens_2027",
+      "url": "https://calendar.google.com/calendar/htmlembed?src=sgafinancecommittee%40umd.edu&ctz=America/New_York&mode=AGENDA&dates=20270301/20270401",
+      "verified_on": "2026-12-05",
+      "text": "Wed Mar 3, 2027 Spring 3: Funding application open",
+      "status": "matched"
+    },
+    {
+      "where": "calendar sga_march_deadline_2027",
+      "url": "https://calendar.google.com/calendar/htmlembed?src=sgafinancecommittee%40umd.edu&ctz=America/New_York&mode=AGENDA&dates=20270301/20270401",
+      "verified_on": "2026-12-05",
+      "text": "Wed Mar 10, 2027 Spring 3: Funding application open",
+      "status": "matched"
+    },
+    {
+      "where": "calendar sga_april_opens_2027",
+      "url": "https://calendar.google.com/calendar/htmlembed?src=sgafinancecommittee%40umd.edu&ctz=America/New_York&mode=AGENDA&dates=20270401/20270501",
+      "verified_on": "2026-12-05",
+      "text": "Wed Apr 7, 2027 Spring 3 & Beginning FY28",
+      "status": "matched"
+    },
+    {
+      "where": "calendar sga_april_deadline_2027",
+      "url": "https://calendar.google.com/calendar/htmlembed?src=sgafinancecommittee%40umd.edu&ctz=America/New_York&mode=AGENDA&dates=20270401/20270501",
+      "verified_on": "2026-12-05",
+      "text": "Wed Apr 14, 2027 Spring 3 & Beginning FY28",
+      "status": "matched"
+    },
+    {
+      "where": "discrepancy sga_product_screenshots claim 1",
+      "url": "https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf",
+      "verified_on": "2026-12-05",
+      "text": "For products: ○ Uncropped screenshot of email/webpage/document/invoice/quote/estimate authored by the product provider and ○ Direct URL to the product (when available)",
+      "status": "matched"
+    },
+    {
+      "where": "discrepancy sga_product_screenshots claim 2",
+      "url": "https://umdsgafinance.weebly.com/faqs.html",
+      "verified_on": "2026-12-05",
+      "text": "Screenshots are not accepted; webpages should be saved and submitted as PDFs.",
+      "status": "matched"
+    },
+    {
+      "where": "discrepancy sorc_winter_dates_year claim 1",
+      "url": "https://stamp.umd.edu/get_involved/student_org_resource_center_sorc/sorc_finance",
+      "verified_on": "2026-12-05",
+      "text": "Fall 2026 End-of-Semester Updates",
+      "status": "matched"
+    },
+    {
+      "where": "discrepancy sorc_winter_dates_year claim 2",
+      "url": "https://stamp.umd.edu/get_involved/student_org_resource_center_sorc/sorc_finance",
+      "verified_on": "2026-12-05",
+      "text": "December 24, 2025 through January 1, 2026 – The University is closed.",
+      "status": "matched"
+    },
+    {
+      "where": "fund dingman_efund strings_attached 1",
+      "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+      "verified_on": "2026-12-05",
+      "text": "This funding is given in the form of non-dilutive grants. All we ask is that you think of us when you take your company public.",
+      "status": "matched"
+    },
+    {
+      "where": "fund dingman_efund strings_attached 2",
+      "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+      "verified_on": "2026-12-05",
+      "text": "This funding can be in addition to any grants received through Fearless Founders funding.",
+      "status": "matched"
+    },
+    {
+      "where": "fund sga_funding payout",
+      "url": "https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf",
+      "verified_on": "2026-12-05",
+      "text": "Groups must complete SPEND (SORC Payment Education and Noteworthy Deadlines) Training before getting access to funds.",
+      "status": "matched"
+    },
+    {
+      "where": "fund sga_funding strings_attached 1",
+      "url": "https://umdsgafinance.weebly.com/faqs.html",
+      "verified_on": "2026-12-05",
+      "text": "The organization must also demonstrate that the items will be stored securely on campus. A private residence is not an acceptable storage location.",
+      "status": "matched"
+    },
+    {
+      "where": "fund sga_funding strings_attached 2",
+      "url": "https://umdsgafinance.weebly.com/faqs.html",
+      "verified_on": "2026-12-05",
+      "text": "The primary beneficiaries must be University of Maryland, College Park undergraduate students. At least 51% of the primary beneficiaries must be undergraduate students.",
+      "status": "matched"
+    }
+  ]
+}
