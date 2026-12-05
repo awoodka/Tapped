@@ -1,0 +1,10 @@
+{
+  "as_of": "2026-12-05",
+  "team": { "enrolled_umd": true, "student_level": "undergraduate", "full_time": true, "incorporated": false, "club_route": true, "international_student": true, "visa_type": "F-1", "team_size": 2, "has_faculty_advisor": false, "hinman_ceos": false },
+  "costs": [
+    { "id": "c1", "item": "Motor driver boards x4", "amount": 212, "category": "hardware_parts", "vendor": "Digi-Key", "vendor_country": "US", "bought": true, "bought_on": "2026-10-14", "needed_by": "2026-10-14" },
+    { "id": "c2", "item": "Sensors and enclosure", "amount": 188, "category": "hardware_parts", "vendor": "Adafruit", "vendor_country": "US", "bought": false, "needed_by": "2027-03-15" },
+    { "id": "c3", "item": "Hosting, 6 months", "amount": 360, "category": "hosting_cloud", "vendor": "Vercel", "vendor_country": "US", "bought": false, "needed_by": "2027-03-15" },
+    { "id": "c4", "item": "Summer in SF", "amount": 2400, "category": "travel", "vendor_country": "US", "bought": false, "needed_by": "2027-06-01" }
+  ]
+}

@@ -1,4 +1,4 @@
-const url = process.argv[2] ?? "http://localhost:3001/mcp";
+const url = process.env.MCP_URL ?? ((import.meta.main && process.argv[2]) || "http://localhost:3001/mcp");
 let id = 0;
 
 export async function rpc(method: string, params: unknown = {}): Promise<any> {
