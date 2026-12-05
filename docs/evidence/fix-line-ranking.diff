@@ -1,19 +1,30 @@
 diff --git a/server/engine/plan.ts b/server/engine/plan.ts
-index 389789d..9225a21 100644
+index 389789d..a844e3c 100644
 --- a/server/engine/plan.ts
 +++ b/server/engine/plan.ts
-@@ -63,12 +63,12 @@ function banningRule(ds: Dataset, fund_id: string, used: ReadonlySet<string>): R
- 
- function rank(j: Judgment): number {
-   switch (j.reason) {
-+    case "rule":
-+      return specOf(j.rule.condition).about === "cost" ? 0 : 4;
+@@ -66,7 +66,7 @@ function rank(j: Judgment): number {
      case "no_window":
      case "over_cap":
      case "not_combined":
-       return 1;
--    case "rule":
--      return specOf(j.rule.condition).about === "cost" ? 1 : 4;
+-      return 1;
++      return 0;
+     case "rule":
+       return specOf(j.rule.condition).about === "cost" ? 1 : 4;
      case "conflicting":
-     case "stale":
-       return 2;
+diff --git a/tests/engine.test.ts b/tests/engine.test.ts
+index 4efbcc3..74a9f58 100644
+--- a/tests/engine.test.ts
++++ b/tests/engine.test.ts
+@@ -308,3 +308,12 @@ test("identical input and as_of give identical output", () => {
+   assert.equal(JSON.stringify(first), JSON.stringify(second));
+   assert.equal(JSON.stringify(input), before);
+ });
++
++test("a fund whose rules accept the cost but whose cap is used outranks another fund's rule on the line", () => {
++  const { result } = run([cost({ amount: 1200, vendor_country: "DE" })]);
++  const [line] = result.lines;
++  assert.equal(line.verdict, "fail");
++  assert.equal(line.fund_id, "fund_alpha");
++  assert.deepEqual(line.rule_ids, []);
++  assert.equal(line.message, "Over the $1,000 cap for Alpha Fund.");
++});

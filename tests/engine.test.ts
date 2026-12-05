@@ -309,11 +309,11 @@ test("identical input and as_of give identical output", () => {
   assert.equal(JSON.stringify(input), before);
 });
 
-test("a quoted rule that stops this cost outranks another fund's cap on the line", () => {
+test("a fund whose rules accept the cost but whose cap is used outranks another fund's rule on the line", () => {
   const { result } = run([cost({ amount: 1200, vendor_country: "DE" })]);
   const [line] = result.lines;
   assert.equal(line.verdict, "fail");
-  assert.deepEqual(line.rule_ids, ["beta_us_vendor"]);
-  assert.equal(line.message, rule("beta_us_vendor").message);
-  assert.equal(line.fix, rule("beta_us_vendor").fix ?? null);
+  assert.equal(line.fund_id, "fund_alpha");
+  assert.deepEqual(line.rule_ids, []);
+  assert.equal(line.message, "Over the $1,000 cap for Alpha Fund.");
 });
