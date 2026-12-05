@@ -54,7 +54,7 @@ test("a covered cost goes green on the fund with the soonest deadline, quoting i
       discrepancy_ids: [],
     },
   ]);
-  assert.deepEqual(result.do_this_first, { step: "Apply to Alpha Fund for Motor boards (have ready: W-9)", date: "2026-12-15" });
+  assert.deepEqual(result.do_this_first, { step: "Apply to Alpha Fund for Motor boards", date: "2026-12-15" });
   assert.equal(result.total, 300);
   assert.equal(result.total_covered, 300);
   assert.equal(result.takes_equity, false);

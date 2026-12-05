@@ -78,7 +78,7 @@ Deadline-like entries for a fund are calendar entries whose `fund_ids` include i
    | 7 | unknown, no rule | Nothing known. |
 
 5. **Notes.** A `notes` rule whose inputs are present and whose condition is true is added once to the plan's `notes`, in file order. A fund's notes rules count only when the fund is used in the plan. Global notes always count. A note never changes a verdict.
-6. **Do this first.** This is the assigned line with the earliest dated deadline (rolling after dated, then input order). Its step is "Apply to {fund} for {item}", with its prerequisites appended, and its date is the deadline. With no green line it's the first grey line with an office ("Ask {office} about {item}", no date). With neither it's `null`.
+6. **Do this first.** This is the assigned line with the earliest dated deadline (rolling after dated, then input order). Its step is "Apply to {fund} for {item}", and its date is the deadline. The line's card lists the prerequisites, so the step stays one line. With no green line it's the first grey line with an office ("Ask {office} about {item}", no date). With neither it's `null`.
 7. **Totals.** `total` is the sum of amounts. `total_covered` is the sum of assigned amounts. `takes_equity` is true if any assigned fund takes equity.
 
 Output order: lines keep the input cost order. Every list the engine emits is in a fixed order. Sorting uses plain `<` comparisons, never `localeCompare`.

@@ -265,11 +265,8 @@ function doThisFirst(
     if (a && (first === null || compareDeadlines(a.deadline, first.deadline) < 0)) first = a;
   }
   if (first) {
-    const fund = funds[first.fi];
-    const prereqs = fund.payout?.prerequisites ?? [];
-    const step = `Apply to ${fund.name} for ${costs[first.ci].item}`;
     return {
-      step: prereqs.length > 0 ? `${step} (have ready: ${prereqs.join(", ")})` : step,
+      step: `Apply to ${funds[first.fi].name} for ${costs[first.ci].item}`,
       date: first.deadline?.date ?? null,
     };
   }
