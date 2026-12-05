@@ -1,0 +1,54 @@
+[
+  {
+    "id": "fund_alpha",
+    "name": "Alpha Fund",
+    "office_id": "office_alpha",
+    "level": "umd",
+    "kind": "grant",
+    "status": "encoded",
+    "amount_max": 1000,
+    "takes_equity": false,
+    "summary": "Fixture grant for parts.",
+    "url": "https://example.org/fixture/alpha",
+    "payout": {
+      "method": "Check",
+      "prerequisites": [
+        "W-9"
+      ]
+    },
+    "verified_on": "2026-11-20"
+  },
+  {
+    "id": "fund_beta",
+    "name": "Beta Fund",
+    "office_id": "office_beta",
+    "level": "external",
+    "kind": "investment",
+    "status": "encoded",
+    "amount_max": 800,
+    "takes_equity": true,
+    "summary": "Fixture investment for parts and travel.",
+    "url": "https://example.org/fixture/beta",
+    "payout": {
+      "method": "Transfer",
+      "prerequisites": [
+        "EIN",
+        "Bank account"
+      ]
+    },
+    "verified_on": "2026-11-20"
+  },
+  {
+    "id": "fund_gamma",
+    "name": "Gamma Fund",
+    "office_id": "office_beta",
+    "level": "state",
+    "kind": "grant",
+    "status": "listed",
+    "listed_reason": "Needs a formed Maryland company",
+    "takes_equity": false,
+    "summary": "Fixture listed fund.",
+    "url": "https://example.org/fixture/gamma",
+    "verified_on": "2026-11-20"
+  }
+]

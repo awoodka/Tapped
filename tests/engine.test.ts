@@ -1,0 +1,310 @@
+import assert from "node:assert/strict";
+import { test } from "node:test";
+import { fileURLToPath } from "node:url";
+import type { CostLine, Rule } from "../schema/types.ts";
+import { loadDataset } from "../server/data/load.ts";
+import { judge } from "../server/engine/judge.ts";
+import { checkLine, plan } from "../server/engine/plan.ts";
+import type { Dataset, PlanInput, Team } from "../server/engine/types.ts";
+import { nextWindow } from "../server/engine/windows.ts";
+
+const ds = loadDataset(fileURLToPath(new URL("./fixtures", import.meta.url)));
+const AS_OF = "2026-12-01";
+const TEAM: Team = { enrolled_umd: true };
+
+const fund = (id: string) => ds.funds.find((f) => f.id === id)!;
+const rule = (id: string) => ds.rules.find((r) => r.id === id)!;
+const entry = (id: string) => ds.calendar.find((e) => e.id === id)!;
+const quoteOf = (q: Rule["quote"]) => ({ text: q.text, url: q.url, verified_on: q.verified_on });
+
+function cost(over: Partial<CostLine> = {}): CostLine {
+  return {
+    id: "c1",
+    item: "Motor boards",
+    amount: 300,
+    category: "hardware_parts",
+    vendor_country: "US",
+    bought: false,
+    needed_by: "2027-01-20",
+    ...over,
+  };
+}
+
+const run = (costs: CostLine[], as_of = AS_OF, team: Team = TEAM, data: Dataset = ds) => plan(data, { costs, team, as_of });
+
+test("a covered cost goes green on the fund with the soonest deadline, quoting its rule", () => {
+  const { result, judgments } = run([cost()]);
+  assert.deepEqual(result.lines, [
+    {
+      cost_id: "c1",
+      item: "Motor boards",
+      amount: 300,
+      verdict: "pass",
+      fund_id: "fund_alpha",
+      fund_name: "Alpha Fund",
+      message: "Alpha covers hardware parts.",
+      fix: null,
+      deadline: { date: "2026-12-15", label: "Alpha applications close" },
+      prerequisites: ["W-9"],
+      rule_ids: ["alpha_parts"],
+      quote: quoteOf(rule("alpha_parts").quote),
+      missing: [],
+      office_id: "office_alpha",
+      discrepancy_ids: [],
+    },
+  ]);
+  assert.deepEqual(result.do_this_first, { step: "Apply to Alpha Fund for Motor boards (have ready: W-9)", date: "2026-12-15" });
+  assert.equal(result.total, 300);
+  assert.equal(result.total_covered, 300);
+  assert.equal(result.takes_equity, false);
+  assert.equal(result.not_encoded_count, 1);
+  assert.deepEqual(
+    judgments.c1.map((j) => [j.fund_id, j.verdict]),
+    [
+      ["fund_alpha", "pass"],
+      ["fund_beta", "pass"],
+    ],
+  );
+});
+
+test("the soonest deadline wins over fund order", () => {
+  const lateAlpha: Dataset = {
+    ...ds,
+    calendar: ds.calendar.map((e) => (e.id === "cal_alpha_deadline" ? { ...e, date: "2027-02-15" } : e)),
+  };
+  const { result } = run([cost()], AS_OF, TEAM, lateAlpha);
+  assert.equal(result.lines[0].fund_id, "fund_beta");
+  assert.deepEqual(result.lines[0].deadline, { date: "2027-01-31", label: "Beta applications close" });
+});
+
+test("missing input is grey and names each missing fact by its label", () => {
+  assert.deepEqual(judge(ds, cost({ bought: null }), fund("fund_alpha"), {}, AS_OF), {
+    verdict: "unknown",
+    fund_id: "fund_alpha",
+    reason: "missing_input",
+    missing: ["bought", "enrolled_umd"],
+  });
+
+  const { result } = run([cost({ category: null })], AS_OF, {});
+  const [line] = result.lines;
+  assert.equal(line.verdict, "unknown");
+  assert.equal(line.fund_id, "fund_alpha");
+  assert.equal(line.message, "Missing: Cost category, Enrolled at UMD.");
+  assert.deepEqual(line.missing, ["category", "enrolled_umd"]);
+  assert.equal(line.office_id, "office_alpha");
+  assert.deepEqual(line.discrepancy_ids, ["disc_alpha_cap"]);
+  assert.equal(line.quote, null);
+  assert.equal(result.total_covered, 0);
+  assert.deepEqual(result.do_this_first, { step: "Ask Alpha Office about Motor boards", date: null });
+});
+
+test("needed_by is only required when the lead-time rule's amount gate applies", () => {
+  const beta = fund("fund_beta");
+  assert.deepEqual(judge(ds, cost({ amount: 500, needed_by: null }), beta, TEAM, AS_OF), {
+    verdict: "unknown",
+    fund_id: "fund_beta",
+    reason: "missing_input",
+    missing: ["needed_by"],
+  });
+  assert.equal(judge(ds, cost({ amount: 300, needed_by: null }), beta, TEAM, AS_OF).verdict, "pass");
+  assert.equal(judge(ds, cost({ amount: 500, needed_by: "2026-12-15" }), beta, TEAM, AS_OF).verdict, "fail");
+});
+
+test("a conflicting rule turns its fund grey for every cost, but a failing rule still fails", () => {
+  const shaky: Dataset = {
+    ...ds,
+    rules: ds.rules.map((r) => (r.id === "alpha_parts" ? { ...r, confidence: "conflicting" as const } : r)),
+  };
+  const alpha = fund("fund_alpha");
+  const hosting = cost({ category: "hosting_cloud" });
+
+  const j = judge(shaky, hosting, alpha, TEAM, AS_OF);
+  assert.equal(j.verdict, "unknown");
+  assert.equal(j.reason, "conflicting");
+
+  const [line] = run([hosting], AS_OF, TEAM, shaky).result.lines;
+  assert.equal(line.verdict, "unknown");
+  assert.equal(line.fund_id, "fund_alpha");
+  assert.equal(line.message, "Alpha covers hardware parts.");
+  assert.deepEqual(line.rule_ids, ["alpha_parts"]);
+  assert.deepEqual(line.quote, quoteOf(rule("alpha_parts").quote));
+  assert.deepEqual(line.discrepancy_ids, ["disc_alpha_cap"]);
+
+  const bought = judge(shaky, cost({ bought: true }), alpha, TEAM, AS_OF);
+  assert.equal(bought.verdict, "fail");
+  assert.equal(bought.reason === "rule" && bought.rule.id, "alpha_no_reimburse");
+
+  const stale: Dataset = { ...ds, rules: ds.rules.map((r) => (r.id === "alpha_parts" ? { ...r, confidence: "stale" as const } : r)) };
+  assert.equal(judge(stale, cost(), alpha, TEAM, AS_OF).reason, "stale");
+});
+
+test("moving as_of past a deadline reroutes a green line to the fund still open", () => {
+  assert.equal(run([cost()], "2026-12-15").result.lines[0].fund_id, "fund_alpha");
+
+  const { result, judgments } = run([cost()], "2026-12-16");
+  const [line] = result.lines;
+  assert.equal(line.verdict, "pass");
+  assert.equal(line.fund_id, "fund_beta");
+  assert.equal(line.message, "Beta covers parts and travel.");
+  assert.deepEqual(line.deadline, { date: "2027-01-31", label: "Beta applications close" });
+  assert.deepEqual(line.prerequisites, ["EIN", "Bank account"]);
+  assert.equal(result.takes_equity, true);
+  assert.deepEqual(judgments.c1[0], {
+    verdict: "fail",
+    fund_id: "fund_alpha",
+    reason: "no_window",
+    entry: entry("cal_alpha_deadline"),
+  });
+});
+
+test("moving as_of past a deadline turns a green line red when no other fund passes", () => {
+  const foreign = cost({ vendor_country: "DE" });
+  assert.equal(run([foreign], AS_OF).result.lines[0].verdict, "pass");
+
+  const [line] = run([foreign], "2026-12-16").result.lines;
+  assert.equal(line.verdict, "fail");
+  assert.equal(line.fund_id, "fund_alpha");
+  assert.equal(line.message, "No open window before you need it.");
+  assert.deepEqual(line.quote, quoteOf(entry("cal_alpha_deadline").quote));
+  assert.equal(line.office_id, "office_alpha");
+  assert.deepEqual(line.rule_ids, []);
+});
+
+test("a window that opens after the cost is needed is closed", () => {
+  const [line] = run([cost({ vendor_country: "DE", needed_by: "2026-10-20" })], "2026-10-01").result.lines;
+  assert.equal(line.verdict, "fail");
+  assert.equal(line.message, "No open window before you need it.");
+  assert.deepEqual(line.quote, quoteOf(entry("cal_alpha_opens").quote));
+});
+
+test("a cutoff is not an application deadline and never closes a window", () => {
+  const trip = cost({ category: "travel", item: "Train to pitch", amount: 200 });
+  for (const as_of of ["2026-12-01", "2026-12-11"]) {
+    const { result } = run([trip], as_of);
+    assert.equal(result.lines[0].verdict, "pass", `as_of ${as_of}`);
+    assert.equal(result.lines[0].fund_id, "fund_beta");
+    assert.deepEqual(result.lines[0].deadline, { date: "2027-01-31", label: "Beta applications close" }, `as_of ${as_of}`);
+    assert.equal(result.do_this_first?.date, "2027-01-31");
+  }
+  assert.deepEqual(nextWindow(ds, fund("fund_beta"), "2026-12-01", null).deadline, {
+    date: "2027-01-31",
+    label: "Beta applications close",
+    entry_id: "cal_beta_closes",
+  });
+});
+
+test("amount_max is one budget shared across costs, assigned by deadline with no partial coverage", () => {
+  const a = cost({ id: "a", item: "Boards", amount: 700, vendor_country: "DE" });
+  const b = cost({ id: "b", item: "Sensors", amount: 500, vendor_country: "DE" });
+  const { result, judgments } = run([a, b]);
+  assert.equal(result.lines[0].verdict, "pass");
+  assert.equal(result.lines[0].fund_id, "fund_alpha");
+  assert.equal(result.lines[1].verdict, "fail");
+  assert.equal(result.lines[1].fund_id, "fund_alpha");
+  assert.equal(result.lines[1].message, "Over the $1,000 cap for Alpha Fund, which other costs already use.");
+  assert.equal(result.lines[1].quote, null);
+  assert.deepEqual(judgments.b[0], { verdict: "fail", fund_id: "fund_alpha", reason: "over_cap", cap: 1000 });
+  assert.equal(result.total, 1200);
+  assert.equal(result.total_covered, 700);
+
+  const fits = run([cost({ id: "a", amount: 400, vendor_country: "DE" }), cost({ id: "b", amount: 600, vendor_country: "DE" })]);
+  assert.deepEqual(
+    fits.result.lines.map((l) => [l.verdict, l.fund_id]),
+    [
+      ["pass", "fund_alpha"],
+      ["pass", "fund_alpha"],
+    ],
+  );
+
+  const alone = run([cost({ amount: 1200, vendor_country: "DE" })]).result.lines[0];
+  assert.equal(alone.verdict, "fail");
+  assert.equal(alone.message, "Over the $1,000 cap for Alpha Fund.");
+});
+
+test("not_combined_with bans a second fund across the whole plan", () => {
+  const trip = cost({ id: "trip", category: "travel", item: "Train to pitch", amount: 200 });
+  assert.equal(run([trip]).result.lines[0].fund_id, "fund_beta");
+
+  const { result } = run([cost({ id: "parts" }), trip]);
+  assert.equal(result.lines[0].fund_id, "fund_alpha");
+  assert.deepEqual(result.lines[1], {
+    cost_id: "trip",
+    item: "Train to pitch",
+    amount: 200,
+    verdict: "fail",
+    fund_id: "fund_beta",
+    fund_name: "Beta Fund",
+    message: "Beta cannot be combined with Alpha.",
+    fix: "Use one of the two funds.",
+    deadline: null,
+    prerequisites: [],
+    rule_ids: ["beta_not_alpha"],
+    quote: quoteOf(rule("beta_not_alpha").quote),
+    missing: [],
+    office_id: "office_beta",
+    discrepancy_ids: [],
+  });
+});
+
+test("not_combined_with applies in both directions", () => {
+  const lateAlpha: Dataset = {
+    ...ds,
+    calendar: ds.calendar.map((e) => (e.id === "cal_alpha_deadline" ? { ...e, date: "2027-02-15" } : e)),
+  };
+  const trip = cost({ id: "trip", category: "travel", item: "Train to pitch", amount: 200 });
+  const parts = cost({ id: "parts", vendor_country: "DE" });
+  const { result } = run([trip, parts], AS_OF, TEAM, lateAlpha);
+  assert.equal(result.lines[0].fund_id, "fund_beta");
+  assert.equal(result.lines[1].verdict, "fail");
+  assert.equal(result.lines[1].fund_id, "fund_alpha");
+  assert.equal(result.lines[1].message, "Beta cannot be combined with Alpha.");
+});
+
+test("notes follow the funds the plan uses and never change a verdict", () => {
+  const ids = (input: CostLine[]) => run(input).result.notes.map((n) => n.rule_id);
+  assert.deepEqual(ids([cost()]), ["alpha_payout_note", "global_tax_note"]);
+  assert.deepEqual(ids([cost({ category: "travel" })]), ["global_tax_note"]);
+});
+
+test("listed funds are counted but never judged", () => {
+  const { result, judgments } = run([cost(), cost({ id: "c2", category: "hosting_cloud" })]);
+  assert.equal(result.not_encoded_count, 1);
+  assert.ok(result.lines.every((l) => l.fund_id !== "fund_gamma"));
+  assert.ok(Object.values(judgments).every((js) => js.every((j) => j.fund_id !== "fund_gamma")));
+  assert.throws(() => judge(ds, cost(), fund("fund_gamma"), TEAM, AS_OF));
+});
+
+test("checkLine runs the plan logic on one cost, optionally for one fund", () => {
+  const all = checkLine(ds, { cost: cost(), team: TEAM, as_of: AS_OF });
+  assert.deepEqual(all.line, run([cost()]).result.lines[0]);
+  assert.equal(all.judgments.length, 2);
+
+  const betaOnly = checkLine(ds, { cost: cost(), team: TEAM, as_of: AS_OF, fund_id: "fund_beta" });
+  assert.equal(betaOnly.line.verdict, "pass");
+  assert.equal(betaOnly.line.fund_id, "fund_beta");
+  assert.deepEqual(
+    betaOnly.judgments.map((j) => j.fund_id),
+    ["fund_beta"],
+  );
+  assert.throws(() => checkLine(ds, { cost: cost(), team: TEAM, as_of: AS_OF, fund_id: "fund_nope" }));
+});
+
+test("identical input and as_of give identical output", () => {
+  const input: PlanInput = {
+    as_of: AS_OF,
+    team: TEAM,
+    costs: [
+      cost({ id: "a", amount: 700 }),
+      cost({ id: "b", category: "travel", amount: 200 }),
+      cost({ id: "c", category: null }),
+      cost({ id: "d", bought: true }),
+      cost({ id: "e", category: "hosting_cloud", vendor_country: "DE" }),
+    ],
+  };
+  const before = JSON.stringify(input);
+  const first = plan(ds, input);
+  const second = plan(ds, input);
+  assert.deepStrictEqual(first, second);
+  assert.equal(JSON.stringify(first), JSON.stringify(second));
+  assert.equal(JSON.stringify(input), before);
+});

@@ -1,0 +1,168 @@
+[
+  {
+    "id": "alpha_enrolled",
+    "fund_id": "fund_alpha",
+    "effect": "requires",
+    "condition": {
+      "type": "team_fact",
+      "fact": "enrolled_umd",
+      "equals": true
+    },
+    "message": "Alpha is for enrolled UMD students.",
+    "fix": "Confirm you are enrolled at UMD.",
+    "confidence": "confirmed",
+    "quote": {
+      "text": "FIXTURE: Alpha is open to enrolled students.",
+      "url": "https://example.org/fixture/alpha",
+      "page_title": "Fixture page",
+      "verified_on": "2026-11-20"
+    }
+  },
+  {
+    "id": "alpha_no_reimburse",
+    "fund_id": "fund_alpha",
+    "effect": "excludes",
+    "condition": {
+      "type": "already_purchased"
+    },
+    "message": "Already purchased. Alpha does not reimburse.",
+    "fix": "Apply before you buy.",
+    "confidence": "confirmed",
+    "quote": {
+      "text": "FIXTURE: Alpha does not reimburse past purchases.",
+      "url": "https://example.org/fixture/alpha",
+      "page_title": "Fixture page",
+      "verified_on": "2026-11-20"
+    }
+  },
+  {
+    "id": "alpha_parts",
+    "fund_id": "fund_alpha",
+    "effect": "covers",
+    "condition": {
+      "type": "category_in",
+      "categories": [
+        "hardware_parts"
+      ]
+    },
+    "message": "Alpha covers hardware parts.",
+    "confidence": "confirmed",
+    "quote": {
+      "text": "FIXTURE: Alpha pays for hardware parts.",
+      "url": "https://example.org/fixture/alpha",
+      "page_title": "Fixture page",
+      "verified_on": "2026-11-20"
+    }
+  },
+  {
+    "id": "beta_us_vendor",
+    "fund_id": "fund_beta",
+    "effect": "requires",
+    "condition": {
+      "type": "vendor_country_in",
+      "countries": [
+        "US"
+      ]
+    },
+    "message": "Beta pays US vendors only.",
+    "fix": "Buy from a US vendor.",
+    "confidence": "confirmed",
+    "quote": {
+      "text": "FIXTURE: Beta pays only vendors based in the US.",
+      "url": "https://example.org/fixture/beta",
+      "page_title": "Fixture page",
+      "verified_on": "2026-11-20"
+    }
+  },
+  {
+    "id": "beta_parts_travel",
+    "fund_id": "fund_beta",
+    "effect": "covers",
+    "condition": {
+      "type": "category_in",
+      "categories": [
+        "hardware_parts",
+        "travel"
+      ]
+    },
+    "message": "Beta covers parts and travel.",
+    "confidence": "confirmed",
+    "quote": {
+      "text": "FIXTURE: Beta pays for parts and for travel.",
+      "url": "https://example.org/fixture/beta",
+      "page_title": "Fixture page",
+      "verified_on": "2026-11-20"
+    }
+  },
+  {
+    "id": "beta_lead_time",
+    "fund_id": "fund_beta",
+    "effect": "requires",
+    "condition": {
+      "type": "lead_time_days",
+      "days": 21,
+      "amount_above": 400
+    },
+    "message": "Beta needs 21 days for costs over $400.",
+    "fix": "Ask at least 21 days ahead.",
+    "confidence": "confirmed",
+    "quote": {
+      "text": "FIXTURE: Requests over $400 need 21 days.",
+      "url": "https://example.org/fixture/beta",
+      "page_title": "Fixture page",
+      "verified_on": "2026-11-20"
+    }
+  },
+  {
+    "id": "beta_not_alpha",
+    "fund_id": "fund_beta",
+    "effect": "excludes",
+    "condition": {
+      "type": "not_combined_with",
+      "fund_ids": [
+        "fund_alpha"
+      ]
+    },
+    "message": "Beta cannot be combined with Alpha.",
+    "fix": "Use one of the two funds.",
+    "confidence": "confirmed",
+    "quote": {
+      "text": "FIXTURE: Beta funding cannot be combined with Alpha funding.",
+      "url": "https://example.org/fixture/beta",
+      "page_title": "Fixture page",
+      "verified_on": "2026-11-20"
+    }
+  },
+  {
+    "id": "alpha_payout_note",
+    "fund_id": "fund_alpha",
+    "effect": "notes",
+    "condition": {
+      "type": "always"
+    },
+    "message": "Alpha pays by check.",
+    "confidence": "confirmed",
+    "quote": {
+      "text": "FIXTURE: Alpha pays awards by check.",
+      "url": "https://example.org/fixture/alpha",
+      "page_title": "Fixture page",
+      "verified_on": "2026-11-20"
+    }
+  },
+  {
+    "id": "global_tax_note",
+    "fund_id": "global",
+    "effect": "notes",
+    "condition": {
+      "type": "always"
+    },
+    "message": "Grant money can count as taxable income.",
+    "confidence": "confirmed",
+    "quote": {
+      "text": "FIXTURE: Grants can be taxable income.",
+      "url": "https://example.org/fixture/tax",
+      "page_title": "Fixture page",
+      "verified_on": "2026-11-20"
+    }
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "id": "enrolled_umd",
+    "type": "boolean",
+    "label": "Enrolled at UMD",
+    "question": "Are you enrolled at UMD?"
+  },
+  {
+    "id": "student_level",
+    "type": "enum",
+    "options": [
+      "undergraduate",
+      "graduate"
+    ],
+    "label": "Student level",
+    "question": "Undergraduate or graduate?"
+  }
+]

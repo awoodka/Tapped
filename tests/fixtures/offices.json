@@ -1,0 +1,20 @@
+[
+  {
+    "id": "office_alpha",
+    "name": "Alpha Office",
+    "url": "https://example.org/fixture/alpha-office",
+    "fund_ids": [
+      "fund_alpha"
+    ]
+  },
+  {
+    "id": "office_beta",
+    "name": "Beta Office",
+    "email": "beta@example.org",
+    "url": "https://example.org/fixture/beta-office",
+    "fund_ids": [
+      "fund_beta",
+      "fund_gamma"
+    ]
+  }
+]

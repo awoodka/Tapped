@@ -1,0 +1,76 @@
+[
+  {
+    "id": "cal_alpha_opens",
+    "fund_ids": [
+      "fund_alpha"
+    ],
+    "kind": "window_opens",
+    "label": "Alpha applications open",
+    "date": "2026-11-01",
+    "quote": {
+      "text": "FIXTURE: Alpha opens November 1.",
+      "url": "https://example.org/fixture/alpha-dates",
+      "page_title": "Fixture page",
+      "verified_on": "2026-11-20"
+    }
+  },
+  {
+    "id": "cal_alpha_deadline",
+    "fund_ids": [
+      "fund_alpha"
+    ],
+    "kind": "deadline",
+    "label": "Alpha applications close",
+    "date": "2026-12-15",
+    "quote": {
+      "text": "FIXTURE: Alpha closes December 15.",
+      "url": "https://example.org/fixture/alpha-dates",
+      "page_title": "Fixture page",
+      "verified_on": "2026-11-20"
+    }
+  },
+  {
+    "id": "cal_beta_cutoff",
+    "fund_ids": [
+      "fund_beta"
+    ],
+    "kind": "cutoff",
+    "label": "Beta fall processing cutoff",
+    "date": "2026-12-10",
+    "quote": {
+      "text": "FIXTURE: Fall requests after December 10 may wait for spring.",
+      "url": "https://example.org/fixture/beta-dates",
+      "page_title": "Fixture page",
+      "verified_on": "2026-11-20"
+    }
+  },
+  {
+    "id": "cal_beta_closes",
+    "fund_ids": [
+      "fund_beta"
+    ],
+    "kind": "window_closes",
+    "label": "Beta applications close",
+    "date": "2027-01-31",
+    "quote": {
+      "text": "FIXTURE: Beta closes January 31.",
+      "url": "https://example.org/fixture/beta-dates",
+      "page_title": "Fixture page",
+      "verified_on": "2026-11-20"
+    }
+  },
+  {
+    "id": "cal_campus_closure",
+    "fund_ids": [],
+    "kind": "closure",
+    "label": "Campus closed",
+    "start": "2026-12-24",
+    "end": "2027-01-01",
+    "quote": {
+      "text": "FIXTURE: Campus is closed over winter break.",
+      "url": "https://example.org/fixture/campus",
+      "page_title": "Fixture page",
+      "verified_on": "2026-11-20"
+    }
+  }
+]

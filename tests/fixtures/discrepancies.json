@@ -1,0 +1,27 @@
+[
+  {
+    "id": "disc_alpha_cap",
+    "topic": "Alpha award size",
+    "fund_id": "fund_alpha",
+    "claims": [
+      {
+        "value": "$1,000",
+        "quote": {
+          "text": "FIXTURE: Awards up to $1,000.",
+          "url": "https://example.org/fixture/alpha",
+          "page_title": "Fixture page",
+          "verified_on": "2026-11-20"
+        }
+      },
+      {
+        "value": "$1,500",
+        "quote": {
+          "text": "FIXTURE: Awards up to $1,500.",
+          "url": "https://example.org/fixture/alpha-faq",
+          "page_title": "Fixture page",
+          "verified_on": "2026-11-20"
+        }
+      }
+    ]
+  }
+]

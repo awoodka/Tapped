@@ -1,0 +1,26 @@
+[
+  {
+    "id": "hardware_parts",
+    "label": "Hardware parts",
+    "description": "Parts that go into the product.",
+    "examples": [
+      "motor board"
+    ]
+  },
+  {
+    "id": "travel",
+    "label": "Travel",
+    "description": "Getting somewhere.",
+    "examples": [
+      "train ticket"
+    ]
+  },
+  {
+    "id": "hosting_cloud",
+    "label": "Hosting",
+    "description": "Servers and hosting.",
+    "examples": [
+      "AWS"
+    ]
+  }
+]
