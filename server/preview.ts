@@ -24,7 +24,7 @@ for (const name of names.length ? names : ["confirm", "path"]) {
       "--disable-gpu",
       "--hide-scrollbars",
       `--screenshot=${outDir}/${name}-${theme}.png`,
-      `--window-size=720,${process.env.PREVIEW_HEIGHT ?? 1500}`,
+      `--window-size=${process.env.PREVIEW_WIDTH ?? 720},${process.env.PREVIEW_HEIGHT ?? 1500}`,
       `file://${file}`,
     ], { stdio: "ignore" });
     console.log(`${outDir}/${name}-${theme}.png`);

@@ -63,6 +63,22 @@ function fromResult(result: ToolResult, fallback?: Draft): State {
   return { kind: "path", draft: fallback ? { ...fallback, as_of: sc.as_of } : draft, meta, plan: sc, busy: false, error: null, questions: {} };
 }
 
+// A blank field the builder should fill. A bought item needs no need-by date: request 4 decides it without one.
+function fieldMissing(c: CostLine, field: string | undefined): boolean {
+  switch (field) {
+    case "category":
+      return c.category == null;
+    case "bought":
+      return c.bought == null;
+    case "vendor_country":
+      return !c.vendor_country;
+    case "needed_by":
+      return c.bought !== true && !c.needed_by;
+    default:
+      return false;
+  }
+}
+
 function renderConfirm(s: Extract<State, { kind: "confirm" }>): string {
   const cats = s.meta.categories;
   const rows = s.draft.costs
@@ -71,19 +87,19 @@ function renderConfirm(s: Extract<State, { kind: "confirm" }>): string {
         .concat(cats.map((k) => `<option value="${esc(k.id)}"${c.category === k.id ? " selected" : ""}>${esc(k.label)}</option>`))
         .join("");
       const bought = c.bought === true ? "yes" : c.bought === false ? "no" : "";
-      const blank = (v: unknown) => (v == null || v === "" ? " missing" : "");
+      const blank = (field: string) => (fieldMissing(c, field) ? " missing" : "");
       return `<div class="row">
         <input class="item" data-i="${i}" data-f="item" value="${esc(c.item)}" aria-label="Item">
         <input class="amount" data-i="${i}" data-f="amount" type="number" min="0" step="1" value="${esc(c.amount)}" aria-label="Amount in dollars">
         <div class="full">
-          <label class="f${blank(c.category)}">Category <select data-i="${i}" data-f="category">${catOptions}</select></label>
-          <label class="f${blank(c.bought)}">Bought <select data-i="${i}" data-f="bought">
+          <label class="f${blank("category")}">Category <select data-i="${i}" data-f="category">${catOptions}</select></label>
+          <label class="f${blank("bought")}">Bought <select data-i="${i}" data-f="bought">
             <option value=""${bought === "" ? " selected" : ""}>Not sure</option>
             <option value="no"${bought === "no" ? " selected" : ""}>Not yet</option>
             <option value="yes"${bought === "yes" ? " selected" : ""}>Already bought</option>
           </select></label>
-          <label class="f${blank(c.vendor_country)}">Vendor country <input data-i="${i}" data-f="vendor_country" size="3" maxlength="2" value="${esc(c.vendor_country ?? "")}"></label>
-          <label class="f${blank(c.needed_by)}">Need by <input data-i="${i}" data-f="needed_by" type="date" value="${esc(c.needed_by ?? "")}"></label>
+          <label class="f${blank("vendor_country")}">Vendor country <input data-i="${i}" data-f="vendor_country" size="3" maxlength="2" value="${esc(c.vendor_country ?? "")}"></label>
+          <label class="f${blank("needed_by")}">Need by <input data-i="${i}" data-f="needed_by" type="date" value="${esc(c.needed_by ?? "")}"></label>
           <button class="x" data-act="del-row" data-i="${i}" title="Remove this line">Remove</button>
         </div>
       </div>`;
@@ -354,7 +370,9 @@ root.addEventListener("change", (e) => {
       cost.needed_by = v || null;
       break;
   }
-  el.closest("label.f")?.classList.toggle("missing", v === "");
+  for (const input of el.closest(".row")?.querySelectorAll<HTMLElement>("[data-f]") ?? []) {
+    input.closest("label.f")?.classList.toggle("missing", fieldMissing(cost, input.dataset.f));
+  }
 });
 
 if (preview) {

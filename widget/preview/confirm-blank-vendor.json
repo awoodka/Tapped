@@ -10,7 +10,6 @@
     "category": "hardware_parts",
     "vendor_country": null,
     "bought": true,
-    "needed_by": null,
     "vendor": "Digi-Key",
     "bought_on": "2026-10-14"
    },
@@ -47,12 +46,12 @@
   "team": {
    "enrolled_umd": true,
    "student_level": "undergraduate",
-   "incorporated": true,
-   "club_route": true,
-   "international_student": false
+   "club_route": true
   },
   "missing_team_facts": [
    "full_time",
+   "incorporated",
+   "international_student",
    "visa_type",
    "team_size",
    "has_faculty_advisor",
@@ -68,7 +67,6 @@
     "category": "hardware_parts",
     "vendor_country": null,
     "bought": true,
-    "needed_by": null,
     "vendor": "Digi-Key",
     "bought_on": "2026-10-14"
    },
@@ -105,9 +103,7 @@
   "team": {
    "enrolled_umd": true,
    "student_level": "undergraduate",
-   "incorporated": true,
-   "club_route": true,
-   "international_student": false
+   "club_route": true
   },
   "categories": [
    {
@@ -487,7 +483,7 @@
      {
       "value": "Closed through Sunday, January 3, 2027",
       "quote": {
-       "text": "The university will be closed from Friday, December 25, 2026–Sunday, January 3, 2027 so please contact your service desk during those times with urgent matters.",
+       "text": "The university will be closed from Friday, December 25, 2026\u2013Sunday, January 3, 2027 so please contact your service desk during those times with urgent matters.",
        "url": "https://reslife.umd.edu/moving-breaks/winter-break",
        "page_title": "Winter Break | Department of Resident Life | Division of Student Affairs",
        "verified_on": "2026-12-05"
@@ -558,7 +554,7 @@
       "quote": {
        "text": "Do all of my team members have to be current UMD students? No. At least one team member must be a Computer Science student at the University of Maryland.",
        "url": "https://www.hatchery.umd.edu/faqs",
-       "page_title": "Community — Hatchery UMD",
+       "page_title": "Community \u2014 Hatchery UMD",
        "verified_on": "2026-12-05"
       }
      },
@@ -567,7 +563,7 @@
       "quote": {
        "text": "At least one team member must be a current degree-seeking student at the University of Maryland.",
        "url": "https://www.hatchery.umd.edu/apply",
-       "page_title": "Community — Hatchery UMD",
+       "page_title": "Community \u2014 Hatchery UMD",
        "verified_on": "2026-12-05"
       }
      }
@@ -579,9 +575,9 @@
      {
       "value": "Only tech startups, with a broad definition of tech",
       "quote": {
-       "text": "Do you only fund tech startups? Yes, but we have a broad definition of “tech.”",
+       "text": "Do you only fund tech startups? Yes, but we have a broad definition of \u201ctech.\u201d",
        "url": "https://www.hatchery.umd.edu/faqs",
-       "page_title": "Community — Hatchery UMD",
+       "page_title": "Community \u2014 Hatchery UMD",
        "verified_on": "2026-12-05"
       }
      },
@@ -590,7 +586,7 @@
       "quote": {
        "text": "Preference will be given to technology companies.",
        "url": "https://www.hatchery.umd.edu/apply",
-       "page_title": "Community — Hatchery UMD",
+       "page_title": "Community \u2014 Hatchery UMD",
        "verified_on": "2026-12-05"
       }
      }
@@ -604,16 +600,16 @@
       "quote": {
        "text": "A maximum of four teams are selected to join the Hatchery each year.",
        "url": "https://www.hatchery.umd.edu/about-hatchery",
-       "page_title": "About — Hatchery UMD",
+       "page_title": "About \u2014 Hatchery UMD",
        "verified_on": "2026-12-05"
       }
      },
      {
       "value": "Five teams selected for 2026-2027",
       "quote": {
-       "text": "The University of Maryland’s Department of Computer Science has selected five student teams, Pinloop, NexFlow, Shelf, Simulace and PulseFi, for the 2026-2027 academic year of the Mokhtarzada Hatchery Program.",
+       "text": "The University of Maryland\u2019s Department of Computer Science has selected five student teams, Pinloop, NexFlow, Shelf, Simulace and PulseFi, for the 2026-2027 academic year of the Mokhtarzada Hatchery Program.",
        "url": "https://www.hatchery.umd.edu/news/umd-cs-announces-hatchery-teams-for-2026-2027",
-       "page_title": "UMD CS Announces Hatchery Teams for 2026-2027 — Hatchery UMD",
+       "page_title": "UMD CS Announces Hatchery Teams for 2026-2027 \u2014 Hatchery UMD",
        "verified_on": "2026-12-05"
       }
      }
@@ -627,16 +623,16 @@
       "quote": {
        "text": "The most recent cohort of student startups joined the Mokhtarzada Hatchery in Fall 2025. Application rounds for 2025-2026 is now closed.",
        "url": "https://www.hatchery.umd.edu/about-hatchery",
-       "page_title": "About — Hatchery UMD",
+       "page_title": "About \u2014 Hatchery UMD",
        "verified_on": "2026-12-05"
       }
      },
      {
       "value": "Teams were selected for 2026-2027",
       "quote": {
-       "text": "The University of Maryland’s Department of Computer Science has selected five student teams, Pinloop, NexFlow, Shelf, Simulace and PulseFi, for the 2026-2027 academic year of the Mokhtarzada Hatchery Program.",
+       "text": "The University of Maryland\u2019s Department of Computer Science has selected five student teams, Pinloop, NexFlow, Shelf, Simulace and PulseFi, for the 2026-2027 academic year of the Mokhtarzada Hatchery Program.",
        "url": "https://www.hatchery.umd.edu/news/umd-cs-announces-hatchery-teams-for-2026-2027",
-       "page_title": "UMD CS Announces Hatchery Teams for 2026-2027 — Hatchery UMD",
+       "page_title": "UMD CS Announces Hatchery Teams for 2026-2027 \u2014 Hatchery UMD",
        "verified_on": "2026-12-05"
       }
      }
@@ -721,7 +717,7 @@
      {
       "value": "Over $170,000",
       "quote": {
-       "text": "Ever growing, the Pitch Dingman Competition has more prizes available than ever before– a pool of over $170,000 in cash prizes, as well as AWS credits and more.",
+       "text": "Ever growing, the Pitch Dingman Competition has more prizes available than ever before\u2013 a pool of over $170,000 in cash prizes, as well as AWS credits and more.",
        "url": "https://innovate.umd.edu/resources/pitch-dingman",
        "page_title": "Pitch Dingman Competition | University of Maryland Innovation Gateway",
        "verified_on": "2026-12-05"
@@ -735,7 +731,7 @@
      {
       "value": "Uncropped screenshots are accepted",
       "quote": {
-       "text": "For products: ○ Uncropped screenshot of email/webpage/document/invoice/quote/estimate authored by the product provider and ○ Direct URL to the product (when available)",
+       "text": "For products: \u25cb Uncropped screenshot of email/webpage/document/invoice/quote/estimate authored by the product provider and \u25cb Direct URL to the product (when available)",
        "url": "https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf",
        "page_title": "Finance Manual Support Document",
        "verified_on": "2026-12-05"
@@ -767,7 +763,7 @@
      {
       "value": "Winter 2025 to 2026, per the closure dates",
       "quote": {
-       "text": "December 24, 2025 through January 1, 2026 – The University is closed.",
+       "text": "December 24, 2025 through January 1, 2026 \u2013 The University is closed.",
        "url": "https://stamp.umd.edu/get_involved/student_org_resource_center_sorc/sorc_finance",
        "page_title": "SORC Finance | Adele H. Stamp Student Union",
        "verified_on": "2026-12-05"
