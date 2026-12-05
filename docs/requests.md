@@ -44,7 +44,7 @@ kind: "window_opens" | "window_closes" | "deadline" | "cutoff" | "closure" | "ro
 ## 4. Let a known fail win over a missing input
 
 - **From:** product agent, 2026-12-05
-- **Status:** open. Ready to merge on branch `request-1-4`: the product engine and the data agent's reference engine agree on every rule case, including two new cases that pin this change. On main today, a bought item with no need-by date shows grey. On the branch it is red: "Already purchased. SGA does not reimburse."
+- **Status:** accepted by Alex, 2026-12-05. On branch `request-4` without request 1.
 
 **The gap.** Engine step 2 (missing input gives unknown) runs before step 3 (an exclusion gives fail). SGA has a `lead_time_days` rule that needs `needed_by`. A builder who already bought the motor boards usually has no "need by" date, so the line comes back grey "Missing: date you need it" instead of red "Already purchased. SGA does not reimburse." That red line is demo step 2.
 

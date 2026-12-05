@@ -188,6 +188,7 @@ export default {
   cases: [
     { id: "sga_reimb_bought", rule_id: "sga_no_reimbursement", as_of: AS_OF, cost: costLine("c1", "Motor driver boards x4", { amount: 212, bought: true, bought_on: "2026-10-14" }), team: CLUB, expected: "fail" },
     { id: "sga_reimb_not_bought", rule_id: "sga_no_reimbursement", as_of: AS_OF, cost: sensors("c1"), team: CLUB, expected: "pass" },
+    { id: "sga_reimb_bought_no_date", rule_id: "sga_no_reimbursement", as_of: AS_OF, cost: costLine("c1", "Motor driver boards x4", { amount: 212, bought: true, bought_on: "2026-10-14", needed_by: null }), team: CLUB, expected: "fail" },
     { id: "sga_reimb_unknown_bought", rule_id: "sga_no_reimbursement", as_of: AS_OF, cost: sensors("c1", { bought: null }), team: CLUB, expected: "unknown" },
 
     { id: "sga_vendor_non_us", rule_id: "sga_us_vendors_only", as_of: AS_OF, cost: sensors("c1", { vendor: "AliExpress", vendor_country: "CN" }), team: CLUB, expected: "fail" },

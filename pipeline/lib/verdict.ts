@@ -64,11 +64,11 @@ export function judge(fund: Fund, rules: Rule[], cost: CostLine, team: Team, as_
   const live = rules.filter((r) => r.fund_id === fund.id && judged(r));
 
   for (const r of live) {
-    const missing = missingInput(r.condition, cost, team);
-    if (missing) return { verdict: "unknown", rule_id: r.id, missing };
+    if ((r.effect === "excludes" || r.effect === "requires") && fires(r, cost, team, as_of)) return { verdict: "fail", rule_id: r.id };
   }
   for (const r of live) {
-    if ((r.effect === "excludes" || r.effect === "requires") && fires(r, cost, team, as_of)) return { verdict: "fail", rule_id: r.id };
+    const missing = missingInput(r.condition, cost, team);
+    if (missing) return { verdict: "unknown", rule_id: r.id, missing };
   }
   const shaky = live.find((r) => r.confidence !== "confirmed");
   if (shaky) return { verdict: "unknown", rule_id: shaky.id };

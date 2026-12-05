@@ -1292,6 +1292,25 @@
     "expected": "pass"
   },
   {
+    "id": "sga_reimb_bought_no_date",
+    "rule_id": "sga_no_reimbursement",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Motor driver boards x4",
+      "amount": 212,
+      "category": "hardware_parts",
+      "vendor_country": "US",
+      "bought": true,
+      "needed_by": null,
+      "bought_on": "2026-10-14"
+    },
+    "team": {
+      "club_route": true
+    },
+    "expected": "fail"
+  },
+  {
     "id": "sga_reimb_unknown_bought",
     "rule_id": "sga_no_reimbursement",
     "as_of": "2026-12-05",
