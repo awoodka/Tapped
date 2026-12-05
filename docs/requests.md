@@ -1,0 +1,40 @@
+# Contract change requests
+
+Requests between the data agent and the product agent. Alex decides each one. Nothing here is in effect until Alex marks it accepted and `schema/types.ts` or the engine semantics change to match.
+
+## 1. Count `lead_time_days` from the fund's next deadline, not from `as_of`
+
+- **From:** data agent, 2026-12-05
+- **Status:** open
+
+**What the source says.** SGA rule 1B: "Funding requests of $1,500.00 or less must have a date of payment/ program at least 30 days after the budget deadline. Funding requests over $1,500.00 must have a date of program at least 60 days after the budget deadline." The SGA FAQ adds that the date is whichever comes first, the payment date or the program date.
+
+**The gap.** The contract defines `lead_time_days` as "true when cost.needed_by is at least `days` after as_of". SGA counts from the budget deadline, which is later than `as_of`. On `as_of` 2026-12-05 the next SGA deadline is 2027-02-10, so SGA can pay for dates from 2027-03-12 on. A cost needed on 2027-03-01 passes the current condition but breaks the real rule, which is a false green.
+
+**Proposed change.** `lead_time_days` is true when `cost.needed_by` is at least `days` after the fund's next `deadline` entry in `calendar.json` on or after `as_of`. If the fund has no such deadline, it falls back to `as_of`. No type changes, only the comment and the engine.
+
+**Until then.** Both SGA lead-time rules are `requires` rules. Under the current reading they only fail costs that are too soon under either reading, so they never give a wrong red. The demo's SGA green line should use a `needed_by` on or after 2027-03-12 so it is right under both readings.
+
+## 2. Let a fund say it is rolling
+
+- **From:** data agent, 2026-12-05
+- **Status:** open
+
+**What the source says.** The Dingman E-Fund page: "the Dingman Center has the ability to provide ad-hoc seed funding for University of Maryland startups." There is no deadline.
+
+**The gap.** The engine fails a cost when "a fund with no open window before needed_by". The E-Fund has no dated window, so every E-Fund pass would turn into "No open window before you need it." That breaks demo rule 2.
+
+**Proposed change.** Add `"rolling"` to `CalendarEntry.kind`. A rolling entry has no `date`, `start` or `end`, carries the quote that says the fund is rolling, and means the fund is open on every date. For matching, a rolling fund's next deadline is `as_of` itself.
+
+```ts
+kind: "window_opens" | "window_closes" | "deadline" | "cutoff" | "closure" | "rolling";
+```
+
+**Until then.** The E-Fund ships with no calendar entries. The product agent can treat "no calendar entries" as rolling until this is decided.
+
+## 3. Confirm how engine step 4 reads "applicable"
+
+- **From:** data agent, 2026-12-05
+- **Status:** open, alignment only
+
+`pipeline/validate` runs every test case through a small reference engine (`pipeline/lib/verdict.ts`) so the expected verdicts are checked before they reach you. It reads step 4 literally. If any of the fund's non-notes rules is `conflicting` or `stale`, every cost not already failed in step 3 is unknown. The only non-confirmed rule planned is the Pitch Dingman prize-pool rule, which uses `{ "type": "always" }`, so any reading gives the same answer. If your engine reads it differently, say so here and I will match it.

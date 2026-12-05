@@ -1,0 +1,224 @@
+import { costLine, page, type Fragment } from "../lib/author.ts";
+
+const ON = "2026-12-05";
+const MANUAL = page("https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf", "Finance Manual Support Document", ON);
+const FAQ = page("https://umdsgafinance.weebly.com/faqs.html", "FAQs - UNIVERSITY OF MARYLAND SGA COMMITTEE ON FINANCIAL AFFAIRS", ON);
+const SORC = page("https://stamp.umd.edu/get_involved/student_org_resource_center_sorc/sorc_finance", "SORC Finance | Adele H. Stamp Student Union", ON);
+const calendar = (range: string) =>
+  page(`https://calendar.google.com/calendar/htmlembed?src=sgafinancecommittee%40umd.edu&ctz=America/New_York&mode=AGENDA&dates=${range}`, "sgafinancecommittee@umd.edu", ON);
+const FEB = calendar("20270201/20270301");
+const MAR = calendar("20270301/20270401");
+const APR = calendar("20270401/20270501");
+
+const LEAD_TIME = MANUAL(
+  "Funding requests of $1,500.00 or less must have a date of payment/ program at least 30 days after the budget deadline. Funding requests over $1,500.00 must have a date of program at least 60 days after the budget deadline.",
+);
+
+const AS_OF = "2026-12-05";
+const CLUB = { club_route: true };
+const sensors = (id: string, fields = {}) => costLine(id, "Sensors and enclosure", fields);
+
+export default {
+  offices: [
+    { id: "sga_cofa", name: "SGA Committee on Financial Affairs", email: "SGAfinancecommittee@umd.edu", url: "https://umdsgafinance.weebly.com/faqs.html", fund_ids: ["sga_funding"] },
+    { id: "sorc_finance", name: "SORC Finance (Student Org Resource Center)", email: "sorcfinance@umd.edu", url: "https://stamp.umd.edu/get_involved/student_org_resource_center_sorc/sorc_finance", fund_ids: [] },
+  ],
+  funds: [
+    {
+      id: "sga_funding",
+      name: "SGA student group funding",
+      office_id: "sga_cofa",
+      level: "umd",
+      kind: "club_funding",
+      status: "encoded",
+      amount_max: 60000,
+      takes_equity: false,
+      summary: "Student Activities Fee money that SGA allocates to SGA-recognized student groups for their programs, paid to vendors by SORC Finance.",
+      url: "https://umdsgafinance.weebly.com/",
+      payout: {
+        method: "SORC Finance pays the vendor after the group's President or Treasurer files a payment request on TerpLink",
+        prerequisites: ["SGA-recognized student group", "Submitter passed SGA budget training", "SPEND training", "Budget approved by the SGA Legislature"],
+        quote: MANUAL("Groups must complete SPEND (SORC Payment Education and Noteworthy Deadlines) Training before getting access to funds."),
+      },
+      strings_attached: [
+        {
+          text: "Physical items belong to the group and must be stored securely on campus, never at a private residence.",
+          quote: FAQ("The organization must also demonstrate that the items will be stored securely on campus. A private residence is not an acceptable storage location."),
+        },
+        {
+          text: "UMD College Park undergraduates must be the primary beneficiaries.",
+          quote: FAQ("The primary beneficiaries must be University of Maryland, College Park undergraduate students. At least 51% of the primary beneficiaries must be undergraduate students."),
+        },
+      ],
+      verified_on: ON,
+    },
+  ],
+  rules: [
+    {
+      id: "sga_no_reimbursement",
+      fund_id: "sga_funding",
+      effect: "excludes",
+      condition: { type: "already_purchased" },
+      message: "Already purchased. SGA does not reimburse.",
+      fix: "Next time, get SGA funding approved and let SORC Finance pay before you buy.",
+      confidence: "confirmed",
+      quote: FAQ(
+        "Can SGA funding be used to reimburse someone who has already made a purchase? No. SGA funding cannot be used for reimbursements. Organizations should not make purchases before completing the SORC Finance payment process.",
+      ),
+    },
+    {
+      id: "sga_us_vendors_only",
+      fund_id: "sga_funding",
+      effect: "requires",
+      condition: { type: "vendor_country_in", countries: ["US"] },
+      message: "SGA only pays U.S.-based vendors.",
+      fix: "Buy the same item from a US vendor.",
+      confidence: "confirmed",
+      quote: MANUAL("Only payments to U.S. based vendors will be funded. (2T)"),
+    },
+    {
+      id: "sga_needs_recognized_group",
+      fund_id: "sga_funding",
+      effect: "requires",
+      condition: { type: "team_fact", fact: "club_route", equals: true },
+      message: "SGA money only goes through an SGA-recognized student group.",
+      fix: "Ask the President or Treasurer of an SGA-recognized club you belong to to file the request.",
+      confidence: "confirmed",
+      quote: MANUAL("Funding applications may only be submitted by an Executive Board Officer (President or Treasurer) of an SGA recognized student group."),
+    },
+    {
+      id: "sga_lead_time_30",
+      fund_id: "sga_funding",
+      effect: "requires",
+      condition: { type: "lead_time_days", days: 30 },
+      message: "Needed too soon. SGA pays only for dates at least 30 days after a budget deadline.",
+      fix: "Move the purchase to at least 30 days after the next SGA budget deadline.",
+      confidence: "confirmed",
+      quote: LEAD_TIME,
+    },
+    {
+      id: "sga_lead_time_60",
+      fund_id: "sga_funding",
+      effect: "requires",
+      condition: { type: "lead_time_days", days: 60, amount_above: 1500 },
+      message: "Needed too soon. SGA requests over $1,500 need a date at least 60 days after a budget deadline.",
+      fix: "Move the date to at least 60 days after the next SGA budget deadline, or split the request.",
+      confidence: "confirmed",
+      quote: LEAD_TIME,
+    },
+    {
+      id: "sga_no_online_software",
+      fund_id: "sga_funding",
+      effect: "excludes",
+      condition: { type: "category_in", categories: ["software_subscription"] },
+      message: "SGA does not fund online software or subscriptions that need an account managed by SORC.",
+      confidence: "confirmed",
+      quote: MANUAL("Online software and subscription services that require a separate account and management by SORC are not funded. (2M-ii)"),
+    },
+    {
+      id: "sga_covers_supplies",
+      fund_id: "sga_funding",
+      effect: "covers",
+      condition: { type: "category_in", categories: ["hardware_parts", "equipment"] },
+      message: "Club route: SGA funds electronics and tools as Miscellaneous Supplies. Buy only after approval.",
+      confidence: "confirmed",
+      quote: MANUAL("Miscellaneous Supplies Typical Expenses ● Office supplies ● Tools ● Electronics ● Sports Equipment ● Event-specific supplies"),
+    },
+    {
+      id: "sga_note_physical_item_cap",
+      fund_id: "sga_funding",
+      effect: "notes",
+      condition: { type: "category_in", categories: ["hardware_parts", "equipment"] },
+      message: "Physical items are capped at $80 per undergraduate member of the group on TerpLink.",
+      confidence: "confirmed",
+      quote: MANUAL(
+        "Groups buying uncapped, non-single-use (decorations, cutlery), physical items shall be capped at $80 per undergraduate member (on Terplink by the first allocation period submission deadline of the semester)",
+      ),
+    },
+    {
+      id: "sga_note_group_benefit",
+      fund_id: "sga_funding",
+      effect: "notes",
+      condition: { type: "always" },
+      message: "The purchase has to serve the group's program. Items only for individual members are not funded.",
+      confidence: "confirmed",
+      quote: MANUAL("Free items, giveaways, non-uniform wearing apparel, products/services that are only for the material benefit of individuals are not funded. (2E)"),
+    },
+    {
+      id: "sga_note_food_caps",
+      fund_id: "sga_funding",
+      effect: "notes",
+      condition: { type: "category_in", categories: ["food"] },
+      message: "Food is capped at $15 breakfast, $18 lunch and $30 dinner per expected UMD undergrad.",
+      confidence: "confirmed",
+      quote: MANUAL(
+        "Based on University per diem guidelines ○ Breakfast: $15 per anticipated UMD undergraduate attendance ○ Lunch: $18 per anticipated UMD undergraduate attendance ○ Dinner: $30 per anticipated UMD undergraduate attendance",
+      ),
+    },
+  ],
+  calendar: [
+    { id: "sorc_spending_cutoff_2026_12_07", fund_ids: ["sga_funding"], kind: "cutoff", label: "SORC: spending requests after Dec 7 may not be processed before spring", date: "2026-12-07", quote: SORC("December 7 - Spending requests received after this day are not guaranteed to be processed before the spring semester.") },
+    { id: "sga_spring1_opens_2027", fund_ids: ["sga_funding"], kind: "window_opens", label: "SGA Spring 1 funding application opens", date: "2027-02-03", quote: FEB("Wed Feb 3, 2027 Spring 1: Funding application open") },
+    { id: "sga_spring1_deadline_2027", fund_ids: ["sga_funding"], kind: "deadline", label: "SGA Spring 1 funding application: last open day", date: "2027-02-10", quote: FEB("Wed Feb 10, 2027 Spring 1: Funding application open") },
+    { id: "sga_march_opens_2027", fund_ids: ["sga_funding"], kind: "window_opens", label: "SGA March funding application opens (the SGA calendar labels it Spring 3)", date: "2027-03-03", quote: MAR("Wed Mar 3, 2027 Spring 3: Funding application open") },
+    { id: "sga_march_deadline_2027", fund_ids: ["sga_funding"], kind: "deadline", label: "SGA March funding application: last open day", date: "2027-03-10", quote: MAR("Wed Mar 10, 2027 Spring 3: Funding application open") },
+    { id: "sga_april_opens_2027", fund_ids: ["sga_funding"], kind: "window_opens", label: "SGA April funding application opens (Spring 3 and FY28)", date: "2027-04-07", quote: APR("Wed Apr 7, 2027 Spring 3 & Beginning FY28") },
+    { id: "sga_april_deadline_2027", fund_ids: ["sga_funding"], kind: "deadline", label: "SGA April funding application: last open day", date: "2027-04-14", quote: APR("Wed Apr 14, 2027 Spring 3 & Beginning FY28") },
+  ],
+  discrepancies: [
+    {
+      id: "sga_product_screenshots",
+      topic: "Whether SGA accepts screenshots as product documentation",
+      fund_id: "sga_funding",
+      claims: [
+        { value: "Uncropped screenshots are accepted", quote: MANUAL("For products: ○ Uncropped screenshot of email/webpage/document/invoice/quote/estimate authored by the product provider and ○ Direct URL to the product (when available)") },
+        { value: "Screenshots are not accepted; save webpages as PDFs", quote: FAQ("Screenshots are not accepted; webpages should be saved and submitted as PDFs.") },
+      ],
+    },
+    {
+      id: "sorc_winter_dates_year",
+      topic: "Which winter break the SORC end-of-semester dates are for",
+      fund_id: "sga_funding",
+      claims: [
+        { value: "Fall 2026, per the section heading", quote: SORC("Fall 2026 End-of-Semester Updates") },
+        { value: "Winter 2025 to 2026, per the closure dates", quote: SORC("December 24, 2025 through January 1, 2026 – The University is closed.") },
+      ],
+    },
+  ],
+  cases: [
+    { id: "sga_reimb_bought", rule_id: "sga_no_reimbursement", as_of: AS_OF, cost: costLine("c1", "Motor driver boards x4", { amount: 212, bought: true, bought_on: "2026-10-14" }), team: CLUB, expected: "fail" },
+    { id: "sga_reimb_not_bought", rule_id: "sga_no_reimbursement", as_of: AS_OF, cost: sensors("c1"), team: CLUB, expected: "pass" },
+    { id: "sga_reimb_unknown_bought", rule_id: "sga_no_reimbursement", as_of: AS_OF, cost: sensors("c1", { bought: null }), team: CLUB, expected: "unknown" },
+
+    { id: "sga_vendor_non_us", rule_id: "sga_us_vendors_only", as_of: AS_OF, cost: sensors("c1", { vendor: "AliExpress", vendor_country: "CN" }), team: CLUB, expected: "fail" },
+    { id: "sga_vendor_us", rule_id: "sga_us_vendors_only", as_of: AS_OF, cost: sensors("c1", { vendor: "Adafruit", vendor_country: "US" }), team: CLUB, expected: "pass" },
+    { id: "sga_vendor_unknown", rule_id: "sga_us_vendors_only", as_of: AS_OF, cost: sensors("c1", { vendor_country: null }), team: CLUB, expected: "unknown" },
+
+    { id: "sga_group_none", rule_id: "sga_needs_recognized_group", as_of: AS_OF, cost: sensors("c1"), team: { club_route: false }, expected: "fail" },
+    { id: "sga_group_yes", rule_id: "sga_needs_recognized_group", as_of: AS_OF, cost: sensors("c1"), team: CLUB, expected: "pass" },
+    { id: "sga_group_unknown", rule_id: "sga_needs_recognized_group", as_of: AS_OF, cost: sensors("c1"), team: {}, expected: "unknown" },
+
+    { id: "sga_lead30_too_soon", rule_id: "sga_lead_time_30", as_of: AS_OF, cost: sensors("c1", { needed_by: "2026-12-20" }), team: CLUB, expected: "fail" },
+    { id: "sga_lead30_enough", rule_id: "sga_lead_time_30", as_of: AS_OF, cost: sensors("c1", { needed_by: "2027-04-15" }), team: CLUB, expected: "pass" },
+    { id: "sga_lead30_no_date", rule_id: "sga_lead_time_30", as_of: AS_OF, cost: sensors("c1", { needed_by: null }), team: CLUB, expected: "unknown" },
+
+    { id: "sga_lead60_big_too_soon", rule_id: "sga_lead_time_60", as_of: AS_OF, cost: costLine("c1", "3D printer and filament", { amount: 2000, category: "equipment", needed_by: "2027-01-20" }), team: CLUB, expected: "fail" },
+    { id: "sga_lead60_big_enough", rule_id: "sga_lead_time_60", as_of: AS_OF, cost: costLine("c1", "3D printer and filament", { amount: 2000, category: "equipment", needed_by: "2027-04-15" }), team: CLUB, expected: "pass" },
+    { id: "sga_lead60_small_skips", rule_id: "sga_lead_time_60", as_of: AS_OF, cost: sensors("c1", { needed_by: "2027-01-20" }), team: CLUB, expected: "pass" },
+
+    { id: "sga_software_excluded", rule_id: "sga_no_online_software", as_of: AS_OF, cost: costLine("c1", "Figma team plan", { amount: 180, category: "software_subscription" }), team: CLUB, expected: "fail" },
+    { id: "sga_software_not_software", rule_id: "sga_no_online_software", as_of: AS_OF, cost: sensors("c1"), team: CLUB, expected: "pass" },
+
+    { id: "sga_covers_electronics", rule_id: "sga_covers_supplies", as_of: AS_OF, cost: sensors("c1"), team: CLUB, expected: "pass" },
+    { id: "sga_covers_tools", rule_id: "sga_covers_supplies", as_of: AS_OF, cost: costLine("c1", "Soldering station", { amount: 120, category: "equipment" }), team: CLUB, expected: "pass" },
+    { id: "sga_covers_not_hosting", rule_id: "sga_covers_supplies", as_of: AS_OF, cost: costLine("c1", "Hosting, 6 months", { amount: 360, category: "hosting_cloud" }), team: CLUB, expected: "unknown" },
+    { id: "sga_covers_no_category", rule_id: "sga_covers_supplies", as_of: AS_OF, cost: sensors("c1", { category: null }), team: CLUB, expected: "unknown" },
+
+    { id: "sga_cap_note_hardware", rule_id: "sga_note_physical_item_cap", as_of: AS_OF, cost: sensors("c1"), team: CLUB, expected: "pass" },
+    { id: "sga_cap_note_marketing", rule_id: "sga_note_physical_item_cap", as_of: AS_OF, cost: costLine("c1", "Flyers", { amount: 40, category: "marketing" }), team: CLUB, expected: "unknown" },
+    { id: "sga_benefit_note_pass", rule_id: "sga_note_group_benefit", as_of: AS_OF, cost: sensors("c1"), team: CLUB, expected: "pass" },
+    { id: "sga_benefit_note_fail", rule_id: "sga_note_group_benefit", as_of: AS_OF, cost: sensors("c1", { bought: true }), team: CLUB, expected: "fail" },
+    { id: "sga_food_note_food", rule_id: "sga_note_food_caps", as_of: AS_OF, cost: costLine("c1", "Catering for demo night", { amount: 300, category: "food" }), team: CLUB, expected: "unknown" },
+    { id: "sga_food_note_not_food", rule_id: "sga_note_food_caps", as_of: AS_OF, cost: sensors("c1"), team: CLUB, expected: "pass" },
+  ],
+} satisfies Fragment;
