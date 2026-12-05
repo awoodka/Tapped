@@ -125,8 +125,7 @@ function lineCard(l: PlanLine, s: Extract<State, { kind: "path" }>): string {
   if (l.verdict === "pass" && l.fund_name) {
     bits.push(esc(l.fund_name));
     if (l.deadline) bits.push(`apply by ${esc(shortDate(l.deadline.date))}`);
-    else bits.push("rolling");
-    if (l.prerequisites.length) bits.push(`needs ${esc(l.prerequisites.join(", "))}`);
+    else bits.push("rolling, apply any time");
   } else if (l.fund_name) {
     bits.push(esc(l.fund_name));
   }
@@ -157,15 +156,16 @@ function lineCard(l: PlanLine, s: Extract<State, { kind: "path" }>): string {
         <pre id="draft-${esc(l.cost_id)}">${esc(q.draft.body)}</pre>
         <div><button class="btn ghost" data-act="copy" data-line="${esc(l.cost_id)}">Copy</button> <span class="small muted">Nothing is sent for you.</span></div></div>`;
   }
-  const also = (s.meta.also_checked[l.cost_id] ?? [])
-    .map((a) => `${esc(a.fund_name)}: ${a.verdict === "pass" ? "covers it" : a.verdict === "fail" ? "no" : "unknown"}`)
+  const also = (l.verdict === "pass" ? [] : s.meta.also_checked[l.cost_id] ?? [])
+    .map((a) => `<span title="${esc(a.message)}">${esc(a.fund_name)}: ${esc(a.label)}</span>`)
     .join(" · ");
   return `<div class="v ${cls}">
     <div class="top"><span>${esc(l.item)}</span><span class="amt">${money(l.amount)}</span></div>
     <div class="verdict">${label}${bits.length ? ` · ${bits.join(" · ")}` : ""}</div>
     <div class="msg">${esc(l.message)}</div>
+    ${l.verdict === "pass" && l.prerequisites.length ? `<div class="small"><b>Before it pays:</b> ${esc(l.prerequisites.join(" · "))}</div>` : ""}
     ${l.fix && l.verdict === "fail" ? `<div class="small"><b>Fix:</b> ${esc(l.fix)}</div>` : ""}
-    ${l.quote ? `<blockquote>${esc(l.quote.text)}</blockquote>` : ""}
+    ${l.quote && !claims ? `<blockquote>${esc(l.quote.text)}</blockquote>` : ""}
     ${claims}
     <div class="who">${who.join("")}</div>
     ${l.quote ? `<div><button class="linkbtn" data-act="open" data-url="${esc(l.quote.url)}">Open the source page</button></div>` : ""}
@@ -199,7 +199,7 @@ function renderPath(s: Extract<State, { kind: "path" }>): string {
     ${notes}
     <div class="foot small muted">
       <div>${p.not_encoded_count} other funds are listed as not yet encoded and are not judged.</div>
-      <div>${pr.rules} rules, ${pr.rule_cases_passing} of ${pr.rule_cases} rule tests passing. ${pr.funds_encoded} funds encoded, ${pr.funds_listed} listed and not judged. Tapped sends nothing and stores nothing.</div>
+      <div>${pr.rules} rules, ${pr.rule_cases_passing} of ${pr.rule_cases} rule tests passing. ${pr.funds_encoded} funds encoded. Tapped sends nothing and stores nothing.</div>
       <div><button class="linkbtn" data-act="edit">Edit costs</button></div>
     </div>`;
 }

@@ -1,7 +1,7 @@
 {
  "structuredContent": {
   "stage": "path",
-  "as_of": "2027-01-05",
+  "as_of": "2027-03-05",
   "lines": [
    {
     "cost_id": "c1",
@@ -30,26 +30,18 @@
     "cost_id": "c2",
     "item": "Sensors and enclosure",
     "amount": 188,
-    "verdict": "pass",
+    "verdict": "fail",
     "fund_id": "sga_funding",
     "fund_name": "SGA student group funding",
-    "message": "Club route: SGA funds electronics and tools as Miscellaneous Supplies. Buy only after approval.",
-    "fix": null,
-    "deadline": {
-     "date": "2027-02-10",
-     "label": "SGA Spring 1 funding application: last open day"
-    },
-    "prerequisites": [
-     "SGA-recognized student group",
-     "Submitter passed SGA budget training",
-     "SPEND training",
-     "Budget approved by the SGA Legislature"
-    ],
+    "message": "Needed too soon. SGA pays only for dates at least 30 days after a budget deadline.",
+    "fix": "Move the purchase to at least 30 days after the next SGA budget deadline.",
+    "deadline": null,
+    "prerequisites": [],
     "rule_ids": [
-     "sga_covers_supplies"
+     "sga_lead_time_30"
     ],
     "quote": {
-     "text": "Miscellaneous Supplies Typical Expenses ● Office supplies ● Tools ● Electronics ● Sports Equipment ● Event-specific supplies",
+     "text": "Funding requests of $1,500.00 or less must have a date of payment/ program at least 30 days after the budget deadline. Funding requests over $1,500.00 must have a date of program at least 60 days after the budget deadline.",
      "url": "https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf",
      "verified_on": "2026-12-05"
     },
@@ -84,48 +76,52 @@
     "cost_id": "c4",
     "item": "Summer in SF",
     "amount": 2400,
-    "verdict": "fail",
-    "fund_id": "dogood_minigrant",
-    "fund_name": "Do Good Mini-Grant",
-    "message": "No open window before you need it.",
+    "verdict": "unknown",
+    "fund_id": "pitch_dingman",
+    "fund_name": "Pitch Dingman Competition",
+    "message": "UMD pages disagree on Pitch Dingman's total prize pool, from $30,000 to over $170,000. Prize money only comes if you win.",
     "fix": null,
     "deadline": null,
     "prerequisites": [],
-    "rule_ids": [],
+    "rule_ids": [
+     "pitch_prize_pool_conflicting"
+    ],
     "quote": {
-     "text": "September 14, 2026: Applications Close",
-     "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
+     "text": "Students compete for their share of a prize pool over $100,000 in cash prizes, as well as exclusive mentoring, software, and more.",
+     "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition",
      "verified_on": "2026-12-05"
     },
     "missing": [],
-    "office_id": "dogood",
-    "discrepancy_ids": []
+    "office_id": "dingman",
+    "discrepancy_ids": [
+     "pitch_dingman_total_prize_pool"
+    ]
    }
   ],
   "do_this_first": {
-   "step": "Apply to SGA student group funding for Sensors and enclosure (have ready: SGA-recognized student group, Submitter passed SGA budget training, SPEND training, Budget approved by the SGA Legislature)",
-   "date": "2027-02-10"
+   "step": "Apply to Dingman E-Fund for Hosting, 6 months",
+   "date": null
   },
   "total": 3160,
-  "total_covered": 548,
+  "total_covered": 360,
   "takes_equity": false,
   "not_encoded_count": 0,
   "notes": [
    {
-    "rule_id": "sga_note_physical_item_cap",
-    "message": "Physical items are capped at $80 per undergraduate member of the group on TerpLink.",
+    "rule_id": "global_note_nra_prize_withholding",
+    "message": "Prizes paid to nonresident aliens are generally withheld at 30% for federal tax, unless a treaty or the tax code exempts them.",
     "quote": {
-     "text": "Groups buying uncapped, non-single-use (decorations, cutlery), physical items shall be capped at $80 per undergraduate member (on Terplink by the first allocation period submission deadline of the semester)",
-     "url": "https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf",
+     "text": "Use this category to report U.S. source FDAP income that is not reportable under any of the other income categories. Examples of income that may be reportable under this category are commissions, insurance proceeds, patronage distributions, prizes, and racing purses. As discussed earlier under Amounts Subject to Chapter 3 Withholding, every kind of FDAP income from U.S. sources that is not effectively connected with a U.S. trade or business is subject to chapter 3 withholding unless the income is specifically exempt under the Internal Revenue Code or a tax treaty. You must generally withhold at the 30% rate on this income.",
+     "url": "https://www.irs.gov/publications/p515",
      "verified_on": "2026-12-05"
     }
    },
    {
-    "rule_id": "sga_note_group_benefit",
-    "message": "The purchase has to serve the group's program. Items only for individual members are not funded.",
+    "rule_id": "global_note_f1_own_startup",
+    "message": "F-1 students need work authorization (optional practical training) before working for their own startup, and the work must relate to their program of study.",
     "quote": {
-     "text": "Free items, giveaways, non-uniform wearing apparel, products/services that are only for the material benefit of individuals are not funded. (2E)",
-     "url": "https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf",
+     "text": "Because starting your own business constitutes work, while in F-1 status a student must qualify and apply for optional practical training (OPT) if they plan to do so. OPT, and thus the business, must relate to a student’s program of study and can occur either before (pre-completion OPT) or after the completion of a program of study (post-completion OPT).",
+     "url": "https://studyinthestates.dhs.gov/international-students-and-entrepreneurship",
      "verified_on": "2026-12-05"
     }
    }
@@ -331,6 +327,11 @@
     "url": "https://www.hatchery.umd.edu/apply",
     "office_id": "hatchery"
    },
+   "pitch_dingman": {
+    "name": "Pitch Dingman Competition",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition",
+    "office_id": "dingman"
+   },
    "sga_funding": {
     "name": "SGA student group funding",
     "url": "https://umdsgafinance.weebly.com/",
@@ -365,6 +366,38 @@
    }
   },
   "discrepancies": {
+   "campus_winter_closure_end": {
+    "topic": "Last day of the 2026-27 UMD winter closure",
+    "claims": [
+     {
+      "value": "Closed through Friday, January 1, 2027",
+      "quote": {
+       "text": "Winter Break, University Closed 12/25/2026 - 1/1/2027",
+       "url": "https://exst.umd.edu/incoming-current-visiting-students/winter-session/winter-session-academic-financial-calendars",
+       "page_title": "Academic and Financial Deadlines | University of Maryland Extended Studies",
+       "verified_on": "2026-12-05"
+      }
+     },
+     {
+      "value": "Closed through January 3, with the year printed as 2026",
+      "quote": {
+       "text": "Winter Break - University closed Start Date: 12-25-2026 End Date: 01-03-2026",
+       "url": "https://registrar.umd.edu/node/136603",
+       "page_title": "Winter Break | Office of the University Registrar",
+       "verified_on": "2026-12-05"
+      }
+     },
+     {
+      "value": "Closed through Sunday, January 3, 2027",
+      "quote": {
+       "text": "The university will be closed from Friday, December 25, 2026–Sunday, January 3, 2027 so please contact your service desk during those times with urgent matters.",
+       "url": "https://reslife.umd.edu/moving-breaks/winter-break",
+       "page_title": "Winter Break | Department of Resident Life | Division of Student Affairs",
+       "verified_on": "2026-12-05"
+      }
+     }
+    ]
+   },
    "dogood_challenge_total": {
     "topic": "Do Good Challenge total prize money",
     "claims": [
@@ -512,6 +545,47 @@
      }
     ]
    },
+   "pitch_dingman_total_prize_pool": {
+    "topic": "Pitch Dingman total prize pool",
+    "claims": [
+     {
+      "value": "$30,000",
+      "quote": {
+       "text": "Additionally, student entrepreneurs who advance in our Pitch Dingman Competition may compete for a share of $30,000 in total funding.",
+       "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+       "page_title": "Dingman-Lamone Center Resources & Giving | Robert H. Smith School of Business",
+       "verified_on": "2026-12-05"
+      }
+     },
+     {
+      "value": "Over $100,000",
+      "quote": {
+       "text": "Students compete for their share of a prize pool over $100,000 in cash prizes, as well as exclusive mentoring, software, and more.",
+       "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition",
+       "page_title": "Pitch Dingman Competition | Robert H. Smith School of Business",
+       "verified_on": "2026-12-05"
+      }
+     },
+     {
+      "value": "More than $150,000",
+      "quote": {
+       "text": "Pitch Dingman Competition is an annual business competition where University of Maryland students can compete for more than $150,000 in non-dilutive funding.",
+       "url": "https://innovate.umd.edu/students",
+       "page_title": "Students | University of Maryland Innovation Gateway",
+       "verified_on": "2026-12-05"
+      }
+     },
+     {
+      "value": "Over $170,000",
+      "quote": {
+       "text": "Ever growing, the Pitch Dingman Competition has more prizes available than ever before– a pool of over $170,000 in cash prizes, as well as AWS credits and more.",
+       "url": "https://innovate.umd.edu/resources/pitch-dingman",
+       "page_title": "Pitch Dingman Competition | University of Maryland Innovation Gateway",
+       "verified_on": "2026-12-05"
+      }
+     }
+    ]
+   },
    "sga_product_screenshots": {
     "topic": "Whether SGA accepts screenshots as product documentation",
     "claims": [
@@ -610,21 +684,31 @@
     {
      "fund_name": "Dingman E-Fund",
      "verdict": "unknown",
+     "label": "no rule for this",
      "message": "No encoded rule covers this cost yet."
     },
     {
      "fund_name": "Do Good Mini-Grant",
      "verdict": "unknown",
+     "label": "no rule for this",
      "message": "No encoded rule covers this cost yet."
     },
     {
      "fund_name": "Mokhtarzada Hatchery",
      "verdict": "fail",
+     "label": "rules it out",
      "message": "The Hatchery pays only a team that has formed a company."
+    },
+    {
+     "fund_name": "Pitch Dingman Competition",
+     "verdict": "unknown",
+     "label": "sources disagree",
+     "message": "UMD pages disagree on Pitch Dingman's total prize pool, from $30,000 to over $170,000. Prize money only comes if you win."
     },
     {
      "fund_name": "Terp Startup Accelerator",
      "verdict": "unknown",
+     "label": "source can't be re-checked",
      "message": "The Terp Startup Accelerator would pay a summer stipend of up to $5,000, but its program page is offline and no 2027 cohort is posted. Ask the Dingman-Lamone Center whether it runs in 2027."
     }
    ],
@@ -632,21 +716,31 @@
     {
      "fund_name": "Dingman E-Fund",
      "verdict": "unknown",
+     "label": "no rule for this",
      "message": "No encoded rule covers this cost yet."
     },
     {
      "fund_name": "Do Good Mini-Grant",
      "verdict": "unknown",
+     "label": "no rule for this",
      "message": "No encoded rule covers this cost yet."
     },
     {
      "fund_name": "Mokhtarzada Hatchery",
      "verdict": "fail",
+     "label": "rules it out",
      "message": "The Hatchery pays only a team that has formed a company."
+    },
+    {
+     "fund_name": "Pitch Dingman Competition",
+     "verdict": "unknown",
+     "label": "sources disagree",
+     "message": "UMD pages disagree on Pitch Dingman's total prize pool, from $30,000 to over $170,000. Prize money only comes if you win."
     },
     {
      "fund_name": "Terp Startup Accelerator",
      "verdict": "unknown",
+     "label": "source can't be re-checked",
      "message": "The Terp Startup Accelerator would pay a summer stipend of up to $5,000, but its program page is offline and no 2027 cohort is posted. Ask the Dingman-Lamone Center whether it runs in 2027."
     }
    ],
@@ -654,21 +748,31 @@
     {
      "fund_name": "Do Good Mini-Grant",
      "verdict": "unknown",
+     "label": "no rule for this",
      "message": "No encoded rule covers this cost yet."
     },
     {
      "fund_name": "Mokhtarzada Hatchery",
      "verdict": "fail",
+     "label": "rules it out",
      "message": "The Hatchery pays only a team that has formed a company."
     },
     {
-     "fund_name": "SGA student group funding",
+     "fund_name": "Pitch Dingman Competition",
      "verdict": "unknown",
-     "message": "No encoded rule covers this cost yet."
+     "label": "sources disagree",
+     "message": "UMD pages disagree on Pitch Dingman's total prize pool, from $30,000 to over $170,000. Prize money only comes if you win."
+    },
+    {
+     "fund_name": "SGA student group funding",
+     "verdict": "fail",
+     "label": "rules it out",
+     "message": "Needed too soon. SGA pays only for dates at least 30 days after a budget deadline."
     },
     {
      "fund_name": "Terp Startup Accelerator",
      "verdict": "unknown",
+     "label": "source can't be re-checked",
      "message": "The Terp Startup Accelerator would pay a summer stipend of up to $5,000, but its program page is offline and no 2027 cohort is posted. Ask the Dingman-Lamone Center whether it runs in 2027."
     }
    ],
@@ -676,30 +780,40 @@
     {
      "fund_name": "Dingman E-Fund",
      "verdict": "unknown",
+     "label": "no rule for this",
      "message": "No encoded rule covers this cost yet."
+    },
+    {
+     "fund_name": "Do Good Mini-Grant",
+     "verdict": "fail",
+     "label": "no open window",
+     "message": "No open window before you need it."
     },
     {
      "fund_name": "Mokhtarzada Hatchery",
      "verdict": "fail",
+     "label": "rules it out",
      "message": "The Hatchery pays only a team that has formed a company."
     },
     {
      "fund_name": "SGA student group funding",
      "verdict": "unknown",
+     "label": "no rule for this",
      "message": "No encoded rule covers this cost yet."
     },
     {
      "fund_name": "Terp Startup Accelerator",
      "verdict": "unknown",
+     "label": "source can't be re-checked",
      "message": "The Terp Startup Accelerator would pay a summer stipend of up to $5,000, but its program page is offline and no 2027 cohort is posted. Ask the Dingman-Lamone Center whether it runs in 2027."
     }
    ]
   },
   "proof": {
-   "rules": 31,
-   "rule_cases": 90,
-   "rule_cases_passing": 90,
-   "funds_encoded": 5,
+   "rules": 37,
+   "rule_cases": 97,
+   "rule_cases_passing": 97,
+   "funds_encoded": 6,
    "funds_listed": 0
   }
  }

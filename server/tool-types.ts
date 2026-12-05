@@ -24,6 +24,7 @@ export interface Proof {
 export interface AlsoChecked {
   fund_name: string;
   verdict: Verdict;
+  label: string;
   message: string;
 }
 

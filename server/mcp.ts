@@ -22,10 +22,10 @@ const costSchema = z.object({
   id: z.string().optional().describe("Short id such as c1. Any unique string."),
   item: z.string().describe("What it is, as the cart or user says it, e.g. 'Motor driver boards x4'."),
   amount: z.number().nonnegative().describe("Total cost in USD."),
-  category: z.string().nullable().describe("One category id from the list in this tool's description, or null if unsure."),
+  category: z.string().nullable().optional().describe("One category id from the list in this tool's description, or null if unsure."),
   vendor: z.string().optional(),
   vendor_country: z.string().nullable().optional().describe("ISO alpha-2 vendor country such as US, or null if unknown."),
-  bought: z.boolean().nullable().describe("true if already paid for, false if not yet, null if unknown."),
+  bought: z.boolean().nullable().optional().describe("true if already paid for, false if not yet, null if unknown."),
   bought_on: z.string().optional().describe("YYYY-MM-DD, only if already bought."),
   needed_by: z.string().nullable().optional().describe("YYYY-MM-DD the builder needs it by, or null if unknown."),
 });
@@ -50,7 +50,7 @@ function normalizeCosts(ds: Dataset, raw: RawCost[]): CostLine[] {
       amount: Math.round(c.amount * 100) / 100,
       category: c.category && categories.has(c.category) ? c.category : null,
       vendor_country: country && /^[A-Z]{2}$/.test(country) ? country : null,
-      bought: c.bought,
+      bought: c.bought ?? null,
       needed_by: c.needed_by && DATE.test(c.needed_by) ? c.needed_by : null,
     };
     if (c.vendor?.trim()) line.vendor = c.vendor.trim();
@@ -69,6 +69,18 @@ function normalizeTeam(ds: Dataset, raw: Team): Team {
   }
   return team;
 }
+
+const ALSO_LABEL: Record<Judgment["reason"], string> = {
+  covered: "covers it",
+  rule: "rules it out",
+  no_window: "no open window",
+  over_cap: "over its cap",
+  not_combined: "can't be combined",
+  conflicting: "sources disagree",
+  stale: "source can't be re-checked",
+  missing_input: "needs an answer",
+  no_rule: "no rule for this",
+};
 
 function judgmentMessage(ds: Dataset, j: Judgment): string {
   switch (j.reason) {
@@ -176,7 +188,12 @@ export function createMcpServer(ctx: ServerContext): McpServer {
       for (const line of out.result.lines) {
         also[line.cost_id] = (out.judgments[line.cost_id] ?? [])
           .filter((j) => j.fund_id !== line.fund_id)
-          .map((j) => ({ fund_name: fundName.get(j.fund_id) ?? j.fund_id, verdict: j.verdict, message: judgmentMessage(ds, j) }));
+          .map((j) => ({
+            fund_name: fundName.get(j.fund_id) ?? j.fund_id,
+            verdict: j.verdict,
+            label: ALSO_LABEL[j.reason],
+            message: judgmentMessage(ds, j),
+          }));
       }
       const content: PathContent = { stage: "path", ...out.result };
       return {
