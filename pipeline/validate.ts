@@ -170,7 +170,7 @@ for (const r of rules) {
   if (r.effect === "notes" || r.condition.type === "not_combined_with") continue;
   const firing = own.filter((t) => fires(r, t.cost, t.team, t.as_of)).length;
   if (firing === 0) fail(`rule ${r.id}`, "no test case makes this rule fire");
-  if (firing === own.length) fail(`rule ${r.id}`, "every test case makes this rule fire; add one where it does not");
+  if (firing === own.length && r.condition.type !== "always") fail(`rule ${r.id}`, "every test case makes this rule fire; add one where it does not");
 }
 
 for (const f of funds.filter((f) => f.status === "encoded")) {
