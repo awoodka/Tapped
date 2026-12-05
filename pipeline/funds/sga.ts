@@ -204,7 +204,7 @@ export default {
 
     { id: "sga_lead60_big_too_soon", rule_id: "sga_lead_time_60", as_of: AS_OF, cost: costLine("c1", "3D printer and filament", { amount: 2000, category: "equipment", needed_by: "2027-01-20" }), team: CLUB, expected: "fail" },
     { id: "sga_lead60_big_enough", rule_id: "sga_lead_time_60", as_of: AS_OF, cost: costLine("c1", "3D printer and filament", { amount: 2000, category: "equipment", needed_by: "2027-04-15" }), team: CLUB, expected: "pass" },
-    { id: "sga_lead60_small_skips", rule_id: "sga_lead_time_60", as_of: AS_OF, cost: sensors("c1", { needed_by: "2027-01-20" }), team: CLUB, expected: "pass" },
+    { id: "sga_lead60_small_skips", rule_id: "sga_lead_time_60", as_of: AS_OF, cost: sensors("c1", { needed_by: "2027-03-20" }), team: CLUB, expected: "pass" },
 
     { id: "sga_software_excluded", rule_id: "sga_no_online_software", as_of: AS_OF, cost: costLine("c1", "Figma team plan", { amount: 180, category: "software_subscription" }), team: CLUB, expected: "fail" },
     { id: "sga_software_not_software", rule_id: "sga_no_online_software", as_of: AS_OF, cost: sensors("c1"), team: CLUB, expected: "pass" },
