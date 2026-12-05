@@ -5,7 +5,7 @@ Requests between the data agent and the product agent. Alex decides each one. No
 ## 1. Count `lead_time_days` from the fund's next deadline, not from `as_of`
 
 - **From:** data agent, 2026-12-05
-- **Status:** open. Ready to merge on branch `request-1-4`: the product engine and the data agent's reference engine agree on every rule case, including two new cases that pin this change. On main today, an $80 sensor kit needed 2027-02-20 shows green on SGA. On the branch it is red, with SGA's rule quoted.
+- **Status:** accepted by Alex, 2026-12-05. On branch `request-1`, on top of request 4.
 
 **What the source says.** SGA rule 1B: "Funding requests of $1,500.00 or less must have a date of payment/ program at least 30 days after the budget deadline. Funding requests over $1,500.00 must have a date of program at least 60 days after the budget deadline." The SGA FAQ adds that the date is whichever comes first, the payment date or the program date.
 

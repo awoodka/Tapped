@@ -4,7 +4,7 @@ import { Ajv } from "ajv";
 import { createGenerator } from "ts-json-schema-generator";
 import type { CalendarEntry, Category, Discrepancy, Fund, Office, Quote, Rule, RuleCase, TeamFact } from "../schema/types.ts";
 import { DATA, ROOT } from "./lib/paths.ts";
-import { fires, judge, missingInput } from "./lib/verdict.ts";
+import { fires, judge, leadTimeFrom, missingInput } from "./lib/verdict.ts";
 
 const problems: string[] = [];
 const fail = (where: string, msg: string) => problems.push(`${where}: ${msg}`);
@@ -154,7 +154,7 @@ for (const t of cases) {
   }
   const fund = fundById.get(rule.fund_id);
   if (!fund) continue;
-  const got = judge(fund, rules, t.cost, t.team, t.as_of);
+  const got = judge(fund, rules, t.cost, t.team, leadTimeFrom(fund.id, calendar, t.as_of));
   if (got.verdict !== t.expected) {
     const why = got.missing ? `missing ${got.missing}` : got.rule_id ? `decided by ${got.rule_id}` : "no rule decided it";
     fail(where, `expected ${t.expected}, but the reference engine says ${got.verdict} (${why})`);
@@ -168,7 +168,7 @@ for (const r of rules) {
     continue;
   }
   if (r.effect === "notes" || r.condition.type === "not_combined_with") continue;
-  const firing = own.filter((t) => fires(r, t.cost, t.team, t.as_of)).length;
+  const firing = own.filter((t) => fires(r, t.cost, t.team, leadTimeFrom(r.fund_id, calendar, t.as_of))).length;
   if (firing === 0) fail(`rule ${r.id}`, "no test case makes this rule fire");
   if (firing === own.length && r.condition.type !== "always") fail(`rule ${r.id}`, "every test case makes this rule fire; add one where it does not");
 }

@@ -1,4 +1,4 @@
-import type { Condition, CostLine, Fund, Rule, Verdict } from "../../schema/types.ts";
+import type { CalendarEntry, Condition, CostLine, Fund, Rule, Verdict } from "../../schema/types.ts";
 
 export type Team = Record<string, boolean | string | number>;
 
@@ -29,7 +29,15 @@ export function missingInput(c: Condition, cost: CostLine, team: Team): string |
   }
 }
 
-export function holds(c: Condition, cost: CostLine, team: Team, as_of: string): boolean {
+export function leadTimeFrom(fund_id: string, calendar: CalendarEntry[], as_of: string): string {
+  const next = calendar
+    .filter((e) => e.fund_ids.includes(fund_id) && (e.kind === "deadline" || e.kind === "window_closes") && e.date !== undefined && e.date >= as_of)
+    .map((e) => e.date!)
+    .sort()[0];
+  return next ?? as_of;
+}
+
+export function holds(c: Condition, cost: CostLine, team: Team, from: string): boolean {
   switch (c.type) {
     case "always":
       return true;
@@ -45,7 +53,7 @@ export function holds(c: Condition, cost: CostLine, team: Team, as_of: string): 
       return team[c.fact] === c.equals;
     case "lead_time_days":
       if (c.amount_above !== undefined && cost.amount <= c.amount_above) return true;
-      return cost.needed_by != null && daysBetween(as_of, cost.needed_by) >= c.days;
+      return cost.needed_by != null && daysBetween(from, cost.needed_by) >= c.days;
     case "not_combined_with":
       return false;
   }
@@ -53,18 +61,18 @@ export function holds(c: Condition, cost: CostLine, team: Team, as_of: string): 
 
 const judged = (r: Rule) => r.effect !== "notes" && r.condition.type !== "not_combined_with";
 
-export function fires(r: Rule, cost: CostLine, team: Team, as_of: string): boolean {
+export function fires(r: Rule, cost: CostLine, team: Team, from: string): boolean {
   if (missingInput(r.condition, cost, team)) return false;
-  const h = holds(r.condition, cost, team, as_of);
+  const h = holds(r.condition, cost, team, from);
   return r.effect === "requires" ? !h : h;
 }
 
-export function judge(fund: Fund, rules: Rule[], cost: CostLine, team: Team, as_of: string): Judgement {
+export function judge(fund: Fund, rules: Rule[], cost: CostLine, team: Team, from: string): Judgement {
   if (fund.status === "listed") return { verdict: "unknown" };
   const live = rules.filter((r) => r.fund_id === fund.id && judged(r));
 
   for (const r of live) {
-    if ((r.effect === "excludes" || r.effect === "requires") && fires(r, cost, team, as_of)) return { verdict: "fail", rule_id: r.id };
+    if ((r.effect === "excludes" || r.effect === "requires") && fires(r, cost, team, from)) return { verdict: "fail", rule_id: r.id };
   }
   for (const r of live) {
     const missing = missingInput(r.condition, cost, team);
@@ -72,7 +80,7 @@ export function judge(fund: Fund, rules: Rule[], cost: CostLine, team: Team, as_
   }
   const shaky = live.find((r) => r.confidence !== "confirmed");
   if (shaky) return { verdict: "unknown", rule_id: shaky.id };
-  const cover = live.find((r) => r.effect === "covers" && fires(r, cost, team, as_of));
+  const cover = live.find((r) => r.effect === "covers" && fires(r, cost, team, from));
   if (cover) return { verdict: "pass", rule_id: cover.id };
   return { verdict: "unknown" };
 }
