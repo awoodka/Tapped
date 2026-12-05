@@ -1,0 +1,202 @@
+commit b6c622bd55fb1f02349129e544f9614e29a1989ec6ca5eb659d24cfb9792a4a3
+Author: Alex Woodka <alex@Alexs-MacBook-Air-90.local>
+Date:   Sat Dec 5 18:29:51 2026 -0500
+
+    Fix the first ChatGPT run: blank vendor country hid SGA behind Pitch Dingman
+    
+    In Alex's first ChatGPT run GPT left vendor country blank, so SGA
+    could not judge the parts, and the parts and sensors lines showed
+    Pitch Dingman's prize-pool dispute instead of SGA's missing answer.
+    
+    - A missing answer on a fund whose covers rule names this cost now
+      outranks a fund whose sources disagree. The sensors line reads
+      'SGA: Missing: Vendor country.' Summer in SF still shows Pitch.
+    - The Confirm screen marks blank cost fields in red. The vendor
+      country box no longer shows a grey 'US' placeholder that read as
+      filled in.
+    - plan_funding tells GPT not to assume team facts such as
+      incorporated, and to answer the confirm stage in one sentence with
+      no budget table.
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+
+diff --git a/server/engine/plan.ts b/server/engine/plan.ts
+index 721d950..48d3c86 100644
+--- a/server/engine/plan.ts
++++ b/server/engine/plan.ts
+@@ -1,5 +1,5 @@
+ import type { CostLine, Fund, Quote, Rule } from "../../schema/types.ts";
+-import { holds, missingInputs, specOf, type CostInput } from "./conditions.ts";
++import { holds, missingInputs, specOf, type ConditionContext, type CostInput } from "./conditions.ts";
+ import { assertIsoDate } from "./dates.ts";
+ import { judge } from "./judge.ts";
+ import type { Dataset, Judgment, PlanInput, PlanLine, PlanNote, PlanOutput, QuoteRef, Team, Window } from "./types.ts";
+@@ -63,13 +63,13 @@ function banningRule(ds: Dataset, fund_id: string, used: ReadonlySet<string>): R
+ 
+ // Which fund's story a line tells when no fund pays: a quoted stop for this cost first,
+ // then the closest thing to a yes. See docs/evidence/engine-plan.md, "One verdict per line".
+-function rank(j: Judgment): number {
++function rank(j: Judgment, coversThisCost: boolean): number {
+   switch (j.reason) {
+     case "rule":
+-      return specOf(j.rule.condition).about === "cost" ? 0 : 5;
+-    case "conflicting":
+-      return 1;
++      return specOf(j.rule.condition).about === "cost" ? 0 : 6;
+     case "missing_input":
++      return coversThisCost ? 1 : 5;
++    case "conflicting":
+       return 2;
+     case "no_window":
+     case "over_cap":
+@@ -78,12 +78,24 @@ function rank(j: Judgment): number {
+     case "stale":
+       return 4;
+     case "no_rule":
+-      return 6;
+-    case "covered":
+       return 7;
++    case "covered":
++      return 8;
+   }
+ }
+ 
++// True when one of the fund's covers rules is about the cost and holds for it, as SGA's supplies rule does for parts.
++function coversThisCost(ds: Dataset, fund_id: string, ctx: ConditionContext): boolean {
++  return ds.rules.some(
++    (r) =>
++      r.fund_id === fund_id &&
++      r.effect === "covers" &&
++      specOf(r.condition).about === "cost" &&
++      missingInputs(r.condition, ctx).length === 0 &&
++      holds(r.condition, ctx),
++  );
++}
++
+ function missingLabel(ds: Dataset, name: string): string {
+   if (Object.hasOwn(COST_INPUT_LABELS, name)) return COST_INPUT_LABELS[name as CostInput];
+   return ds.team_facts.find((f) => f.id === name)?.label ?? name;
+@@ -216,8 +228,10 @@ function run(ds: Dataset, input: PlanInput, only?: string): PlanOutput {
+   const lines = costs.map((cost, ci): PlanLine => {
+     const a = assigned[ci];
+     if (a) return lineFor(ds, cost, judgments[ci][a.fi], a.deadline);
++    const ctx: ConditionContext = { cost, team, as_of };
++    const score = (j: Judgment) => rank(j, j.reason === "missing_input" && coversThisCost(ds, j.fund_id, ctx));
+     let pick: Judgment | null = null;
+-    for (const j of judgments[ci]) if (pick === null || rank(j) < rank(pick)) pick = j;
++    for (const j of judgments[ci]) if (pick === null || score(j) < score(pick)) pick = j;
+     return pick ? lineFor(ds, cost, pick, null) : unjudgedLine(cost);
+   });
+ 
+diff --git a/server/mcp.ts b/server/mcp.ts
+index 446ae7a..a044701 100644
+--- a/server/mcp.ts
++++ b/server/mcp.ts
+@@ -24,7 +24,7 @@ const costSchema = z.object({
+   amount: z.number().nonnegative().describe("Total cost in USD."),
+   category: z.string().nullable().optional().describe("One category id from the list in this tool's description, or null if unsure."),
+   vendor: z.string().optional(),
+-  vendor_country: z.string().nullable().optional().describe("ISO alpha-2 vendor country such as US, or null if unknown."),
++  vendor_country: z.string().nullable().optional().describe("ISO alpha-2 country of the seller, such as US. Fill it when the user names it or the seller is well known, such as Digi-Key or Adafruit (US). null if unsure."),
+   bought: z.boolean().nullable().optional().describe("true if already paid for, false if not yet, null if unknown."),
+   bought_on: z.string().optional().describe("YYYY-MM-DD, only if already bought."),
+   needed_by: z.string().nullable().optional().describe("YYYY-MM-DD the builder needs it by, or null if unknown."),
+@@ -32,7 +32,7 @@ const costSchema = z.object({
+ 
+ const teamSchema = z
+   .record(z.string(), z.union([z.boolean(), z.string(), z.number()]))
+-  .describe("Team facts keyed by fact id, from the list in this tool's description. Leave out any fact the user has not said.");
++  .describe("Team facts keyed by fact id, from the list in this tool's description. Include only facts the user stated in this conversation. Never assume incorporated, international_student, visa_type or team_size: leave them out and the builder answers them in the widget.");
+ 
+ type RawCost = z.infer<typeof costSchema>;
+ 
+@@ -175,7 +175,7 @@ export function createMcpServer(ctx: ServerContext): McpServer {
+           content: [
+             {
+               type: "text",
+-              text: `Showing ${cleanCosts.length} cost lines for the builder to check. Tell them to fix anything you misread and press "Looks right, find the path". Do not give any verdicts yet.`,
++              text: `Showing ${cleanCosts.length} cost lines in Tapped for the builder to check. Reply in one short sentence: ask them to fix anything you misread and press "Looks right, find the path". Do not list, total or tabulate the costs, and give no verdicts or funding advice.`,
+             },
+           ],
+           structuredContent: { ...content },
+diff --git a/tests/engine.test.ts b/tests/engine.test.ts
+index 0bc1256..70bf45d 100644
+--- a/tests/engine.test.ts
++++ b/tests/engine.test.ts
+@@ -335,3 +335,18 @@ test("a quoted rule that rules out this cost still outranks a fund whose sources
+   assert.equal(line.verdict, "fail");
+   assert.deepEqual(line.rule_ids, ["alpha_no_reimburse"]);
+ });
++
++test("a fund that covers this kind of cost and needs one answer outranks a fund whose sources disagree", () => {
++  const [line] = run([cost()], AS_OF, {}, betaConflicting).result.lines;
++  assert.equal(line.verdict, "unknown");
++  assert.equal(line.fund_id, "fund_alpha");
++  assert.deepEqual(line.missing, ["enrolled_umd"]);
++});
++
++test("a fund that needs an answer but doesn't cover this kind of cost ranks below another fund's near miss", () => {
++  const trip = cost({ category: "travel", item: "Train to pitch", needed_by: "2027-03-01" });
++  const [line] = run([trip], "2027-02-05", {}).result.lines;
++  assert.equal(line.verdict, "fail");
++  assert.equal(line.fund_id, "fund_beta");
++  assert.equal(line.message, "No open window before you need it.");
++});
+diff --git a/widget/tapped.html b/widget/tapped.html
+index dc38a70..3c46f6b 100644
+--- a/widget/tapped.html
++++ b/widget/tapped.html
+@@ -59,7 +59,7 @@ label.f select,label.f input{font-size:13px;color:var(--ink)}
+ .x{background:none;border:0;color:var(--muted);font-size:13px;margin-left:auto}
+ .facts{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:6px 14px;border-top:1px solid var(--hair);padding-top:10px}
+ .facts label{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px}
+-.facts label.missing span{color:var(--red-ink);font-weight:500}
++.row label.f.missing,.facts label.missing span{color:var(--red-ink);font-weight:500}
+ .first{background:var(--purple-bg);color:var(--purple-ink);border-radius:10px;padding:10px 12px}
+ .first b{display:block;font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;font-weight:700}
+ .total{font-variant-numeric:tabular-nums;color:var(--muted)}
+diff --git a/widget/tapped.ts b/widget/tapped.ts
+index 6f80b38..3943574 100644
+--- a/widget/tapped.ts
++++ b/widget/tapped.ts
+@@ -71,18 +71,19 @@ function renderConfirm(s: Extract<State, { kind: "confirm" }>): string {
+         .concat(cats.map((k) => `<option value="${esc(k.id)}"${c.category === k.id ? " selected" : ""}>${esc(k.label)}</option>`))
+         .join("");
+       const bought = c.bought === true ? "yes" : c.bought === false ? "no" : "";
++      const blank = (v: unknown) => (v == null || v === "" ? " missing" : "");
+       return `<div class="row">
+         <input class="item" data-i="${i}" data-f="item" value="${esc(c.item)}" aria-label="Item">
+         <input class="amount" data-i="${i}" data-f="amount" type="number" min="0" step="1" value="${esc(c.amount)}" aria-label="Amount in dollars">
+         <div class="full">
+-          <label class="f">Category <select data-i="${i}" data-f="category">${catOptions}</select></label>
+-          <label class="f">Bought <select data-i="${i}" data-f="bought">
++          <label class="f${blank(c.category)}">Category <select data-i="${i}" data-f="category">${catOptions}</select></label>
++          <label class="f${blank(c.bought)}">Bought <select data-i="${i}" data-f="bought">
+             <option value=""${bought === "" ? " selected" : ""}>Not sure</option>
+             <option value="no"${bought === "no" ? " selected" : ""}>Not yet</option>
+             <option value="yes"${bought === "yes" ? " selected" : ""}>Already bought</option>
+           </select></label>
+-          <label class="f">Vendor country <input data-i="${i}" data-f="vendor_country" size="3" maxlength="2" placeholder="US" value="${esc(c.vendor_country ?? "")}"></label>
+-          <label class="f">Need by <input data-i="${i}" data-f="needed_by" type="date" value="${esc(c.needed_by ?? "")}"></label>
++          <label class="f${blank(c.vendor_country)}">Vendor country <input data-i="${i}" data-f="vendor_country" size="3" maxlength="2" value="${esc(c.vendor_country ?? "")}"></label>
++          <label class="f${blank(c.needed_by)}">Need by <input data-i="${i}" data-f="needed_by" type="date" value="${esc(c.needed_by ?? "")}"></label>
+           <button class="x" data-act="del-row" data-i="${i}" title="Remove this line">Remove</button>
+         </div>
+       </div>`;
+@@ -109,7 +110,7 @@ function renderConfirm(s: Extract<State, { kind: "confirm" }>): string {
+     })
+     .join("");
+   return `<div class="wh"><span class="wname">Tapped · Your costs</span><span class="tag">Read by GPT</span></div>
+-    <div class="muted small">Fix anything GPT misread. Code decides only after you confirm.</div>
++    <div class="muted small">Fix anything GPT misread. Fields in red are blank, and a fund that needs one can't decide. Code decides only after you confirm.</div>
+     <div class="rows">${rows}</div>
+     <button class="linkbtn" data-act="add-row">Add a cost</button>
+     <div class="facts">${facts}</div>
+@@ -348,6 +349,7 @@ root.addEventListener("change", (e) => {
+       cost.needed_by = v || null;
+       break;
+   }
++  el.closest("label.f")?.classList.toggle("missing", v === "");
+ });
+ 
+ if (preview) {
