@@ -11,21 +11,21 @@ export function judgedRules(ds: Dataset, fund_id: string): Rule[] {
   );
 }
 
+const fails = (r: Rule, ctx: ConditionContext) =>
+  (r.effect === "excludes" && holds(r.condition, ctx)) || (r.effect === "requires" && !holds(r.condition, ctx));
+
 export function judge(ds: Dataset, cost: CostLine, fund: Fund, team: Team, as_of: string): Judgment {
   if (fund.status === "listed") throw new Error(`judge: fund ${fund.id} is listed, and listed funds are never judged`);
   const fund_id = fund.id;
   const rules = judgedRules(ds, fund_id);
   const ctx: ConditionContext = { cost, team, as_of };
 
+  // Request 4: a fail can't be undone by answering more questions, so it wins over a missing input.
+  const failing = rules.find((r) => missingInputs(r.condition, ctx).length === 0 && fails(r, ctx));
+  if (failing) return { verdict: "fail", fund_id, reason: "rule", rule: failing };
+
   const missing = [...new Set(rules.flatMap((r) => missingInputs(r.condition, ctx)))].sort();
   if (missing.length > 0) return { verdict: "unknown", fund_id, reason: "missing_input", missing };
-
-  const failing = rules.find(
-    (r) =>
-      (r.effect === "excludes" && holds(r.condition, ctx)) ||
-      (r.effect === "requires" && !holds(r.condition, ctx)),
-  );
-  if (failing) return { verdict: "fail", fund_id, reason: "rule", rule: failing };
 
   const shaky = rules.find((r) => r.confidence !== "confirmed");
   if (shaky && shaky.confidence !== "confirmed") {

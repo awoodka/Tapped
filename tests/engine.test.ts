@@ -350,3 +350,10 @@ test("a fund that needs an answer but doesn't cover this kind of cost ranks belo
   assert.equal(line.fund_id, "fund_beta");
   assert.equal(line.message, "No open window before you need it.");
 });
+
+test("a rule that already fails the cost wins over an input the builder hasn't given", () => {
+  const beta = fund("fund_beta");
+  const j = judge(ds, cost({ amount: 500, vendor_country: "DE", needed_by: null }), beta, TEAM, AS_OF);
+  assert.equal(j.verdict, "fail");
+  assert.equal(j.reason === "rule" && j.rule.id, "beta_us_vendor");
+});
