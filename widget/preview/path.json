@@ -1,0 +1,335 @@
+{
+ "structuredContent": {
+  "stage": "path",
+  "as_of": "2026-12-05",
+  "lines": [
+   {
+    "cost_id": "c1",
+    "item": "Motor driver boards x4",
+    "amount": 212,
+    "verdict": "fail",
+    "fund_id": "sga",
+    "fund_name": "SGA club funding",
+    "message": "Already purchased. SGA does not reimburse.",
+    "fix": "Ask before you buy next time.",
+    "deadline": null,
+    "prerequisites": [],
+    "rule_ids": [
+     "sga_no_reimbursement"
+    ],
+    "quote": {
+     "text": "FIXTURE: Purchases made before approval will not be reimbursed.",
+     "url": "https://example.org/fixture",
+     "verified_on": "2026-12-05"
+    },
+    "missing": [],
+    "office_id": "sga",
+    "discrepancy_ids": []
+   },
+   {
+    "cost_id": "c2",
+    "item": "Sensors and enclosure",
+    "amount": 188,
+    "verdict": "pass",
+    "fund_id": "sga",
+    "fund_name": "SGA club funding",
+    "message": "Route through your club. Buy only after approval.",
+    "fix": null,
+    "deadline": {
+     "date": "2027-01-21",
+     "label": "SGA spring request deadline"
+    },
+    "prerequisites": [
+     "Club officer files"
+    ],
+    "rule_ids": [
+     "sga_covers_parts"
+    ],
+    "quote": {
+     "text": "FIXTURE: Groups may request funds for supplies.",
+     "url": "https://example.org/fixture",
+     "verified_on": "2026-12-05"
+    },
+    "missing": [],
+    "office_id": "sga",
+    "discrepancy_ids": []
+   },
+   {
+    "cost_id": "c3",
+    "item": "Hosting, 6 months",
+    "amount": 360,
+    "verdict": "pass",
+    "fund_id": "efund",
+    "fund_name": "Dingman E-Fund",
+    "message": "The E-Fund covers hosting.",
+    "fix": null,
+    "deadline": null,
+    "prerequisites": [
+     "W-9"
+    ],
+    "rule_ids": [
+     "efund_covers_hosting"
+    ],
+    "quote": {
+     "text": "FIXTURE: Funds may be used for web hosting.",
+     "url": "https://example.org/fixture",
+     "verified_on": "2026-12-05"
+    },
+    "missing": [],
+    "office_id": "dingman",
+    "discrepancy_ids": []
+   },
+   {
+    "cost_id": "c4",
+    "item": "Summer in SF",
+    "amount": 2400,
+    "verdict": "unknown",
+    "fund_id": "pitch",
+    "fund_name": "Pitch Dingman",
+    "message": "UMD pages give different Pitch Dingman totals.",
+    "fix": null,
+    "deadline": null,
+    "prerequisites": [],
+    "rule_ids": [
+     "pitch_prize"
+    ],
+    "quote": {
+     "text": "FIXTURE: Win cash prizes.",
+     "url": "https://example.org/fixture",
+     "verified_on": "2026-12-05"
+    },
+    "missing": [],
+    "office_id": "dingman",
+    "discrepancy_ids": [
+     "d1"
+    ]
+   }
+  ],
+  "do_this_first": {
+   "step": "Apply to SGA club funding for Sensors and enclosure (have ready: Club officer files)",
+   "date": "2027-01-21"
+  },
+  "total": 3160,
+  "total_covered": 548,
+  "takes_equity": false,
+  "not_encoded_count": 24,
+  "notes": [
+   {
+    "rule_id": "visa_note",
+    "message": "F-1 students should check with ISSS before accepting a stipend.",
+    "quote": {
+     "text": "FIXTURE: x",
+     "url": "https://example.org/fixture",
+     "verified_on": "2026-12-05"
+    }
+   }
+  ]
+ },
+ "_meta": {
+  "costs": [
+   {
+    "id": "c1",
+    "item": "Motor driver boards x4",
+    "amount": 212,
+    "category": "hardware_parts",
+    "vendor": "Digikey",
+    "vendor_country": "US",
+    "bought": true,
+    "bought_on": "2026-10-14",
+    "needed_by": null
+   },
+   {
+    "id": "c2",
+    "item": "Sensors and enclosure",
+    "amount": 188,
+    "category": "hardware_parts",
+    "vendor_country": "US",
+    "bought": false,
+    "needed_by": "2027-02-01"
+   },
+   {
+    "id": "c3",
+    "item": "Hosting, 6 months",
+    "amount": 360,
+    "category": "hosting_cloud",
+    "vendor_country": "US",
+    "bought": false,
+    "needed_by": "2027-02-15"
+   },
+   {
+    "id": "c4",
+    "item": "Summer in SF",
+    "amount": 2400,
+    "category": "travel",
+    "vendor_country": null,
+    "bought": false,
+    "needed_by": "2027-06-01"
+   }
+  ],
+  "team": {
+   "enrolled_umd": true,
+   "student_level": "undergraduate",
+   "incorporated": false,
+   "international_student": true,
+   "visa_type": "F-1",
+   "team_size": 2
+  },
+  "categories": [
+   {
+    "id": "hardware_parts",
+    "label": "Hardware and parts"
+   },
+   {
+    "id": "hosting_cloud",
+    "label": "Hosting and cloud services"
+   },
+   {
+    "id": "travel",
+    "label": "Travel"
+   },
+   {
+    "id": "other",
+    "label": "Other"
+   }
+  ],
+  "team_facts": [
+   {
+    "id": "enrolled_umd",
+    "type": "boolean",
+    "label": "Enrolled at UMD College Park",
+    "question": "Are you currently enrolled at UMD College Park?"
+   },
+   {
+    "id": "student_level",
+    "type": "enum",
+    "options": [
+     "undergraduate",
+     "graduate"
+    ],
+    "label": "Student level",
+    "question": "Are you an undergraduate or a graduate student?"
+   },
+   {
+    "id": "full_time",
+    "type": "boolean",
+    "label": "Full-time student",
+    "question": "Are you enrolled full time?"
+   },
+   {
+    "id": "incorporated",
+    "type": "boolean",
+    "label": "Company is incorporated",
+    "question": "Has your team formed a company (LLC or corporation) yet?"
+   },
+   {
+    "id": "club_route",
+    "type": "boolean",
+    "label": "An SGA-recognized student group can file for you",
+    "question": "Is there an SGA-recognized student group, with you or a teammate as an officer, that could request this for you?"
+   },
+   {
+    "id": "international_student",
+    "type": "boolean",
+    "label": "International student on the team",
+    "question": "Is anyone on the team an international student?"
+   },
+   {
+    "id": "visa_type",
+    "type": "enum",
+    "options": [
+     "F-1",
+     "J-1",
+     "none"
+    ],
+    "label": "Visa type",
+    "question": "If you are an international student, are you on an F-1 or a J-1 visa?"
+   },
+   {
+    "id": "team_size",
+    "type": "number",
+    "label": "Team size",
+    "question": "How many people are on your team?"
+   },
+   {
+    "id": "has_faculty_advisor",
+    "type": "boolean",
+    "label": "Has a faculty advisor",
+    "question": "Does your team have a UMD faculty advisor?"
+   },
+   {
+    "id": "hinman_ceos",
+    "type": "boolean",
+    "label": "In Hinman CEOs",
+    "question": "Is anyone on the team in the Hinman CEOs living-learning program?"
+   }
+  ],
+  "funds": {
+   "sga": {
+    "name": "SGA club funding",
+    "url": "https://example.org",
+    "office_id": "sga"
+   },
+   "efund": {
+    "name": "Dingman E-Fund",
+    "url": "https://example.org",
+    "office_id": "dingman"
+   },
+   "pitch": {
+    "name": "Pitch Dingman",
+    "url": "https://example.org",
+    "office_id": "dingman"
+   }
+  },
+  "offices": {
+   "sga": {
+    "name": "SGA Finance",
+    "email": null
+   },
+   "dingman": {
+    "name": "the Dingman Center",
+    "email": "fixture@example.org"
+   }
+  },
+  "discrepancies": {
+   "d1": {
+    "topic": "Pitch Dingman total prize pool",
+    "claims": [
+     {
+      "value": "$15,000",
+      "quote": {
+       "text": "FIXTURE: Pitch Dingman awards $15,000 in prizes.",
+       "url": "https://example.org/fixture",
+       "page_title": "Fixture page",
+       "verified_on": "2026-12-05"
+      }
+     },
+     {
+      "value": "$25,000",
+      "quote": {
+       "text": "FIXTURE: Over $25,000 in prizes are available.",
+       "url": "https://example.org/fixture",
+       "page_title": "Fixture page",
+       "verified_on": "2026-12-05"
+      }
+     }
+    ]
+   }
+  },
+  "also_checked": {
+   "c1": [
+    {
+     "fund_name": "Dingman E-Fund",
+     "verdict": "unknown",
+     "message": "x"
+    }
+   ]
+  },
+  "proof": {
+   "rules": 31,
+   "rule_cases": 44,
+   "rule_cases_passing": 44,
+   "funds_encoded": 6,
+   "funds_listed": 24
+  }
+ }
+}

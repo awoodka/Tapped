@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  body { font: 15px/1.5 system-ui, sans-serif; margin: 0; padding: 14px; color: #1f1e1d; background: #fff; }
+  @media (prefers-color-scheme: dark) { body { color: #ecebe6; background: #232321; } }
+  #value { font-size: 40px; font-weight: 600; font-variant-numeric: tabular-nums; }
+  li.ok::before { content: "yes  "; color: #2f7d62; font-weight: 600; }
+  li.no::before { content: "not yet  "; color: #c24a3a; font-weight: 600; }
+  button { font: inherit; padding: 6px 12px; border-radius: 8px; border: 1px solid currentColor; background: transparent; color: inherit; cursor: pointer; }
+  #log { font: 12px ui-monospace, monospace; white-space: pre-wrap; opacity: .8; }
+</style>
+</head>
+<body>
+  <div id="value">...</div>
+  <ul>
+    <li id="c-render" class="ok">Widget rendered</li>
+    <li id="c-result" class="no">Widget received the tool result</li>
+    <li id="c-call" class="no">Button called the tool and got a result</li>
+  </ul>
+  <button id="again" type="button">Roll again from the widget</button>
+  <div id="log"></div>
+<!--SCRIPT-->
+</body>
+</html>

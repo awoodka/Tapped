@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tapped</title>
+<style>
+:root{
+  --bg:#ffffff; --ink:#1f1e1d; --muted:#5f5e5a; --line:#8a8983; --hair:#d8d6ce; --field:#fbfbf9;
+  --purple-bg:#eeedfe; --purple-line:#6c60cf; --purple-ink:#3a3190;
+  --green-bg:#ebf3df; --green-line:#5f8c2e; --green-ink:#355a18;
+  --red-bg:#fbe9e7; --red-line:#c24a3a; --red-ink:#8c2a1e;
+  --grey-bg:#efeeea; --grey-line:#8a8983; --grey-ink:#4a4945;
+  --font-body:system-ui,-apple-system,"Segoe UI",sans-serif;
+  --font-mono:ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --bg:#232321; --ink:#ecebe6; --muted:#a9a8a1; --line:#8d8c85; --hair:#3d3c38; --field:#2b2a28;
+    --purple-bg:#2b2850; --purple-line:#8f85e6; --purple-ink:#d3cffb;
+    --green-bg:#26371a; --green-line:#86b354; --green-ink:#d2e8b8;
+    --red-bg:#43201b; --red-line:#e07565; --red-ink:#f6c9c1;
+    --grey-bg:#2e2d2a; --grey-line:#8d8c85; --grey-ink:#d0cfc8;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#232321; --ink:#ecebe6; --muted:#a9a8a1; --line:#8d8c85; --hair:#3d3c38; --field:#2b2a28;
+  --purple-bg:#2b2850; --purple-line:#8f85e6; --purple-ink:#d3cffb;
+  --green-bg:#26371a; --green-line:#86b354; --green-ink:#d2e8b8;
+  --red-bg:#43201b; --red-line:#e07565; --red-ink:#f6c9c1;
+  --grey-bg:#2e2d2a; --grey-line:#8d8c85; --grey-ink:#d0cfc8;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:14.5px/1.45 var(--font-body)}
+#root{padding:16px;display:flex;flex-direction:column;gap:12px}
+.wh{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.wname{font-weight:600;font-size:16px}
+.tag{font-size:12px;border:1px solid var(--hair);border-radius:999px;padding:1px 9px;color:var(--muted);white-space:nowrap}
+.muted{color:var(--muted)}
+.small{font-size:12.5px}
+.amt{font-variant-numeric:tabular-nums;font-weight:600;white-space:nowrap}
+button{font:inherit;cursor:pointer}
+.btn{align-self:flex-start;border:1px solid var(--ink);background:var(--ink);color:var(--bg);border-radius:8px;padding:7px 14px;font-weight:600}
+.btn.ghost{background:transparent;color:inherit;border-color:currentColor;font-weight:500;padding:4px 10px;font-size:13px}
+.btn:disabled{opacity:.5;cursor:progress}
+.linkbtn{background:none;border:0;padding:0;color:inherit;text-decoration:underline;font-size:13px}
+.rows{display:flex;flex-direction:column;gap:8px}
+.row{border:1px solid var(--hair);border-radius:10px;padding:8px 10px;display:grid;grid-template-columns:1fr 110px;gap:6px 10px}
+.row .full{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}
+input,select{font:inherit;color:inherit;background:var(--field);border:1px solid var(--hair);border-radius:6px;padding:4px 6px;min-width:0}
+input:focus,select:focus{outline:2px solid var(--purple-line);outline-offset:1px}
+.row input.item{font-weight:600}
+.row input.amount{text-align:right;font-variant-numeric:tabular-nums}
+label.f{display:flex;align-items:center;gap:5px;font-size:12.5px;color:var(--muted)}
+label.f select,label.f input{font-size:13px;color:var(--ink)}
+.x{background:none;border:0;color:var(--muted);font-size:13px;margin-left:auto}
+.facts{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:6px 14px;border-top:1px solid var(--hair);padding-top:10px}
+.facts label{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px}
+.facts label.missing span{color:var(--red-ink);font-weight:500}
+.first{background:var(--purple-bg);color:var(--purple-ink);border-radius:10px;padding:10px 12px}
+.first b{display:block;font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;font-weight:700}
+.total{font-variant-numeric:tabular-nums;color:var(--muted)}
+.total strong{color:var(--ink)}
+.v{border-radius:10px;padding:10px 12px;border-left:5px solid;display:flex;flex-direction:column;gap:5px}
+.v .top{display:flex;justify-content:space-between;gap:10px;font-weight:600}
+.v .verdict{font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;font-weight:700}
+.v.pass{background:var(--green-bg);border-color:var(--green-line);color:var(--green-ink)}
+.v.fail{background:var(--red-bg);border-color:var(--red-line);color:var(--red-ink)}
+.v.unknown{background:var(--grey-bg);border-color:var(--grey-line);color:var(--grey-ink)}
+.v .msg{font-weight:500}
+blockquote{margin:2px 0;font-style:italic;font-size:13px;border-left:2px solid currentColor;padding-left:9px}
+.claims{display:flex;flex-direction:column;gap:6px}
+.claim b{font-style:normal;font-size:12.5px}
+.who{display:flex;flex-wrap:wrap;gap:5px}
+.who span{font-size:11.5px;border:1px solid currentColor;border-radius:999px;padding:0 8px}
+.also{font-size:12.5px;opacity:.9}
+.draft{background:var(--bg);color:var(--ink);border:1px solid var(--hair);border-radius:8px;padding:8px 10px;font-size:13px;display:flex;flex-direction:column;gap:6px}
+.draft pre{margin:0;white-space:pre-wrap;font:12.5px/1.45 var(--font-mono)}
+.date{display:flex;align-items:center;gap:8px;font-size:14px}
+.date button{border:1px solid var(--hair);background:var(--field);color:var(--ink);border-radius:6px;padding:1px 10px;font-size:16px;line-height:1.4}
+.date strong{font-variant-numeric:tabular-nums}
+.foot{border-top:1px solid var(--hair);padding-top:10px;display:flex;flex-direction:column;gap:4px}
+.err{color:var(--red-ink);background:var(--red-bg);border-radius:8px;padding:8px 10px}
+.notes{font-size:13px;display:flex;flex-direction:column;gap:6px}
+</style>
+</head>
+<body>
+<div id="root"><div class="muted">Loading your costs…</div></div>
+<!--SCRIPT-->
+</body>
+</html>

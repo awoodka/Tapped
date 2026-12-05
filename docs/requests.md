@@ -38,3 +38,14 @@ kind: "window_opens" | "window_closes" | "deadline" | "cutoff" | "closure" | "ro
 - **Status:** open, alignment only
 
 `pipeline/validate` runs every test case through a small reference engine (`pipeline/lib/verdict.ts`) so the expected verdicts are checked before they reach you. It reads step 4 literally. If any of the fund's non-notes rules is `conflicting` or `stale`, every cost not already failed in step 3 is unknown. The only non-confirmed rule planned is the Pitch Dingman prize-pool rule, which uses `{ "type": "always" }`, so any reading gives the same answer. If your engine reads it differently, say so here and I will match it.
+
+## 4. Let a known fail win over a missing input
+
+- **From:** product agent, 2026-12-05
+- **Status:** open
+
+**The gap.** Engine step 2 (missing input gives unknown) runs before step 3 (an exclusion gives fail). SGA has a `lead_time_days` rule that needs `needed_by`. A builder who already bought the motor boards usually has no "need by" date, so the line comes back grey "Missing: date you need it" instead of red "Already purchased. SGA does not reimburse." That red line is demo step 2.
+
+**Proposed change.** Before step 2, run step 3 over the rules whose inputs are all present. If one of them fails the cost, the verdict is fail. Otherwise continue with step 2 as written. This is safe because a fail can't be undone by filling in more facts. An `excludes` rule that is true, or a `requires` rule that is false, stays that way whatever the missing inputs turn out to be. It can't produce a green.
+
+**Until then.** The engine follows the contract as written. The demo cart should give the bought item a `needed_by` date so the red line shows.
