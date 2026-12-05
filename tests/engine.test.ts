@@ -308,3 +308,12 @@ test("identical input and as_of give identical output", () => {
   assert.equal(JSON.stringify(first), JSON.stringify(second));
   assert.equal(JSON.stringify(input), before);
 });
+
+test("a quoted rule that stops this cost outranks another fund's cap on the line", () => {
+  const { result } = run([cost({ amount: 1200, vendor_country: "DE" })]);
+  const [line] = result.lines;
+  assert.equal(line.verdict, "fail");
+  assert.deepEqual(line.rule_ids, ["beta_us_vendor"]);
+  assert.equal(line.message, rule("beta_us_vendor").message);
+  assert.equal(line.fix, rule("beta_us_vendor").fix ?? null);
+});
