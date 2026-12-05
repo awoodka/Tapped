@@ -113,7 +113,7 @@
   "total": 3160,
   "total_covered": 548,
   "takes_equity": false,
-  "not_encoded_count": 0,
+  "not_encoded_count": 22,
   "notes": [
    {
     "rule_id": "global_note_nra_prize_withholding",
@@ -353,6 +353,116 @@
     "url": "https://www.hatchery.umd.edu/apply",
     "office_id": "hatchery"
    },
+   "dingman_spark_fund": {
+    "name": "Dingman Spark Fund",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+    "office_id": "dingman"
+   },
+   "dingman_center_angels": {
+    "name": "Dingman Center Angels",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/dingman-center-angels",
+    "office_id": "dingman"
+   },
+   "stewart_dugal_fellowships": {
+    "name": "Kathryn Stewart and Dugal Impact Fellowships",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-center/initiatives-programs/stewart-dugal-fellowships",
+    "office_id": "dingman"
+   },
+   "fearless_founders_seed_funding": {
+    "name": "Fearless Founders seed funding",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/new-venture-practicum",
+    "office_id": "dingman"
+   },
+   "umd_sustainability_fund": {
+    "name": "University Sustainability Fund",
+    "url": "https://sustainability.umd.edu/sustainability-fund",
+    "office_id": "umd_sustainability"
+   },
+   "maryland_momentum_fund": {
+    "name": "Maryland Momentum Fund",
+    "url": "https://momentum.usmd.edu/",
+    "office_id": "usm"
+   },
+   "usm_launch_fund": {
+    "name": "USM Launch Fund",
+    "url": "https://www.usmd.edu/launch/",
+    "office_id": "usm"
+   },
+   "discovery_fund": {
+    "name": "Discovery Fund",
+    "url": "https://innovate.umd.edu/resources/discoveryfund",
+    "office_id": "umd_innovation"
+   },
+   "chesapeake_bay_seed_capital_fund": {
+    "name": "Chesapeake Bay Seed Capital Fund",
+    "url": "https://cbscf.umd.edu/",
+    "office_id": "cbscf"
+   },
+   "mtech_impact_seed_fund": {
+    "name": "Mtech Impact Seed Fund",
+    "url": "https://ideafactory.umd.edu/learning/impact-seed-fund",
+    "office_id": "mtech"
+   },
+   "mips": {
+    "name": "Maryland Industrial Partnerships (MIPS)",
+    "url": "https://mips.umd.edu/",
+    "office_id": "mips"
+   },
+   "mei2_energy_seed_grant": {
+    "name": "MEI2 Energy Seed Grant",
+    "url": "https://energy.umd.edu/energy-seed-grant",
+    "office_id": "mei2"
+   },
+   "dogood_challenge": {
+    "name": "Do Good Challenge",
+    "url": "https://dogood.umd.edu/research-impact/projects/do-good-challenge",
+    "office_id": "dogood"
+   },
+   "dogood_accelerator_fellows": {
+    "name": "Do Good Accelerator Fellows",
+    "url": "https://dogood.umd.edu/research-impact/projects/accelerator-fellows",
+    "office_id": "dogood"
+   },
+   "spire": {
+    "name": "SPIRE summer research award",
+    "url": "https://our.umd.edu/spire",
+    "office_id": "our"
+   },
+   "umd_icorps": {
+    "name": "UMD I-Corps",
+    "url": "https://icorps.umd.edu/",
+    "office_id": "umd_icorps"
+   },
+   "tedco_funds": {
+    "name": "TEDCO funds",
+    "url": "https://www.tedcomd.com/",
+    "office_id": "tedco"
+   },
+   "msac_grants_for_artists": {
+    "name": "Maryland State Arts Council Grants for Artists",
+    "url": "https://msac.org/programs/grants-artists/grants-artists",
+    "office_id": "msac"
+   },
+   "sbir_sttr": {
+    "name": "SBIR and STTR (America's Seed Fund)",
+    "url": "https://www.sbir.gov/",
+    "office_id": "sba_sbir"
+   },
+   "venturewell_eteam": {
+    "name": "VentureWell E-Team Program",
+    "url": "https://venturewell.org/e-team-program/",
+    "office_id": "venturewell"
+   },
+   "nasa_human_lander_challenge": {
+    "name": "NASA Human Lander Challenge",
+    "url": "https://hulc.nianet.org/",
+    "office_id": "nasa_hulc"
+   },
+   "dorm_room_fund": {
+    "name": "Dorm Room Fund",
+    "url": "https://www.dormroomfund.com/",
+    "office_id": "dorm_room_fund"
+   },
    "pitch_dingman": {
     "name": "Pitch Dingman Competition",
     "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition",
@@ -381,6 +491,66 @@
    "hatchery": {
     "name": "Mokhtarzada Hatchery",
     "email": "hatchery@umd.edu"
+   },
+   "umd_sustainability": {
+    "name": "UMD Office of Sustainability",
+    "email": "sustainability@umd.edu"
+   },
+   "usm": {
+    "name": "University System of Maryland",
+    "email": null
+   },
+   "umd_innovation": {
+    "name": "UMD Office of Innovation (Innovation Gateway)",
+    "email": "innovate@umd.edu"
+   },
+   "cbscf": {
+    "name": "Chesapeake Bay Seed Capital Fund",
+    "email": "cbscf@umd.edu"
+   },
+   "mtech": {
+    "name": "Maryland Technology Enterprise Institute (Mtech), Idea Factory",
+    "email": "mtecheducation@umd.edu"
+   },
+   "mips": {
+    "name": "Maryland Industrial Partnerships (MIPS)",
+    "email": "mips@umd.edu"
+   },
+   "mei2": {
+    "name": "Maryland Energy Innovation Institute (MEI2)",
+    "email": null
+   },
+   "our": {
+    "name": "Office of Undergraduate Research",
+    "email": "our-office@umd.edu"
+   },
+   "umd_icorps": {
+    "name": "UMD I-Corps",
+    "email": "i-corps@umd.edu"
+   },
+   "tedco": {
+    "name": "Maryland Technology Development Corporation (TEDCO)",
+    "email": null
+   },
+   "msac": {
+    "name": "Maryland State Arts Council",
+    "email": null
+   },
+   "sba_sbir": {
+    "name": "America's Seed Fund (SBIR and STTR), U.S. Small Business Administration",
+    "email": null
+   },
+   "venturewell": {
+    "name": "VentureWell",
+    "email": null
+   },
+   "nasa_hulc": {
+    "name": "NASA Human Lander Challenge (National Institute of Aerospace)",
+    "email": "HuLC@nianet.org"
+   },
+   "dorm_room_fund": {
+    "name": "Dorm Room Fund",
+    "email": null
    },
    "sga_cofa": {
     "name": "SGA Committee on Financial Affairs",
@@ -566,6 +736,52 @@
        "text": "The University of Maryland’s Department of Computer Science has selected five student teams, Pinloop, NexFlow, Shelf, Simulace and PulseFi, for the 2026-2027 academic year of the Mokhtarzada Hatchery Program.",
        "url": "https://www.hatchery.umd.edu/news/umd-cs-announces-hatchery-teams-for-2026-2027",
        "page_title": "UMD CS Announces Hatchery Teams for 2026-2027 — Hatchery UMD",
+       "verified_on": "2026-12-05"
+      }
+     }
+    ]
+   },
+   "listed_dorm_room_fund_check": {
+    "topic": "What a Dorm Room Fund investment looks like",
+    "claims": [
+     {
+      "value": "A $40,000 SAFE, per the UMD Innovation Gateway students page",
+      "quote": {
+       "text": "Our standard investment is a $40,000 SAFE.",
+       "url": "https://innovate.umd.edu/students",
+       "page_title": "Students | University of Maryland Innovation Gateway",
+       "verified_on": "2026-12-05"
+      }
+     },
+     {
+      "value": "3% of the company for checks of $90K to $500K, per Dorm Room Fund",
+      "quote": {
+       "text": "We invest for 3% of your company, less than half of what most accelerators and early-stage programs take. Check sizes range from $90K to $500K, and we are often the first money in.",
+       "url": "https://www.dormroomfund.com/how",
+       "page_title": "Dorm Room Fund | How we work",
+       "verified_on": "2026-12-05"
+      }
+     }
+    ]
+   },
+   "listed_sustainability_fund_annual_amount": {
+    "topic": "How much the University Sustainability Fund awards each year",
+    "claims": [
+     {
+      "value": "More than $300,000 annually, per the UMD Innovation Gateway students page",
+      "quote": {
+       "text": "Sustainability Fund provides more than $300,000 annually for projects that improve environmental performance of campus operations, create opportunities for UMD students to learn about and develop skills for sustainability, and/or involve research that meets the Fund criteria.",
+       "url": "https://innovate.umd.edu/students",
+       "page_title": "Students | University of Maryland Innovation Gateway",
+       "verified_on": "2026-12-05"
+      }
+     },
+     {
+      "value": "Approximately $800,000 each fiscal year, per the UMD Innovation Gateway Sustainability Fund page",
+      "quote": {
+       "text": "Approximately $800,000 is available each fiscal year in the Sustainability Fund, so consider any ideas or initiatives you'd like to propose.",
+       "url": "https://innovate.umd.edu/resources/sustainability-fund",
+       "page_title": "Sustainability Fund | University of Maryland Innovation Gateway",
        "verified_on": "2026-12-05"
       }
      }
@@ -840,7 +1056,7 @@
    "rule_cases": 97,
    "rule_cases_passing": 97,
    "funds_encoded": 6,
-   "funds_listed": 0
+   "funds_listed": 22
   }
  }
 }
