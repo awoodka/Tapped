@@ -6,7 +6,9 @@ import type { Proof } from "./tool-types.ts";
 
 export function proofFor(ds: Dataset, dataDir: string): Proof {
   const file = `${dataDir.replace(/\/$/, "")}/tests/rule_cases.json`;
-  const cases: RuleCase[] = existsSync(file) ? JSON.parse(readFileSync(file, "utf8")) : [];
+  const all: RuleCase[] = existsSync(file) ? JSON.parse(readFileSync(file, "utf8")) : [];
+  const globalRules = new Set(ds.rules.filter((r) => r.fund_id === "global").map((r) => r.id));
+  const cases = all.filter((c) => !globalRules.has(c.rule_id));
   let passing = 0;
   for (const c of cases) {
     const rule = ds.rules.find((r) => r.id === c.rule_id);

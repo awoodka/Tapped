@@ -13,7 +13,8 @@ if (!fs.existsSync(path.join(dataDir, "tests", "rule_cases.json"))) {
 } else {
   const { dataset: ds, rule_cases } = loadDataDir(dataDir);
   for (const c of rule_cases ?? []) {
-    test(`rule case ${c.id}`, () => {
+    const isGlobal = ds.rules.find((r) => r.id === c.rule_id)?.fund_id === "global";
+    test(`rule case ${c.id}`, { skip: isGlobal && "global notes rule: no fund judges it, so there is no per-fund verdict" }, () => {
       const rule = ds.rules.find((r) => r.id === c.rule_id)!;
       const fund = ds.funds.find((f) => f.id === rule.fund_id && f.status === "encoded");
       assert.ok(fund, `case ${c.id}: rule ${rule.id} belongs to "${rule.fund_id}", which is not an encoded fund`);

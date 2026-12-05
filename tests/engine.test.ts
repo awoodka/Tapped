@@ -31,6 +31,7 @@ function cost(over: Partial<CostLine> = {}): CostLine {
 }
 
 const run = (costs: CostLine[], as_of = AS_OF, team: Team = TEAM, data: Dataset = ds) => plan(data, { costs, team, as_of });
+const alphaOnly: Dataset = { ...ds, funds: ds.funds.filter((f) => f.id !== "fund_beta") };
 
 test("a covered cost goes green on the fund with the soonest deadline, quoting its rule", () => {
   const { result, judgments } = run([cost()]);
@@ -158,10 +159,9 @@ test("moving as_of past a deadline reroutes a green line to the fund still open"
 });
 
 test("moving as_of past a deadline turns a green line red when no other fund passes", () => {
-  const foreign = cost({ vendor_country: "DE" });
-  assert.equal(run([foreign], AS_OF).result.lines[0].verdict, "pass");
+  assert.equal(run([cost()], AS_OF, TEAM, alphaOnly).result.lines[0].verdict, "pass");
 
-  const [line] = run([foreign], "2026-12-16").result.lines;
+  const [line] = run([cost()], "2026-12-16", TEAM, alphaOnly).result.lines;
   assert.equal(line.verdict, "fail");
   assert.equal(line.fund_id, "fund_alpha");
   assert.equal(line.message, "No open window before you need it.");
@@ -171,7 +171,7 @@ test("moving as_of past a deadline turns a green line red when no other fund pas
 });
 
 test("a window that opens after the cost is needed is closed", () => {
-  const [line] = run([cost({ vendor_country: "DE", needed_by: "2026-10-20" })], "2026-10-01").result.lines;
+  const [line] = run([cost({ needed_by: "2026-10-20" })], "2026-10-01", TEAM, alphaOnly).result.lines;
   assert.equal(line.verdict, "fail");
   assert.equal(line.message, "No open window before you need it.");
   assert.deepEqual(line.quote, quoteOf(entry("cal_alpha_opens").quote));
@@ -194,9 +194,9 @@ test("a cutoff is not an application deadline and never closes a window", () => 
 });
 
 test("amount_max is one budget shared across costs, assigned by deadline with no partial coverage", () => {
-  const a = cost({ id: "a", item: "Boards", amount: 700, vendor_country: "DE" });
-  const b = cost({ id: "b", item: "Sensors", amount: 500, vendor_country: "DE" });
-  const { result, judgments } = run([a, b]);
+  const a = cost({ id: "a", item: "Boards", amount: 700 });
+  const b = cost({ id: "b", item: "Sensors", amount: 500 });
+  const { result, judgments } = run([a, b], AS_OF, TEAM, alphaOnly);
   assert.equal(result.lines[0].verdict, "pass");
   assert.equal(result.lines[0].fund_id, "fund_alpha");
   assert.equal(result.lines[1].verdict, "fail");
@@ -207,7 +207,7 @@ test("amount_max is one budget shared across costs, assigned by deadline with no
   assert.equal(result.total, 1200);
   assert.equal(result.total_covered, 700);
 
-  const fits = run([cost({ id: "a", amount: 400, vendor_country: "DE" }), cost({ id: "b", amount: 600, vendor_country: "DE" })]);
+  const fits = run([cost({ id: "a", amount: 400 }), cost({ id: "b", amount: 600 })], AS_OF, TEAM, alphaOnly);
   assert.deepEqual(
     fits.result.lines.map((l) => [l.verdict, l.fund_id]),
     [
@@ -216,7 +216,7 @@ test("amount_max is one budget shared across costs, assigned by deadline with no
     ],
   );
 
-  const alone = run([cost({ amount: 1200, vendor_country: "DE" })]).result.lines[0];
+  const alone = run([cost({ amount: 1200 })], AS_OF, TEAM, alphaOnly).result.lines[0];
   assert.equal(alone.verdict, "fail");
   assert.equal(alone.message, "Over the $1,000 cap for Alpha Fund.");
 });
@@ -252,7 +252,7 @@ test("not_combined_with applies in both directions", () => {
     calendar: ds.calendar.map((e) => (e.id === "cal_alpha_deadline" ? { ...e, date: "2027-02-15" } : e)),
   };
   const trip = cost({ id: "trip", category: "travel", item: "Train to pitch", amount: 200 });
-  const parts = cost({ id: "parts", vendor_country: "DE" });
+  const parts = cost({ id: "parts", amount: 700 });
   const { result } = run([trip, parts], AS_OF, TEAM, lateAlpha);
   assert.equal(result.lines[0].fund_id, "fund_beta");
   assert.equal(result.lines[1].verdict, "fail");
@@ -309,11 +309,29 @@ test("identical input and as_of give identical output", () => {
   assert.equal(JSON.stringify(input), before);
 });
 
-test("a fund whose rules accept the cost but whose cap is used outranks another fund's rule on the line", () => {
+test("a quoted rule that rules out this cost outranks another fund's near miss", () => {
   const { result } = run([cost({ amount: 1200, vendor_country: "DE" })]);
   const [line] = result.lines;
   assert.equal(line.verdict, "fail");
-  assert.equal(line.fund_id, "fund_alpha");
-  assert.deepEqual(line.rule_ids, []);
-  assert.equal(line.message, "Over the $1,000 cap for Alpha Fund.");
+  assert.equal(line.fund_id, "fund_beta");
+  assert.deepEqual(line.rule_ids, ["beta_us_vendor"]);
+  assert.equal(line.fix, rule("beta_us_vendor").fix ?? null);
+});
+
+const betaConflicting: Dataset = {
+  ...ds,
+  rules: ds.rules.map((r) => (r.id === "beta_parts_travel" ? { ...r, confidence: "conflicting" as const } : r)),
+};
+
+test("a fund whose sources conflict outranks another fund's near miss, so the line is grey", () => {
+  const [line] = run([cost()], "2026-12-16", TEAM, betaConflicting).result.lines;
+  assert.equal(line.verdict, "unknown");
+  assert.equal(line.fund_id, "fund_beta");
+  assert.deepEqual(line.rule_ids, ["beta_parts_travel"]);
+});
+
+test("a quoted rule that rules out this cost still outranks a fund whose sources conflict", () => {
+  const [line] = run([cost({ bought: true })], AS_OF, TEAM, betaConflicting).result.lines;
+  assert.equal(line.verdict, "fail");
+  assert.deepEqual(line.rule_ids, ["alpha_no_reimburse"]);
 });

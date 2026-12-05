@@ -61,23 +61,26 @@ function banningRule(ds: Dataset, fund_id: string, used: ReadonlySet<string>): R
   return null;
 }
 
+// Which fund's story a line tells when no fund pays: a quoted stop for this cost first,
+// then the closest thing to a yes. See docs/evidence/engine-plan.md, "One verdict per line".
 function rank(j: Judgment): number {
   switch (j.reason) {
+    case "rule":
+      return specOf(j.rule.condition).about === "cost" ? 0 : 5;
+    case "conflicting":
+      return 1;
+    case "missing_input":
+      return 2;
     case "no_window":
     case "over_cap":
     case "not_combined":
-      return 0;
-    case "rule":
-      return specOf(j.rule.condition).about === "cost" ? 1 : 4;
-    case "conflicting":
-    case "stale":
-      return 2;
-    case "missing_input":
       return 3;
+    case "stale":
+      return 4;
     case "no_rule":
-      return 5;
-    case "covered":
       return 6;
+    case "covered":
+      return 7;
   }
 }
 

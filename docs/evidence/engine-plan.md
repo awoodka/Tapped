@@ -63,16 +63,17 @@ Deadline-like entries for a fund are calendar entries whose `fund_ids` include i
    - the cost amount fits the fund's remaining `amount_max` (no `amount_max` means no cap), with no partial coverage;
    - the fund is not banned with any fund already used in the plan. A ban is any `excludes` rule whose condition is `not_combined_with`, applied in both directions.
    A cost whose candidates were all skipped gets `fail` with `reason: "over_cap"` ("Over the $N cap for Fund, which other costs already use.") or `reason: "not_combined"` (the ban rule's message and quote).
-4. **One verdict per line when nothing is assigned.** Pick the most useful judgment by this table, with ties broken by fund order:
+4. **One verdict per line when nothing is assigned.** The line tells one fund's story, chosen by this table, with ties broken by fund order. The rule is a quoted stop for this cost first, then the closest thing to a yes. This order was revised twice on real data; `docs/evidence/decisions.tsv` has the trail.
 
    | Rank | Judgment | Why |
    | --- | --- | --- |
-   | 0 | `no_window`, `over_cap`, `not_combined` | The fund's rules accepted this cost and it missed only on timing, its cap or a ban. That near miss is the most useful thing to hear ("No open window before you need it."). |
-   | 1 | fail from a rule about the cost (`already_purchased`, `category_in`, `vendor_country_in`, `amount_above`, `lead_time_days`) | A quoted hard stop tied to this cost ("Already purchased. SGA does not reimburse."). Ranks 0 and 1 used to tie and fall back to fund order. Review tried putting this one first, but four tests showed the near miss reads better, so the order is now explicit. |
-   | 2 | unknown, conflicting or stale | Two sources disagree, so ask the office. |
-   | 3 | unknown, missing input | Fixable on the Confirm screen. |
-   | 4 | fail from a rule about the team (`team_fact`, `always`) | This fund is not for this team, which is less specific than the above. |
-   | 5 | unknown, no rule | Nothing known. |
+   | 0 | fail from a rule about the cost (`already_purchased`, `category_in`, `vendor_country_in`, `amount_above`, `lead_time_days`) | A quoted hard stop for this cost is what the builder must hear ("Already purchased. SGA does not reimburse."). |
+   | 1 | unknown, conflicting | A fund might pay, but two sources disagree, so ask the office (the Pitch Dingman line). |
+   | 2 | unknown, missing input | A fund might pay once the builder answers a question. |
+   | 3 | `no_window`, `over_cap`, `not_combined` | A near miss: the fund's rules accept the cost, but timing, its cap or a ban stops it. |
+   | 4 | unknown, stale | The fund's source can't be re-checked, as with the Terp Startup Accelerator, whose page is offline. |
+   | 5 | fail from a rule about the team (`team_fact`, `always`) | This fund isn't for this team. |
+   | 6 | unknown, no rule | Nothing known. |
 
 5. **Notes.** A `notes` rule whose inputs are present and whose condition is true is added once to the plan's `notes`, in file order. A fund's notes rules count only when the fund is used in the plan. Global notes always count. A note never changes a verdict.
 6. **Do this first.** This is the assigned line with the earliest dated deadline (rolling after dated, then input order). Its step is "Apply to {fund} for {item}", with its prerequisites appended, and its date is the deadline. With no green line it's the first grey line with an office ("Ask {office} about {item}", no date). With neither it's `null`.
