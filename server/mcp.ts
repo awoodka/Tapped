@@ -1,50 +1,291 @@
 import { McpServer } from "@modelcontextprotocol/server";
 import { registerAppResource, registerAppTool, RESOURCE_MIME_TYPE } from "@modelcontextprotocol/ext-apps/server";
 import { z } from "zod";
+import type { CostLine } from "../schema/types.ts";
+import { checkLine, plan } from "./engine/plan.ts";
+import type { Dataset, Judgment, Team } from "./engine/types.ts";
+import { draftOfficeQuestion } from "./tools/office.ts";
+import { askSources } from "./tools/sources.ts";
+import type { AlsoChecked, ConfirmContent, PathContent, Proof, WidgetMeta } from "./tool-types.ts";
 import { widgetHtml } from "./widget-html.ts";
 
-const STEP0_URI = "ui://tapped/step0.html";
+const WIDGET_URI = "ui://tapped/funding-path-v1.html";
+const DATE = /^\d{4}-\d{2}-\d{2}$/;
 
-export async function createMcpServer(): Promise<McpServer> {
-  const server = new McpServer({ name: "Tapped", version: "0.1.0" });
+export interface ServerContext {
+  ds: Dataset;
+  proof: Proof;
+  today: () => string;
+}
 
-  let calls = 0;
+const costSchema = z.object({
+  id: z.string().optional().describe("Short id such as c1. Any unique string."),
+  item: z.string().describe("What it is, as the cart or user says it, e.g. 'Motor driver boards x4'."),
+  amount: z.number().nonnegative().describe("Total cost in USD."),
+  category: z.string().nullable().describe("One category id from the list in this tool's description, or null if unsure."),
+  vendor: z.string().optional(),
+  vendor_country: z.string().nullable().optional().describe("ISO alpha-2 vendor country such as US, or null if unknown."),
+  bought: z.boolean().nullable().describe("true if already paid for, false if not yet, null if unknown."),
+  bought_on: z.string().optional().describe("YYYY-MM-DD, only if already bought."),
+  needed_by: z.string().nullable().optional().describe("YYYY-MM-DD the builder needs it by, or null if unknown."),
+});
+
+const teamSchema = z
+  .record(z.string(), z.union([z.boolean(), z.string(), z.number()]))
+  .describe("Team facts keyed by fact id, from the list in this tool's description. Leave out any fact the user has not said.");
+
+type RawCost = z.infer<typeof costSchema>;
+
+function normalizeCosts(ds: Dataset, raw: RawCost[]): CostLine[] {
+  const categories = new Set(ds.categories.map((c) => c.id));
+  const seen = new Set<string>();
+  return raw.map((c, i) => {
+    let id = (c.id ?? "").trim() || `c${i + 1}`;
+    while (seen.has(id)) id = `${id}_${i + 1}`;
+    seen.add(id);
+    const country = c.vendor_country?.trim().toUpperCase();
+    const line: CostLine = {
+      id,
+      item: c.item.trim(),
+      amount: Math.round(c.amount * 100) / 100,
+      category: c.category && categories.has(c.category) ? c.category : null,
+      vendor_country: country && /^[A-Z]{2}$/.test(country) ? country : null,
+      bought: c.bought,
+      needed_by: c.needed_by && DATE.test(c.needed_by) ? c.needed_by : null,
+    };
+    if (c.vendor?.trim()) line.vendor = c.vendor.trim();
+    if (c.bought_on && DATE.test(c.bought_on)) line.bought_on = c.bought_on;
+    return line;
+  });
+}
+
+function normalizeTeam(ds: Dataset, raw: Team): Team {
+  const team: Team = {};
+  for (const fact of ds.team_facts) {
+    const v = raw[fact.id];
+    if (fact.type === "boolean" && typeof v === "boolean") team[fact.id] = v;
+    else if (fact.type === "number" && typeof v === "number") team[fact.id] = v;
+    else if (fact.type === "enum" && typeof v === "string" && (fact.options ?? []).includes(v)) team[fact.id] = v;
+  }
+  return team;
+}
+
+function judgmentMessage(ds: Dataset, j: Judgment): string {
+  switch (j.reason) {
+    case "covered":
+    case "rule":
+    case "not_combined":
+    case "conflicting":
+    case "stale":
+      return j.rule.message;
+    case "no_window":
+      return "No open window before you need it.";
+    case "over_cap":
+      return `Over its $${j.cap} cap.`;
+    case "missing_input":
+      return `Missing: ${j.missing.map((m) => ds.team_facts.find((f) => f.id === m)?.label ?? m).join(", ")}.`;
+    case "no_rule":
+      return "No encoded rule covers this cost yet.";
+  }
+}
+
+function widgetMeta(ctx: ServerContext, costs: CostLine[], team: Team, also: Record<string, AlsoChecked[]>): WidgetMeta {
+  const { ds } = ctx;
+  return {
+    costs,
+    team,
+    categories: ds.categories.map((c) => ({ id: c.id, label: c.label })),
+    team_facts: ds.team_facts,
+    funds: Object.fromEntries(ds.funds.map((f) => [f.id, { name: f.name, url: f.url, office_id: f.office_id }])),
+    offices: Object.fromEntries(ds.offices.map((o) => [o.id, { name: o.name, email: o.email ?? null }])),
+    discrepancies: Object.fromEntries(ds.discrepancies.map((d) => [d.id, { topic: d.topic, claims: d.claims }])),
+    also_checked: also,
+    proof: ctx.proof,
+  };
+}
+
+function pathText(p: PathContent): string {
+  const lines = p.lines.map(
+    (l) => `${l.item} ($${l.amount}): ${l.verdict}${l.fund_name ? ` (${l.fund_name})` : ""}. ${l.message}`,
+  );
+  return [
+    `Funding path as of ${p.as_of}, decided by Tapped's rules. $${p.total_covered} of $${p.total} covered.`,
+    ...lines,
+    "Explain these verdicts only from the quoted rules. Do not change or add verdicts.",
+  ].join("\n");
+}
+
+export function createMcpServer(ctx: ServerContext): McpServer {
+  const { ds } = ctx;
+  const server = new McpServer({ name: "Tapped", version: "1.0.0" });
+  const categoryList = ds.categories.map((c) => `${c.id} (${c.examples.slice(0, 3).join(", ")})`).join("; ");
+  const factList = ds.team_facts.map((f) => `${f.id}: ${f.type}${f.options ? ` ${f.options.join("|")}` : ""}`).join("; ");
+  const readOnly = { readOnlyHint: true, destructiveHint: false, openWorldHint: false };
+
   registerAppTool(
     server,
-    "step0_roll",
+    "plan_funding",
     {
-      title: "Step 0 roll",
-      description: "Test tool. Call when the user asks to run the Tapped step 0 test. Returns a random number.",
-      inputSchema: z.object({ source: z.string().optional() }),
+      title: "Plan funding for project costs",
+      description:
+        "Use when a UMD student wants to know which funds can pay for project costs, usually with a cart screenshot or a list of costs. Call it with confirmed false and the lines you read; the builder fixes them in the widget and Tapped's rules decide every verdict, so never state a verdict yourself." +
+        ` Category ids: ${categoryList}. Team fact ids: ${factList}.`,
+      inputSchema: z.object({
+        costs: z.array(costSchema).min(1).max(20),
+        team: teamSchema,
+        as_of: z.string().optional().describe("YYYY-MM-DD. Leave out to use today in America/New_York."),
+        confirmed: z
+          .boolean()
+          .describe("false when you read the costs yourself. true only after the builder confirmed every line and fact."),
+      }),
+      annotations: readOnly,
       _meta: {
-        ui: { resourceUri: STEP0_URI, visibility: ["model", "app"] },
-        "openai/outputTemplate": STEP0_URI,
+        ui: { resourceUri: WIDGET_URI },
+        "openai/outputTemplate": WIDGET_URI,
         "openai/widgetAccessible": true,
+        "openai/toolInvocation/invoking": "Checking the funding rules",
+        "openai/toolInvocation/invoked": "Funding path ready",
       },
     },
-    async ({ source }) => {
-      calls += 1;
-      const value = Math.floor(Math.random() * 1000);
-      const payload = { value, source: source ?? "model", served_at: new Date().toISOString() };
+    async ({ costs, team, as_of, confirmed }) => {
+      const asOf = as_of && DATE.test(as_of) ? as_of : ctx.today();
+      const cleanCosts = normalizeCosts(ds, costs);
+      const cleanTeam = normalizeTeam(ds, team);
+      if (!confirmed) {
+        const content: ConfirmContent = {
+          stage: "confirm",
+          as_of: asOf,
+          costs: cleanCosts,
+          team: cleanTeam,
+          missing_team_facts: ds.team_facts.filter((f) => cleanTeam[f.id] === undefined).map((f) => f.id),
+        };
+        return {
+          content: [
+            {
+              type: "text",
+              text: `Showing ${cleanCosts.length} cost lines for the builder to check. Tell them to fix anything you misread and press "Looks right, find the path". Do not give any verdicts yet.`,
+            },
+          ],
+          structuredContent: { ...content },
+          _meta: { ...widgetMeta(ctx, cleanCosts, cleanTeam, {}) },
+        };
+      }
+      const out = plan(ds, { costs: cleanCosts, team: cleanTeam, as_of: asOf });
+      const fundName = new Map(ds.funds.map((f) => [f.id, f.name]));
+      const also: Record<string, AlsoChecked[]> = {};
+      for (const line of out.result.lines) {
+        also[line.cost_id] = (out.judgments[line.cost_id] ?? [])
+          .filter((j) => j.fund_id !== line.fund_id)
+          .map((j) => ({ fund_name: fundName.get(j.fund_id) ?? j.fund_id, verdict: j.verdict, message: judgmentMessage(ds, j) }));
+      }
+      const content: PathContent = { stage: "path", ...out.result };
       return {
-        content: [{ type: "text", text: `Rolled ${value}` }],
-        structuredContent: payload,
+        content: [{ type: "text", text: pathText(content) }],
+        structuredContent: { ...content },
+        _meta: { ...widgetMeta(ctx, cleanCosts, cleanTeam, also) },
       };
+    },
+  );
+
+  server.registerTool(
+    "check_line",
+    {
+      title: "Check one cost",
+      description:
+        "Use when the user asks whether one specific cost can be paid by a fund, such as 'Can the E-Fund pay for hosting?', or how to spend a grant they already have. Explain only the returned verdicts and quotes." +
+        ` Category ids: ${categoryList}. Team fact ids: ${factList}. Fund ids: ${ds.funds.filter((f) => f.status === "encoded").map((f) => f.id).join(", ")}.`,
+      inputSchema: z.object({
+        cost: costSchema,
+        team: teamSchema.optional(),
+        fund_id: z.string().optional().describe("Check against this fund only. Leave out to check every encoded fund."),
+        as_of: z.string().optional().describe("YYYY-MM-DD. Leave out to use today."),
+      }),
+      annotations: readOnly,
+    },
+    async ({ cost, team, fund_id, as_of }) => {
+      const asOf = as_of && DATE.test(as_of) ? as_of : ctx.today();
+      if (fund_id && !ds.funds.some((f) => f.id === fund_id && f.status === "encoded")) {
+        return { isError: true, content: [{ type: "text", text: `"${fund_id}" is not an encoded fund. Encoded funds: ${ds.funds.filter((f) => f.status === "encoded").map((f) => f.id).join(", ")}.` }] };
+      }
+      const [clean] = normalizeCosts(ds, [cost]);
+      const out = checkLine(ds, { cost: clean, team: normalizeTeam(ds, team ?? {}), as_of: asOf, fund_id });
+      const fundName = new Map(ds.funds.map((f) => [f.id, f.name]));
+      const structured = {
+        as_of: asOf,
+        line: out.line,
+        checked: out.judgments.map((j) => ({ fund_id: j.fund_id, fund_name: fundName.get(j.fund_id) ?? j.fund_id, verdict: j.verdict, message: judgmentMessage(ds, j) })),
+      };
+      return {
+        content: [{ type: "text", text: `${out.line.item}: ${out.line.verdict}. ${out.line.message}${out.line.quote ? ` Quote: "${out.line.quote.text}" (${out.line.quote.url})` : ""}` }],
+        structuredContent: structured,
+      };
+    },
+  );
+
+  server.registerTool(
+    "ask_sources",
+    {
+      title: "Ask Tapped's sources",
+      description:
+        "Use for any factual question about UMD, Maryland or federal funding for student builders. Answer only from the returned entries and show their quotes. If found is false, say this is not in Tapped's data and offer ask_office. Do not browse the web or use prior knowledge for these facts.",
+      inputSchema: z.object({
+        question: z.string().min(2),
+        fund_id: z.string().optional().describe("Limit the search to one fund id."),
+      }),
+      annotations: readOnly,
+    },
+    async ({ question, fund_id }) => {
+      const answer = askSources(ds, question, fund_id);
+      const text = answer.found
+        ? answer.entries.map((e) => `${e.title}: ${e.text}${e.quotes[0] ? ` Quote: "${e.quotes[0].text}" (${e.quotes[0].url})` : ""}`).join("\n")
+        : "Not in Tapped's data. Offer to draft a question to the office with ask_office.";
+      return { content: [{ type: "text", text }], structuredContent: { ...answer } };
+    },
+  );
+
+  server.registerTool(
+    "ask_office",
+    {
+      title: "Draft a question to a fund office",
+      description:
+        "Use to draft a question to the office that runs a fund when Tapped's answer is unknown, two sources conflict, or the user asks who to contact. Show the draft for the user to copy; nothing is sent.",
+      inputSchema: z.object({
+        fund_id: z.string().optional(),
+        office_id: z.string().optional(),
+        topic: z.string().min(2).describe("What to ask about, in a few words."),
+        discrepancy_id: z.string().optional(),
+        context: z.string().optional().describe("The builder's plan in one or two sentences."),
+      }),
+      annotations: readOnly,
+    },
+    async (input) => {
+      try {
+        const draft = draftOfficeQuestion(ds, input);
+        return {
+          content: [{ type: "text", text: `To: ${draft.to ?? `${draft.office_name} (no email on file)`}\nSubject: ${draft.subject}\n\n${draft.body}` }],
+          structuredContent: { ...draft },
+        };
+      } catch (error) {
+        return { isError: true, content: [{ type: "text", text: error instanceof Error ? error.message : String(error) }] };
+      }
     },
   );
 
   registerAppResource(
     server,
-    "Step 0 widget",
-    STEP0_URI,
+    "Tapped funding path",
+    WIDGET_URI,
     { mimeType: RESOURCE_MIME_TYPE, _meta: { ui: { prefersBorder: true } } },
     async () => ({
       contents: [
         {
-          uri: STEP0_URI,
+          uri: WIDGET_URI,
           mimeType: RESOURCE_MIME_TYPE,
-          text: await widgetHtml("step0"),
-          _meta: { ui: { prefersBorder: true }, "openai/widgetDescription": "Shows the rolled number." },
+          text: await widgetHtml("tapped"),
+          _meta: {
+            ui: { prefersBorder: true },
+            "openai/widgetDescription": "Lets the builder confirm cost lines, then shows one funding verdict per cost with its quoted rule.",
+          },
         },
       ],
     }),

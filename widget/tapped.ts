@@ -188,15 +188,15 @@ function renderPath(s: Extract<State, { kind: "path" }>): string {
   return `<div class="wh"><span class="wname">Tapped · Funding path</span><span class="tag">Decided by code, not GPT</span></div>
     ${first}
     <div class="total"><strong>${money(p.total_covered)} of ${money(p.total)}</strong> covered so far${p.takes_equity ? "" : ", no equity"}</div>
+    <div class="date"><span class="muted">As of</span>
+      <button data-act="month" data-dir="-1" aria-label="One month earlier"${s.busy ? " disabled" : ""}>‹</button>
+      <label class="pick"><strong>${esc(fmtDate(p.as_of))}</strong><input type="date" data-act-change="as_of" value="${esc(p.as_of)}" aria-label="Pick a date"${s.busy ? " disabled" : ""}></label>
+      <button data-act="month" data-dir="1" aria-label="One month later"${s.busy ? " disabled" : ""}>›</button>
+      <span class="small muted">${s.busy ? "Re-checking…" : "Move the date to see the path change."}</span>
+    </div>
     ${s.error ? `<div class="err">${esc(s.error)}</div>` : ""}
     ${p.lines.map((l) => lineCard(l, s)).join("")}
     ${notes}
-    <div class="date"><span class="muted">As of</span>
-      <button data-act="month" data-dir="-1" aria-label="One month earlier"${s.busy ? " disabled" : ""}>‹</button>
-      <strong>${esc(fmtDate(p.as_of))}</strong>
-      <button data-act="month" data-dir="1" aria-label="One month later"${s.busy ? " disabled" : ""}>›</button>
-      ${s.busy ? `<span class="small muted">Re-checking…</span>` : ""}
-    </div>
     <div class="foot small muted">
       <div>${p.not_encoded_count} other funds are listed as not yet encoded and are not judged.</div>
       <div>${pr.rules} rules, ${pr.rule_cases_passing} of ${pr.rule_cases} rule tests passing. ${pr.funds_encoded} funds encoded, ${pr.funds_listed} listed and not judged. Tapped sends nothing and stores nothing.</div>
@@ -308,8 +308,12 @@ root.addEventListener("click", (e) => {
 });
 
 root.addEventListener("change", (e) => {
-  if (state.kind !== "confirm") return;
   const el = e.target as HTMLInputElement | HTMLSelectElement;
+  if (el.dataset.actChange === "as_of" && state.kind === "path" && /^\d{4}-\d{2}-\d{2}$/.test(el.value)) {
+    runPlan({ ...state.draft, as_of: el.value });
+    return;
+  }
+  if (state.kind !== "confirm") return;
   if (el.dataset.fact) {
     const id = el.dataset.fact;
     const raw = el.value;
