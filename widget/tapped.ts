@@ -71,18 +71,19 @@ function renderConfirm(s: Extract<State, { kind: "confirm" }>): string {
         .concat(cats.map((k) => `<option value="${esc(k.id)}"${c.category === k.id ? " selected" : ""}>${esc(k.label)}</option>`))
         .join("");
       const bought = c.bought === true ? "yes" : c.bought === false ? "no" : "";
+      const blank = (v: unknown) => (v == null || v === "" ? " missing" : "");
       return `<div class="row">
         <input class="item" data-i="${i}" data-f="item" value="${esc(c.item)}" aria-label="Item">
         <input class="amount" data-i="${i}" data-f="amount" type="number" min="0" step="1" value="${esc(c.amount)}" aria-label="Amount in dollars">
         <div class="full">
-          <label class="f">Category <select data-i="${i}" data-f="category">${catOptions}</select></label>
-          <label class="f">Bought <select data-i="${i}" data-f="bought">
+          <label class="f${blank(c.category)}">Category <select data-i="${i}" data-f="category">${catOptions}</select></label>
+          <label class="f${blank(c.bought)}">Bought <select data-i="${i}" data-f="bought">
             <option value=""${bought === "" ? " selected" : ""}>Not sure</option>
             <option value="no"${bought === "no" ? " selected" : ""}>Not yet</option>
             <option value="yes"${bought === "yes" ? " selected" : ""}>Already bought</option>
           </select></label>
-          <label class="f">Vendor country <input data-i="${i}" data-f="vendor_country" size="3" maxlength="2" placeholder="US" value="${esc(c.vendor_country ?? "")}"></label>
-          <label class="f">Need by <input data-i="${i}" data-f="needed_by" type="date" value="${esc(c.needed_by ?? "")}"></label>
+          <label class="f${blank(c.vendor_country)}">Vendor country <input data-i="${i}" data-f="vendor_country" size="3" maxlength="2" value="${esc(c.vendor_country ?? "")}"></label>
+          <label class="f${blank(c.needed_by)}">Need by <input data-i="${i}" data-f="needed_by" type="date" value="${esc(c.needed_by ?? "")}"></label>
           <button class="x" data-act="del-row" data-i="${i}" title="Remove this line">Remove</button>
         </div>
       </div>`;
@@ -109,7 +110,7 @@ function renderConfirm(s: Extract<State, { kind: "confirm" }>): string {
     })
     .join("");
   return `<div class="wh"><span class="wname">Tapped · Your costs</span><span class="tag">Read by GPT</span></div>
-    <div class="muted small">Fix anything GPT misread. Code decides only after you confirm.</div>
+    <div class="muted small">Fix anything GPT misread. Fields in red are blank, and a fund that needs one can't decide. Code decides only after you confirm.</div>
     <div class="rows">${rows}</div>
     <button class="linkbtn" data-act="add-row">Add a cost</button>
     <div class="facts">${facts}</div>
@@ -348,6 +349,7 @@ root.addEventListener("change", (e) => {
       cost.needed_by = v || null;
       break;
   }
+  el.closest("label.f")?.classList.toggle("missing", v === "");
 });
 
 if (preview) {

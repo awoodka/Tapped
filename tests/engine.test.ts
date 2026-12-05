@@ -335,3 +335,18 @@ test("a quoted rule that rules out this cost still outranks a fund whose sources
   assert.equal(line.verdict, "fail");
   assert.deepEqual(line.rule_ids, ["alpha_no_reimburse"]);
 });
+
+test("a fund that covers this kind of cost and needs one answer outranks a fund whose sources disagree", () => {
+  const [line] = run([cost()], AS_OF, {}, betaConflicting).result.lines;
+  assert.equal(line.verdict, "unknown");
+  assert.equal(line.fund_id, "fund_alpha");
+  assert.deepEqual(line.missing, ["enrolled_umd"]);
+});
+
+test("a fund that needs an answer but doesn't cover this kind of cost ranks below another fund's near miss", () => {
+  const trip = cost({ category: "travel", item: "Train to pitch", needed_by: "2027-03-01" });
+  const [line] = run([trip], "2027-02-05", {}).result.lines;
+  assert.equal(line.verdict, "fail");
+  assert.equal(line.fund_id, "fund_beta");
+  assert.equal(line.message, "No open window before you need it.");
+});

@@ -68,12 +68,13 @@ Deadline-like entries for a fund are calendar entries whose `fund_ids` include i
    | Rank | Judgment | Why |
    | --- | --- | --- |
    | 0 | fail from a rule about the cost (`already_purchased`, `category_in`, `vendor_country_in`, `amount_above`, `lead_time_days`) | A quoted hard stop for this cost is what the builder must hear ("Already purchased. SGA does not reimburse."). |
-   | 1 | unknown, conflicting | A fund might pay, but two sources disagree, so ask the office (the Pitch Dingman line). |
-   | 2 | unknown, missing input | A fund might pay once the builder answers a question. |
+   | 1 | unknown, missing input, on a fund with a covers rule about the cost that holds for it | One answer away from a fund that names this kind of cost, as with SGA and parts when the vendor country is blank. Found in the first ChatGPT run, where the sensors line showed Pitch Dingman instead. |
+   | 2 | unknown, conflicting | A fund might pay, but two sources disagree, so ask the office (the Pitch Dingman line). |
    | 3 | `no_window`, `over_cap`, `not_combined` | A near miss: the fund's rules accept the cost, but timing, its cap or a ban stops it. |
    | 4 | unknown, stale | The fund's source can't be re-checked, as with the Terp Startup Accelerator, whose page is offline. |
-   | 5 | fail from a rule about the team (`team_fact`, `always`) | This fund isn't for this team. |
-   | 6 | unknown, no rule | Nothing known. |
+   | 5 | unknown, missing input, on a fund that doesn't name this cost | An answer would only let the fund's other rules run. Nothing says it pays for this kind of cost. |
+   | 6 | fail from a rule about the team (`team_fact`, `always`) | This fund isn't for this team. |
+   | 7 | unknown, no rule | Nothing known. |
 
 5. **Notes.** A `notes` rule whose inputs are present and whose condition is true is added once to the plan's `notes`, in file order. A fund's notes rules count only when the fund is used in the plan. Global notes always count. A note never changes a verdict.
 6. **Do this first.** This is the assigned line with the earliest dated deadline (rolling after dated, then input order). Its step is "Apply to {fund} for {item}", with its prerequisites appended, and its date is the deadline. With no green line it's the first grey line with an office ("Ask {office} about {item}", no date). With neither it's `null`.

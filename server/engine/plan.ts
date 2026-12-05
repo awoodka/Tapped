@@ -1,5 +1,5 @@
 import type { CostLine, Fund, Quote, Rule } from "../../schema/types.ts";
-import { holds, missingInputs, specOf, type CostInput } from "./conditions.ts";
+import { holds, missingInputs, specOf, type ConditionContext, type CostInput } from "./conditions.ts";
 import { assertIsoDate } from "./dates.ts";
 import { judge } from "./judge.ts";
 import type { Dataset, Judgment, PlanInput, PlanLine, PlanNote, PlanOutput, QuoteRef, Team, Window } from "./types.ts";
@@ -63,13 +63,13 @@ function banningRule(ds: Dataset, fund_id: string, used: ReadonlySet<string>): R
 
 // Which fund's story a line tells when no fund pays: a quoted stop for this cost first,
 // then the closest thing to a yes. See docs/evidence/engine-plan.md, "One verdict per line".
-function rank(j: Judgment): number {
+function rank(j: Judgment, coversThisCost: boolean): number {
   switch (j.reason) {
     case "rule":
-      return specOf(j.rule.condition).about === "cost" ? 0 : 5;
-    case "conflicting":
-      return 1;
+      return specOf(j.rule.condition).about === "cost" ? 0 : 6;
     case "missing_input":
+      return coversThisCost ? 1 : 5;
+    case "conflicting":
       return 2;
     case "no_window":
     case "over_cap":
@@ -78,10 +78,22 @@ function rank(j: Judgment): number {
     case "stale":
       return 4;
     case "no_rule":
-      return 6;
-    case "covered":
       return 7;
+    case "covered":
+      return 8;
   }
+}
+
+// True when one of the fund's covers rules is about the cost and holds for it, as SGA's supplies rule does for parts.
+function coversThisCost(ds: Dataset, fund_id: string, ctx: ConditionContext): boolean {
+  return ds.rules.some(
+    (r) =>
+      r.fund_id === fund_id &&
+      r.effect === "covers" &&
+      specOf(r.condition).about === "cost" &&
+      missingInputs(r.condition, ctx).length === 0 &&
+      holds(r.condition, ctx),
+  );
 }
 
 function missingLabel(ds: Dataset, name: string): string {
@@ -216,8 +228,10 @@ function run(ds: Dataset, input: PlanInput, only?: string): PlanOutput {
   const lines = costs.map((cost, ci): PlanLine => {
     const a = assigned[ci];
     if (a) return lineFor(ds, cost, judgments[ci][a.fi], a.deadline);
+    const ctx: ConditionContext = { cost, team, as_of };
+    const score = (j: Judgment) => rank(j, j.reason === "missing_input" && coversThisCost(ds, j.fund_id, ctx));
     let pick: Judgment | null = null;
-    for (const j of judgments[ci]) if (pick === null || rank(j) < rank(pick)) pick = j;
+    for (const j of judgments[ci]) if (pick === null || score(j) < score(pick)) pick = j;
     return pick ? lineFor(ds, cost, pick, null) : unjudgedLine(cost);
   });
 

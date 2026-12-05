@@ -24,7 +24,7 @@ const costSchema = z.object({
   amount: z.number().nonnegative().describe("Total cost in USD."),
   category: z.string().nullable().optional().describe("One category id from the list in this tool's description, or null if unsure."),
   vendor: z.string().optional(),
-  vendor_country: z.string().nullable().optional().describe("ISO alpha-2 vendor country such as US, or null if unknown."),
+  vendor_country: z.string().nullable().optional().describe("ISO alpha-2 country of the seller, such as US. Fill it when the user names it or the seller is well known, such as Digi-Key or Adafruit (US). null if unsure."),
   bought: z.boolean().nullable().optional().describe("true if already paid for, false if not yet, null if unknown."),
   bought_on: z.string().optional().describe("YYYY-MM-DD, only if already bought."),
   needed_by: z.string().nullable().optional().describe("YYYY-MM-DD the builder needs it by, or null if unknown."),
@@ -32,7 +32,7 @@ const costSchema = z.object({
 
 const teamSchema = z
   .record(z.string(), z.union([z.boolean(), z.string(), z.number()]))
-  .describe("Team facts keyed by fact id, from the list in this tool's description. Leave out any fact the user has not said.");
+  .describe("Team facts keyed by fact id, from the list in this tool's description. Include only facts the user stated in this conversation. Never assume incorporated, international_student, visa_type or team_size: leave them out and the builder answers them in the widget.");
 
 type RawCost = z.infer<typeof costSchema>;
 
@@ -175,7 +175,7 @@ export function createMcpServer(ctx: ServerContext): McpServer {
           content: [
             {
               type: "text",
-              text: `Showing ${cleanCosts.length} cost lines for the builder to check. Tell them to fix anything you misread and press "Looks right, find the path". Do not give any verdicts yet.`,
+              text: `Showing ${cleanCosts.length} cost lines in Tapped for the builder to check. Reply in one short sentence: ask them to fix anything you misread and press "Looks right, find the path". Do not list, total or tabulate the costs, and give no verdicts or funding advice.`,
             },
           ],
           structuredContent: { ...content },
