@@ -93,7 +93,7 @@ test("missing input is grey and names each missing fact by its label", () => {
   assert.equal(line.message, "Missing: Cost category, Enrolled at UMD.");
   assert.deepEqual(line.missing, ["category", "enrolled_umd"]);
   assert.equal(line.office_id, "office_alpha");
-  assert.deepEqual(line.discrepancy_ids, ["disc_alpha_cap"]);
+  assert.deepEqual(line.discrepancy_ids, [], "a missing answer is the story; the fund's source disagreements are not");
   assert.equal(line.quote, null);
   assert.equal(result.total_covered, 0);
   assert.deepEqual(result.do_this_first, { step: "Ask Alpha Office about Motor boards", date: null });

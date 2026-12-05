@@ -1,0 +1,13 @@
+[
+  {"js": "document.querySelector('[data-act=confirm]').click()", "wait": 1500},
+  {"expect": "document.querySelectorAll('.v').length === 4"},
+  {"expect": "!document.body.innerText.includes('Sources disagree')"},
+  {"expect": "!!document.querySelector('.answer[data-line=c2] input[data-fix=needed_by]')"},
+  {"expect": "![...document.querySelectorAll('.v')].find(v => v.textContent.includes('20 PCBs')).querySelector('[data-act=ask]')"},
+  {"shot": "sprout-path"},
+  {"js": "const i = document.querySelector('.answer[data-line=c2] input[data-fix=needed_by]'); i.value = '2027-03-15'; document.querySelector('[data-act=answer][data-line=c2]').click()", "wait": 1500},
+  {"expect": "[...document.querySelectorAll('.v')].find(v => v.textContent.includes('20 PCBs')).classList.contains('pass')"},
+  {"expect": "document.querySelector('.total').textContent.includes('$132')"},
+  {"js": "document.querySelector('details.also').open = true"},
+  {"shot": "sprout-answered"}
+]

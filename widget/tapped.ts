@@ -134,6 +134,33 @@ function renderConfirm(s: Extract<State, { kind: "confirm" }>): string {
     <button class="btn" data-act="confirm"${s.busy ? " disabled" : ""}>${s.busy ? "Checking the rules…" : "Looks right, find the path"}</button>`;
 }
 
+// A grey line that only needs an answer gets the question on the card, so the builder fixes it in place.
+function answerBox(l: PlanLine, s: Extract<State, { kind: "path" }>): string {
+  if (l.verdict !== "unknown" || l.missing.length === 0) return "";
+  const field = (m: string): string => {
+    if (m === "needed_by") return `<label class="f">Date you need it <input type="date" data-fix="needed_by"></label>`;
+    if (m === "vendor_country") return `<label class="f">Vendor country <input data-fix="vendor_country" size="3" maxlength="2"></label>`;
+    if (m === "bought")
+      return `<label class="f">Bought already? <select data-fix="bought"><option value="">Not sure</option><option value="no">Not yet</option><option value="yes">Already bought</option></select></label>`;
+    if (m === "category")
+      return `<label class="f">Category <select data-fix="category"><option value="">Not sure</option>${s.meta.categories
+        .map((k) => `<option value="${esc(k.id)}">${esc(k.label)}</option>`)
+        .join("")}</select></label>`;
+    const f = s.meta.team_facts.find((t) => t.id === m);
+    if (!f) return "";
+    const opts =
+      f.type === "boolean"
+        ? `<option value="true">Yes</option><option value="false">No</option>`
+        : (f.options ?? []).map((o) => `<option value="${esc(o)}">${esc(o)}</option>`).join("");
+    return f.type === "number"
+      ? `<label class="f">${esc(f.label)} <input type="number" min="0" style="width:70px" data-fixfact="${esc(f.id)}" data-type="number"></label>`
+      : `<label class="f">${esc(f.label)} <select data-fixfact="${esc(f.id)}" data-type="${esc(f.type)}"><option value="">Not sure</option>${opts}</select></label>`;
+  };
+  return `<div class="answer" data-line="${esc(l.cost_id)}"><span class="small"><b>Answer to decide this line</b></span>${l.missing
+    .map(field)
+    .join("")}<button class="btn ghost" data-act="answer" data-line="${esc(l.cost_id)}"${s.busy ? " disabled" : ""}>Update</button></div>`;
+}
+
 function lineCard(l: PlanLine, s: Extract<State, { kind: "path" }>): string {
   const cls = l.verdict;
   const label = l.verdict === "pass" ? "Covered" : l.verdict === "fail" ? "Not covered" : "Unknown";
@@ -164,7 +191,7 @@ function lineCard(l: PlanLine, s: Extract<State, { kind: "path" }>): string {
   if (l.quote) who.push(`<span>Verified ${esc(shortDate(l.quote.verified_on))}</span>`);
   const q = s.questions[l.cost_id];
   let ask = "";
-  if (l.verdict === "unknown" && office) {
+  if (l.verdict === "unknown" && l.missing.length === 0 && office) {
     if (!q) ask = `<button class="btn ghost" data-act="ask" data-line="${esc(l.cost_id)}">Draft question to ${esc(office.name)}</button>`;
     else if (q.status === "loading") ask = `<div class="small">Drafting…</div>`;
     else if (q.status === "error") ask = `<div class="err">${esc(q.message)}</div>`;
@@ -173,9 +200,8 @@ function lineCard(l: PlanLine, s: Extract<State, { kind: "path" }>): string {
         <pre id="draft-${esc(l.cost_id)}">${esc(q.draft.body)}</pre>
         <div><button class="btn ghost" data-act="copy" data-line="${esc(l.cost_id)}">Copy</button> <span class="small muted">Nothing is sent for you.</span></div></div>`;
   }
-  const also = (l.verdict === "pass" ? [] : s.meta.also_checked[l.cost_id] ?? [])
-    .map((a) => `<span title="${esc(a.message)}">${esc(a.fund_name)}: ${esc(a.label)}</span>`)
-    .join(" · ");
+  const others = l.verdict === "pass" ? [] : s.meta.also_checked[l.cost_id] ?? [];
+  const also = others.map((a) => `<div title="${esc(a.message)}">${esc(a.fund_name)}: ${esc(a.label)}</div>`).join("");
   return `<div class="v ${cls}">
     <div class="top"><span>${esc(l.item)}</span><span class="amt">${money(l.amount)}</span></div>
     <div class="verdict">${label}${bits.length ? ` · ${bits.join(" · ")}` : ""}</div>
@@ -186,7 +212,8 @@ function lineCard(l: PlanLine, s: Extract<State, { kind: "path" }>): string {
     ${claims}
     <div class="who">${who.join("")}</div>
     ${l.quote ? `<div><button class="linkbtn" data-act="open" data-url="${esc(l.quote.url)}">Open the source page</button></div>` : ""}
-    ${also ? `<div class="also">Also checked: ${also}</div>` : ""}
+    ${answerBox(l, s)}
+    ${also ? `<details class="also"><summary>Also checked ${others.length} other funds</summary>${also}</details>` : ""}
     ${ask}
   </div>`;
 }
@@ -229,7 +256,20 @@ function render() {
 
 const app = new App({ name: "Tapped", version: "0.2.0" });
 
+// Test harness only (server/drive.ts): preview mode may call a local server directly.
+const previewMcp = (window as unknown as { __TAPPED_MCP_URL__?: string }).__TAPPED_MCP_URL__;
+
 async function callTool(name: string, args: Record<string, unknown>): Promise<ToolResult> {
+  if (preview && previewMcp) {
+    const res = await fetch(previewMcp, {
+      method: "POST",
+      headers: { "content-type": "application/json", accept: "application/json, text/event-stream" },
+      body: JSON.stringify({ jsonrpc: "2.0", id: Date.now(), method: "tools/call", params: { name, arguments: args } }),
+    });
+    const body = await res.text();
+    const data = body.startsWith("event:") ? body.split("\n").find((l) => l.startsWith("data: "))!.slice(6) : body;
+    return JSON.parse(data).result as ToolResult;
+  }
   if (preview) throw new Error("Preview mode cannot call tools.");
   return (await app.callServerTool({ name, arguments: args })) as ToolResult;
 }
@@ -309,6 +349,30 @@ async function copyDraft(costId: string, button: HTMLElement) {
   button.textContent = "Copied";
 }
 
+function applyAnswer(s: Extract<State, { kind: "path" }>, costId: string) {
+  const box = root.querySelector<HTMLElement>(`.answer[data-line="${CSS.escape(costId)}"]`);
+  const draft: Draft = { ...s.draft, costs: s.draft.costs.map((c) => ({ ...c })), team: { ...s.draft.team } };
+  const cost = draft.costs.find((c) => c.id === costId);
+  if (!box || !cost) return;
+  let changed = false;
+  for (const el of box.querySelectorAll<HTMLInputElement | HTMLSelectElement>("[data-fix]")) {
+    const v = el.value.trim();
+    if (!v) continue;
+    changed = true;
+    if (el.dataset.fix === "needed_by") cost.needed_by = v;
+    else if (el.dataset.fix === "vendor_country") cost.vendor_country = v.toUpperCase();
+    else if (el.dataset.fix === "category") cost.category = v;
+    else if (el.dataset.fix === "bought") cost.bought = v === "yes";
+  }
+  for (const el of box.querySelectorAll<HTMLInputElement | HTMLSelectElement>("[data-fixfact]")) {
+    const v = el.value.trim();
+    if (!v) continue;
+    changed = true;
+    draft.team[el.dataset.fixfact!] = el.dataset.type === "boolean" ? v === "true" : el.dataset.type === "number" ? Number(v) : v;
+  }
+  if (changed) runPlan(draft);
+}
+
 root.addEventListener("click", (e) => {
   const el = (e.target as HTMLElement).closest<HTMLElement>("[data-act]");
   if (!el) return;
@@ -316,6 +380,7 @@ root.addEventListener("click", (e) => {
   if (act === "confirm" && state.kind === "confirm") runPlan(state.draft);
   else if (act === "month" && state.kind === "path") runPlan({ ...state.draft, as_of: addMonths(state.plan.as_of, Number(el.dataset.dir)) });
   else if (act === "ask") askOffice(el.dataset.line!);
+  else if (act === "answer" && state.kind === "path") applyAnswer(state, el.dataset.line!);
   else if (act === "copy") copyDraft(el.dataset.line!, el);
   else if (act === "open" && el.dataset.url) app.openLink({ url: el.dataset.url }).catch(() => window.open(el.dataset.url, "_blank"));
   else if (act === "edit" && state.kind === "path") set({ kind: "confirm", draft: { ...state.draft, as_of: state.plan.as_of }, meta: state.meta, busy: false, error: null });

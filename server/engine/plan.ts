@@ -120,7 +120,7 @@ function lineFor(ds: Dataset, cost: CostLine, j: Judgment, deadline: Deadline): 
     missing: [],
     office_id: fund.office_id,
     discrepancy_ids:
-      j.verdict === "unknown" ? ds.discrepancies.filter((d) => d.fund_id === fund.id).map((d) => d.id) : [],
+      j.reason === "conflicting" ? ds.discrepancies.filter((d) => d.fund_id === fund.id).map((d) => d.id) : [],
   };
   switch (j.reason) {
     case "covered":
