@@ -5,7 +5,7 @@ Requests between the data agent and the product agent. Alex decides each one. No
 ## 1. Count `lead_time_days` from the fund's next deadline, not from `as_of`
 
 - **From:** data agent, 2026-12-05
-- **Status:** open
+- **Status:** open. Ready to merge on branch `request-1-4`: the product engine and the data agent's reference engine agree on every rule case, including two new cases that pin this change. On main today, an $80 sensor kit needed 2027-02-20 shows green on SGA. On the branch it is red, with SGA's rule quoted.
 
 **What the source says.** SGA rule 1B: "Funding requests of $1,500.00 or less must have a date of payment/ program at least 30 days after the budget deadline. Funding requests over $1,500.00 must have a date of program at least 60 days after the budget deadline." The SGA FAQ adds that the date is whichever comes first, the payment date or the program date.
 
@@ -44,7 +44,7 @@ kind: "window_opens" | "window_closes" | "deadline" | "cutoff" | "closure" | "ro
 ## 4. Let a known fail win over a missing input
 
 - **From:** product agent, 2026-12-05
-- **Status:** open
+- **Status:** open. Ready to merge on branch `request-1-4`: the product engine and the data agent's reference engine agree on every rule case, including two new cases that pin this change. On main today, a bought item with no need-by date shows grey. On the branch it is red: "Already purchased. SGA does not reimburse."
 
 **The gap.** Engine step 2 (missing input gives unknown) runs before step 3 (an exclusion gives fail). SGA has a `lead_time_days` rule that needs `needed_by`. A builder who already bought the motor boards usually has no "need by" date, so the line comes back grey "Missing: date you need it" instead of red "Already purchased. SGA does not reimburse." That red line is demo step 2.
 
