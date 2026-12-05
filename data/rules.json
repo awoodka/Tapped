@@ -22,6 +22,294 @@
     }
   },
   {
+    "id": "mg_lead_applicant_umd_student",
+    "fund_id": "dogood_minigrant",
+    "effect": "requires",
+    "condition": {
+      "type": "team_fact",
+      "fact": "enrolled_umd",
+      "equals": true
+    },
+    "message": "The Lead Applicant must be a degree-seeking University of Maryland student.",
+    "fix": "Make a currently enrolled UMD student the Lead Applicant.",
+    "confidence": "confirmed",
+    "quote": {
+      "text": "Applications must have a single designated Lead Applicant. The Lead Applicant must be a full- or part-time degree-seeking student at the University of Maryland.",
+      "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
+      "page_title": "Mini-Grants | Do Good Institute",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "mg_no_salaries",
+    "fund_id": "dogood_minigrant",
+    "effect": "excludes",
+    "condition": {
+      "type": "category_in",
+      "categories": [
+        "living_stipend"
+      ]
+    },
+    "message": "Mini-Grants cannot pay salaries or wages.",
+    "fix": "Take pay out of the Mini-Grant budget and fund it another way.",
+    "confidence": "confirmed",
+    "quote": {
+      "text": "Mini-Grants funds cannot be used for the following: students’ personal educational costs (such as tuition, textbooks, personal computers, or other supplies), business meals or entertainment, salaries/wages, or direct donations to another organization.",
+      "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
+      "page_title": "Mini-Grants | Do Good Institute",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "mg_covers_common_expenses",
+    "fund_id": "dogood_minigrant",
+    "effect": "covers",
+    "condition": {
+      "type": "category_in",
+      "categories": [
+        "marketing",
+        "travel"
+      ]
+    },
+    "message": "Do Good lists marketing and outreach, printing and transportation as common Mini-Grant expenses. Budget it in your proposal.",
+    "confidence": "confirmed",
+    "quote": {
+      "text": "Common expenses of past grantees include: materials and supplies for events or service projects, marketing and outreach costs, venue rentals, guest speaker or facilitator fees, transportation, food and refreshments, printing, technology or equipment needed for program delivery, and incentives for research participants.",
+      "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
+      "page_title": "Mini-Grants | Do Good Institute",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "mg_note_social_impact",
+    "fund_id": "dogood_minigrant",
+    "effect": "notes",
+    "condition": {
+      "type": "always"
+    },
+    "message": "The project must address a social or environmental cause with a clear action plan.",
+    "confidence": "confirmed",
+    "quote": {
+      "text": "Proposals must focus on addressing a social or environmental cause with a clear action plan.",
+      "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
+      "page_title": "Mini-Grants | Do Good Institute",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "mg_note_student_led",
+    "fund_id": "dogood_minigrant",
+    "effect": "notes",
+    "condition": {
+      "type": "always"
+    },
+    "message": "The proposal must be student-led and student-run. Faculty, staff and outside partners can only advise.",
+    "confidence": "confirmed",
+    "quote": {
+      "text": "Proposals must be student-led and student-run. Faculty, staff, and external partners are encouraged to serve strictly as advisors or mentors.",
+      "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
+      "page_title": "Mini-Grants | Do Good Institute",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "mg_note_fall_only",
+    "fund_id": "dogood_minigrant",
+    "effect": "notes",
+    "condition": {
+      "type": "always"
+    },
+    "message": "Mini-Grants are offered only in the fall semester.",
+    "confidence": "confirmed",
+    "quote": {
+      "text": "Mini-Grants are currently only offered in the fall semester.",
+      "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
+      "page_title": "Mini-Grants | Do Good Institute",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "mg_note_fall_2026_closed",
+    "fund_id": "dogood_minigrant",
+    "effect": "notes",
+    "condition": {
+      "type": "always"
+    },
+    "message": "The fall 2026 window ran August 24 to September 14, 2026 and has closed. The page shows no 2027 dates yet.",
+    "confidence": "confirmed",
+    "quote": {
+      "text": "August 24, 2026: Applications Open September 14, 2026: Applications Close",
+      "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
+      "page_title": "Mini-Grants | Do Good Institute",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "mg_note_disbursement_in_place",
+    "fund_id": "dogood_minigrant",
+    "effect": "notes",
+    "condition": {
+      "type": "always"
+    },
+    "message": "You need a disbursement option in place, or already started, when you apply.",
+    "confidence": "confirmed",
+    "quote": {
+      "text": "Applicants must have a disbursement option in place at the time of application or have started the process of creating one at the time of application.",
+      "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
+      "page_title": "Mini-Grants | Do Good Institute",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "mg_note_equipment",
+    "fund_id": "dogood_minigrant",
+    "effect": "notes",
+    "condition": {
+      "type": "category_in",
+      "categories": [
+        "equipment"
+      ]
+    },
+    "message": "Personal computers and other personal supplies are excluded. Technology or equipment needed to deliver your program is a common expense.",
+    "confidence": "confirmed",
+    "quote": {
+      "text": "Mini-Grants funds cannot be used for the following: students’ personal educational costs (such as tuition, textbooks, personal computers, or other supplies), business meals or entertainment, salaries/wages, or direct donations to another organization. Common expenses of past grantees include: materials and supplies for events or service projects, marketing and outreach costs, venue rentals, guest speaker or facilitator fees, transportation, food and refreshments, printing, technology or equipment needed for program delivery, and incentives for research participants.",
+      "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
+      "page_title": "Mini-Grants | Do Good Institute",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "mg_note_food",
+    "fund_id": "dogood_minigrant",
+    "effect": "notes",
+    "condition": {
+      "type": "category_in",
+      "categories": [
+        "food"
+      ]
+    },
+    "message": "Food and refreshments are a common expense. Business meals and entertainment are excluded.",
+    "confidence": "confirmed",
+    "quote": {
+      "text": "Mini-Grants funds cannot be used for the following: students’ personal educational costs (such as tuition, textbooks, personal computers, or other supplies), business meals or entertainment, salaries/wages, or direct donations to another organization. Common expenses of past grantees include: materials and supplies for events or service projects, marketing and outreach costs, venue rentals, guest speaker or facilitator fees, transportation, food and refreshments, printing, technology or equipment needed for program delivery, and incentives for research participants.",
+      "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
+      "page_title": "Mini-Grants | Do Good Institute",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "hatchery_requires_incorporation",
+    "fund_id": "hatchery",
+    "effect": "requires",
+    "condition": {
+      "type": "team_fact",
+      "fact": "incorporated",
+      "equals": true
+    },
+    "message": "The Hatchery pays only a team that has formed a company.",
+    "fix": "Form an LLC or corporation first. You do not need one to apply, only to receive funding.",
+    "confidence": "confirmed",
+    "quote": {
+      "text": "Do we need to incorporate before applying? No. However, you will need to before you can receive funding.",
+      "url": "https://www.hatchery.umd.edu/faqs",
+      "page_title": "Community — Hatchery UMD",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "hatchery_no_salary",
+    "fund_id": "hatchery",
+    "effect": "excludes",
+    "condition": {
+      "type": "category_in",
+      "categories": [
+        "living_stipend"
+      ]
+    },
+    "message": "The Hatchery does not pay salaries or other personnel costs, for you or your teammates.",
+    "fix": "Use the Hatchery grant for business expenses and find another source for pay.",
+    "confidence": "confirmed",
+    "quote": {
+      "text": "What can we spend the funding on? Business-related expenses (not personnel). Funding cannot be used for salary/payroll for yourself.",
+      "url": "https://www.hatchery.umd.edu/faqs",
+      "page_title": "Community — Hatchery UMD",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "hatchery_covers_business_costs",
+    "fund_id": "hatchery",
+    "effect": "covers",
+    "condition": {
+      "type": "category_in",
+      "categories": [
+        "hardware_parts",
+        "equipment",
+        "software_subscription",
+        "hosting_cloud",
+        "domain",
+        "prototyping_fabrication"
+      ]
+    },
+    "message": "The Hatchery funds business-related expenses that are not personnel costs.",
+    "confidence": "confirmed",
+    "quote": {
+      "text": "What can we spend the funding on? Business-related expenses (not personnel). Funding cannot be used for salary/payroll for yourself.",
+      "url": "https://www.hatchery.umd.edu/faqs",
+      "page_title": "Community — Hatchery UMD",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "hatchery_note_selected_teams",
+    "fund_id": "hatchery",
+    "effect": "notes",
+    "condition": {
+      "type": "always"
+    },
+    "message": "Hatchery funding goes to teams it selects to join, each fall.",
+    "confidence": "confirmed",
+    "quote": {
+      "text": "How can we get funding for our startup? New startups will be selected to join the Hatchery each fall semester.",
+      "url": "https://www.hatchery.umd.edu/faqs",
+      "page_title": "Community — Hatchery UMD",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "hatchery_note_team_size",
+    "fund_id": "hatchery",
+    "effect": "notes",
+    "condition": {
+      "type": "always"
+    },
+    "message": "A team has two to four members.",
+    "confidence": "confirmed",
+    "quote": {
+      "text": "Each team must include at least two members and no more than four members.",
+      "url": "https://www.hatchery.umd.edu/apply",
+      "page_title": "Community — Hatchery UMD",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "hatchery_note_member_eligibility",
+    "fund_id": "hatchery",
+    "effect": "notes",
+    "condition": {
+      "type": "always"
+    },
+    "message": "At least one teammate must be a current degree-seeking UMD student. The FAQ says that teammate must study Computer Science.",
+    "confidence": "conflicting",
+    "quote": {
+      "text": "At least one team member must be a current degree-seeking student at the University of Maryland. The other team members can be current students or students who graduated from UMD the spring before the team applies to the Hatchery.",
+      "url": "https://www.hatchery.umd.edu/apply",
+      "page_title": "Community — Hatchery UMD",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
     "id": "sga_no_reimbursement",
     "fund_id": "sga_funding",
     "effect": "excludes",
@@ -205,6 +493,80 @@
       "text": "Based on University per diem guidelines ○ Breakfast: $15 per anticipated UMD undergraduate attendance ○ Lunch: $18 per anticipated UMD undergraduate attendance ○ Dinner: $30 per anticipated UMD undergraduate attendance",
       "url": "https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf",
       "page_title": "Finance Manual Support Document",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "tsa_covers_living_stipend",
+    "fund_id": "terp_startup_accelerator",
+    "effect": "covers",
+    "condition": {
+      "type": "category_in",
+      "categories": [
+        "living_stipend"
+      ]
+    },
+    "message": "The Terp Startup Accelerator would pay a summer stipend of up to $5,000, but its program page is offline and no 2027 cohort is posted. Ask the Dingman-Lamone Center whether it runs in 2027.",
+    "confidence": "stale",
+    "quote": {
+      "text": "Currently enrolled and matriculating student entrepreneurs are eligible to participate in our Terp Startup Accelerator, where they receive a stipend of up to $5,000 to work on their business for eight weeks over the summer.",
+      "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+      "page_title": "Dingman-Lamone Center Resources & Giving | Robert H. Smith School of Business",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "tsa_note_stipend_cap",
+    "fund_id": "terp_startup_accelerator",
+    "effect": "notes",
+    "condition": {
+      "type": "amount_above",
+      "amount": 5000
+    },
+    "message": "The stipend is up to $5,000, so it cannot pay more than that.",
+    "confidence": "confirmed",
+    "quote": {
+      "text": "Currently enrolled and matriculating student entrepreneurs are eligible to participate in our Terp Startup Accelerator, where they receive a stipend of up to $5,000 to work on their business for eight weeks over the summer.",
+      "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+      "page_title": "Dingman-Lamone Center Resources & Giving | Robert H. Smith School of Business",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "tsa_note_apply_and_accepted",
+    "fund_id": "terp_startup_accelerator",
+    "effect": "notes",
+    "condition": {
+      "type": "category_in",
+      "categories": [
+        "living_stipend"
+      ]
+    },
+    "message": "Only students who apply and are accepted into the accelerator get the stipend.",
+    "confidence": "confirmed",
+    "quote": {
+      "text": "Student entrepreneurs who apply and are accepted into the Dingman-Lamone Center’s Terp Startup Accelerator program will receive access to coworking space in addition to a cash stipend of up to $5,000, access to workshops, mentors and more.",
+      "url": "https://innovate.umd.edu/resources/dingman",
+      "page_title": "Dingman-Lamone Center for Entrepreneurship | University of Maryland Innovation Gateway",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "tsa_note_summer_only",
+    "fund_id": "terp_startup_accelerator",
+    "effect": "notes",
+    "condition": {
+      "type": "category_in",
+      "categories": [
+        "living_stipend"
+      ]
+    },
+    "message": "The stipend is for the eight summer weeks of the program, not the rest of the year.",
+    "confidence": "confirmed",
+    "quote": {
+      "text": "Terp Startup Accelerator is a summer program that helps student entrepreneurs make progress on their startup for eight weeks in the summer in lieu of an internship.",
+      "url": "https://innovate.umd.edu/resources/terpstartupaccelerator",
+      "page_title": "Terp Startup Accelerator | University of Maryland Innovation Gateway",
       "verified_on": "2026-12-05"
     }
   }

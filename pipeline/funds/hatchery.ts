@@ -115,7 +115,16 @@ export default {
       quote: APPLY("At least one team member must be a current degree-seeking student at the University of Maryland. The other team members can be current students or students who graduated from UMD the spring before the team applies to the Hatchery."),
     },
   ],
-  calendar: [],
+  calendar: [
+    {
+      id: "hatchery_2026_cohort_selected",
+      fund_ids: ["hatchery"],
+      kind: "window_closes",
+      label: "Hatchery 2026-2027 teams announced Oct 9, 2026, so this year's applications are closed. The next round opens before fall 2027.",
+      date: "2026-10-09",
+      quote: NEWS_2026("UMD CS Announces Hatchery Teams for 2026-2027 Oct 9"),
+    },
+  ],
   discrepancies: [
     {
       id: "hatchery_cs_requirement",

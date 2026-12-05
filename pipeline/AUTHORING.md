@@ -22,6 +22,8 @@ Tapped tells a UMD student whether a fund pays for a cost. Every verdict traces 
    - Never stretch a sentence to make a green verdict. No rule means unknown, and unknown is a fine answer.
 4. Record dollar amounts and dates only when the page states them. Watch for stale pages, such as a heading that says one year and dates that say another, as on the SORC page. Log every inconsistency.
 5. Calendar entries: `window_opens` and `deadline` (the last day to apply), `cutoff` and `closure`. Every entry needs its own quote that contains the date.
+   - The engine treats a fund with no calendar entries as rolling, meaning open every day. Leave a fund without entries only when a page says it is rolling or ad hoc.
+   - A fund with yearly windows needs the most recent stated window recorded even if it is past, so the engine reads it as closed until a new window is posted.
 6. Write test cases with `as_of: "2026-12-05"` and `verified_on: "2026-12-05"`.
    - Each rule needs at least two cases. For a non-notes rule, at least one must make it fire and one must not.
    - The fund needs at least one case where a missing input (a `null` category, `null` bought, a missing team fact) gives `unknown`.

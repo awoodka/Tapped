@@ -28,3 +28,5 @@ Not encoded, on purpose:
 - Payout. Pages publish no payment method, timing or bank account requirement. The fund's payout method says so, and the only prerequisite quoted is that the company exists first.
 - "No equity" is true, but the FAQ also requires a pledge to "pay it forward" if or when the company has liquidity. It is in `strings_attached`, and `takes_equity` is false.
 - Cohort membership. Money goes only to teams the Hatchery selects each fall. The contract has no fact for "selected", so this is a note. A "green" means a cost type the Hatchery can pay, not that the team already has a grant.
+
+Calendar (added by the data agent on review, 2026-12-05): the 2026-2027 announcement on https://www.hatchery.umd.edu/news/umd-cs-announces-hatchery-teams-for-2026-2027 is dated "Oct 9" under a 2026-2027 heading. It is recorded as a `window_closes` entry so the engine reads the Hatchery as closed until a new window is posted, not as rolling.

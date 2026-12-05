@@ -1,5 +1,50 @@
 [
   {
+    "id": "dogood_minigrant_fall2026_opens",
+    "fund_ids": [
+      "dogood_minigrant"
+    ],
+    "kind": "window_opens",
+    "label": "Do Good Mini-Grant fall 2026 applications opened",
+    "date": "2026-08-24",
+    "quote": {
+      "text": "August 24, 2026: Applications Open",
+      "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
+      "page_title": "Mini-Grants | Do Good Institute",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "dogood_minigrant_fall2026_closes",
+    "fund_ids": [
+      "dogood_minigrant"
+    ],
+    "kind": "window_closes",
+    "label": "Do Good Mini-Grant fall 2026 applications closed. No 2027 dates are posted.",
+    "date": "2026-09-14",
+    "quote": {
+      "text": "September 14, 2026: Applications Close",
+      "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
+      "page_title": "Mini-Grants | Do Good Institute",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "hatchery_2026_cohort_selected",
+    "fund_ids": [
+      "hatchery"
+    ],
+    "kind": "window_closes",
+    "label": "Hatchery 2026-2027 teams announced Oct 9, 2026, so this year's applications are closed. The next round opens before fall 2027.",
+    "date": "2026-10-09",
+    "quote": {
+      "text": "UMD CS Announces Hatchery Teams for 2026-2027 Oct 9",
+      "url": "https://www.hatchery.umd.edu/news/umd-cs-announces-hatchery-teams-for-2026-2027",
+      "page_title": "UMD CS Announces Hatchery Teams for 2026-2027 — Hatchery UMD",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
     "id": "sorc_spending_cutoff_2026_12_07",
     "fund_ids": [
       "sga_funding"

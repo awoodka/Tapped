@@ -41,3 +41,5 @@ Not encoded, on purpose:
 - The Mini-Grants eligibility line "Teams who have competed previously in the Do Good Challenge and were not selected as a 1st place winner may reapply." There is no team fact for it, and the page never says a 1st place winner cannot apply.
 - Degree-seeking. `enrolled_umd` asks whether the person is enrolled at UMD College Park. The page says "degree-seeking student at the University of Maryland". The fact cannot tell degree-seeking from non-degree, and it is asked about the person answering, not the Lead Applicant. A student who is not enrolled but whose teammate is would be marked red by `mg_lead_applicant_umd_student`.
 - Student level. The page sets no undergraduate or graduate limit.
+
+Calendar (added by the data agent on review, 2026-12-05): the fall 2026 window (August 24 to September 14, 2026) is now recorded as `window_opens` and `window_closes` entries. They are past dates, so the engine reads the fund as closed with no posted next window, not as rolling.

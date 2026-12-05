@@ -2,9 +2,29 @@
   {
     "id": "dingman",
     "name": "Dingman-Lamone Center for Entrepreneurship",
+    "email": "rhsmith-dingman@umd.edu",
     "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center",
     "fund_ids": [
-      "dingman_efund"
+      "dingman_efund",
+      "terp_startup_accelerator"
+    ]
+  },
+  {
+    "id": "dogood",
+    "name": "Do Good Institute",
+    "email": "dogood@umd.edu",
+    "url": "https://dogood.umd.edu",
+    "fund_ids": [
+      "dogood_minigrant"
+    ]
+  },
+  {
+    "id": "hatchery",
+    "name": "Mokhtarzada Hatchery",
+    "email": "hatchery@umd.edu",
+    "url": "https://www.hatchery.umd.edu/",
+    "fund_ids": [
+      "hatchery"
     ]
   },
   {

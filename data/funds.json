@@ -34,6 +34,155 @@
     "verified_on": "2026-12-05"
   },
   {
+    "id": "dogood_minigrant",
+    "name": "Do Good Mini-Grant",
+    "office_id": "dogood",
+    "level": "umd",
+    "kind": "grant",
+    "status": "encoded",
+    "amount_max": 500,
+    "takes_equity": false,
+    "summary": "Up to $500 from the Do Good Institute for student-led, student-run proposals with a social or environmental impact, offered in the fall semester only.",
+    "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
+    "payout": {
+      "method": "Student Organization USource (1-2 weeks), Sponsoring Office USource (1-2 weeks) or a state-issued check (6-8 weeks), counted from submitting the correct paperwork",
+      "prerequisites": [
+        "Student Organization USource: an SGA and SORC recognized group approved for prior SGA funding, with an existing USource account number",
+        "State-issued check: an EIN, a W9 tax form, a mailing address, and a bank account in the name of the organization or business, not a team member",
+        "Sponsoring Office USource: a UMD office or department with a USource account that agrees to receive and manage the funds"
+      ],
+      "lag_days_min": 7,
+      "lag_days_max": 56,
+      "quote": {
+        "text": "Mini-Grant recipients can receive funding three different ways. The options for disbursement are: Student Organization USource: This is the best option for student organizations that are SGA and SORC recognized and have been approved for prior SGA funding. For this option, your organization already needs to have a USource account number that you would use to receive your Mini-Grant funds. This method usually takes 1-2 weeks after you submit the correct paperwork to receive your grant. State-Issued Check: This is the best option for individual students, unregistered student organizations, or teams that work with a larger nonprofit. This is the method that the Do Good Institute staff can help guide students or teams to create. For this option, your organization needs an EIN (Employer Identification Number), a W9 Tax form, and a mailing address in order to receive a state-issued check. You also need to have a bank account in the name of the organization or business (not an individual team member) that you can use to cash the check. This method usually takes 6-8 weeks after you submit the correct paperwork to receive your grant. Sponsoring Office USource: This is the best option for recipients that work with a UMD office or department. For this option, you need to work closely with a department or office on campus that has a USource account (previously KFS account) and is willing to receive and manage the funds on your behalf. You must discuss this option with an advisor and/or the business manager of that office to make sure there is an understanding of how you will manage your Mini-Grant funds through their office. This method usually takes 1-2 weeks after you submit the correct paperwork to receive your grant.",
+        "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
+        "page_title": "Mini-Grants | Do Good Institute",
+        "verified_on": "2026-12-05"
+      }
+    },
+    "strings_attached": [
+      {
+        "text": "Funds cannot pay students' personal educational costs (tuition, textbooks, personal computers or other supplies), business meals or entertainment, salaries or wages, or direct donations to another organization.",
+        "quote": {
+          "text": "Mini-Grants funds cannot be used for the following: students’ personal educational costs (such as tuition, textbooks, personal computers, or other supplies), business meals or entertainment, salaries/wages, or direct donations to another organization.",
+          "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
+          "page_title": "Mini-Grants | Do Good Institute",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "Awardees submit a report on their impact, accomplishments, outcomes and lessons learned after carrying out the proposal.",
+        "quote": {
+          "text": "After implementing their proposal, awardees submit a report detailing their impact, accomplishments, outcomes, and lessons learned.",
+          "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
+          "page_title": "Mini-Grants | Do Good Institute",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "For the fall 2026 cohort, final impact reports are due May 11, 2027.",
+        "quote": {
+          "text": "May 11, 2027: Grantee Final Impact Reports Due",
+          "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
+          "page_title": "Mini-Grants | Do Good Institute",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "Grantees must attend an in-person orientation. The fall 2026 orientation was October 9, 2026.",
+        "quote": {
+          "text": "October 9, 2026: Mandatory In-Person Grantee Orientation",
+          "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
+          "page_title": "Mini-Grants | Do Good Institute",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "Awardees let the Do Good Institute edit and publish their project information, team member details and related media for promotion.",
+        "quote": {
+          "text": "Award recipients authorize the Do Good Institute to edit and publish project information, team member details, and related media and impact content for promotional purposes.",
+          "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
+          "page_title": "Mini-Grants | Do Good Institute",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "The Do Good Institute decides eligibility for every submission.",
+        "quote": {
+          "text": "The Do Good Institute has authority to determine eligibility for all submissions.",
+          "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
+          "page_title": "Mini-Grants | Do Good Institute",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ],
+    "verified_on": "2026-12-05"
+  },
+  {
+    "id": "hatchery",
+    "name": "Mokhtarzada Hatchery",
+    "office_id": "hatchery",
+    "level": "umd",
+    "kind": "grant",
+    "status": "encoded",
+    "amount_max": 10000,
+    "takes_equity": false,
+    "summary": "Grants of up to $10,000 per team per year, with a dedicated workspace and mentors, for startup teams the Mokhtarzada Hatchery selects each fall. It takes no equity.",
+    "url": "https://www.hatchery.umd.edu/apply",
+    "payout": {
+      "method": "Not published. The Hatchery pages do not say how or when grant money is paid.",
+      "prerequisites": [
+        "Company formed (LLC or corporation) before receiving funding",
+        "Selected to join the Hatchery"
+      ],
+      "quote": {
+        "text": "Do we need to incorporate before applying? No. However, you will need to before you can receive funding.",
+        "url": "https://www.hatchery.umd.edu/faqs",
+        "page_title": "Community — Hatchery UMD",
+        "verified_on": "2026-12-05"
+      }
+    },
+    "strings_attached": [
+      {
+        "text": "No equity, but the team signs a pledge to pay it forward if or when the company has liquidity.",
+        "quote": {
+          "text": "Our accelerator does not take equity from founding teams, but does require them to sign a pledge to “pay it forward” if/when their company has liquidity.",
+          "url": "https://www.hatchery.umd.edu/faqs",
+          "page_title": "Community — Hatchery UMD",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "The grant is not an investment.",
+        "quote": {
+          "text": "We offer grants up to $10,000 per team per year. We do not take equity for the grants and, as such, they are not an investment.",
+          "url": "https://www.hatchery.umd.edu/faqs",
+          "page_title": "Community — Hatchery UMD",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "Teams meet their mentors every two weeks and attend Hatchery events through the year.",
+        "quote": {
+          "text": "Teams must engage in Hatchery programs and events, as well as actively share and learn with other founders in the program. Additionally, teams are required to meet bi-weekly with the mentors and attend other Hatchery events throughout the year.",
+          "url": "https://www.hatchery.umd.edu/faqs",
+          "page_title": "Community — Hatchery UMD",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "Teams present their progress at the annual showcase at the end of the spring semester.",
+        "quote": {
+          "text": "Each team is expected to present its progress at the program’s annual showcase at the end of the spring semester.",
+          "url": "https://www.hatchery.umd.edu/news/umd-cs-announces-hatchery-teams-for-2026-2027",
+          "page_title": "UMD CS Announces Hatchery Teams for 2026-2027 — Hatchery UMD",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ],
+    "verified_on": "2026-12-05"
+  },
+  {
     "id": "sga_funding",
     "name": "SGA student group funding",
     "office_id": "sga_cofa",
@@ -75,6 +224,66 @@
           "text": "The primary beneficiaries must be University of Maryland, College Park undergraduate students. At least 51% of the primary beneficiaries must be undergraduate students.",
           "url": "https://umdsgafinance.weebly.com/faqs.html",
           "page_title": "FAQs - UNIVERSITY OF MARYLAND SGA COMMITTEE ON FINANCIAL AFFAIRS",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ],
+    "verified_on": "2026-12-05"
+  },
+  {
+    "id": "terp_startup_accelerator",
+    "name": "Terp Startup Accelerator",
+    "office_id": "dingman",
+    "level": "umd",
+    "kind": "stipend",
+    "status": "encoded",
+    "amount_max": 5000,
+    "takes_equity": false,
+    "summary": "An eight-week summer program from the Dingman-Lamone Center that pays accepted UMD student entrepreneurs a stipend of up to $5,000 to work on their business.",
+    "url": "https://innovate.umd.edu/resources/terpstartupaccelerator",
+    "strings_attached": [
+      {
+        "text": "No equity. UMD describes this funding as non-dilutive.",
+        "quote": {
+          "text": "Currently enrolled and matriculating student entrepreneurs are eligible to participate in the Dingman-Lamone Center's Terp Startup Accelerator, where student entrepreneurs can receive a stipend of up to $5,000 to work on their business for eight weeks over the summer. Additionally, student entrepreneurs who advance in our Pitch Dingman Competition may compete for a share of $150,000 in total funding. All funding is non-dilutive.",
+          "url": "https://innovate.umd.edu/students",
+          "page_title": "Students | University of Maryland Innovation Gateway",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "You have to apply and be accepted. Not every applicant gets in.",
+        "quote": {
+          "text": "Student entrepreneurs who apply and are accepted into the Dingman-Lamone Center’s Terp Startup Accelerator program will receive access to coworking space in addition to a cash stipend of up to $5,000, access to workshops, mentors and more.",
+          "url": "https://innovate.umd.edu/resources/dingman",
+          "page_title": "Dingman-Lamone Center for Entrepreneurship | University of Maryland Innovation Gateway",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "Runs for eight weeks in the summer, in lieu of an internship.",
+        "quote": {
+          "text": "Terp Startup Accelerator is a summer program that helps student entrepreneurs make progress on their startup for eight weeks in the summer in lieu of an internship.",
+          "url": "https://innovate.umd.edu/resources/terpstartupaccelerator",
+          "page_title": "Terp Startup Accelerator | University of Maryland Innovation Gateway",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "Workshops during the program are mandatory.",
+        "quote": {
+          "text": "During the Terp Startup Accelerator, students attend mandatory workshops covering topics including marketing, funding, startup finance and more.",
+          "url": "https://innovate.umd.edu/resources/terpstartupaccelerator",
+          "page_title": "Terp Startup Accelerator | University of Maryland Innovation Gateway",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "The 2024 cohort ended with a Demo Day pitch and startup showcase.",
+        "quote": {
+          "text": "The intense, eight-week program helps student entrepreneurs hone their business plans and build or pivot their ventures, culminating in a final Demo Day pitch and startup showcase.",
+          "url": "https://www.rhsmith.umd.edu/news/terp-startup-accelerator-celebrates-decade-helping-student-entrepreneurs",
+          "page_title": "Terp Startup Accelerator Celebrates a Decade of Helping Student Entrepreneurs | Robert H. Smith School of Business",
           "verified_on": "2026-12-05"
         }
       }

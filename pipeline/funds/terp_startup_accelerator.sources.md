@@ -21,3 +21,5 @@ Not encoded, on purpose:
 - **What the stipend may be spent on.** The pages never say. Only the `living_stipend` category is covered, as "a stipend ... to work on their business". Nothing else is covered or excluded.
 - **Summer-only, accepted-only and the $5,000 cap** are notes, not verdict rules. The contract cannot express "only in June to August" or "only if accepted" as a condition. See the contract gaps in the report.
 - **Contact.** rhsmith-dingman@umd.edu is published on the innovate.umd.edu pages above. It is not added to the `dingman` office, which has to match the other Dingman fund files exactly.
+
+Review decision (data agent, 2026-12-05): `tsa_covers_living_stipend` is marked `stale`, so every Terp Startup Accelerator verdict is unknown with a question to the Center. The program page returns 403 and the program is missing from the Center's current program listing. A green would promise a stipend from a program that may not run in 2027.

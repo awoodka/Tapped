@@ -97,6 +97,871 @@
     "expected": "unknown"
   },
   {
+    "id": "mg_lead_not_enrolled",
+    "rule_id": "mg_lead_applicant_umd_student",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Flyers and posters",
+      "amount": 60,
+      "category": "marketing",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "enrolled_umd": false
+    },
+    "expected": "fail"
+  },
+  {
+    "id": "mg_lead_enrolled",
+    "rule_id": "mg_lead_applicant_umd_student",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Flyers and posters",
+      "amount": 60,
+      "category": "marketing",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "enrolled_umd": true
+    },
+    "expected": "pass"
+  },
+  {
+    "id": "mg_lead_unknown_enrollment",
+    "rule_id": "mg_lead_applicant_umd_student",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Flyers and posters",
+      "amount": 60,
+      "category": "marketing",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {},
+    "expected": "unknown"
+  },
+  {
+    "id": "mg_salaries_stipend",
+    "rule_id": "mg_no_salaries",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Summer stipend for two teammates",
+      "amount": 1200,
+      "category": "living_stipend",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "enrolled_umd": true
+    },
+    "expected": "fail"
+  },
+  {
+    "id": "mg_salaries_not_pay",
+    "rule_id": "mg_no_salaries",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Flyers and posters",
+      "amount": 60,
+      "category": "marketing",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "enrolled_umd": true
+    },
+    "expected": "pass"
+  },
+  {
+    "id": "mg_salaries_no_category",
+    "rule_id": "mg_no_salaries",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Flyers and posters",
+      "amount": 60,
+      "category": null,
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "enrolled_umd": true
+    },
+    "expected": "unknown"
+  },
+  {
+    "id": "mg_covers_marketing",
+    "rule_id": "mg_covers_common_expenses",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Flyers and posters",
+      "amount": 60,
+      "category": "marketing",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "enrolled_umd": true
+    },
+    "expected": "pass"
+  },
+  {
+    "id": "mg_covers_transportation",
+    "rule_id": "mg_covers_common_expenses",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Van rental for a service day",
+      "amount": 220,
+      "category": "travel",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "enrolled_umd": true
+    },
+    "expected": "pass"
+  },
+  {
+    "id": "mg_covers_not_hosting",
+    "rule_id": "mg_covers_common_expenses",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Hosting, 6 months",
+      "amount": 360,
+      "category": "hosting_cloud",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "enrolled_umd": true
+    },
+    "expected": "unknown"
+  },
+  {
+    "id": "mg_covers_not_venue_category",
+    "rule_id": "mg_covers_common_expenses",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Room rental for a workshop",
+      "amount": 150,
+      "category": "event_costs",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "enrolled_umd": true
+    },
+    "expected": "unknown"
+  },
+  {
+    "id": "mg_covers_no_category",
+    "rule_id": "mg_covers_common_expenses",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Flyers and posters",
+      "amount": 60,
+      "category": null,
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "enrolled_umd": true
+    },
+    "expected": "unknown"
+  },
+  {
+    "id": "mg_equipment_note_laptop",
+    "rule_id": "mg_note_equipment",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Laptop",
+      "amount": 900,
+      "category": "equipment",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "enrolled_umd": true
+    },
+    "expected": "unknown"
+  },
+  {
+    "id": "mg_equipment_note_marketing",
+    "rule_id": "mg_note_equipment",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Flyers and posters",
+      "amount": 60,
+      "category": "marketing",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "enrolled_umd": true
+    },
+    "expected": "pass"
+  },
+  {
+    "id": "mg_food_note_catering",
+    "rule_id": "mg_note_food",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Snacks for a service day",
+      "amount": 80,
+      "category": "food",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "enrolled_umd": true
+    },
+    "expected": "unknown"
+  },
+  {
+    "id": "mg_food_note_marketing",
+    "rule_id": "mg_note_food",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Flyers and posters",
+      "amount": 60,
+      "category": "marketing",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "enrolled_umd": true
+    },
+    "expected": "pass"
+  },
+  {
+    "id": "mg_note_social_impact_flyers",
+    "rule_id": "mg_note_social_impact",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Flyers and posters",
+      "amount": 60,
+      "category": "marketing",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "enrolled_umd": true
+    },
+    "expected": "pass"
+  },
+  {
+    "id": "mg_note_social_impact_stipend",
+    "rule_id": "mg_note_social_impact",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Summer stipend for two teammates",
+      "amount": 1200,
+      "category": "living_stipend",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "enrolled_umd": true
+    },
+    "expected": "fail"
+  },
+  {
+    "id": "mg_note_student_led_flyers",
+    "rule_id": "mg_note_student_led",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Flyers and posters",
+      "amount": 60,
+      "category": "marketing",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "enrolled_umd": true
+    },
+    "expected": "pass"
+  },
+  {
+    "id": "mg_note_student_led_stipend",
+    "rule_id": "mg_note_student_led",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Summer stipend for two teammates",
+      "amount": 1200,
+      "category": "living_stipend",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "enrolled_umd": true
+    },
+    "expected": "fail"
+  },
+  {
+    "id": "mg_note_fall_only_flyers",
+    "rule_id": "mg_note_fall_only",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Flyers and posters",
+      "amount": 60,
+      "category": "marketing",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "enrolled_umd": true
+    },
+    "expected": "pass"
+  },
+  {
+    "id": "mg_note_fall_only_stipend",
+    "rule_id": "mg_note_fall_only",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Summer stipend for two teammates",
+      "amount": 1200,
+      "category": "living_stipend",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "enrolled_umd": true
+    },
+    "expected": "fail"
+  },
+  {
+    "id": "mg_note_fall_2026_closed_flyers",
+    "rule_id": "mg_note_fall_2026_closed",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Flyers and posters",
+      "amount": 60,
+      "category": "marketing",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "enrolled_umd": true
+    },
+    "expected": "pass"
+  },
+  {
+    "id": "mg_note_fall_2026_closed_stipend",
+    "rule_id": "mg_note_fall_2026_closed",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Summer stipend for two teammates",
+      "amount": 1200,
+      "category": "living_stipend",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "enrolled_umd": true
+    },
+    "expected": "fail"
+  },
+  {
+    "id": "mg_note_disbursement_in_place_flyers",
+    "rule_id": "mg_note_disbursement_in_place",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Flyers and posters",
+      "amount": 60,
+      "category": "marketing",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "enrolled_umd": true
+    },
+    "expected": "pass"
+  },
+  {
+    "id": "mg_note_disbursement_in_place_stipend",
+    "rule_id": "mg_note_disbursement_in_place",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Summer stipend for two teammates",
+      "amount": 1200,
+      "category": "living_stipend",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "enrolled_umd": true
+    },
+    "expected": "fail"
+  },
+  {
+    "id": "hatchery_inc_yes",
+    "rule_id": "hatchery_requires_incorporation",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Motor driver boards x4",
+      "amount": 188,
+      "category": "hardware_parts",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "incorporated": true
+    },
+    "expected": "pass"
+  },
+  {
+    "id": "hatchery_inc_no",
+    "rule_id": "hatchery_requires_incorporation",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Motor driver boards x4",
+      "amount": 188,
+      "category": "hardware_parts",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "incorporated": false
+    },
+    "expected": "fail"
+  },
+  {
+    "id": "hatchery_inc_unknown",
+    "rule_id": "hatchery_requires_incorporation",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Motor driver boards x4",
+      "amount": 188,
+      "category": "hardware_parts",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {},
+    "expected": "unknown"
+  },
+  {
+    "id": "hatchery_salary_founder",
+    "rule_id": "hatchery_no_salary",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Founder salary, June to August",
+      "amount": 6000,
+      "category": "living_stipend",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "incorporated": true
+    },
+    "expected": "fail"
+  },
+  {
+    "id": "hatchery_salary_teammate_stipend",
+    "rule_id": "hatchery_no_salary",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Teammate summer stipend",
+      "amount": 3000,
+      "category": "living_stipend",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "incorporated": true
+    },
+    "expected": "fail"
+  },
+  {
+    "id": "hatchery_salary_not_pay",
+    "rule_id": "hatchery_no_salary",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Motor driver boards x4",
+      "amount": 188,
+      "category": "hardware_parts",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "incorporated": true
+    },
+    "expected": "pass"
+  },
+  {
+    "id": "hatchery_salary_no_category",
+    "rule_id": "hatchery_no_salary",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Motor driver boards x4",
+      "amount": 188,
+      "category": null,
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "incorporated": true
+    },
+    "expected": "unknown"
+  },
+  {
+    "id": "hatchery_covers_hardware",
+    "rule_id": "hatchery_covers_business_costs",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Motor driver boards x4",
+      "amount": 188,
+      "category": "hardware_parts",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "incorporated": true
+    },
+    "expected": "pass"
+  },
+  {
+    "id": "hatchery_covers_hosting",
+    "rule_id": "hatchery_covers_business_costs",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Hosting, 6 months",
+      "amount": 360,
+      "category": "hosting_cloud",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15",
+      "vendor": "Vercel"
+    },
+    "team": {
+      "incorporated": true
+    },
+    "expected": "pass"
+  },
+  {
+    "id": "hatchery_covers_equipment",
+    "rule_id": "hatchery_covers_business_costs",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Oscilloscope",
+      "amount": 400,
+      "category": "equipment",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "incorporated": true
+    },
+    "expected": "pass"
+  },
+  {
+    "id": "hatchery_covers_software",
+    "rule_id": "hatchery_covers_business_costs",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Figma team plan",
+      "amount": 180,
+      "category": "software_subscription",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "incorporated": true
+    },
+    "expected": "pass"
+  },
+  {
+    "id": "hatchery_covers_fabrication",
+    "rule_id": "hatchery_covers_business_costs",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "PCB fabrication, 10 boards",
+      "amount": 250,
+      "category": "prototyping_fabrication",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "incorporated": true
+    },
+    "expected": "pass"
+  },
+  {
+    "id": "hatchery_covers_domain",
+    "rule_id": "hatchery_covers_business_costs",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Domain renewal",
+      "amount": 15,
+      "category": "domain",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "incorporated": true
+    },
+    "expected": "pass"
+  },
+  {
+    "id": "hatchery_covers_travel_not_named",
+    "rule_id": "hatchery_covers_business_costs",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Flight to a pitch competition",
+      "amount": 420,
+      "category": "travel",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "incorporated": true
+    },
+    "expected": "unknown"
+  },
+  {
+    "id": "hatchery_covers_marketing_not_named",
+    "rule_id": "hatchery_covers_business_costs",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Flyers",
+      "amount": 40,
+      "category": "marketing",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "incorporated": true
+    },
+    "expected": "unknown"
+  },
+  {
+    "id": "hatchery_covers_incorporation_fee_not_named",
+    "rule_id": "hatchery_covers_business_costs",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Maryland LLC filing fee",
+      "amount": 100,
+      "category": "incorporation_legal",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "incorporated": true
+    },
+    "expected": "unknown"
+  },
+  {
+    "id": "hatchery_covers_no_category",
+    "rule_id": "hatchery_covers_business_costs",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Motor driver boards x4",
+      "amount": 188,
+      "category": null,
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "incorporated": true
+    },
+    "expected": "unknown"
+  },
+  {
+    "id": "hatchery_selected_note_pass",
+    "rule_id": "hatchery_note_selected_teams",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Motor driver boards x4",
+      "amount": 188,
+      "category": "hardware_parts",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "incorporated": true
+    },
+    "expected": "pass"
+  },
+  {
+    "id": "hatchery_selected_note_unknown",
+    "rule_id": "hatchery_note_selected_teams",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Summer in SF",
+      "amount": 2400,
+      "category": "travel",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "incorporated": true
+    },
+    "expected": "unknown"
+  },
+  {
+    "id": "hatchery_size_note_pass",
+    "rule_id": "hatchery_note_team_size",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Motor driver boards x4",
+      "amount": 188,
+      "category": "hardware_parts",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "incorporated": true,
+      "team_size": 3
+    },
+    "expected": "pass"
+  },
+  {
+    "id": "hatchery_size_note_solo_still_pass",
+    "rule_id": "hatchery_note_team_size",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Motor driver boards x4",
+      "amount": 188,
+      "category": "hardware_parts",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "incorporated": true,
+      "team_size": 1
+    },
+    "expected": "pass"
+  },
+  {
+    "id": "hatchery_eligibility_note_pass",
+    "rule_id": "hatchery_note_member_eligibility",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Motor driver boards x4",
+      "amount": 188,
+      "category": "hardware_parts",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "incorporated": true,
+      "enrolled_umd": false
+    },
+    "expected": "pass"
+  },
+  {
+    "id": "hatchery_eligibility_note_salary_fails",
+    "rule_id": "hatchery_note_member_eligibility",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Founder salary, June to August",
+      "amount": 6000,
+      "category": "living_stipend",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "incorporated": true,
+      "enrolled_umd": true
+    },
+    "expected": "fail"
+  },
+  {
     "id": "sga_reimb_bought",
     "rule_id": "sga_no_reimbursement",
     "as_of": "2026-12-05",
@@ -582,5 +1447,149 @@
       "club_route": true
     },
     "expected": "pass"
+  },
+  {
+    "id": "tsa_covers_stipend",
+    "rule_id": "tsa_covers_living_stipend",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Summer stipend while I work on the startup",
+      "amount": 4000,
+      "category": "living_stipend",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {},
+    "expected": "unknown"
+  },
+  {
+    "id": "tsa_covers_not_hardware",
+    "rule_id": "tsa_covers_living_stipend",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Sensors and enclosure",
+      "amount": 188,
+      "category": "hardware_parts",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {},
+    "expected": "unknown"
+  },
+  {
+    "id": "tsa_covers_no_category",
+    "rule_id": "tsa_covers_living_stipend",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Summer stipend while I work on the startup",
+      "amount": 4000,
+      "category": null,
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {},
+    "expected": "unknown"
+  },
+  {
+    "id": "tsa_cap_note_over",
+    "rule_id": "tsa_note_stipend_cap",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Summer stipend while I work on the startup",
+      "amount": 8000,
+      "category": "living_stipend",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {},
+    "expected": "unknown"
+  },
+  {
+    "id": "tsa_cap_note_under",
+    "rule_id": "tsa_note_stipend_cap",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Summer stipend while I work on the startup",
+      "amount": 4000,
+      "category": "living_stipend",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {},
+    "expected": "unknown"
+  },
+  {
+    "id": "tsa_accepted_note_stipend",
+    "rule_id": "tsa_note_apply_and_accepted",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Summer stipend while I work on the startup",
+      "amount": 4000,
+      "category": "living_stipend",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {},
+    "expected": "unknown"
+  },
+  {
+    "id": "tsa_accepted_note_hosting",
+    "rule_id": "tsa_note_apply_and_accepted",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Hosting, 6 months",
+      "amount": 360,
+      "category": "hosting_cloud",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {},
+    "expected": "unknown"
+  },
+  {
+    "id": "tsa_summer_note_stipend",
+    "rule_id": "tsa_note_summer_only",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Summer stipend while I work on the startup",
+      "amount": 4000,
+      "category": "living_stipend",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-06-01"
+    },
+    "team": {},
+    "expected": "unknown"
+  },
+  {
+    "id": "tsa_summer_note_travel",
+    "rule_id": "tsa_note_summer_only",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Summer in SF",
+      "amount": 2400,
+      "category": "travel",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {},
+    "expected": "unknown"
   }
 ]

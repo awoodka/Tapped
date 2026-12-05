@@ -1,5 +1,163 @@
 [
   {
+    "id": "dogood_challenge_total",
+    "topic": "Do Good Challenge total prize money",
+    "claims": [
+      {
+        "value": "More than $20,000, per the Innovate UMD Fund It page",
+        "quote": {
+          "text": "The Challenge culminates in a Finals event where six teams pitch their project or venture and the impact they've made for the chance to win a share of more than $20,000.",
+          "url": "https://innovate.umd.edu/fund-it",
+          "page_title": "Fund It | University of Maryland Innovation Gateway",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "value": "Nearly $40,000, per the Do Good Challenge page program details",
+        "quote": {
+          "text": "Individuals and teams with demonstrated impact apply to compete for a share of nearly $40,000 in prizes to advance their work.",
+          "url": "https://dogood.umd.edu/research-impact/projects/do-good-challenge",
+          "page_title": "Do Good Challenge | Do Good Institute",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "value": "A total of $40,000, per the Do Good Challenge page FAQ",
+        "quote": {
+          "text": "This year, a total of $40,000 will be awarded during the Do Good Challenge!",
+          "url": "https://dogood.umd.edu/research-impact/projects/do-good-challenge",
+          "page_title": "Do Good Challenge | Do Good Institute",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ]
+  },
+  {
+    "id": "dogood_minigrant_contact",
+    "topic": "Who to contact about Mini-Grants",
+    "fund_id": "dogood_minigrant",
+    "claims": [
+      {
+        "value": "Juliana White, jwhite41@umd.edu, per the Mini-Grants page",
+        "quote": {
+          "text": "We encourage you to reach out to Program Coordinator, Juliana White (jwhite41@umd.edu) to request support or consult the Disbursement 101 Guide.",
+          "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
+          "page_title": "Mini-Grants | Do Good Institute",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "value": "Catherine Curtis, ccurtis5@umd.edu, per the Do Good Institute Contact page",
+        "quote": {
+          "text": "Mini-Grants ccurtis5@umd.edu [Catherine Curtis]",
+          "url": "https://dogood.umd.edu/contact-dgi",
+          "page_title": "Contact | Do Good Institute",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hatchery_cs_requirement",
+    "topic": "Whether a team member must study Computer Science",
+    "fund_id": "hatchery",
+    "claims": [
+      {
+        "value": "At least one team member must be a UMD Computer Science student",
+        "quote": {
+          "text": "Do all of my team members have to be current UMD students? No. At least one team member must be a Computer Science student at the University of Maryland.",
+          "url": "https://www.hatchery.umd.edu/faqs",
+          "page_title": "Community — Hatchery UMD",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "value": "At least one team member must be a current degree-seeking UMD student, in any major",
+        "quote": {
+          "text": "At least one team member must be a current degree-seeking student at the University of Maryland.",
+          "url": "https://www.hatchery.umd.edu/apply",
+          "page_title": "Community — Hatchery UMD",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hatchery_tech_only",
+    "topic": "Whether the Hatchery funds only tech startups",
+    "fund_id": "hatchery",
+    "claims": [
+      {
+        "value": "Only tech startups, with a broad definition of tech",
+        "quote": {
+          "text": "Do you only fund tech startups? Yes, but we have a broad definition of “tech.”",
+          "url": "https://www.hatchery.umd.edu/faqs",
+          "page_title": "Community — Hatchery UMD",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "value": "Technology companies get preference",
+        "quote": {
+          "text": "Preference will be given to technology companies.",
+          "url": "https://www.hatchery.umd.edu/apply",
+          "page_title": "Community — Hatchery UMD",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hatchery_team_count",
+    "topic": "How many teams the Hatchery selects each year",
+    "fund_id": "hatchery",
+    "claims": [
+      {
+        "value": "A maximum of four teams a year",
+        "quote": {
+          "text": "A maximum of four teams are selected to join the Hatchery each year.",
+          "url": "https://www.hatchery.umd.edu/about-hatchery",
+          "page_title": "About — Hatchery UMD",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "value": "Five teams selected for 2026-2027",
+        "quote": {
+          "text": "The University of Maryland’s Department of Computer Science has selected five student teams, Pinloop, NexFlow, Shelf, Simulace and PulseFi, for the 2026-2027 academic year of the Mokhtarzada Hatchery Program.",
+          "url": "https://www.hatchery.umd.edu/news/umd-cs-announces-hatchery-teams-for-2026-2027",
+          "page_title": "UMD CS Announces Hatchery Teams for 2026-2027 — Hatchery UMD",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hatchery_latest_cohort",
+    "topic": "Which cohort is the most recent",
+    "fund_id": "hatchery",
+    "claims": [
+      {
+        "value": "The most recent cohort joined in Fall 2025 (2025-2026)",
+        "quote": {
+          "text": "The most recent cohort of student startups joined the Mokhtarzada Hatchery in Fall 2025. Application rounds for 2025-2026 is now closed.",
+          "url": "https://www.hatchery.umd.edu/about-hatchery",
+          "page_title": "About — Hatchery UMD",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "value": "Teams were selected for 2026-2027",
+        "quote": {
+          "text": "The University of Maryland’s Department of Computer Science has selected five student teams, Pinloop, NexFlow, Shelf, Simulace and PulseFi, for the 2026-2027 academic year of the Mokhtarzada Hatchery Program.",
+          "url": "https://www.hatchery.umd.edu/news/umd-cs-announces-hatchery-teams-for-2026-2027",
+          "page_title": "UMD CS Announces Hatchery Teams for 2026-2027 — Hatchery UMD",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ]
+  },
+  {
     "id": "sga_product_screenshots",
     "topic": "Whether SGA accepts screenshots as product documentation",
     "fund_id": "sga_funding",
@@ -44,6 +202,56 @@
           "text": "December 24, 2025 through January 1, 2026 – The University is closed.",
           "url": "https://stamp.umd.edu/get_involved/student_org_resource_center_sorc/sorc_finance",
           "page_title": "SORC Finance | Adele H. Stamp Student Union",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ]
+  },
+  {
+    "id": "tsa_stipend_per_team_or_student",
+    "topic": "Whether the Terp Startup Accelerator stipend of up to $5,000 goes to each venture team or to each student",
+    "fund_id": "terp_startup_accelerator",
+    "claims": [
+      {
+        "value": "Each student venture team receives up to $5,000 (2023 cohort announcement)",
+        "quote": {
+          "text": "Each student venture team will also receive a stipend of up to $5,000 and a dedicated advisor to help them grow their businesses.",
+          "url": "https://www.rhsmith.umd.edu/news/dingman-center-announces-its-terp-startup-accelerator-2023-cohort",
+          "page_title": "The Dingman Center Announces Its Terp Startup Accelerator 2023 Cohort | Robert H. Smith School of Business",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "value": "Worded as each student entrepreneur receiving up to $5,000 (current resources page)",
+        "quote": {
+          "text": "Currently enrolled and matriculating student entrepreneurs are eligible to participate in our Terp Startup Accelerator, where they receive a stipend of up to $5,000 to work on their business for eight weeks over the summer.",
+          "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+          "page_title": "Dingman-Lamone Center Resources & Giving | Robert H. Smith School of Business",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ]
+  },
+  {
+    "id": "tsa_eligibility_wording",
+    "topic": "Who can join the Terp Startup Accelerator",
+    "fund_id": "terp_startup_accelerator",
+    "claims": [
+      {
+        "value": "Currently enrolled and matriculating student entrepreneurs are eligible",
+        "quote": {
+          "text": "Currently enrolled and matriculating student entrepreneurs are eligible to participate in our Terp Startup Accelerator, where they receive a stipend of up to $5,000 to work on their business for eight weeks over the summer.",
+          "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+          "page_title": "Dingman-Lamone Center Resources & Giving | Robert H. Smith School of Business",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "value": "Applicants who skipped Dingman's earlier programs must have done initial customer discovery",
+        "quote": {
+          "text": "Students who have not completed Dingman Jumpstart or New Venture Practicum may apply. These students must have conducted initial customer discovery.",
+          "url": "https://innovate.umd.edu/resources/terpstartupaccelerator",
+          "page_title": "Terp Startup Accelerator | University of Maryland Innovation Gateway",
           "verified_on": "2026-12-05"
         }
       }

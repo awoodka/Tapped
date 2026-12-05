@@ -78,8 +78,8 @@ export default {
       fund_id: "terp_startup_accelerator",
       effect: "covers",
       condition: { type: "category_in", categories: ["living_stipend"] },
-      message: "The Terp Startup Accelerator pays a stipend of up to $5,000 to work on your business for eight weeks over the summer.",
-      confidence: "confirmed",
+      message: "The Terp Startup Accelerator would pay a summer stipend of up to $5,000, but its program page is offline and no 2027 cohort is posted. Ask the Dingman-Lamone Center whether it runs in 2027.",
+      confidence: "stale",
       quote: STIPEND_SENTENCE,
     },
     {
@@ -137,17 +137,17 @@ export default {
     },
   ],
   cases: [
-    { id: "tsa_covers_stipend", rule_id: "tsa_covers_living_stipend", as_of: AS_OF, cost: stipend("c1"), team: {}, expected: "pass" },
+    { id: "tsa_covers_stipend", rule_id: "tsa_covers_living_stipend", as_of: AS_OF, cost: stipend("c1"), team: {}, expected: "unknown" },
     { id: "tsa_covers_not_hardware", rule_id: "tsa_covers_living_stipend", as_of: AS_OF, cost: costLine("c1", "Sensors and enclosure"), team: {}, expected: "unknown" },
     { id: "tsa_covers_no_category", rule_id: "tsa_covers_living_stipend", as_of: AS_OF, cost: stipend("c1", { category: null }), team: {}, expected: "unknown" },
 
-    { id: "tsa_cap_note_over", rule_id: "tsa_note_stipend_cap", as_of: AS_OF, cost: stipend("c1", { amount: 8000 }), team: {}, expected: "pass" },
-    { id: "tsa_cap_note_under", rule_id: "tsa_note_stipend_cap", as_of: AS_OF, cost: stipend("c1", { amount: 4000 }), team: {}, expected: "pass" },
+    { id: "tsa_cap_note_over", rule_id: "tsa_note_stipend_cap", as_of: AS_OF, cost: stipend("c1", { amount: 8000 }), team: {}, expected: "unknown" },
+    { id: "tsa_cap_note_under", rule_id: "tsa_note_stipend_cap", as_of: AS_OF, cost: stipend("c1", { amount: 4000 }), team: {}, expected: "unknown" },
 
-    { id: "tsa_accepted_note_stipend", rule_id: "tsa_note_apply_and_accepted", as_of: AS_OF, cost: stipend("c1"), team: {}, expected: "pass" },
+    { id: "tsa_accepted_note_stipend", rule_id: "tsa_note_apply_and_accepted", as_of: AS_OF, cost: stipend("c1"), team: {}, expected: "unknown" },
     { id: "tsa_accepted_note_hosting", rule_id: "tsa_note_apply_and_accepted", as_of: AS_OF, cost: costLine("c1", "Hosting, 6 months", { amount: 360, category: "hosting_cloud" }), team: {}, expected: "unknown" },
 
-    { id: "tsa_summer_note_stipend", rule_id: "tsa_note_summer_only", as_of: AS_OF, cost: stipend("c1", { needed_by: "2027-06-01" }), team: {}, expected: "pass" },
+    { id: "tsa_summer_note_stipend", rule_id: "tsa_note_summer_only", as_of: AS_OF, cost: stipend("c1", { needed_by: "2027-06-01" }), team: {}, expected: "unknown" },
     { id: "tsa_summer_note_travel", rule_id: "tsa_note_summer_only", as_of: AS_OF, cost: costLine("c1", "Summer in SF", { amount: 2400, category: "travel" }), team: {}, expected: "unknown" },
   ],
 } satisfies Fragment;

@@ -30,14 +30,16 @@ Requests between the data agent and the product agent. Alex decides each one. No
 kind: "window_opens" | "window_closes" | "deadline" | "cutoff" | "closure" | "rolling";
 ```
 
-**Until then.** The E-Fund ships with no calendar entries. The product agent can treat "no calendar entries" as rolling until this is decided.
+**Until then.** The E-Fund ships with no calendar entries, and the product engine treats "no calendar entries" as rolling.
+
+**Why the explicit kind still matters (added after drop 2 review).** Funds with a yearly window and no posted next window, like the Do Good Mini-Grant and the Hatchery, would read as rolling, and so as open all year, if they had no entries. Drop 2 records their most recent past window so they read as closed. With an explicit `rolling` kind, "no entries" could instead mean "window unknown", which is the safer default.
 
 ## 3. Confirm how engine step 4 reads "applicable"
 
 - **From:** data agent, 2026-12-05
 - **Status:** open, alignment only
 
-`pipeline/validate` runs every test case through a small reference engine (`pipeline/lib/verdict.ts`) so the expected verdicts are checked before they reach you. It reads step 4 literally. If any of the fund's non-notes rules is `conflicting` or `stale`, every cost not already failed in step 3 is unknown. The only non-confirmed rule planned is the Pitch Dingman prize-pool rule, which uses `{ "type": "always" }`, so any reading gives the same answer. If your engine reads it differently, say so here and I will match it.
+`pipeline/validate` runs every test case through a small reference engine (`pipeline/lib/verdict.ts`) so the expected verdicts are checked before they reach you. It reads step 4 literally. If any of the fund's non-notes rules is `conflicting` or `stale`, every cost not already failed in step 3 is unknown. The non-confirmed rules are the Terp Startup Accelerator stipend rule (`stale`, the only `covers` rule of its fund) and the Pitch Dingman prize-pool rule (`conflicting`, condition `always`). In both, any reading gives the same answer. Non-confirmed `notes` rules, such as `hatchery_note_member_eligibility`, never change a verdict. If your engine reads it differently, say so here and I will match it.
 
 ## 4. Let a known fail win over a missing input
 

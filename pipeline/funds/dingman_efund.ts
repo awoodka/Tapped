@@ -10,7 +10,7 @@ const AS_OF = "2026-12-05";
 
 export default {
   offices: [
-    { id: "dingman", name: "Dingman-Lamone Center for Entrepreneurship", url: "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center", fund_ids: ["dingman_efund"] },
+    { id: "dingman", name: "Dingman-Lamone Center for Entrepreneurship", email: "rhsmith-dingman@umd.edu", url: "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center", fund_ids: ["dingman_efund"] },
   ],
   funds: [
     {

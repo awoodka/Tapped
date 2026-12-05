@@ -177,6 +177,10 @@ export default {
       quote: MINI(`${NOT_ALLOWED} ${COMMON}`),
     },
   ],
+  calendar: [
+    { id: "dogood_minigrant_fall2026_opens", fund_ids: ["dogood_minigrant"], kind: "window_opens", label: "Do Good Mini-Grant fall 2026 applications opened", date: "2026-08-24", quote: MINI("August 24, 2026: Applications Open") },
+    { id: "dogood_minigrant_fall2026_closes", fund_ids: ["dogood_minigrant"], kind: "window_closes", label: "Do Good Mini-Grant fall 2026 applications closed. No 2027 dates are posted.", date: "2026-09-14", quote: MINI("September 14, 2026: Applications Close") },
+  ],
   discrepancies: [
     {
       id: "dogood_challenge_total",

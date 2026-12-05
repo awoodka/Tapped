@@ -1,9 +1,9 @@
 {
   "checked_on": "2026-12-05",
-  "pages": 7,
+  "pages": 20,
   "totals": {
-    "checked": 27,
-    "matched": 27,
+    "checked": 84,
+    "matched": 84,
     "changed": 0,
     "unreachable": 0
   },
@@ -13,6 +13,118 @@
       "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
       "verified_on": "2026-12-05",
       "text": "Funding typically goes towards equipment purchases, website hosting, rapid prototyping, incorporation fees or any other costs that you see a barrier to getting an idea to market.",
+      "status": "matched"
+    },
+    {
+      "where": "rule mg_lead_applicant_umd_student",
+      "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
+      "verified_on": "2026-12-05",
+      "text": "Applications must have a single designated Lead Applicant. The Lead Applicant must be a full- or part-time degree-seeking student at the University of Maryland.",
+      "status": "matched"
+    },
+    {
+      "where": "rule mg_no_salaries",
+      "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
+      "verified_on": "2026-12-05",
+      "text": "Mini-Grants funds cannot be used for the following: students’ personal educational costs (such as tuition, textbooks, personal computers, or other supplies), business meals or entertainment, salaries/wages, or direct donations to another organization.",
+      "status": "matched"
+    },
+    {
+      "where": "rule mg_covers_common_expenses",
+      "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
+      "verified_on": "2026-12-05",
+      "text": "Common expenses of past grantees include: materials and supplies for events or service projects, marketing and outreach costs, venue rentals, guest speaker or facilitator fees, transportation, food and refreshments, printing, technology or equipment needed for program delivery, and incentives for research participants.",
+      "status": "matched"
+    },
+    {
+      "where": "rule mg_note_social_impact",
+      "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
+      "verified_on": "2026-12-05",
+      "text": "Proposals must focus on addressing a social or environmental cause with a clear action plan.",
+      "status": "matched"
+    },
+    {
+      "where": "rule mg_note_student_led",
+      "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
+      "verified_on": "2026-12-05",
+      "text": "Proposals must be student-led and student-run. Faculty, staff, and external partners are encouraged to serve strictly as advisors or mentors.",
+      "status": "matched"
+    },
+    {
+      "where": "rule mg_note_fall_only",
+      "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
+      "verified_on": "2026-12-05",
+      "text": "Mini-Grants are currently only offered in the fall semester.",
+      "status": "matched"
+    },
+    {
+      "where": "rule mg_note_fall_2026_closed",
+      "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
+      "verified_on": "2026-12-05",
+      "text": "August 24, 2026: Applications Open September 14, 2026: Applications Close",
+      "status": "matched"
+    },
+    {
+      "where": "rule mg_note_disbursement_in_place",
+      "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
+      "verified_on": "2026-12-05",
+      "text": "Applicants must have a disbursement option in place at the time of application or have started the process of creating one at the time of application.",
+      "status": "matched"
+    },
+    {
+      "where": "rule mg_note_equipment",
+      "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
+      "verified_on": "2026-12-05",
+      "text": "Mini-Grants funds cannot be used for the following: students’ personal educational costs (such as tuition, textbooks, personal computers, or other supplies), business meals or entertainment, salaries/wages, or direct donations to another organization. Common expenses of past grantees include: materials and supplies for events or service projects, marketing and outreach costs, venue rentals, guest speaker or facilitator fees, transportation, food and refreshments, printing, technology or equipment needed for program delivery, and incentives for research participants.",
+      "status": "matched"
+    },
+    {
+      "where": "rule mg_note_food",
+      "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
+      "verified_on": "2026-12-05",
+      "text": "Mini-Grants funds cannot be used for the following: students’ personal educational costs (such as tuition, textbooks, personal computers, or other supplies), business meals or entertainment, salaries/wages, or direct donations to another organization. Common expenses of past grantees include: materials and supplies for events or service projects, marketing and outreach costs, venue rentals, guest speaker or facilitator fees, transportation, food and refreshments, printing, technology or equipment needed for program delivery, and incentives for research participants.",
+      "status": "matched"
+    },
+    {
+      "where": "rule hatchery_requires_incorporation",
+      "url": "https://www.hatchery.umd.edu/faqs",
+      "verified_on": "2026-12-05",
+      "text": "Do we need to incorporate before applying? No. However, you will need to before you can receive funding.",
+      "status": "matched"
+    },
+    {
+      "where": "rule hatchery_no_salary",
+      "url": "https://www.hatchery.umd.edu/faqs",
+      "verified_on": "2026-12-05",
+      "text": "What can we spend the funding on? Business-related expenses (not personnel). Funding cannot be used for salary/payroll for yourself.",
+      "status": "matched"
+    },
+    {
+      "where": "rule hatchery_covers_business_costs",
+      "url": "https://www.hatchery.umd.edu/faqs",
+      "verified_on": "2026-12-05",
+      "text": "What can we spend the funding on? Business-related expenses (not personnel). Funding cannot be used for salary/payroll for yourself.",
+      "status": "matched"
+    },
+    {
+      "where": "rule hatchery_note_selected_teams",
+      "url": "https://www.hatchery.umd.edu/faqs",
+      "verified_on": "2026-12-05",
+      "text": "How can we get funding for our startup? New startups will be selected to join the Hatchery each fall semester.",
+      "status": "matched"
+    },
+    {
+      "where": "rule hatchery_note_team_size",
+      "url": "https://www.hatchery.umd.edu/apply",
+      "verified_on": "2026-12-05",
+      "text": "Each team must include at least two members and no more than four members.",
+      "status": "matched"
+    },
+    {
+      "where": "rule hatchery_note_member_eligibility",
+      "url": "https://www.hatchery.umd.edu/apply",
+      "verified_on": "2026-12-05",
+      "text": "At least one team member must be a current degree-seeking student at the University of Maryland. The other team members can be current students or students who graduated from UMD the spring before the team applies to the Hatchery.",
       "status": "matched"
     },
     {
@@ -86,6 +198,55 @@
       "status": "matched"
     },
     {
+      "where": "rule tsa_covers_living_stipend",
+      "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+      "verified_on": "2026-12-05",
+      "text": "Currently enrolled and matriculating student entrepreneurs are eligible to participate in our Terp Startup Accelerator, where they receive a stipend of up to $5,000 to work on their business for eight weeks over the summer.",
+      "status": "matched"
+    },
+    {
+      "where": "rule tsa_note_stipend_cap",
+      "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+      "verified_on": "2026-12-05",
+      "text": "Currently enrolled and matriculating student entrepreneurs are eligible to participate in our Terp Startup Accelerator, where they receive a stipend of up to $5,000 to work on their business for eight weeks over the summer.",
+      "status": "matched"
+    },
+    {
+      "where": "rule tsa_note_apply_and_accepted",
+      "url": "https://innovate.umd.edu/resources/dingman",
+      "verified_on": "2026-12-05",
+      "text": "Student entrepreneurs who apply and are accepted into the Dingman-Lamone Center’s Terp Startup Accelerator program will receive access to coworking space in addition to a cash stipend of up to $5,000, access to workshops, mentors and more.",
+      "status": "matched"
+    },
+    {
+      "where": "rule tsa_note_summer_only",
+      "url": "https://innovate.umd.edu/resources/terpstartupaccelerator",
+      "verified_on": "2026-12-05",
+      "text": "Terp Startup Accelerator is a summer program that helps student entrepreneurs make progress on their startup for eight weeks in the summer in lieu of an internship.",
+      "status": "matched"
+    },
+    {
+      "where": "calendar dogood_minigrant_fall2026_opens",
+      "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
+      "verified_on": "2026-12-05",
+      "text": "August 24, 2026: Applications Open",
+      "status": "matched"
+    },
+    {
+      "where": "calendar dogood_minigrant_fall2026_closes",
+      "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
+      "verified_on": "2026-12-05",
+      "text": "September 14, 2026: Applications Close",
+      "status": "matched"
+    },
+    {
+      "where": "calendar hatchery_2026_cohort_selected",
+      "url": "https://www.hatchery.umd.edu/news/umd-cs-announces-hatchery-teams-for-2026-2027",
+      "verified_on": "2026-12-05",
+      "text": "UMD CS Announces Hatchery Teams for 2026-2027 Oct 9",
+      "status": "matched"
+    },
+    {
       "where": "calendar sorc_spending_cutoff_2026_12_07",
       "url": "https://stamp.umd.edu/get_involved/student_org_resource_center_sorc/sorc_finance",
       "verified_on": "2026-12-05",
@@ -135,6 +296,97 @@
       "status": "matched"
     },
     {
+      "where": "discrepancy dogood_challenge_total claim 1",
+      "url": "https://innovate.umd.edu/fund-it",
+      "verified_on": "2026-12-05",
+      "text": "The Challenge culminates in a Finals event where six teams pitch their project or venture and the impact they've made for the chance to win a share of more than $20,000.",
+      "status": "matched"
+    },
+    {
+      "where": "discrepancy dogood_challenge_total claim 2",
+      "url": "https://dogood.umd.edu/research-impact/projects/do-good-challenge",
+      "verified_on": "2026-12-05",
+      "text": "Individuals and teams with demonstrated impact apply to compete for a share of nearly $40,000 in prizes to advance their work.",
+      "status": "matched"
+    },
+    {
+      "where": "discrepancy dogood_challenge_total claim 3",
+      "url": "https://dogood.umd.edu/research-impact/projects/do-good-challenge",
+      "verified_on": "2026-12-05",
+      "text": "This year, a total of $40,000 will be awarded during the Do Good Challenge!",
+      "status": "matched"
+    },
+    {
+      "where": "discrepancy dogood_minigrant_contact claim 1",
+      "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
+      "verified_on": "2026-12-05",
+      "text": "We encourage you to reach out to Program Coordinator, Juliana White (jwhite41@umd.edu) to request support or consult the Disbursement 101 Guide.",
+      "status": "matched"
+    },
+    {
+      "where": "discrepancy dogood_minigrant_contact claim 2",
+      "url": "https://dogood.umd.edu/contact-dgi",
+      "verified_on": "2026-12-05",
+      "text": "Mini-Grants ccurtis5@umd.edu [Catherine Curtis]",
+      "status": "matched"
+    },
+    {
+      "where": "discrepancy hatchery_cs_requirement claim 1",
+      "url": "https://www.hatchery.umd.edu/faqs",
+      "verified_on": "2026-12-05",
+      "text": "Do all of my team members have to be current UMD students? No. At least one team member must be a Computer Science student at the University of Maryland.",
+      "status": "matched"
+    },
+    {
+      "where": "discrepancy hatchery_cs_requirement claim 2",
+      "url": "https://www.hatchery.umd.edu/apply",
+      "verified_on": "2026-12-05",
+      "text": "At least one team member must be a current degree-seeking student at the University of Maryland.",
+      "status": "matched"
+    },
+    {
+      "where": "discrepancy hatchery_tech_only claim 1",
+      "url": "https://www.hatchery.umd.edu/faqs",
+      "verified_on": "2026-12-05",
+      "text": "Do you only fund tech startups? Yes, but we have a broad definition of “tech.”",
+      "status": "matched"
+    },
+    {
+      "where": "discrepancy hatchery_tech_only claim 2",
+      "url": "https://www.hatchery.umd.edu/apply",
+      "verified_on": "2026-12-05",
+      "text": "Preference will be given to technology companies.",
+      "status": "matched"
+    },
+    {
+      "where": "discrepancy hatchery_team_count claim 1",
+      "url": "https://www.hatchery.umd.edu/about-hatchery",
+      "verified_on": "2026-12-05",
+      "text": "A maximum of four teams are selected to join the Hatchery each year.",
+      "status": "matched"
+    },
+    {
+      "where": "discrepancy hatchery_team_count claim 2",
+      "url": "https://www.hatchery.umd.edu/news/umd-cs-announces-hatchery-teams-for-2026-2027",
+      "verified_on": "2026-12-05",
+      "text": "The University of Maryland’s Department of Computer Science has selected five student teams, Pinloop, NexFlow, Shelf, Simulace and PulseFi, for the 2026-2027 academic year of the Mokhtarzada Hatchery Program.",
+      "status": "matched"
+    },
+    {
+      "where": "discrepancy hatchery_latest_cohort claim 1",
+      "url": "https://www.hatchery.umd.edu/about-hatchery",
+      "verified_on": "2026-12-05",
+      "text": "The most recent cohort of student startups joined the Mokhtarzada Hatchery in Fall 2025. Application rounds for 2025-2026 is now closed.",
+      "status": "matched"
+    },
+    {
+      "where": "discrepancy hatchery_latest_cohort claim 2",
+      "url": "https://www.hatchery.umd.edu/news/umd-cs-announces-hatchery-teams-for-2026-2027",
+      "verified_on": "2026-12-05",
+      "text": "The University of Maryland’s Department of Computer Science has selected five student teams, Pinloop, NexFlow, Shelf, Simulace and PulseFi, for the 2026-2027 academic year of the Mokhtarzada Hatchery Program.",
+      "status": "matched"
+    },
+    {
       "where": "discrepancy sga_product_screenshots claim 1",
       "url": "https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf",
       "verified_on": "2026-12-05",
@@ -163,6 +415,34 @@
       "status": "matched"
     },
     {
+      "where": "discrepancy tsa_stipend_per_team_or_student claim 1",
+      "url": "https://www.rhsmith.umd.edu/news/dingman-center-announces-its-terp-startup-accelerator-2023-cohort",
+      "verified_on": "2026-12-05",
+      "text": "Each student venture team will also receive a stipend of up to $5,000 and a dedicated advisor to help them grow their businesses.",
+      "status": "matched"
+    },
+    {
+      "where": "discrepancy tsa_stipend_per_team_or_student claim 2",
+      "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+      "verified_on": "2026-12-05",
+      "text": "Currently enrolled and matriculating student entrepreneurs are eligible to participate in our Terp Startup Accelerator, where they receive a stipend of up to $5,000 to work on their business for eight weeks over the summer.",
+      "status": "matched"
+    },
+    {
+      "where": "discrepancy tsa_eligibility_wording claim 1",
+      "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+      "verified_on": "2026-12-05",
+      "text": "Currently enrolled and matriculating student entrepreneurs are eligible to participate in our Terp Startup Accelerator, where they receive a stipend of up to $5,000 to work on their business for eight weeks over the summer.",
+      "status": "matched"
+    },
+    {
+      "where": "discrepancy tsa_eligibility_wording claim 2",
+      "url": "https://innovate.umd.edu/resources/terpstartupaccelerator",
+      "verified_on": "2026-12-05",
+      "text": "Students who have not completed Dingman Jumpstart or New Venture Practicum may apply. These students must have conducted initial customer discovery.",
+      "status": "matched"
+    },
+    {
       "where": "fund dingman_efund strings_attached 1",
       "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
       "verified_on": "2026-12-05",
@@ -174,6 +454,90 @@
       "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
       "verified_on": "2026-12-05",
       "text": "This funding can be in addition to any grants received through Fearless Founders funding.",
+      "status": "matched"
+    },
+    {
+      "where": "fund dogood_minigrant payout",
+      "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
+      "verified_on": "2026-12-05",
+      "text": "Mini-Grant recipients can receive funding three different ways. The options for disbursement are: Student Organization USource: This is the best option for student organizations that are SGA and SORC recognized and have been approved for prior SGA funding. For this option, your organization already needs to have a USource account number that you would use to receive your Mini-Grant funds. This method usually takes 1-2 weeks after you submit the correct paperwork to receive your grant. State-Issued Check: This is the best option for individual students, unregistered student organizations, or teams that work with a larger nonprofit. This is the method that the Do Good Institute staff can help guide students or teams to create. For this option, your organization needs an EIN (Employer Identification Number), a W9 Tax form, and a mailing address in order to receive a state-issued check. You also need to have a bank account in the name of the organization or business (not an individual team member) that you can use to cash the check. This method usually takes 6-8 weeks after you submit the correct paperwork to receive your grant. Sponsoring Office USource: This is the best option for recipients that work with a UMD office or department. For this option, you need to work closely with a department or office on campus that has a USource account (previously KFS account) and is willing to receive and manage the funds on your behalf. You must discuss this option with an advisor and/or the business manager of that office to make sure there is an understanding of how you will manage your Mini-Grant funds through their office. This method usually takes 1-2 weeks after you submit the correct paperwork to receive your grant.",
+      "status": "matched"
+    },
+    {
+      "where": "fund dogood_minigrant strings_attached 1",
+      "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
+      "verified_on": "2026-12-05",
+      "text": "Mini-Grants funds cannot be used for the following: students’ personal educational costs (such as tuition, textbooks, personal computers, or other supplies), business meals or entertainment, salaries/wages, or direct donations to another organization.",
+      "status": "matched"
+    },
+    {
+      "where": "fund dogood_minigrant strings_attached 2",
+      "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
+      "verified_on": "2026-12-05",
+      "text": "After implementing their proposal, awardees submit a report detailing their impact, accomplishments, outcomes, and lessons learned.",
+      "status": "matched"
+    },
+    {
+      "where": "fund dogood_minigrant strings_attached 3",
+      "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
+      "verified_on": "2026-12-05",
+      "text": "May 11, 2027: Grantee Final Impact Reports Due",
+      "status": "matched"
+    },
+    {
+      "where": "fund dogood_minigrant strings_attached 4",
+      "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
+      "verified_on": "2026-12-05",
+      "text": "October 9, 2026: Mandatory In-Person Grantee Orientation",
+      "status": "matched"
+    },
+    {
+      "where": "fund dogood_minigrant strings_attached 5",
+      "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
+      "verified_on": "2026-12-05",
+      "text": "Award recipients authorize the Do Good Institute to edit and publish project information, team member details, and related media and impact content for promotional purposes.",
+      "status": "matched"
+    },
+    {
+      "where": "fund dogood_minigrant strings_attached 6",
+      "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
+      "verified_on": "2026-12-05",
+      "text": "The Do Good Institute has authority to determine eligibility for all submissions.",
+      "status": "matched"
+    },
+    {
+      "where": "fund hatchery payout",
+      "url": "https://www.hatchery.umd.edu/faqs",
+      "verified_on": "2026-12-05",
+      "text": "Do we need to incorporate before applying? No. However, you will need to before you can receive funding.",
+      "status": "matched"
+    },
+    {
+      "where": "fund hatchery strings_attached 1",
+      "url": "https://www.hatchery.umd.edu/faqs",
+      "verified_on": "2026-12-05",
+      "text": "Our accelerator does not take equity from founding teams, but does require them to sign a pledge to “pay it forward” if/when their company has liquidity.",
+      "status": "matched"
+    },
+    {
+      "where": "fund hatchery strings_attached 2",
+      "url": "https://www.hatchery.umd.edu/faqs",
+      "verified_on": "2026-12-05",
+      "text": "We offer grants up to $10,000 per team per year. We do not take equity for the grants and, as such, they are not an investment.",
+      "status": "matched"
+    },
+    {
+      "where": "fund hatchery strings_attached 3",
+      "url": "https://www.hatchery.umd.edu/faqs",
+      "verified_on": "2026-12-05",
+      "text": "Teams must engage in Hatchery programs and events, as well as actively share and learn with other founders in the program. Additionally, teams are required to meet bi-weekly with the mentors and attend other Hatchery events throughout the year.",
+      "status": "matched"
+    },
+    {
+      "where": "fund hatchery strings_attached 4",
+      "url": "https://www.hatchery.umd.edu/news/umd-cs-announces-hatchery-teams-for-2026-2027",
+      "verified_on": "2026-12-05",
+      "text": "Each team is expected to present its progress at the program’s annual showcase at the end of the spring semester.",
       "status": "matched"
     },
     {
@@ -195,6 +559,41 @@
       "url": "https://umdsgafinance.weebly.com/faqs.html",
       "verified_on": "2026-12-05",
       "text": "The primary beneficiaries must be University of Maryland, College Park undergraduate students. At least 51% of the primary beneficiaries must be undergraduate students.",
+      "status": "matched"
+    },
+    {
+      "where": "fund terp_startup_accelerator strings_attached 1",
+      "url": "https://innovate.umd.edu/students",
+      "verified_on": "2026-12-05",
+      "text": "Currently enrolled and matriculating student entrepreneurs are eligible to participate in the Dingman-Lamone Center's Terp Startup Accelerator, where student entrepreneurs can receive a stipend of up to $5,000 to work on their business for eight weeks over the summer. Additionally, student entrepreneurs who advance in our Pitch Dingman Competition may compete for a share of $150,000 in total funding. All funding is non-dilutive.",
+      "status": "matched"
+    },
+    {
+      "where": "fund terp_startup_accelerator strings_attached 2",
+      "url": "https://innovate.umd.edu/resources/dingman",
+      "verified_on": "2026-12-05",
+      "text": "Student entrepreneurs who apply and are accepted into the Dingman-Lamone Center’s Terp Startup Accelerator program will receive access to coworking space in addition to a cash stipend of up to $5,000, access to workshops, mentors and more.",
+      "status": "matched"
+    },
+    {
+      "where": "fund terp_startup_accelerator strings_attached 3",
+      "url": "https://innovate.umd.edu/resources/terpstartupaccelerator",
+      "verified_on": "2026-12-05",
+      "text": "Terp Startup Accelerator is a summer program that helps student entrepreneurs make progress on their startup for eight weeks in the summer in lieu of an internship.",
+      "status": "matched"
+    },
+    {
+      "where": "fund terp_startup_accelerator strings_attached 4",
+      "url": "https://innovate.umd.edu/resources/terpstartupaccelerator",
+      "verified_on": "2026-12-05",
+      "text": "During the Terp Startup Accelerator, students attend mandatory workshops covering topics including marketing, funding, startup finance and more.",
+      "status": "matched"
+    },
+    {
+      "where": "fund terp_startup_accelerator strings_attached 5",
+      "url": "https://www.rhsmith.umd.edu/news/terp-startup-accelerator-celebrates-decade-helping-student-entrepreneurs",
+      "verified_on": "2026-12-05",
+      "text": "The intense, eight-week program helps student entrepreneurs hone their business plans and build or pivot their ventures, culminating in a final Demo Day pitch and startup showcase.",
       "status": "matched"
     }
   ]
