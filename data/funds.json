@@ -183,6 +183,454 @@
     "verified_on": "2026-12-05"
   },
   {
+    "id": "dingman_spark_fund",
+    "name": "Dingman Spark Fund",
+    "office_id": "dingman",
+    "level": "umd",
+    "kind": "grant",
+    "status": "listed",
+    "listed_reason": "Funds student groups' entrepreneurship events and programs.",
+    "takes_equity": false,
+    "summary": "A small supplementary grant from the Dingman-Lamone Center that supports student groups in organizing events and programs related to entrepreneurship.",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+    "verified_on": "2026-12-05"
+  },
+  {
+    "id": "dingman_center_angels",
+    "name": "Dingman Center Angels",
+    "office_id": "dingman",
+    "level": "umd",
+    "kind": "investment",
+    "status": "listed",
+    "listed_reason": "Invests in mid-Atlantic companies that already show early traction.",
+    "amount_min": 100000,
+    "amount_max": 250000,
+    "takes_equity": true,
+    "summary": "A Maryland-based angel investment group that typically invests $100,000 to $250,000 in growth seed and early-stage companies, mostly in the mid-Atlantic.",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/dingman-center-angels",
+    "strings_attached": [
+      {
+        "text": "Investments come as preferred stock or convertible notes.",
+        "quote": {
+          "text": "$100K to $1M in series A preferred stock or convertible note",
+          "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/dingman-center-angels",
+          "page_title": "Dingman Center Angels | Robert H. Smith School of Business",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ],
+    "verified_on": "2026-12-05"
+  },
+  {
+    "id": "stewart_dugal_fellowships",
+    "name": "Kathryn Stewart and Dugal Impact Fellowships",
+    "office_id": "dingman",
+    "level": "umd",
+    "kind": "stipend",
+    "status": "listed",
+    "listed_reason": "Pays a summer internship stipend in place of a startup's salary.",
+    "amount_max": 5000,
+    "takes_equity": false,
+    "summary": "Fellowships that pay up to $5,000 as a summer internship salary to UMD undergraduates who intern at a qualifying startup.",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-center/initiatives-programs/stewart-dugal-fellowships",
+    "strings_attached": [
+      {
+        "text": "The student has to secure the internship with a qualifying startup.",
+        "quote": {
+          "text": "To be selected for a Stewart or Dugal Impact Fellowship, students must leverage their personal resources and efforts in collaboration with the Dingman-Lamone Center for Entrepreneurship to secure a summer internship with VC- or angel-funded startups OR early-stage social enterprises.",
+          "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-center/initiatives-programs/stewart-dugal-fellowships",
+          "page_title": "Kathryn Stewart and Dugal Impact Fellowships | Robert H. Smith School of Business",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ],
+    "verified_on": "2026-12-05"
+  },
+  {
+    "id": "fearless_founders_seed_funding",
+    "name": "Fearless Founders seed funding",
+    "office_id": "dingman",
+    "level": "umd",
+    "kind": "grant",
+    "status": "listed",
+    "listed_reason": "Tied to completing the New Venture Practicum course.",
+    "takes_equity": false,
+    "summary": "Seed funding that students from the Fearless Founders New Venture Practicum course become eligible for after finishing the course.",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/new-venture-practicum",
+    "verified_on": "2026-12-05"
+  },
+  {
+    "id": "umd_sustainability_fund",
+    "name": "University Sustainability Fund",
+    "office_id": "umd_sustainability",
+    "level": "umd",
+    "kind": "grant",
+    "status": "listed",
+    "listed_reason": "Funds campus sustainability projects that meet the Fund's criteria.",
+    "takes_equity": false,
+    "summary": "Student-fee grants for UMD projects that promote sustainability, with grants over $2,000 and mini-grants under $2,000.",
+    "url": "https://sustainability.umd.edu/sustainability-fund",
+    "verified_on": "2026-12-05"
+  },
+  {
+    "id": "maryland_momentum_fund",
+    "name": "Maryland Momentum Fund",
+    "office_id": "usm",
+    "level": "state",
+    "kind": "investment",
+    "status": "listed",
+    "listed_reason": "Seed investment for technology ventures. Terms not yet reviewed.",
+    "takes_equity": true,
+    "summary": "A University System of Maryland fund that puts early-stage seed investment into promising technology ventures from USM institutions and their students, faculty or graduates.",
+    "url": "https://momentum.usmd.edu/",
+    "verified_on": "2026-12-05"
+  },
+  {
+    "id": "usm_launch_fund",
+    "name": "USM Launch Fund",
+    "office_id": "usm",
+    "level": "state",
+    "kind": "grant",
+    "status": "listed",
+    "listed_reason": "Not yet reviewed. The fund's own page could not be read.",
+    "amount_max": 50000,
+    "takes_equity": true,
+    "summary": "A University System of Maryland program that offers early-stage entrepreneurs grants and investments, from microgrants under $2,000 to awards of generally up to $50,000.",
+    "url": "https://www.usmd.edu/launch/",
+    "strings_attached": [
+      {
+        "text": "Some awards are investments, which are dilutive. Grants are non-dilutive.",
+        "quote": {
+          "text": "This capital is flexible and early, in the form of grants (non-dilutive) and investments (dilutive) ranging from less than $2,000 microgrants to grants and investments of generally up to $50,000.",
+          "url": "https://innovate.umd.edu/students",
+          "page_title": "Students | University of Maryland Innovation Gateway",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ],
+    "verified_on": "2026-12-05"
+  },
+  {
+    "id": "discovery_fund",
+    "name": "Discovery Fund",
+    "office_id": "umd_innovation",
+    "level": "umd",
+    "kind": "investment",
+    "status": "listed",
+    "listed_reason": "Needs a company located, or willing to locate, in Prince George's County.",
+    "amount_max": 150000,
+    "takes_equity": true,
+    "summary": "A University of Maryland early-stage fund that makes investments of up to $150,000 and grants of up to $75,000 a year to technology companies in Prince George's County.",
+    "url": "https://innovate.umd.edu/resources/discoveryfund",
+    "strings_attached": [
+      {
+        "text": "The investment side is dilutive: preferred equity, convertible debt or SAFEs.",
+        "quote": {
+          "text": "Preferred equity, convertible debt, SAFE’s etc.",
+          "url": "https://innovate.umd.edu/resources/discoveryfund",
+          "page_title": "Discovery Fund | University of Maryland Innovation Gateway",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ],
+    "verified_on": "2026-12-05"
+  },
+  {
+    "id": "chesapeake_bay_seed_capital_fund",
+    "name": "Chesapeake Bay Seed Capital Fund",
+    "office_id": "cbscf",
+    "level": "umd",
+    "kind": "investment",
+    "status": "listed",
+    "listed_reason": "Needs a seed-stage company past prototype that helps the Chesapeake Bay.",
+    "amount_max": 150000,
+    "takes_equity": true,
+    "summary": "An early-stage investment fund that backs startups developing technologies that aid in the restoration of the Chesapeake Bay, with initial investments of up to $150,000.",
+    "url": "https://cbscf.umd.edu/",
+    "strings_attached": [
+      {
+        "text": "The money is dilutive capital.",
+        "quote": {
+          "text": "The fund provides access to dilutive capital to qualified companies and projects as described below:",
+          "url": "https://cbscf.umd.edu/",
+          "page_title": "Chesapeake Bay Seed Capital Fund",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ],
+    "verified_on": "2026-12-05"
+  },
+  {
+    "id": "mtech_impact_seed_fund",
+    "name": "Mtech Impact Seed Fund",
+    "office_id": "mtech",
+    "level": "umd",
+    "kind": "grant",
+    "status": "listed",
+    "listed_reason": "Goes to students in Idea Factory programs, aimed at Hinman CEOs.",
+    "amount_min": 500,
+    "amount_max": 5000,
+    "takes_equity": false,
+    "summary": "Grants of $500 to $5,000 for students in Idea Factory programs who present business plans for new companies that benefit society.",
+    "url": "https://ideafactory.umd.edu/learning/impact-seed-fund",
+    "verified_on": "2026-12-05"
+  },
+  {
+    "id": "mips",
+    "name": "Maryland Industrial Partnerships (MIPS)",
+    "office_id": "mips",
+    "level": "umd",
+    "kind": "grant",
+    "status": "listed",
+    "listed_reason": "Needs a company and a faculty member to file one proposal together.",
+    "amount_max": 100000,
+    "takes_equity": false,
+    "summary": "Grants of up to $100,000 per phase, matched by a company, for university research projects that help the company develop a new product.",
+    "url": "https://mips.umd.edu/",
+    "strings_attached": [
+      {
+        "text": "The participating company has to match the funding.",
+        "quote": {
+          "text": "MIPS provides the funding for the university side, matched by the participating company.",
+          "url": "https://mips.umd.edu/",
+          "page_title": "Maryland Industrial Partnerships (MIPS): Home",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ],
+    "verified_on": "2026-12-05"
+  },
+  {
+    "id": "mei2_energy_seed_grant",
+    "name": "MEI2 Energy Seed Grant",
+    "office_id": "mei2",
+    "level": "umd",
+    "kind": "grant",
+    "status": "listed",
+    "listed_reason": "Eligible applicants are faculty and Maryland companies commercializing faculty inventions.",
+    "amount_max": 100000,
+    "takes_equity": false,
+    "summary": "Seed grants with a ceiling of $100,000, and up to $200,000 for follow-on awards, that move university energy research toward prototype demonstrations.",
+    "url": "https://energy.umd.edu/energy-seed-grant",
+    "verified_on": "2026-12-05"
+  },
+  {
+    "id": "dogood_challenge",
+    "name": "Do Good Challenge",
+    "office_id": "dogood",
+    "level": "umd",
+    "kind": "prize",
+    "status": "listed",
+    "listed_reason": "A competition prize for student-led teams with a clear social or environmental impact.",
+    "amount_max": 10000,
+    "takes_equity": false,
+    "summary": "An annual pitch competition where student-led teams compete for $10,000, $5,000 and $2,500 prizes, with $40,000 awarded in total this year.",
+    "url": "https://dogood.umd.edu/research-impact/projects/do-good-challenge",
+    "strings_attached": [
+      {
+        "text": "Winners must submit tax and account paperwork before a prize is paid.",
+        "quote": {
+          "text": "Applicants will be required to provide appropriate documentation to receive prize award payments, which typically include W-9s, EINs, and/or KFS account numbers.",
+          "url": "https://dogood.umd.edu/research-impact/projects/do-good-challenge",
+          "page_title": "Do Good Challenge | Do Good Institute",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ],
+    "verified_on": "2026-12-05"
+  },
+  {
+    "id": "dogood_accelerator_fellows",
+    "name": "Do Good Accelerator Fellows",
+    "office_id": "dogood",
+    "level": "umd",
+    "kind": "stipend",
+    "status": "listed",
+    "listed_reason": "Pays a stipend for working 5 hours a week at the Do Good Accelerator.",
+    "amount_min": 2000,
+    "amount_max": 2000,
+    "takes_equity": false,
+    "summary": "A semester-long Do Good Institute program with coaching and workspace that pays Fall Fellows a $2,000 stipend.",
+    "url": "https://dogood.umd.edu/research-impact/projects/accelerator-fellows",
+    "strings_attached": [
+      {
+        "text": "Fall Fellows work 5 hours a week at the Do Good Accelerator, and the stipend is paid on completion.",
+        "quote": {
+          "text": "Fall Fellows are required to work 5-hours each week at the Do Good Accelerator and will receive a $2,000 stipend upon successful completion of their fellowship.",
+          "url": "https://dogood.umd.edu/research-impact/projects/accelerator-fellows",
+          "page_title": "Accelerator Fellows | Do Good Institute",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ],
+    "verified_on": "2026-12-05"
+  },
+  {
+    "id": "spire",
+    "name": "SPIRE summer research award",
+    "office_id": "our",
+    "level": "umd",
+    "kind": "stipend",
+    "status": "listed",
+    "listed_reason": "Funds faculty-mentored summer research and cannot be combined with other UMD summer funding.",
+    "amount_min": 3000,
+    "amount_max": 3000,
+    "takes_equity": false,
+    "summary": "A $3,000 award for UMD undergraduates to run a self-designed, faculty-mentored research project over eight weeks of summer 2027.",
+    "url": "https://our.umd.edu/spire",
+    "strings_attached": [
+      {
+        "text": "Cannot be combined with summer funding from another UMD program.",
+        "quote": {
+          "text": "You may not receive summer funding from both SPIRE and another UMD program.",
+          "url": "https://our.umd.edu/spire",
+          "page_title": "SPIRE - STUDENT PROP INNOV&RESEARCH EXP",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "Cannot be combined with a wage for the same research project.",
+        "quote": {
+          "text": "You may not receive SPIRE funding and a wage for your work on a single research project.",
+          "url": "https://our.umd.edu/spire",
+          "page_title": "SPIRE - STUDENT PROP INNOV&RESEARCH EXP",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ],
+    "verified_on": "2026-12-05"
+  },
+  {
+    "id": "umd_icorps",
+    "name": "UMD I-Corps",
+    "office_id": "umd_icorps",
+    "level": "umd",
+    "kind": "in_kind",
+    "status": "listed",
+    "listed_reason": "Free training, no cash. The $50,000 national grant needs NSF lineage or a Hub nomination.",
+    "takes_equity": false,
+    "summary": "A free NSF-backed customer-discovery training program at UMD for researchers, students and technology entrepreneurs.",
+    "url": "https://icorps.umd.edu/",
+    "verified_on": "2026-12-05"
+  },
+  {
+    "id": "tedco_funds",
+    "name": "TEDCO funds",
+    "office_id": "tedco",
+    "level": "state",
+    "kind": "investment",
+    "status": "listed",
+    "listed_reason": "Invests in Maryland-based technology companies. Fund terms not yet reviewed.",
+    "takes_equity": true,
+    "summary": "The Maryland state agency whose mission is to provide early investment in Maryland-based technology companies.",
+    "url": "https://www.tedcomd.com/",
+    "verified_on": "2026-12-05"
+  },
+  {
+    "id": "msac_grants_for_artists",
+    "name": "Maryland State Arts Council Grants for Artists",
+    "office_id": "msac",
+    "level": "state",
+    "kind": "grant",
+    "status": "listed",
+    "listed_reason": "Not open to anyone enrolled in a degree program.",
+    "amount_min": 2500,
+    "amount_max": 2500,
+    "takes_equity": false,
+    "summary": "Annual $2,500 grants for independent Maryland artists to support their working or living expenses.",
+    "url": "https://msac.org/programs/grants-artists/grants-artists",
+    "verified_on": "2026-12-05"
+  },
+  {
+    "id": "sbir_sttr",
+    "name": "SBIR and STTR (America's Seed Fund)",
+    "office_id": "sba_sbir",
+    "level": "federal",
+    "kind": "grant",
+    "status": "listed",
+    "listed_reason": "Needs a for-profit U.S. company owned and controlled by U.S. citizens or permanent residents.",
+    "takes_equity": false,
+    "summary": "Federal equity-free funding for American small businesses to develop technology, awarded in Phase I and Phase II through participating agencies.",
+    "url": "https://www.sbir.gov/",
+    "verified_on": "2026-12-05"
+  },
+  {
+    "id": "venturewell_eteam",
+    "name": "VentureWell E-Team Program",
+    "office_id": "venturewell",
+    "level": "external",
+    "kind": "grant",
+    "status": "listed",
+    "listed_reason": "Needs a team with a faculty advisor, and the grant is paid to the university.",
+    "amount_max": 25000,
+    "takes_equity": false,
+    "summary": "Up to $25,000 in non-dilutive grants, plus training and mentorship, for student invention teams with a faculty advisor.",
+    "url": "https://venturewell.org/e-team-program/",
+    "strings_attached": [
+      {
+        "text": "The grant is paid to your university, not to the team.",
+        "quote": {
+          "text": "VentureWell grants are awarded to colleges and universities, not directly to individuals and/or ventures.",
+          "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/",
+          "page_title": "E-Team Program Frequently Asked Questions - VentureWell",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ],
+    "verified_on": "2026-12-05"
+  },
+  {
+    "id": "nasa_human_lander_challenge",
+    "name": "NASA Human Lander Challenge",
+    "office_id": "nasa_hulc",
+    "level": "federal",
+    "kind": "prize",
+    "status": "listed",
+    "listed_reason": "The 2027 topic is lunar communications, and prizes are paid to the university.",
+    "amount_max": 9000,
+    "takes_equity": false,
+    "summary": "A NASA competition for college teams in which up to 12 finalist teams receive $9,000 and the top three teams share an $18,000 prize purse.",
+    "url": "https://hulc.nianet.org/",
+    "strings_attached": [
+      {
+        "text": "Prizes are mailed to a college or university address, never to team members.",
+        "quote": {
+          "text": "Mailing address for prizes/awards: Must be a college / university address.",
+          "url": "https://hulc.nianet.org/wp-content/uploads/2027-Human-Lander-Challenge-Phase-1-Guidelines.pdf",
+          "page_title": "2027 HUMAN LANDER CHALLENGE PHASE 1 GUIDELINES",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ],
+    "verified_on": "2026-12-05"
+  },
+  {
+    "id": "dorm_room_fund",
+    "name": "Dorm Room Fund",
+    "office_id": "dorm_room_fund",
+    "level": "external",
+    "kind": "investment",
+    "status": "listed",
+    "listed_reason": "An equity investment that takes 3% of the company.",
+    "amount_min": 90000,
+    "amount_max": 500000,
+    "takes_equity": true,
+    "summary": "An investor that writes first checks of $90K to $500K to current students and recent alumni in exchange for 3% of the company.",
+    "url": "https://www.dormroomfund.com/",
+    "strings_attached": [
+      {
+        "text": "Takes 3% of the company.",
+        "quote": {
+          "text": "We invest for 3% of your company, less than half of what most accelerators and early-stage programs take. Check sizes range from $90K to $500K, and we are often the first money in.",
+          "url": "https://www.dormroomfund.com/how",
+          "page_title": "Dorm Room Fund | How we work",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ],
+    "verified_on": "2026-12-05"
+  },
+  {
     "id": "pitch_dingman",
     "name": "Pitch Dingman Competition",
     "office_id": "dingman",

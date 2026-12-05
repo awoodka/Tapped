@@ -185,6 +185,7 @@ export default {
     {
       id: "dogood_challenge_total",
       topic: "Do Good Challenge total prize money",
+      fund_id: "dogood_challenge",
       claims: [
         {
           value: "More than $20,000, per the Innovate UMD Fund It page",

@@ -458,17 +458,5 @@ export default {
         },
       ],
     },
-    {
-      id: "listed_dogood_challenge_prize_total",
-      topic: "Total prize money at the Do Good Challenge",
-      fund_id: "dogood_challenge",
-      claims: [
-        {
-          value: "A share of more than $20,000, per the UMD Innovation Gateway Fund It page",
-          quote: FUND_IT("The Challenge culminates in a Finals event where six teams pitch their project or venture and the impact they've made for the chance to win a share of more than $20,000."),
-        },
-        { value: "$40,000 in total this year, per the Do Good Institute", quote: CHALLENGE("This year, a total of $40,000 will be awarded during the Do Good Challenge!") },
-      ],
-    },
   ],
 } satisfies Fragment;

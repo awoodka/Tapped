@@ -1,11 +1,11 @@
 {
   "checked_on": "2026-12-05",
-  "pages": 31,
+  "pages": 42,
   "totals": {
-    "checked": 107,
-    "matched": 107,
+    "checked": 124,
+    "matched": 118,
     "changed": 0,
-    "unreachable": 0
+    "unreachable": 6
   },
   "results": [
     {
@@ -342,42 +342,48 @@
       "url": "https://calendar.google.com/calendar/htmlembed?src=sgafinancecommittee%40umd.edu&ctz=America/New_York&mode=AGENDA&dates=20270201/20270301",
       "verified_on": "2026-12-05",
       "text": "Wed Feb 3, 2027 Spring 1: Funding application open",
-      "status": "matched"
+      "status": "unreachable",
+      "error": "HTTP 429 for https://calendar.google.com/calendar/htmlembed?src=sgafinancecommittee%40umd.edu&ctz=America/New_York&mode=AGENDA&dates=20270201/20270301"
     },
     {
       "where": "calendar sga_spring1_deadline_2027",
       "url": "https://calendar.google.com/calendar/htmlembed?src=sgafinancecommittee%40umd.edu&ctz=America/New_York&mode=AGENDA&dates=20270201/20270301",
       "verified_on": "2026-12-05",
       "text": "Wed Feb 10, 2027 Spring 1: Funding application open",
-      "status": "matched"
+      "status": "unreachable",
+      "error": "HTTP 429 for https://calendar.google.com/calendar/htmlembed?src=sgafinancecommittee%40umd.edu&ctz=America/New_York&mode=AGENDA&dates=20270201/20270301"
     },
     {
       "where": "calendar sga_march_opens_2027",
       "url": "https://calendar.google.com/calendar/htmlembed?src=sgafinancecommittee%40umd.edu&ctz=America/New_York&mode=AGENDA&dates=20270301/20270401",
       "verified_on": "2026-12-05",
       "text": "Wed Mar 3, 2027 Spring 3: Funding application open",
-      "status": "matched"
+      "status": "unreachable",
+      "error": "HTTP 429 for https://calendar.google.com/calendar/htmlembed?src=sgafinancecommittee%40umd.edu&ctz=America/New_York&mode=AGENDA&dates=20270301/20270401"
     },
     {
       "where": "calendar sga_march_deadline_2027",
       "url": "https://calendar.google.com/calendar/htmlembed?src=sgafinancecommittee%40umd.edu&ctz=America/New_York&mode=AGENDA&dates=20270301/20270401",
       "verified_on": "2026-12-05",
       "text": "Wed Mar 10, 2027 Spring 3: Funding application open",
-      "status": "matched"
+      "status": "unreachable",
+      "error": "HTTP 429 for https://calendar.google.com/calendar/htmlembed?src=sgafinancecommittee%40umd.edu&ctz=America/New_York&mode=AGENDA&dates=20270301/20270401"
     },
     {
       "where": "calendar sga_april_opens_2027",
       "url": "https://calendar.google.com/calendar/htmlembed?src=sgafinancecommittee%40umd.edu&ctz=America/New_York&mode=AGENDA&dates=20270401/20270501",
       "verified_on": "2026-12-05",
       "text": "Wed Apr 7, 2027 Spring 3 & Beginning FY28",
-      "status": "matched"
+      "status": "unreachable",
+      "error": "HTTP 429 for https://calendar.google.com/calendar/htmlembed?src=sgafinancecommittee%40umd.edu&ctz=America/New_York&mode=AGENDA&dates=20270401/20270501"
     },
     {
       "where": "calendar sga_april_deadline_2027",
       "url": "https://calendar.google.com/calendar/htmlembed?src=sgafinancecommittee%40umd.edu&ctz=America/New_York&mode=AGENDA&dates=20270401/20270501",
       "verified_on": "2026-12-05",
       "text": "Wed Apr 14, 2027 Spring 3 & Beginning FY28",
-      "status": "matched"
+      "status": "unreachable",
+      "error": "HTTP 429 for https://calendar.google.com/calendar/htmlembed?src=sgafinancecommittee%40umd.edu&ctz=America/New_York&mode=AGENDA&dates=20270401/20270501"
     },
     {
       "where": "discrepancy campus_winter_closure_end claim 1",
@@ -489,6 +495,34 @@
       "url": "https://www.hatchery.umd.edu/news/umd-cs-announces-hatchery-teams-for-2026-2027",
       "verified_on": "2026-12-05",
       "text": "The University of Maryland’s Department of Computer Science has selected five student teams, Pinloop, NexFlow, Shelf, Simulace and PulseFi, for the 2026-2027 academic year of the Mokhtarzada Hatchery Program.",
+      "status": "matched"
+    },
+    {
+      "where": "discrepancy listed_dorm_room_fund_check claim 1",
+      "url": "https://innovate.umd.edu/students",
+      "verified_on": "2026-12-05",
+      "text": "Our standard investment is a $40,000 SAFE.",
+      "status": "matched"
+    },
+    {
+      "where": "discrepancy listed_dorm_room_fund_check claim 2",
+      "url": "https://www.dormroomfund.com/how",
+      "verified_on": "2026-12-05",
+      "text": "We invest for 3% of your company, less than half of what most accelerators and early-stage programs take. Check sizes range from $90K to $500K, and we are often the first money in.",
+      "status": "matched"
+    },
+    {
+      "where": "discrepancy listed_sustainability_fund_annual_amount claim 1",
+      "url": "https://innovate.umd.edu/students",
+      "verified_on": "2026-12-05",
+      "text": "Sustainability Fund provides more than $300,000 annually for projects that improve environmental performance of campus operations, create opportunities for UMD students to learn about and develop skills for sustainability, and/or involve research that meets the Fund criteria.",
+      "status": "matched"
+    },
+    {
+      "where": "discrepancy listed_sustainability_fund_annual_amount claim 2",
+      "url": "https://innovate.umd.edu/resources/sustainability-fund",
+      "verified_on": "2026-12-05",
+      "text": "Approximately $800,000 is available each fiscal year in the Sustainability Fund, so consider any ideas or initiatives you'd like to propose.",
       "status": "matched"
     },
     {
@@ -671,6 +705,97 @@
       "url": "https://www.hatchery.umd.edu/news/umd-cs-announces-hatchery-teams-for-2026-2027",
       "verified_on": "2026-12-05",
       "text": "Each team is expected to present its progress at the program’s annual showcase at the end of the spring semester.",
+      "status": "matched"
+    },
+    {
+      "where": "fund dingman_center_angels strings_attached 1",
+      "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/dingman-center-angels",
+      "verified_on": "2026-12-05",
+      "text": "$100K to $1M in series A preferred stock or convertible note",
+      "status": "matched"
+    },
+    {
+      "where": "fund stewart_dugal_fellowships strings_attached 1",
+      "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-center/initiatives-programs/stewart-dugal-fellowships",
+      "verified_on": "2026-12-05",
+      "text": "To be selected for a Stewart or Dugal Impact Fellowship, students must leverage their personal resources and efforts in collaboration with the Dingman-Lamone Center for Entrepreneurship to secure a summer internship with VC- or angel-funded startups OR early-stage social enterprises.",
+      "status": "matched"
+    },
+    {
+      "where": "fund usm_launch_fund strings_attached 1",
+      "url": "https://innovate.umd.edu/students",
+      "verified_on": "2026-12-05",
+      "text": "This capital is flexible and early, in the form of grants (non-dilutive) and investments (dilutive) ranging from less than $2,000 microgrants to grants and investments of generally up to $50,000.",
+      "status": "matched"
+    },
+    {
+      "where": "fund discovery_fund strings_attached 1",
+      "url": "https://innovate.umd.edu/resources/discoveryfund",
+      "verified_on": "2026-12-05",
+      "text": "Preferred equity, convertible debt, SAFE’s etc.",
+      "status": "matched"
+    },
+    {
+      "where": "fund chesapeake_bay_seed_capital_fund strings_attached 1",
+      "url": "https://cbscf.umd.edu/",
+      "verified_on": "2026-12-05",
+      "text": "The fund provides access to dilutive capital to qualified companies and projects as described below:",
+      "status": "matched"
+    },
+    {
+      "where": "fund mips strings_attached 1",
+      "url": "https://mips.umd.edu/",
+      "verified_on": "2026-12-05",
+      "text": "MIPS provides the funding for the university side, matched by the participating company.",
+      "status": "matched"
+    },
+    {
+      "where": "fund dogood_challenge strings_attached 1",
+      "url": "https://dogood.umd.edu/research-impact/projects/do-good-challenge",
+      "verified_on": "2026-12-05",
+      "text": "Applicants will be required to provide appropriate documentation to receive prize award payments, which typically include W-9s, EINs, and/or KFS account numbers.",
+      "status": "matched"
+    },
+    {
+      "where": "fund dogood_accelerator_fellows strings_attached 1",
+      "url": "https://dogood.umd.edu/research-impact/projects/accelerator-fellows",
+      "verified_on": "2026-12-05",
+      "text": "Fall Fellows are required to work 5-hours each week at the Do Good Accelerator and will receive a $2,000 stipend upon successful completion of their fellowship.",
+      "status": "matched"
+    },
+    {
+      "where": "fund spire strings_attached 1",
+      "url": "https://our.umd.edu/spire",
+      "verified_on": "2026-12-05",
+      "text": "You may not receive summer funding from both SPIRE and another UMD program.",
+      "status": "matched"
+    },
+    {
+      "where": "fund spire strings_attached 2",
+      "url": "https://our.umd.edu/spire",
+      "verified_on": "2026-12-05",
+      "text": "You may not receive SPIRE funding and a wage for your work on a single research project.",
+      "status": "matched"
+    },
+    {
+      "where": "fund venturewell_eteam strings_attached 1",
+      "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/",
+      "verified_on": "2026-12-05",
+      "text": "VentureWell grants are awarded to colleges and universities, not directly to individuals and/or ventures.",
+      "status": "matched"
+    },
+    {
+      "where": "fund nasa_human_lander_challenge strings_attached 1",
+      "url": "https://hulc.nianet.org/wp-content/uploads/2027-Human-Lander-Challenge-Phase-1-Guidelines.pdf",
+      "verified_on": "2026-12-05",
+      "text": "Mailing address for prizes/awards: Must be a college / university address.",
+      "status": "matched"
+    },
+    {
+      "where": "fund dorm_room_fund strings_attached 1",
+      "url": "https://www.dormroomfund.com/how",
+      "verified_on": "2026-12-05",
+      "text": "We invest for 3% of your company, less than half of what most accelerators and early-stage programs take. Check sizes range from $90K to $500K, and we are often the first money in.",
       "status": "matched"
     },
     {

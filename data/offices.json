@@ -6,6 +6,10 @@
     "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center",
     "fund_ids": [
       "dingman_efund",
+      "dingman_spark_fund",
+      "dingman_center_angels",
+      "stewart_dugal_fellowships",
+      "fearless_founders_seed_funding",
       "pitch_dingman",
       "terp_startup_accelerator"
     ]
@@ -16,7 +20,9 @@
     "email": "dogood@umd.edu",
     "url": "https://dogood.umd.edu",
     "fund_ids": [
-      "dogood_minigrant"
+      "dogood_minigrant",
+      "dogood_challenge",
+      "dogood_accelerator_fellows"
     ]
   },
   {
@@ -26,6 +32,135 @@
     "url": "https://www.hatchery.umd.edu/",
     "fund_ids": [
       "hatchery"
+    ]
+  },
+  {
+    "id": "umd_sustainability",
+    "name": "UMD Office of Sustainability",
+    "email": "sustainability@umd.edu",
+    "url": "https://sustainability.umd.edu/",
+    "fund_ids": [
+      "umd_sustainability_fund"
+    ]
+  },
+  {
+    "id": "usm",
+    "name": "University System of Maryland",
+    "url": "https://www.usmd.edu/",
+    "fund_ids": [
+      "maryland_momentum_fund",
+      "usm_launch_fund"
+    ]
+  },
+  {
+    "id": "umd_innovation",
+    "name": "UMD Office of Innovation (Innovation Gateway)",
+    "email": "innovate@umd.edu",
+    "url": "https://innovate.umd.edu/",
+    "fund_ids": [
+      "discovery_fund"
+    ]
+  },
+  {
+    "id": "cbscf",
+    "name": "Chesapeake Bay Seed Capital Fund",
+    "email": "cbscf@umd.edu",
+    "url": "https://cbscf.umd.edu/",
+    "fund_ids": [
+      "chesapeake_bay_seed_capital_fund"
+    ]
+  },
+  {
+    "id": "mtech",
+    "name": "Maryland Technology Enterprise Institute (Mtech), Idea Factory",
+    "email": "mtecheducation@umd.edu",
+    "url": "https://ideafactory.umd.edu/",
+    "fund_ids": [
+      "mtech_impact_seed_fund"
+    ]
+  },
+  {
+    "id": "mips",
+    "name": "Maryland Industrial Partnerships (MIPS)",
+    "email": "mips@umd.edu",
+    "url": "https://mips.umd.edu/",
+    "fund_ids": [
+      "mips"
+    ]
+  },
+  {
+    "id": "mei2",
+    "name": "Maryland Energy Innovation Institute (MEI2)",
+    "url": "https://energy.umd.edu/",
+    "fund_ids": [
+      "mei2_energy_seed_grant"
+    ]
+  },
+  {
+    "id": "our",
+    "name": "Office of Undergraduate Research",
+    "email": "our-office@umd.edu",
+    "url": "https://our.umd.edu/",
+    "fund_ids": [
+      "spire"
+    ]
+  },
+  {
+    "id": "umd_icorps",
+    "name": "UMD I-Corps",
+    "email": "i-corps@umd.edu",
+    "url": "https://icorps.umd.edu/",
+    "fund_ids": [
+      "umd_icorps"
+    ]
+  },
+  {
+    "id": "tedco",
+    "name": "Maryland Technology Development Corporation (TEDCO)",
+    "url": "https://www.tedcomd.com/",
+    "fund_ids": [
+      "tedco_funds"
+    ]
+  },
+  {
+    "id": "msac",
+    "name": "Maryland State Arts Council",
+    "url": "https://msac.org/",
+    "fund_ids": [
+      "msac_grants_for_artists"
+    ]
+  },
+  {
+    "id": "sba_sbir",
+    "name": "America's Seed Fund (SBIR and STTR), U.S. Small Business Administration",
+    "url": "https://www.sbir.gov/",
+    "fund_ids": [
+      "sbir_sttr"
+    ]
+  },
+  {
+    "id": "venturewell",
+    "name": "VentureWell",
+    "url": "https://venturewell.org/",
+    "fund_ids": [
+      "venturewell_eteam"
+    ]
+  },
+  {
+    "id": "nasa_hulc",
+    "name": "NASA Human Lander Challenge (National Institute of Aerospace)",
+    "email": "HuLC@nianet.org",
+    "url": "https://hulc.nianet.org/",
+    "fund_ids": [
+      "nasa_human_lander_challenge"
+    ]
+  },
+  {
+    "id": "dorm_room_fund",
+    "name": "Dorm Room Fund",
+    "url": "https://www.dormroomfund.com/",
+    "fund_ids": [
+      "dorm_room_fund"
     ]
   },
   {
