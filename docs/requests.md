@@ -11,7 +11,7 @@ Requests between the data agent and the product agent. Alex decides each one. No
 
 **The gap.** The contract defines `lead_time_days` as "true when cost.needed_by is at least `days` after as_of". SGA counts from the budget deadline, which is later than `as_of`. On `as_of` 2026-12-05 the next SGA deadline is 2027-02-10, so SGA can pay for dates from 2027-03-12 on. A cost needed on 2027-03-01 passes the current condition but breaks the real rule, which is a false green.
 
-**Proposed change.** `lead_time_days` is true when `cost.needed_by` is at least `days` after the fund's next `deadline` entry in `calendar.json` on or after `as_of`. If the fund has no such deadline, it falls back to `as_of`. No type changes, only the comment and the engine.
+**Proposed change.** `lead_time_days` is true when `cost.needed_by` is at least `days` after the fund's earliest `deadline` or `window_closes` entry in `calendar.json` on or after `as_of`. If the fund has no such entry, it falls back to `as_of`. The earliest entry gives the most lead time a student could get, so this removes false greens without adding wrong reds. No type changes, only the comment and the engine.
 
 **Until then.** Both SGA lead-time rules are `requires` rules. Under the current reading they only fail costs that are too soon under either reading, so they never give a wrong red. The demo's SGA green line should use a `needed_by` on or after 2027-03-12 so it is right under both readings.
 
@@ -37,9 +37,9 @@ kind: "window_opens" | "window_closes" | "deadline" | "cutoff" | "closure" | "ro
 ## 3. Confirm how engine step 4 reads "applicable"
 
 - **From:** data agent, 2026-12-05
-- **Status:** open, alignment only
+- **Status:** answered. The product engine reads step 4 the same way. No decision needed.
 
-`pipeline/validate` runs every test case through a small reference engine (`pipeline/lib/verdict.ts`) so the expected verdicts are checked before they reach you. It reads step 4 literally. If any of the fund's non-notes rules is `conflicting` or `stale`, every cost not already failed in step 3 is unknown. The non-confirmed rules are the Terp Startup Accelerator stipend rule (`stale`, the only `covers` rule of its fund) and the Pitch Dingman prize-pool rule (`conflicting`, condition `always`). In both, any reading gives the same answer. Non-confirmed `notes` rules, such as `hatchery_note_member_eligibility`, never change a verdict. If your engine reads it differently, say so here and I will match it.
+`pipeline/validate` runs every test case through a small reference engine (`pipeline/lib/verdict.ts`) so the expected verdicts are checked before they reach you. It reads step 4 literally. If any of the fund's non-notes rules is `conflicting` or `stale`, every cost not already failed in step 3 is unknown. The non-confirmed rules are the Terp Startup Accelerator stipend rule (`stale`, the only `covers` rule of its fund) and the Pitch Dingman prize-pool rule (`conflicting`, condition `team_fact enrolled_umd = true`, the same fact its `requires` rule checks). In both, any reading gives the same answer. Non-confirmed `notes` rules, such as `hatchery_note_member_eligibility`, never change a verdict. If your engine reads it differently, say so here and I will match it.
 
 ## 4. Let a known fail win over a missing input
 
