@@ -7,7 +7,8 @@ export type CostInput = "category" | "bought" | "vendor_country" | "needed_by";
 export interface ConditionContext {
   cost: CostLine;
   team: Team;
-  as_of: string;
+  // The fund's next deadline on or after as_of, or as_of when it has none (request 1).
+  lead_from: string;
 }
 
 type Of<T extends Condition["type"]> = Extract<Condition, { type: T }>;
@@ -55,8 +56,8 @@ export const conditions = {
   lead_time_days: {
     about: "cost",
     missing: (c, { cost }) => (leadTimeApplies(c, cost) && cost.needed_by == null ? ["needed_by"] : []),
-    holds: (c, { cost, as_of }) =>
-      !leadTimeApplies(c, cost) || (cost.needed_by != null && daysBetween(as_of, cost.needed_by) >= c.days),
+    holds: (c, { cost, lead_from }) =>
+      !leadTimeApplies(c, cost) || (cost.needed_by != null && daysBetween(lead_from, cost.needed_by) >= c.days),
   },
   // Stacking bans are applied across the whole plan in plan.ts, never per cost.
   not_combined_with: { about: "plan", missing: none, holds: () => false },

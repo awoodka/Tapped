@@ -252,7 +252,7 @@ test("not_combined_with applies in both directions", () => {
     calendar: ds.calendar.map((e) => (e.id === "cal_alpha_deadline" ? { ...e, date: "2027-02-15" } : e)),
   };
   const trip = cost({ id: "trip", category: "travel", item: "Train to pitch", amount: 200 });
-  const parts = cost({ id: "parts", amount: 700 });
+  const parts = cost({ id: "parts", amount: 700, needed_by: "2027-03-01" });
   const { result } = run([trip, parts], AS_OF, TEAM, lateAlpha);
   assert.equal(result.lines[0].fund_id, "fund_beta");
   assert.equal(result.lines[1].verdict, "fail");
@@ -356,4 +356,16 @@ test("a rule that already fails the cost wins over an input the builder hasn't g
   const j = judge(ds, cost({ amount: 500, vendor_country: "DE", needed_by: null }), beta, TEAM, AS_OF);
   assert.equal(j.verdict, "fail");
   assert.equal(j.reason === "rule" && j.rule.id, "beta_us_vendor");
+});
+
+test("lead time counts from the fund's next deadline, not from as_of", () => {
+  const beta = fund("fund_beta");
+  const verdictFor = (needed_by: string, data: Dataset = ds) =>
+    judge(data, cost({ amount: 500, needed_by }), beta, TEAM, AS_OF).verdict;
+  assert.equal(verdictFor("2027-02-20"), "fail");
+  assert.equal(verdictFor("2027-02-21"), "pass");
+
+  const rolling: Dataset = { ...ds, calendar: ds.calendar.filter((e) => !e.fund_ids.includes("fund_beta")) };
+  assert.equal(verdictFor("2026-12-21", rolling), "fail");
+  assert.equal(verdictFor("2026-12-22", rolling), "pass");
 });

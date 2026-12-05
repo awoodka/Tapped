@@ -1,6 +1,12 @@
 import type { CostLine, Fund, Rule } from "../../schema/types.ts";
 import { holds, missingInputs, type ConditionContext } from "./conditions.ts";
 import type { Dataset, Judgment, Team } from "./types.ts";
+import { nextWindow } from "./windows.ts";
+
+export function conditionContext(ds: Dataset, fund: Fund | null, cost: CostLine, team: Team, as_of: string): ConditionContext {
+  const deadline = fund ? nextWindow(ds, fund, as_of, null).deadline : null;
+  return { cost, team, lead_from: deadline?.date ?? as_of };
+}
 
 export function judgedRules(ds: Dataset, fund_id: string): Rule[] {
   return ds.rules.filter(
@@ -18,7 +24,7 @@ export function judge(ds: Dataset, cost: CostLine, fund: Fund, team: Team, as_of
   if (fund.status === "listed") throw new Error(`judge: fund ${fund.id} is listed, and listed funds are never judged`);
   const fund_id = fund.id;
   const rules = judgedRules(ds, fund_id);
-  const ctx: ConditionContext = { cost, team, as_of };
+  const ctx = conditionContext(ds, fund, cost, team, as_of);
 
   // Request 4: a fail can't be undone by answering more questions, so it wins over a missing input.
   const failing = rules.find((r) => missingInputs(r.condition, ctx).length === 0 && fails(r, ctx));

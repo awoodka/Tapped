@@ -1,7 +1,7 @@
 import type { CostLine, Fund, Quote, Rule } from "../../schema/types.ts";
-import { holds, missingInputs, specOf, type ConditionContext, type CostInput } from "./conditions.ts";
+import { holds, missingInputs, specOf, type CostInput } from "./conditions.ts";
 import { assertIsoDate } from "./dates.ts";
-import { judge } from "./judge.ts";
+import { conditionContext, judge } from "./judge.ts";
 import type { Dataset, Judgment, PlanInput, PlanLine, PlanNote, PlanOutput, QuoteRef, Team, Window } from "./types.ts";
 import { nextWindow } from "./windows.ts";
 
@@ -85,7 +85,8 @@ function rank(j: Judgment, coversThisCost: boolean): number {
 }
 
 // True when one of the fund's covers rules is about the cost and holds for it, as SGA's supplies rule does for parts.
-function coversThisCost(ds: Dataset, fund_id: string, ctx: ConditionContext): boolean {
+function coversThisCost(ds: Dataset, fund_id: string, cost: CostLine, team: Team, as_of: string): boolean {
+  const ctx = conditionContext(ds, ds.funds.find((f) => f.id === fund_id) ?? null, cost, team, as_of);
   return ds.rules.some(
     (r) =>
       r.fund_id === fund_id &&
@@ -228,8 +229,8 @@ function run(ds: Dataset, input: PlanInput, only?: string): PlanOutput {
   const lines = costs.map((cost, ci): PlanLine => {
     const a = assigned[ci];
     if (a) return lineFor(ds, cost, judgments[ci][a.fi], a.deadline);
-    const ctx: ConditionContext = { cost, team, as_of };
-    const score = (j: Judgment) => rank(j, j.reason === "missing_input" && coversThisCost(ds, j.fund_id, ctx));
+    const score = (j: Judgment) =>
+      rank(j, j.reason === "missing_input" && coversThisCost(ds, j.fund_id, cost, team, as_of));
     let pick: Judgment | null = null;
     for (const j of judgments[ci]) if (pick === null || score(j) < score(pick)) pick = j;
     return pick ? lineFor(ds, cost, pick, null) : unjudgedLine(cost);
@@ -288,7 +289,7 @@ function notesFor(
   assigned: (Candidate | null)[],
 ): PlanNote[] {
   const applies = (r: Rule, cost: CostLine) => {
-    const ctx = { cost, team, as_of };
+    const ctx = conditionContext(ds, ds.funds.find((f) => f.id === r.fund_id) ?? null, cost, team, as_of);
     return missingInputs(r.condition, ctx).length === 0 && holds(r.condition, ctx);
   };
   return ds.rules

@@ -43,7 +43,7 @@ Input: one cost, one fund, team facts, `as_of`. The rules considered are those w
 | `vendor_country_in` | `vendor_country` | `countries` includes `cost.vendor_country`, compared upper-case |
 | `amount_above` | nothing | `cost.amount > amount` |
 | `team_fact` | `team[fact]` | `team[fact] === equals` |
-| `lead_time_days` | `needed_by`, only when the amount gate applies | `days_between(as_of, needed_by) >= days`. When `amount_above` is set and `cost.amount <= amount_above`, the rule does not apply and the condition is true. |
+| `lead_time_days` | `needed_by`, only when the amount gate applies | `days_between(lead_from, needed_by) >= days`, where `lead_from` is the fund's next deadline on or after `as_of` (the one the line shows), or `as_of` when the fund has none (request 1). When `amount_above` is set and `cost.amount <= amount_above`, the rule does not apply and the condition is true. |
 | `not_combined_with` | n/a | Plan-level only. See below. |
 
 ## Windows (`nextWindow`)
