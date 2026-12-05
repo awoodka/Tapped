@@ -183,6 +183,63 @@
     "verified_on": "2026-12-05"
   },
   {
+    "id": "pitch_dingman",
+    "name": "Pitch Dingman Competition",
+    "office_id": "dingman",
+    "level": "umd",
+    "kind": "prize",
+    "status": "encoded",
+    "amount_min": 500,
+    "amount_max": 25000,
+    "takes_equity": false,
+    "summary": "UMD's annual venture pitch competition, run by the Dingman-Lamone Center, where student teams compete for cash prizes of $500 to $25,000 per award.",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition",
+    "payout": {
+      "method": "Paid by the University of Maryland after the winner follows the award instructions the Center sends within 2 weeks of the event",
+      "prerequisites": [
+        "Win an award",
+        "W-9 and/or EIN forms",
+        "Register the business and invoice as it, for awards of $5,000 or more"
+      ],
+      "quote": {
+        "text": "When you win an award in any track of Pitch Dingman Competition, the Dingman-Lamone Team will be in touch within 2 weeks after the event with complete instructions on how to receive the award. It is expected that winners will follow those instructions in a timely manner, and that awards will be processed and sent by the University of Maryland within the next couple months.",
+        "url": "https://drive.usercontent.google.com/download?id=1Y2DMvHv9aAfPwVinR_-3GPNNl6_pM-sG&export=download",
+        "page_title": "Rules Overview PDC 2026-27",
+        "verified_on": "2026-12-05"
+      }
+    },
+    "strings_attached": [
+      {
+        "text": "No equity. UMD describes Pitch Dingman funding as non-dilutive.",
+        "quote": {
+          "text": "Pitch Dingman Competition is an annual business competition where University of Maryland students can compete for more than $150,000 in non-dilutive funding.",
+          "url": "https://innovate.umd.edu/students",
+          "page_title": "Students | University of Maryland Innovation Gateway",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "No prize is paid without W-9 and/or EIN forms. Awards of $5,000 or more go to a registered business that invoices for them.",
+        "quote": {
+          "text": "Each team will be required to provide appropriate documentation to receive award payments, which include W-9 and/or EIN forms. No prizes will be awarded without the required forms submitted. Teams that are awarded $5000 or more in prizes are required to register the business and invoice for the funds as the business.",
+          "url": "https://drive.usercontent.google.com/download?id=1Y2DMvHv9aAfPwVinR_-3GPNNl6_pM-sG&export=download",
+          "page_title": "Rules Overview PDC 2026-27",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "Claim the award within a month. If you have not done so within 6 months or by the end of UMD's fiscal year, whichever comes first, you lose the award money.",
+        "quote": {
+          "text": "As such, it is expected that awardees will take the necessary actions to receive their awards within a month of the competition. If the necessary steps are not taken by the awardee within 6 months of the competition event or by the end of the fiscal year– whichever comes first–, then sadly the financial award can no longer be provided.",
+          "url": "https://drive.usercontent.google.com/download?id=1Y2DMvHv9aAfPwVinR_-3GPNNl6_pM-sG&export=download",
+          "page_title": "Rules Overview PDC 2026-27",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ],
+    "verified_on": "2026-12-05"
+  },
+  {
     "id": "sga_funding",
     "name": "SGA student group funding",
     "office_id": "sga_cofa",

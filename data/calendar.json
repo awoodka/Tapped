@@ -1,5 +1,61 @@
 [
   {
+    "id": "campus_winter_closure_2026_27",
+    "fund_ids": [],
+    "kind": "closure",
+    "label": "UMD winter break: the university is closed",
+    "start": "2026-12-25",
+    "end": "2027-01-01",
+    "quote": {
+      "text": "Winter Break, University Closed 12/25/2026 - 1/1/2027",
+      "url": "https://exst.umd.edu/incoming-current-visiting-students/winter-session/winter-session-academic-financial-calendars",
+      "page_title": "Academic and Financial Deadlines | University of Maryland Extended Studies",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "campus_mlk_closure_2027",
+    "fund_ids": [],
+    "kind": "closure",
+    "label": "UMD Martin Luther King Holiday: the university is closed",
+    "start": "2027-01-18",
+    "end": "2027-01-18",
+    "quote": {
+      "text": "Martin Luther King Holiday, University Closed 1/18/2027",
+      "url": "https://exst.umd.edu/incoming-current-visiting-students/winter-session/winter-session-academic-financial-calendars",
+      "page_title": "Academic and Financial Deadlines | University of Maryland Extended Studies",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "campus_spring_break_closure_2027",
+    "fund_ids": [],
+    "kind": "closure",
+    "label": "UMD spring break university holidays (Mar 15 and 16, plus Election Day observed Mar 17)",
+    "start": "2027-03-15",
+    "end": "2027-03-17",
+    "quote": {
+      "text": "Spring Break - University Holiday March 15, 2027 March 15, 2027 Spring Break - University Holiday March 16, 2027 March 16, 2027 Spring Break- Election Day** November 3, 2026 March 17, 2027",
+      "url": "https://uhr.umd.edu/employee-resources/holiday-calendar",
+      "page_title": "Holiday Calendar | University Human Resources",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "campus_memorial_day_closure_2027",
+    "fund_ids": [],
+    "kind": "closure",
+    "label": "UMD Memorial Day holiday",
+    "start": "2027-05-31",
+    "end": "2027-05-31",
+    "quote": {
+      "text": "Memorial Day May 31, 2027 May 31, 2027",
+      "url": "https://uhr.umd.edu/employee-resources/holiday-calendar",
+      "page_title": "Holiday Calendar | University Human Resources",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
     "id": "dogood_minigrant_fall2026_opens",
     "fund_ids": [
       "dogood_minigrant"
@@ -41,6 +97,36 @@
       "text": "UMD CS Announces Hatchery Teams for 2026-2027 Oct 9",
       "url": "https://www.hatchery.umd.edu/news/umd-cs-announces-hatchery-teams-for-2026-2027",
       "page_title": "UMD CS Announces Hatchery Teams for 2026-2027 — Hatchery UMD",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "pitch_spring_opens_2027",
+    "fund_ids": [
+      "pitch_dingman"
+    ],
+    "kind": "window_opens",
+    "label": "Pitch Dingman spring applications open (Quattrone Tech and Main Street tracks)",
+    "date": "2027-01-27",
+    "quote": {
+      "text": "Spring 2027: All Advanced Tracks Quattrone Tech, Main Street Tracks VIP Applications open: January 5 All Applications open: January 27",
+      "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition",
+      "page_title": "Pitch Dingman Competition | Robert H. Smith School of Business",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "pitch_spring_deadline_2027",
+    "fund_ids": [
+      "pitch_dingman"
+    ],
+    "kind": "deadline",
+    "label": "Pitch Dingman spring applications close at 11:59 p.m.",
+    "date": "2027-02-12",
+    "quote": {
+      "text": "Spring 2027: All Advanced Tracks Quattrone Tech, Main Street Tracks VIP Applications open: January 5 All Applications open: January 27 Application deadline: February 12 at 11:59 p.m.",
+      "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition",
+      "page_title": "Pitch Dingman Competition | Robert H. Smith School of Business",
       "verified_on": "2026-12-05"
     }
   },

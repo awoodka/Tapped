@@ -1,5 +1,77 @@
 [
   {
+    "id": "global_note_nra_prize_withholding",
+    "fund_id": "global",
+    "effect": "notes",
+    "condition": {
+      "type": "team_fact",
+      "fact": "international_student",
+      "equals": true
+    },
+    "message": "Prizes paid to nonresident aliens are generally withheld at 30% for federal tax, unless a treaty or the tax code exempts them.",
+    "confidence": "confirmed",
+    "quote": {
+      "text": "Use this category to report U.S. source FDAP income that is not reportable under any of the other income categories. Examples of income that may be reportable under this category are commissions, insurance proceeds, patronage distributions, prizes, and racing purses. As discussed earlier under Amounts Subject to Chapter 3 Withholding, every kind of FDAP income from U.S. sources that is not effectively connected with a U.S. trade or business is subject to chapter 3 withholding unless the income is specifically exempt under the Internal Revenue Code or a tax treaty. You must generally withhold at the 30% rate on this income.",
+      "url": "https://www.irs.gov/publications/p515",
+      "page_title": "Publication 515 (2026), Withholding of Tax on Nonresident Aliens and Foreign Entities | Internal Revenue Service",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "global_note_f1_own_startup",
+    "fund_id": "global",
+    "effect": "notes",
+    "condition": {
+      "type": "team_fact",
+      "fact": "visa_type",
+      "equals": "F-1"
+    },
+    "message": "F-1 students need work authorization (optional practical training) before working for their own startup, and the work must relate to their program of study.",
+    "confidence": "confirmed",
+    "quote": {
+      "text": "Because starting your own business constitutes work, while in F-1 status a student must qualify and apply for optional practical training (OPT) if they plan to do so. OPT, and thus the business, must relate to a student’s program of study and can occur either before (pre-completion OPT) or after the completion of a program of study (post-completion OPT).",
+      "url": "https://studyinthestates.dhs.gov/international-students-and-entrepreneurship",
+      "page_title": "International Students and Entrepreneurship | Study in the States",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "global_note_1099_prizes",
+    "fund_id": "global",
+    "effect": "notes",
+    "condition": {
+      "type": "team_fact",
+      "fact": "international_student",
+      "equals": false
+    },
+    "message": "The payer reports prizes and awards of $2,000 or more to the IRS on Form 1099-MISC.",
+    "confidence": "confirmed",
+    "quote": {
+      "text": "At least $2,000 in: Rents (box 1); Prizes and awards, including certain non-government grants (box 3);",
+      "url": "https://www.irs.gov/instructions/i1099mec",
+      "page_title": "Instructions for Forms 1099-MISC and 1099-NEC (12/2026) | Internal Revenue Service",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "global_note_backup_withholding",
+    "fund_id": "global",
+    "effect": "notes",
+    "condition": {
+      "type": "team_fact",
+      "fact": "international_student",
+      "equals": false
+    },
+    "message": "On payments reported on a Form 1099, the payer must withhold a flat 24% if you do not give it your TIN, usually on a Form W-9.",
+    "confidence": "confirmed",
+    "quote": {
+      "text": "When you open a new account, make an investment, or begin to receive payments reportable on Form 1099, you must provide your TIN. For certain types of payments, you must provide the TIN in writing and certify under penalties of perjury that it's correct. In those cases, the bank or business will give you Form W-9, Request for Taxpayer Identification Number and Certification or a similar form. If your account or investment will earn interest or dividends, you must also certify that you're not subject to backup withholding due to previous underreporting of interest or dividends. You may be subject to backup withholding and the payer must withhold at a flat 24% rate when: you don't give the payer your TIN in the required manner;",
+      "url": "https://www.irs.gov/taxtopics/tc307",
+      "page_title": "Topic no. 307, Backup withholding | Internal Revenue Service",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
     "id": "efund_covers_listed_uses",
     "fund_id": "dingman_efund",
     "effect": "covers",
@@ -306,6 +378,43 @@
       "text": "At least one team member must be a current degree-seeking student at the University of Maryland. The other team members can be current students or students who graduated from UMD the spring before the team applies to the Hatchery.",
       "url": "https://www.hatchery.umd.edu/apply",
       "page_title": "Community — Hatchery UMD",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "pitch_prize_pool_conflicting",
+    "fund_id": "pitch_dingman",
+    "effect": "covers",
+    "condition": {
+      "type": "team_fact",
+      "fact": "enrolled_umd",
+      "equals": true
+    },
+    "message": "UMD pages disagree on Pitch Dingman's total prize pool, from $30,000 to over $170,000. Prize money only comes if you win.",
+    "confidence": "conflicting",
+    "quote": {
+      "text": "Students compete for their share of a prize pool over $100,000 in cash prizes, as well as exclusive mentoring, software, and more.",
+      "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition",
+      "page_title": "Pitch Dingman Competition | Robert H. Smith School of Business",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "pitch_requires_current_student",
+    "fund_id": "pitch_dingman",
+    "effect": "requires",
+    "condition": {
+      "type": "team_fact",
+      "fact": "enrolled_umd",
+      "equals": true
+    },
+    "message": "Pitch Dingman's student tracks take only current UMD students. Students who graduated in the most recent winter semester also qualify.",
+    "fix": "Have a current UMD student on your team apply as team leader. At least half the founders, or half the equity, must belong to current UMD students.",
+    "confidence": "confirmed",
+    "quote": {
+      "text": "I am a student taking a gap year or gap semester, can I still compete? No – for the student tracks, only active students during the current academic year and semester of the competition track are eligible to submit an application.",
+      "url": "https://drive.usercontent.google.com/download?id=1Y2DMvHv9aAfPwVinR_-3GPNNl6_pM-sG&export=download",
+      "page_title": "Rules Overview PDC 2026-27",
       "verified_on": "2026-12-05"
     }
   },

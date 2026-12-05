@@ -1,13 +1,41 @@
 {
   "checked_on": "2026-12-05",
-  "pages": 20,
+  "pages": 31,
   "totals": {
-    "checked": 84,
-    "matched": 84,
+    "checked": 107,
+    "matched": 107,
     "changed": 0,
     "unreachable": 0
   },
   "results": [
+    {
+      "where": "rule global_note_nra_prize_withholding",
+      "url": "https://www.irs.gov/publications/p515",
+      "verified_on": "2026-12-05",
+      "text": "Use this category to report U.S. source FDAP income that is not reportable under any of the other income categories. Examples of income that may be reportable under this category are commissions, insurance proceeds, patronage distributions, prizes, and racing purses. As discussed earlier under Amounts Subject to Chapter 3 Withholding, every kind of FDAP income from U.S. sources that is not effectively connected with a U.S. trade or business is subject to chapter 3 withholding unless the income is specifically exempt under the Internal Revenue Code or a tax treaty. You must generally withhold at the 30% rate on this income.",
+      "status": "matched"
+    },
+    {
+      "where": "rule global_note_f1_own_startup",
+      "url": "https://studyinthestates.dhs.gov/international-students-and-entrepreneurship",
+      "verified_on": "2026-12-05",
+      "text": "Because starting your own business constitutes work, while in F-1 status a student must qualify and apply for optional practical training (OPT) if they plan to do so. OPT, and thus the business, must relate to a student’s program of study and can occur either before (pre-completion OPT) or after the completion of a program of study (post-completion OPT).",
+      "status": "matched"
+    },
+    {
+      "where": "rule global_note_1099_prizes",
+      "url": "https://www.irs.gov/instructions/i1099mec",
+      "verified_on": "2026-12-05",
+      "text": "At least $2,000 in: Rents (box 1); Prizes and awards, including certain non-government grants (box 3);",
+      "status": "matched"
+    },
+    {
+      "where": "rule global_note_backup_withholding",
+      "url": "https://www.irs.gov/taxtopics/tc307",
+      "verified_on": "2026-12-05",
+      "text": "When you open a new account, make an investment, or begin to receive payments reportable on Form 1099, you must provide your TIN. For certain types of payments, you must provide the TIN in writing and certify under penalties of perjury that it's correct. In those cases, the bank or business will give you Form W-9, Request for Taxpayer Identification Number and Certification or a similar form. If your account or investment will earn interest or dividends, you must also certify that you're not subject to backup withholding due to previous underreporting of interest or dividends. You may be subject to backup withholding and the payer must withhold at a flat 24% rate when: you don't give the payer your TIN in the required manner;",
+      "status": "matched"
+    },
     {
       "where": "rule efund_covers_listed_uses",
       "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
@@ -128,6 +156,20 @@
       "status": "matched"
     },
     {
+      "where": "rule pitch_prize_pool_conflicting",
+      "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition",
+      "verified_on": "2026-12-05",
+      "text": "Students compete for their share of a prize pool over $100,000 in cash prizes, as well as exclusive mentoring, software, and more.",
+      "status": "matched"
+    },
+    {
+      "where": "rule pitch_requires_current_student",
+      "url": "https://drive.usercontent.google.com/download?id=1Y2DMvHv9aAfPwVinR_-3GPNNl6_pM-sG&export=download",
+      "verified_on": "2026-12-05",
+      "text": "I am a student taking a gap year or gap semester, can I still compete? No – for the student tracks, only active students during the current academic year and semester of the competition track are eligible to submit an application.",
+      "status": "matched"
+    },
+    {
       "where": "rule sga_no_reimbursement",
       "url": "https://umdsgafinance.weebly.com/faqs.html",
       "verified_on": "2026-12-05",
@@ -226,6 +268,34 @@
       "status": "matched"
     },
     {
+      "where": "calendar campus_winter_closure_2026_27",
+      "url": "https://exst.umd.edu/incoming-current-visiting-students/winter-session/winter-session-academic-financial-calendars",
+      "verified_on": "2026-12-05",
+      "text": "Winter Break, University Closed 12/25/2026 - 1/1/2027",
+      "status": "matched"
+    },
+    {
+      "where": "calendar campus_mlk_closure_2027",
+      "url": "https://exst.umd.edu/incoming-current-visiting-students/winter-session/winter-session-academic-financial-calendars",
+      "verified_on": "2026-12-05",
+      "text": "Martin Luther King Holiday, University Closed 1/18/2027",
+      "status": "matched"
+    },
+    {
+      "where": "calendar campus_spring_break_closure_2027",
+      "url": "https://uhr.umd.edu/employee-resources/holiday-calendar",
+      "verified_on": "2026-12-05",
+      "text": "Spring Break - University Holiday March 15, 2027 March 15, 2027 Spring Break - University Holiday March 16, 2027 March 16, 2027 Spring Break- Election Day** November 3, 2026 March 17, 2027",
+      "status": "matched"
+    },
+    {
+      "where": "calendar campus_memorial_day_closure_2027",
+      "url": "https://uhr.umd.edu/employee-resources/holiday-calendar",
+      "verified_on": "2026-12-05",
+      "text": "Memorial Day May 31, 2027 May 31, 2027",
+      "status": "matched"
+    },
+    {
       "where": "calendar dogood_minigrant_fall2026_opens",
       "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
       "verified_on": "2026-12-05",
@@ -244,6 +314,20 @@
       "url": "https://www.hatchery.umd.edu/news/umd-cs-announces-hatchery-teams-for-2026-2027",
       "verified_on": "2026-12-05",
       "text": "UMD CS Announces Hatchery Teams for 2026-2027 Oct 9",
+      "status": "matched"
+    },
+    {
+      "where": "calendar pitch_spring_opens_2027",
+      "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition",
+      "verified_on": "2026-12-05",
+      "text": "Spring 2027: All Advanced Tracks Quattrone Tech, Main Street Tracks VIP Applications open: January 5 All Applications open: January 27",
+      "status": "matched"
+    },
+    {
+      "where": "calendar pitch_spring_deadline_2027",
+      "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition",
+      "verified_on": "2026-12-05",
+      "text": "Spring 2027: All Advanced Tracks Quattrone Tech, Main Street Tracks VIP Applications open: January 5 All Applications open: January 27 Application deadline: February 12 at 11:59 p.m.",
       "status": "matched"
     },
     {
@@ -293,6 +377,27 @@
       "url": "https://calendar.google.com/calendar/htmlembed?src=sgafinancecommittee%40umd.edu&ctz=America/New_York&mode=AGENDA&dates=20270401/20270501",
       "verified_on": "2026-12-05",
       "text": "Wed Apr 14, 2027 Spring 3 & Beginning FY28",
+      "status": "matched"
+    },
+    {
+      "where": "discrepancy campus_winter_closure_end claim 1",
+      "url": "https://exst.umd.edu/incoming-current-visiting-students/winter-session/winter-session-academic-financial-calendars",
+      "verified_on": "2026-12-05",
+      "text": "Winter Break, University Closed 12/25/2026 - 1/1/2027",
+      "status": "matched"
+    },
+    {
+      "where": "discrepancy campus_winter_closure_end claim 2",
+      "url": "https://registrar.umd.edu/node/136603",
+      "verified_on": "2026-12-05",
+      "text": "Winter Break - University closed Start Date: 12-25-2026 End Date: 01-03-2026",
+      "status": "matched"
+    },
+    {
+      "where": "discrepancy campus_winter_closure_end claim 3",
+      "url": "https://reslife.umd.edu/moving-breaks/winter-break",
+      "verified_on": "2026-12-05",
+      "text": "The university will be closed from Friday, December 25, 2026–Sunday, January 3, 2027 so please contact your service desk during those times with urgent matters.",
       "status": "matched"
     },
     {
@@ -384,6 +489,34 @@
       "url": "https://www.hatchery.umd.edu/news/umd-cs-announces-hatchery-teams-for-2026-2027",
       "verified_on": "2026-12-05",
       "text": "The University of Maryland’s Department of Computer Science has selected five student teams, Pinloop, NexFlow, Shelf, Simulace and PulseFi, for the 2026-2027 academic year of the Mokhtarzada Hatchery Program.",
+      "status": "matched"
+    },
+    {
+      "where": "discrepancy pitch_dingman_total_prize_pool claim 1",
+      "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+      "verified_on": "2026-12-05",
+      "text": "Additionally, student entrepreneurs who advance in our Pitch Dingman Competition may compete for a share of $30,000 in total funding.",
+      "status": "matched"
+    },
+    {
+      "where": "discrepancy pitch_dingman_total_prize_pool claim 2",
+      "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition",
+      "verified_on": "2026-12-05",
+      "text": "Students compete for their share of a prize pool over $100,000 in cash prizes, as well as exclusive mentoring, software, and more.",
+      "status": "matched"
+    },
+    {
+      "where": "discrepancy pitch_dingman_total_prize_pool claim 3",
+      "url": "https://innovate.umd.edu/students",
+      "verified_on": "2026-12-05",
+      "text": "Pitch Dingman Competition is an annual business competition where University of Maryland students can compete for more than $150,000 in non-dilutive funding.",
+      "status": "matched"
+    },
+    {
+      "where": "discrepancy pitch_dingman_total_prize_pool claim 4",
+      "url": "https://innovate.umd.edu/resources/pitch-dingman",
+      "verified_on": "2026-12-05",
+      "text": "Ever growing, the Pitch Dingman Competition has more prizes available than ever before– a pool of over $170,000 in cash prizes, as well as AWS credits and more.",
       "status": "matched"
     },
     {
@@ -538,6 +671,34 @@
       "url": "https://www.hatchery.umd.edu/news/umd-cs-announces-hatchery-teams-for-2026-2027",
       "verified_on": "2026-12-05",
       "text": "Each team is expected to present its progress at the program’s annual showcase at the end of the spring semester.",
+      "status": "matched"
+    },
+    {
+      "where": "fund pitch_dingman payout",
+      "url": "https://drive.usercontent.google.com/download?id=1Y2DMvHv9aAfPwVinR_-3GPNNl6_pM-sG&export=download",
+      "verified_on": "2026-12-05",
+      "text": "When you win an award in any track of Pitch Dingman Competition, the Dingman-Lamone Team will be in touch within 2 weeks after the event with complete instructions on how to receive the award. It is expected that winners will follow those instructions in a timely manner, and that awards will be processed and sent by the University of Maryland within the next couple months.",
+      "status": "matched"
+    },
+    {
+      "where": "fund pitch_dingman strings_attached 1",
+      "url": "https://innovate.umd.edu/students",
+      "verified_on": "2026-12-05",
+      "text": "Pitch Dingman Competition is an annual business competition where University of Maryland students can compete for more than $150,000 in non-dilutive funding.",
+      "status": "matched"
+    },
+    {
+      "where": "fund pitch_dingman strings_attached 2",
+      "url": "https://drive.usercontent.google.com/download?id=1Y2DMvHv9aAfPwVinR_-3GPNNl6_pM-sG&export=download",
+      "verified_on": "2026-12-05",
+      "text": "Each team will be required to provide appropriate documentation to receive award payments, which include W-9 and/or EIN forms. No prizes will be awarded without the required forms submitted. Teams that are awarded $5000 or more in prizes are required to register the business and invoice for the funds as the business.",
+      "status": "matched"
+    },
+    {
+      "where": "fund pitch_dingman strings_attached 3",
+      "url": "https://drive.usercontent.google.com/download?id=1Y2DMvHv9aAfPwVinR_-3GPNNl6_pM-sG&export=download",
+      "verified_on": "2026-12-05",
+      "text": "As such, it is expected that awardees will take the necessary actions to receive their awards within a month of the competition. If the necessary steps are not taken by the awardee within 6 months of the competition event or by the end of the fiscal year– whichever comes first–, then sadly the financial award can no longer be provided.",
       "status": "matched"
     },
     {

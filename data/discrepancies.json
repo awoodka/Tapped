@@ -1,5 +1,38 @@
 [
   {
+    "id": "campus_winter_closure_end",
+    "topic": "Last day of the 2026-27 UMD winter closure",
+    "claims": [
+      {
+        "value": "Closed through Friday, January 1, 2027",
+        "quote": {
+          "text": "Winter Break, University Closed 12/25/2026 - 1/1/2027",
+          "url": "https://exst.umd.edu/incoming-current-visiting-students/winter-session/winter-session-academic-financial-calendars",
+          "page_title": "Academic and Financial Deadlines | University of Maryland Extended Studies",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "value": "Closed through January 3, with the year printed as 2026",
+        "quote": {
+          "text": "Winter Break - University closed Start Date: 12-25-2026 End Date: 01-03-2026",
+          "url": "https://registrar.umd.edu/node/136603",
+          "page_title": "Winter Break | Office of the University Registrar",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "value": "Closed through Sunday, January 3, 2027",
+        "quote": {
+          "text": "The university will be closed from Friday, December 25, 2026–Sunday, January 3, 2027 so please contact your service desk during those times with urgent matters.",
+          "url": "https://reslife.umd.edu/moving-breaks/winter-break",
+          "page_title": "Winter Break | Department of Resident Life | Division of Student Affairs",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ]
+  },
+  {
     "id": "dogood_challenge_total",
     "topic": "Do Good Challenge total prize money",
     "claims": [
@@ -152,6 +185,49 @@
           "text": "The University of Maryland’s Department of Computer Science has selected five student teams, Pinloop, NexFlow, Shelf, Simulace and PulseFi, for the 2026-2027 academic year of the Mokhtarzada Hatchery Program.",
           "url": "https://www.hatchery.umd.edu/news/umd-cs-announces-hatchery-teams-for-2026-2027",
           "page_title": "UMD CS Announces Hatchery Teams for 2026-2027 — Hatchery UMD",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ]
+  },
+  {
+    "id": "pitch_dingman_total_prize_pool",
+    "topic": "Pitch Dingman total prize pool",
+    "fund_id": "pitch_dingman",
+    "claims": [
+      {
+        "value": "$30,000",
+        "quote": {
+          "text": "Additionally, student entrepreneurs who advance in our Pitch Dingman Competition may compete for a share of $30,000 in total funding.",
+          "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+          "page_title": "Dingman-Lamone Center Resources & Giving | Robert H. Smith School of Business",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "value": "Over $100,000",
+        "quote": {
+          "text": "Students compete for their share of a prize pool over $100,000 in cash prizes, as well as exclusive mentoring, software, and more.",
+          "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition",
+          "page_title": "Pitch Dingman Competition | Robert H. Smith School of Business",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "value": "More than $150,000",
+        "quote": {
+          "text": "Pitch Dingman Competition is an annual business competition where University of Maryland students can compete for more than $150,000 in non-dilutive funding.",
+          "url": "https://innovate.umd.edu/students",
+          "page_title": "Students | University of Maryland Innovation Gateway",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "value": "Over $170,000",
+        "quote": {
+          "text": "Ever growing, the Pitch Dingman Competition has more prizes available than ever before– a pool of over $170,000 in cash prizes, as well as AWS credits and more.",
+          "url": "https://innovate.umd.edu/resources/pitch-dingman",
+          "page_title": "Pitch Dingman Competition | University of Maryland Innovation Gateway",
           "verified_on": "2026-12-05"
         }
       }
