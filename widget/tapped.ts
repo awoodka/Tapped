@@ -236,7 +236,12 @@ async function runPlan(draft: Draft) {
   if (state.kind !== "confirm" && state.kind !== "path") return;
   set({ ...state, busy: true, error: null });
   try {
-    const result = await callTool("plan_funding", { costs: draft.costs, team: draft.team, as_of: draft.as_of, confirmed: true });
+    const result = await callTool("plan_funding", {
+      costs: draft.costs,
+      team: draft.team,
+      as_of: draft.as_of,
+      confirm_token: state.meta.confirm_token,
+    });
     const next = fromResult(result, draft);
     set(next);
     if (next.kind === "path") {

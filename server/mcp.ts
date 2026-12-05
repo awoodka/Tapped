@@ -1,3 +1,4 @@
+import { createHmac, timingSafeEqual } from "node:crypto";
 import { McpServer } from "@modelcontextprotocol/server";
 import { registerAppResource, registerAppTool, RESOURCE_MIME_TYPE } from "@modelcontextprotocol/ext-apps/server";
 import { z } from "zod";
@@ -9,13 +10,33 @@ import { askSources } from "./tools/sources.ts";
 import type { AlsoChecked, ConfirmContent, PathContent, Proof, WidgetMeta } from "./tool-types.ts";
 import { widgetHtml } from "./widget-html.ts";
 
-const WIDGET_URI = "ui://tapped/funding-path-v1.html";
+const WIDGET_URI = "ui://tapped/funding-path-v2.html";
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
 
 export interface ServerContext {
   ds: Dataset;
   proof: Proof;
   today: () => string;
+  now: () => number;
+  confirmKey: Buffer;
+}
+
+// The confirm key travels only in result _meta, which reaches the widget and never the model,
+// so a funding path needs the builder's click in the widget. Nothing is stored: the key is signed.
+const KEY_TTL_MS = 2 * 60 * 60 * 1000;
+const sign = (ctx: ServerContext, issued: string) => createHmac("sha256", ctx.confirmKey).update(issued).digest("base64url");
+const issueKey = (ctx: ServerContext) => {
+  const issued = String(ctx.now());
+  return `${issued}.${sign(ctx, issued)}`;
+};
+
+function keyIsValid(ctx: ServerContext, key: string | undefined): boolean {
+  const [issued, mac] = (key ?? "").split(".");
+  if (!issued || !mac) return false;
+  const expected = Buffer.from(sign(ctx, issued));
+  const given = Buffer.from(mac);
+  const age = ctx.now() - Number(issued);
+  return given.length === expected.length && timingSafeEqual(given, expected) && age >= 0 && age <= KEY_TTL_MS;
 }
 
 const costSchema = z.object({
@@ -113,6 +134,7 @@ function widgetMeta(ctx: ServerContext, costs: CostLine[], team: Team, also: Rec
     discrepancies: Object.fromEntries(ds.discrepancies.map((d) => [d.id, { topic: d.topic, claims: d.claims }])),
     also_checked: also,
     proof: ctx.proof,
+    confirm_token: issueKey(ctx),
   };
 }
 
@@ -140,15 +162,13 @@ export function createMcpServer(ctx: ServerContext): McpServer {
     {
       title: "Plan funding for project costs",
       description:
-        "Use when a UMD student wants to know which funds can pay for project costs, usually with a cart screenshot or a list of costs. Call it with confirmed false and the lines you read; the builder fixes them in the widget and Tapped's rules decide every verdict, so never state a verdict yourself." +
+        "Use whenever a UMD student shares project costs, a cart screenshot or a budget and wants to know what can pay for them. Pass the costs and team facts as you read them. Tapped shows them to the builder to confirm, then its rules decide every verdict inside the widget. It never returns verdicts to you, so never state one yourself, and never use check_line to build a plan instead." +
         ` Category ids: ${categoryList}. Team fact ids: ${factList}.`,
       inputSchema: z.object({
         costs: z.array(costSchema).min(1).max(20),
         team: teamSchema,
         as_of: z.string().optional().describe("YYYY-MM-DD. Leave out to use today in America/New_York."),
-        confirmed: z
-          .boolean()
-          .describe("false when you read the costs yourself. true only after the builder confirmed every line and fact."),
+        confirm_token: z.string().optional().describe("Set only by the Tapped widget after the builder confirms. Never set it yourself."),
       }),
       annotations: readOnly,
       _meta: {
@@ -159,11 +179,11 @@ export function createMcpServer(ctx: ServerContext): McpServer {
         "openai/toolInvocation/invoked": "Funding path ready",
       },
     },
-    async ({ costs, team, as_of, confirmed }) => {
+    async ({ costs, team, as_of, confirm_token }) => {
       const asOf = as_of && DATE.test(as_of) ? as_of : ctx.today();
       const cleanCosts = normalizeCosts(ds, costs);
       const cleanTeam = normalizeTeam(ds, team);
-      if (!confirmed) {
+      if (!keyIsValid(ctx, confirm_token)) {
         const content: ConfirmContent = {
           stage: "confirm",
           as_of: asOf,
@@ -209,7 +229,7 @@ export function createMcpServer(ctx: ServerContext): McpServer {
     {
       title: "Check one cost",
       description:
-        "Use when the user asks whether one specific cost can be paid by a fund, such as 'Can the E-Fund pay for hosting?', or how to spend a grant they already have. Explain only the returned verdicts and quotes." +
+        "Use only for a quick question about one specific cost when the user has not shared a list of costs, such as 'Can the E-Fund pay for hosting?'. Never use it to build a plan or a total, and call it at most once per message. For two or more costs, call plan_funding so the builder confirms first. Explain only the returned verdict and its quote." +
         ` Category ids: ${categoryList}. Team fact ids: ${factList}. Fund ids: ${ds.funds.filter((f) => f.status === "encoded").map((f) => f.id).join(", ")}.`,
       inputSchema: z.object({
         cost: costSchema,

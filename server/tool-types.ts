@@ -38,6 +38,7 @@ export interface WidgetMeta {
   discrepancies: Record<string, { topic: string; claims: { value: string; quote: Quote }[] }>;
   also_checked: Record<string, AlsoChecked[]>;
   proof: Proof;
+  confirm_token: string;
 }
 
 export interface OfficeDraft {

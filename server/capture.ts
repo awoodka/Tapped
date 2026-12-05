@@ -4,10 +4,11 @@ import { rpc } from "./probe.ts";
 const [cartFile, outFile, asOf] = process.argv.slice(2);
 const cart = JSON.parse(readFileSync(cartFile, "utf8"));
 await rpc("initialize", { protocolVersion: "2025-06-18", capabilities: {}, clientInfo: { name: "capture", version: "1" } });
-const result = await rpc("tools/call", {
-  name: "plan_funding",
-  arguments: { ...cart, as_of: asOf ?? cart.as_of, confirmed: cart.confirmed ?? true },
-});
+const args = { costs: cart.costs, team: cart.team, as_of: asOf ?? cart.as_of };
+let result = await rpc("tools/call", { name: "plan_funding", arguments: args });
+if (cart.confirmed !== false) {
+  result = await rpc("tools/call", { name: "plan_funding", arguments: { ...args, confirm_token: result._meta.confirm_token } });
+}
 writeFileSync(outFile, JSON.stringify({ structuredContent: result.structuredContent, _meta: result._meta }, null, 1));
 const sc = result.structuredContent;
 if (sc.stage === "path") {

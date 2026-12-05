@@ -1,3 +1,4 @@
+import { randomBytes } from "node:crypto";
 import { createServer as createHttpServer } from "node:http";
 import { fileURLToPath } from "node:url";
 import { NodeStreamableHTTPServerTransport } from "@modelcontextprotocol/node";
@@ -10,7 +11,13 @@ const port = Number(process.env.PORT ?? 3001);
 const dataDir = process.env.TAPPED_DATA_DIR ?? fileURLToPath(new URL("../data/", import.meta.url));
 const ds = loadDataset(dataDir);
 const nyDate = new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York", year: "numeric", month: "2-digit", day: "2-digit" });
-const ctx: ServerContext = { ds, proof: proofFor(ds, dataDir), today: () => nyDate.format(new Date()) };
+const ctx: ServerContext = {
+  ds,
+  proof: proofFor(ds, dataDir),
+  today: () => nyDate.format(new Date()),
+  now: Date.now,
+  confirmKey: randomBytes(32),
+};
 console.log(
   `Loaded ${dataDir}: ${ds.funds.length} funds, ${ds.rules.length} rules. Rule tests ${ctx.proof.rule_cases_passing}/${ctx.proof.rule_cases} passing.`,
 );
