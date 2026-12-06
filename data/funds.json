@@ -39,7 +39,8 @@
     "office_id": "dogood",
     "level": "umd",
     "kind": "grant",
-    "status": "encoded",
+    "status": "listed",
+    "listed_reason": "Closed until fall 2027; the fall 2026 window ran Aug 24 to Sep 14.",
     "amount_max": 500,
     "takes_equity": false,
     "summary": "Up to $500 from the Do Good Institute for student-led, student-run proposals with a social or environmental impact, offered in the fall semester only.",
@@ -51,8 +52,6 @@
         "State-issued check: an EIN, a W9 tax form, a mailing address, and a bank account in the name of the organization or business, not a team member",
         "Sponsoring Office USource: a UMD office or department with a USource account that agrees to receive and manage the funds"
       ],
-      "lag_days_min": 7,
-      "lag_days_max": 56,
       "quote": {
         "text": "Mini-Grant recipients can receive funding three different ways. The options for disbursement are: Student Organization USource: This is the best option for student organizations that are SGA and SORC recognized and have been approved for prior SGA funding. For this option, your organization already needs to have a USource account number that you would use to receive your Mini-Grant funds. This method usually takes 1-2 weeks after you submit the correct paperwork to receive your grant. State-Issued Check: This is the best option for individual students, unregistered student organizations, or teams that work with a larger nonprofit. This is the method that the Do Good Institute staff can help guide students or teams to create. For this option, your organization needs an EIN (Employer Identification Number), a W9 Tax form, and a mailing address in order to receive a state-issued check. You also need to have a bank account in the name of the organization or business (not an individual team member) that you can use to cash the check. This method usually takes 6-8 weeks after you submit the correct paperwork to receive your grant. Sponsoring Office USource: This is the best option for recipients that work with a UMD office or department. For this option, you need to work closely with a department or office on campus that has a USource account (previously KFS account) and is willing to receive and manage the funds on your behalf. You must discuss this option with an advisor and/or the business manager of that office to make sure there is an understanding of how you will manage your Mini-Grant funds through their office. This method usually takes 1-2 weeks after you submit the correct paperwork to receive your grant.",
         "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
@@ -124,7 +123,8 @@
     "office_id": "hatchery",
     "level": "umd",
     "kind": "grant",
-    "status": "encoded",
+    "status": "listed",
+    "listed_reason": "Closed until fall 2027; the 2026 cohort was announced Oct 9.",
     "amount_max": 10000,
     "takes_equity": false,
     "summary": "Grants of up to $10,000 per team per year, with a dedicated workspace and mentors, for startup teams the Mokhtarzada Hatchery selects each fall. It takes no equity.",
@@ -273,44 +273,6 @@
     "verified_on": "2026-12-05"
   },
   {
-    "id": "maryland_momentum_fund",
-    "name": "Maryland Momentum Fund",
-    "office_id": "usm",
-    "level": "state",
-    "kind": "investment",
-    "status": "listed",
-    "listed_reason": "Seed investment for technology ventures. Terms not yet reviewed.",
-    "takes_equity": true,
-    "summary": "A University System of Maryland fund that puts early-stage seed investment into promising technology ventures from USM institutions and their students, faculty or graduates.",
-    "url": "https://momentum.usmd.edu/",
-    "verified_on": "2026-12-05"
-  },
-  {
-    "id": "usm_launch_fund",
-    "name": "USM Launch Fund",
-    "office_id": "usm",
-    "level": "state",
-    "kind": "grant",
-    "status": "listed",
-    "listed_reason": "Not yet reviewed. The fund's own page could not be read.",
-    "amount_max": 50000,
-    "takes_equity": true,
-    "summary": "A University System of Maryland program that offers early-stage entrepreneurs grants and investments, from microgrants under $2,000 to awards of generally up to $50,000.",
-    "url": "https://www.usmd.edu/launch/",
-    "strings_attached": [
-      {
-        "text": "Some awards are investments, which are dilutive. Grants are non-dilutive.",
-        "quote": {
-          "text": "This capital is flexible and early, in the form of grants (non-dilutive) and investments (dilutive) ranging from less than $2,000 microgrants to grants and investments of generally up to $50,000.",
-          "url": "https://innovate.umd.edu/students",
-          "page_title": "Students | University of Maryland Innovation Gateway",
-          "verified_on": "2026-12-05"
-        }
-      }
-    ],
-    "verified_on": "2026-12-05"
-  },
-  {
     "id": "discovery_fund",
     "name": "Discovery Fund",
     "office_id": "umd_innovation",
@@ -401,20 +363,6 @@
     "verified_on": "2026-12-05"
   },
   {
-    "id": "mei2_energy_seed_grant",
-    "name": "MEI2 Energy Seed Grant",
-    "office_id": "mei2",
-    "level": "umd",
-    "kind": "grant",
-    "status": "listed",
-    "listed_reason": "Eligible applicants are faculty and Maryland companies commercializing faculty inventions.",
-    "amount_max": 100000,
-    "takes_equity": false,
-    "summary": "Seed grants with a ceiling of $100,000, and up to $200,000 for follow-on awards, that move university energy research toward prototype demonstrations.",
-    "url": "https://energy.umd.edu/energy-seed-grant",
-    "verified_on": "2026-12-05"
-  },
-  {
     "id": "dogood_challenge",
     "name": "Do Good Challenge",
     "office_id": "dogood",
@@ -498,47 +446,6 @@
         }
       }
     ],
-    "verified_on": "2026-12-05"
-  },
-  {
-    "id": "umd_icorps",
-    "name": "UMD I-Corps",
-    "office_id": "umd_icorps",
-    "level": "umd",
-    "kind": "in_kind",
-    "status": "listed",
-    "listed_reason": "Free training, no cash. The $50,000 national grant needs NSF lineage or a Hub nomination.",
-    "takes_equity": false,
-    "summary": "A free NSF-backed customer-discovery training program at UMD for researchers, students and technology entrepreneurs.",
-    "url": "https://icorps.umd.edu/",
-    "verified_on": "2026-12-05"
-  },
-  {
-    "id": "tedco_funds",
-    "name": "TEDCO funds",
-    "office_id": "tedco",
-    "level": "state",
-    "kind": "investment",
-    "status": "listed",
-    "listed_reason": "Invests in Maryland-based technology companies. Fund terms not yet reviewed.",
-    "takes_equity": true,
-    "summary": "The Maryland state agency whose mission is to provide early investment in Maryland-based technology companies.",
-    "url": "https://www.tedcomd.com/",
-    "verified_on": "2026-12-05"
-  },
-  {
-    "id": "msac_grants_for_artists",
-    "name": "Maryland State Arts Council Grants for Artists",
-    "office_id": "msac",
-    "level": "state",
-    "kind": "grant",
-    "status": "listed",
-    "listed_reason": "Not open to anyone enrolled in a degree program.",
-    "amount_min": 2500,
-    "amount_max": 2500,
-    "takes_equity": false,
-    "summary": "Annual $2,500 grants for independent Maryland artists to support their working or living expenses.",
-    "url": "https://msac.org/programs/grants-artists/grants-artists",
     "verified_on": "2026-12-05"
   },
   {
@@ -1708,7 +1615,8 @@
     "office_id": "dingman",
     "level": "umd",
     "kind": "stipend",
-    "status": "encoded",
+    "status": "listed",
+    "listed_reason": "Its program page is offline and no 2027 cohort is posted.",
     "amount_max": 5000,
     "takes_equity": false,
     "summary": "An eight-week summer program from the Dingman-Lamone Center that pays accepted UMD student entrepreneurs a stipend of up to $5,000 to work on their business.",

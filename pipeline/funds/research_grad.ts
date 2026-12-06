@@ -24,16 +24,8 @@ const GRFP_SOLICITATION = page(
   "NSF 26-526: NSF Graduate Research Fellowship Program (GRFP) | NSF - U.S. National Science Foundation",
   ON,
 );
-const SCGSR_HOME = page("https://science.osti.gov/wdts/scgsr", "DOE Office of Science Graduate S... | U.S. DOE Office of Science (SC)", ON);
 const SCGSR_ELIGIBILITY = page("https://science.osti.gov/wdts/scgsr/Eligibility", "SCGSR Eligibility | U.S. DOE Office of Science (SC)", ON);
 const SCGSR_BENEFITS = page("https://science.osti.gov/wdts/scgsr/Benefits", "SCGSR Benefits | U.S. DOE Office of Science (SC)", ON);
-const SCGSR_DATES = page("https://science.osti.gov/wdts/scgsr/Key-Dates", "SCGSR Key Dates | U.S. DOE Office of Science (SC)", ON);
-
-const GRFP_DEADLINES =
-  "Application Deadline(s) (received by 8 p.m. Eastern Time): October 19, 2026 Life Sciences October 20, 2026 Computer and Information Science and Engineering; Materials Research; Psychology; Social Sciences October 22, 2026 Engineering October 23, 2026 Chemistry; Geosciences; Mathematical Sciences; Physics and Astronomy";
-
-const SCGSR_DEADLINES =
-  "The online application system closes at 5:00 PM Eastern Time, so please plan accordingly. SCGSR Project Periods 2026 Solicitation 1 2026 Solicitation 2 2027 Solicitation 1*** On-line Application Opens February 11, 2026 August 12, 2026 February, 2027 Applications Due May 6, 2026 November 4, 2026 May, 2027";
 
 export default {
   offices: [
@@ -278,46 +270,6 @@ export default {
       label: "Summer Research Fellowship: PhD programs' nominations due at noon (ask your department for its earlier internal deadline)",
       date: "2027-03-03",
       quote: SUMMER("NOMINATION DEADLINE: Noon, Wednesday, March 3, 2027."),
-    },
-    {
-      id: "nsf_grfp_deadline_2026_life_sciences",
-      fund_ids: ["nsf_grfp"],
-      kind: "deadline",
-      label: "NSF GRFP 2026 applications closed at 8 p.m. ET for Life Sciences. No later round is posted.",
-      date: "2026-10-19",
-      quote: GRFP_SOLICITATION(GRFP_DEADLINES),
-    },
-    {
-      id: "nsf_grfp_deadline_2026_cise_materials_psych_social",
-      fund_ids: ["nsf_grfp"],
-      kind: "deadline",
-      label: "NSF GRFP 2026 applications closed at 8 p.m. ET for Computer and Information Science and Engineering, Materials Research, Psychology and Social Sciences",
-      date: "2026-10-20",
-      quote: GRFP_SOLICITATION(GRFP_DEADLINES),
-    },
-    {
-      id: "nsf_grfp_deadline_2026_engineering",
-      fund_ids: ["nsf_grfp"],
-      kind: "deadline",
-      label: "NSF GRFP 2026 applications closed at 8 p.m. ET for Engineering",
-      date: "2026-10-22",
-      quote: GRFP_SOLICITATION(GRFP_DEADLINES),
-    },
-    {
-      id: "nsf_grfp_deadline_2026_chem_geo_math_physics",
-      fund_ids: ["nsf_grfp"],
-      kind: "deadline",
-      label: "NSF GRFP 2026 applications closed at 8 p.m. ET for Chemistry, Geosciences, Mathematical Sciences, and Physics and Astronomy",
-      date: "2026-10-23",
-      quote: GRFP_SOLICITATION(GRFP_DEADLINES),
-    },
-    {
-      id: "doe_scgsr_deadline_2026_solicitation_2",
-      fund_ids: ["doe_scgsr"],
-      kind: "deadline",
-      label: "SCGSR 2026 Solicitation 2 applications closed at 5:00 p.m. ET. The next round is tentative, with no day posted.",
-      date: "2026-11-04",
-      quote: SCGSR_DATES(SCGSR_DEADLINES),
     },
   ],
 } satisfies Fragment;

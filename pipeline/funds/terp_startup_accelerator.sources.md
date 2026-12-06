@@ -1,5 +1,7 @@
 ## Terp Startup Accelerator (`terp_startup_accelerator`)
 
+Listed since 2026-12-05. The program page is offline and no 2027 cohort is posted. Its four rules and their test cases were removed then. They are in git at 0b122b6.
+
 | Read on | Page | What we took | Problems |
 | --- | --- | --- | --- |
 | 2026-12-05 | [Dingman-Lamone Center Resources & Giving](https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving) | Eligibility ("currently enrolled and matriculating student entrepreneurs") and the stipend of up to $5,000 for eight weeks over the summer. This is the sentence behind the covers rule. The "Competition Judge" role also names the "Terp Startup Accelerator Demo Day". | Calls the Pitch Dingman prize pool $30,000, while innovate.umd.edu/students says $150,000 and the Center's own program list says over $100,000. That belongs to the Pitch Dingman file. Not logged here. |
@@ -12,14 +14,8 @@
 | 2026-12-05 | [Initiatives & Programs, Dingman-Lamone Center](https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs) and [Events](https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/events) | Nothing. | Neither mentions the Terp Startup Accelerator, so no application window is published there. |
 | 2026-12-05 | [Terp Startup Fellows](https://www.rhsmith.umd.edu/centers/dingman-center/initiatives-programs/terp-startup-fellows) | Nothing. | BLOCKED: HTTP 403, same Drupal "Access denied". A separate program (academic-year follow-on for accelerator alumni), so not part of this fund. |
 
-Not encoded, on purpose:
+**Payout.** The pages say "cash stipend" and nothing about method, timing, W-9 or any prerequisites, so the fund has no payout block.
 
-- **Eligibility as a `requires` rule.** "Currently enrolled and matriculating student entrepreneurs are eligible" says who is eligible, not that everyone else is out. The team fact `enrolled_umd` means "currently enrolled at UMD College Park", so a matriculating (admitted, not yet enrolled) student would answer no and get a wrong red, even though the quote names them as eligible. The 2025 Wayback copy of the Center page also allowed recent alumni. No rule means no wrong red. The tradeoff: an alum or other non-student who lists a stipend sees green, with the notes and the discrepancy as the only warnings.
-- **Calendar.** No page gives an application window, deadline or program dates for the 2027 cohort. The only dates are on past-cohort news (2016 to 2024), which are stale, so no calendar entries exist. The resources page names the "Terp Startup Accelerator Demo Day" without a date.
-- **Payout.** The pages say "cash stipend" and nothing about method, timing, W-9 or any prerequisites, so the fund has no payout block.
-- **Stipend per team or per student.** Logged in discrepancies. `amount_max` is 5000 either way.
-- **What the stipend may be spent on.** The pages never say. Only the `living_stipend` category is covered, as "a stipend ... to work on their business". Nothing else is covered or excluded.
-- **Summer-only, accepted-only and the $5,000 cap** are notes, not verdict rules. The contract cannot express "only in June to August" or "only if accepted" as a condition. See the contract gaps in the report.
-- **Contact.** rhsmith-dingman@umd.edu is published on the innovate.umd.edu pages above. It is not added to the `dingman` office, which has to match the other Dingman fund files exactly.
+**Stipend per team or per student.** Logged in discrepancies. `amount_max` is 5000 either way.
 
-Review decision (data agent, 2026-12-05): `tsa_covers_living_stipend` is marked `stale`, so every Terp Startup Accelerator verdict is unknown with a question to the Center. The program page returns 403 and the program is missing from the Center's current program listing. A green would promise a stipend from a program that may not run in 2027.
+**Contact.** rhsmith-dingman@umd.edu is published on the innovate.umd.edu pages above. It is not added to the `dingman` office, which has to match the other Dingman fund files exactly.

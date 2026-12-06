@@ -56,51 +56,6 @@
     }
   },
   {
-    "id": "dogood_minigrant_fall2026_opens",
-    "fund_ids": [
-      "dogood_minigrant"
-    ],
-    "kind": "window_opens",
-    "label": "Do Good Mini-Grant fall 2026 applications opened",
-    "date": "2026-08-24",
-    "quote": {
-      "text": "August 24, 2026: Applications Open",
-      "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
-      "page_title": "Mini-Grants | Do Good Institute",
-      "verified_on": "2026-12-05"
-    }
-  },
-  {
-    "id": "dogood_minigrant_fall2026_closes",
-    "fund_ids": [
-      "dogood_minigrant"
-    ],
-    "kind": "window_closes",
-    "label": "Do Good Mini-Grant fall 2026 applications closed. No 2027 dates are posted.",
-    "date": "2026-09-14",
-    "quote": {
-      "text": "September 14, 2026: Applications Close",
-      "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
-      "page_title": "Mini-Grants | Do Good Institute",
-      "verified_on": "2026-12-05"
-    }
-  },
-  {
-    "id": "hatchery_2026_cohort_selected",
-    "fund_ids": [
-      "hatchery"
-    ],
-    "kind": "window_closes",
-    "label": "Hatchery 2026-2027 teams announced Oct 9, 2026, so this year's applications are closed. The next round opens before fall 2027.",
-    "date": "2026-10-09",
-    "quote": {
-      "text": "UMD CS Announces Hatchery Teams for 2026-2027 Oct 9",
-      "url": "https://www.hatchery.umd.edu/news/umd-cs-announces-hatchery-teams-for-2026-2027",
-      "page_title": "UMD CS Announces Hatchery Teams for 2026-2027 — Hatchery UMD",
-      "verified_on": "2026-12-05"
-    }
-  },
-  {
     "id": "pitch_spring_opens_2027",
     "fund_ids": [
       "pitch_dingman"
@@ -266,36 +221,6 @@
     }
   },
   {
-    "id": "arhu_travel_round1_deadline_2026",
-    "fund_ids": [
-      "arhu_grad_travel_award"
-    ],
-    "kind": "deadline",
-    "label": "ARHU graduate travel award Round I college deadline",
-    "date": "2026-10-16",
-    "quote": {
-      "text": "College deadline (for students and departments to submit materials online): Round I: Friday, October 16, 2026 Round II: Friday, December 4, 2026 Round III: Friday, April 16, 2027",
-      "url": "https://arhu.umd.edu/academics/graduate-studies/fellowships-grants-awards",
-      "page_title": "Graduate Fellowships, Grants & Awards | College of Arts and Humanities",
-      "verified_on": "2026-12-05"
-    }
-  },
-  {
-    "id": "arhu_travel_round2_deadline_2026",
-    "fund_ids": [
-      "arhu_grad_travel_award"
-    ],
-    "kind": "deadline",
-    "label": "ARHU graduate travel award Round II college deadline",
-    "date": "2026-12-04",
-    "quote": {
-      "text": "College deadline (for students and departments to submit materials online): Round I: Friday, October 16, 2026 Round II: Friday, December 4, 2026 Round III: Friday, April 16, 2027",
-      "url": "https://arhu.umd.edu/academics/graduate-studies/fellowships-grants-awards",
-      "page_title": "Graduate Fellowships, Grants & Awards | College of Arts and Humanities",
-      "verified_on": "2026-12-05"
-    }
-  },
-  {
     "id": "arhu_travel_round3_deadline_2027",
     "fund_ids": [
       "arhu_grad_travel_award"
@@ -311,21 +236,6 @@
     }
   },
   {
-    "id": "fulbright_us_student_2027_28_closed",
-    "fund_ids": [
-      "fulbright_us_student"
-    ],
-    "kind": "deadline",
-    "label": "Fulbright US Student 2027-2028 national application closed",
-    "date": "2026-10-06",
-    "quote": {
-      "text": "2027–2028 Award Cycle Application: Closed October 6, 2026",
-      "url": "https://us.fulbrightonline.org/",
-      "page_title": "US Fulbright Program - Home Page",
-      "verified_on": "2026-12-05"
-    }
-  },
-  {
     "id": "vital_signs_2026_27_deadline",
     "fund_ids": [
       "vital_signs_mini_grants"
@@ -337,51 +247,6 @@
       "text": "The deadline to submit a project proposal for the 2026-2027 mini-grants is Sunday, December 6, 2026 at 11:59PM ET.",
       "url": "https://theclarice.umd.edu/vital-signs-mini-grants/creative-arts-for-black-lives",
       "page_title": "Vital Signs Mini-Grants: Creative Arts for Black Lives | The Clarice Smith Performing Arts Center",
-      "verified_on": "2026-12-05"
-    }
-  },
-  {
-    "id": "artsamp_fall2026_opens",
-    "fund_ids": [
-      "artsamp_student_grants"
-    ],
-    "kind": "window_opens",
-    "label": "ArtsAMP fall 2026 student grant applications opened",
-    "date": "2026-09-01",
-    "quote": {
-      "text": "Sept 1, 2026 Application opens",
-      "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants",
-      "page_title": "Fall 2026 Student ArtsAMP Grants | Arts for All",
-      "verified_on": "2026-12-05"
-    }
-  },
-  {
-    "id": "artsamp_fall2026_deadline",
-    "fund_ids": [
-      "artsamp_student_grants"
-    ],
-    "kind": "deadline",
-    "label": "ArtsAMP fall 2026 student grant applications closed, 11:59 PM. No spring 2027 dates are posted.",
-    "date": "2026-10-15",
-    "quote": {
-      "text": "Grant applications due: Thursday, October 15, 2026 at 11:59 p.m.",
-      "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants",
-      "page_title": "Fall 2026 Student ArtsAMP Grants | Arts for All",
-      "verified_on": "2026-12-05"
-    }
-  },
-  {
-    "id": "sadat_2027_opens",
-    "fund_ids": [
-      "sadat_arts_justice_peace"
-    ],
-    "kind": "window_opens",
-    "label": "2027 Sadat competition applications opened",
-    "date": "2026-09-03",
-    "quote": {
-      "text": "Sept 3, 2026 Application opens",
-      "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition",
-      "page_title": "2027 Sadat Arts for Justice and Peace Competition | Arts for All",
       "verified_on": "2026-12-05"
     }
   },
@@ -427,81 +292,6 @@
       "text": "NOMINATION DEADLINE: Noon, Wednesday, March 3, 2027.",
       "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/gs-summer-fellowships",
       "page_title": "Summer Research Fellowship | The Graduate School",
-      "verified_on": "2026-12-05"
-    }
-  },
-  {
-    "id": "nsf_grfp_deadline_2026_life_sciences",
-    "fund_ids": [
-      "nsf_grfp"
-    ],
-    "kind": "deadline",
-    "label": "NSF GRFP 2026 applications closed at 8 p.m. ET for Life Sciences. No later round is posted.",
-    "date": "2026-10-19",
-    "quote": {
-      "text": "Application Deadline(s) (received by 8 p.m. Eastern Time): October 19, 2026 Life Sciences October 20, 2026 Computer and Information Science and Engineering; Materials Research; Psychology; Social Sciences October 22, 2026 Engineering October 23, 2026 Chemistry; Geosciences; Mathematical Sciences; Physics and Astronomy",
-      "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation",
-      "page_title": "NSF 26-526: NSF Graduate Research Fellowship Program (GRFP) | NSF - U.S. National Science Foundation",
-      "verified_on": "2026-12-05"
-    }
-  },
-  {
-    "id": "nsf_grfp_deadline_2026_cise_materials_psych_social",
-    "fund_ids": [
-      "nsf_grfp"
-    ],
-    "kind": "deadline",
-    "label": "NSF GRFP 2026 applications closed at 8 p.m. ET for Computer and Information Science and Engineering, Materials Research, Psychology and Social Sciences",
-    "date": "2026-10-20",
-    "quote": {
-      "text": "Application Deadline(s) (received by 8 p.m. Eastern Time): October 19, 2026 Life Sciences October 20, 2026 Computer and Information Science and Engineering; Materials Research; Psychology; Social Sciences October 22, 2026 Engineering October 23, 2026 Chemistry; Geosciences; Mathematical Sciences; Physics and Astronomy",
-      "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation",
-      "page_title": "NSF 26-526: NSF Graduate Research Fellowship Program (GRFP) | NSF - U.S. National Science Foundation",
-      "verified_on": "2026-12-05"
-    }
-  },
-  {
-    "id": "nsf_grfp_deadline_2026_engineering",
-    "fund_ids": [
-      "nsf_grfp"
-    ],
-    "kind": "deadline",
-    "label": "NSF GRFP 2026 applications closed at 8 p.m. ET for Engineering",
-    "date": "2026-10-22",
-    "quote": {
-      "text": "Application Deadline(s) (received by 8 p.m. Eastern Time): October 19, 2026 Life Sciences October 20, 2026 Computer and Information Science and Engineering; Materials Research; Psychology; Social Sciences October 22, 2026 Engineering October 23, 2026 Chemistry; Geosciences; Mathematical Sciences; Physics and Astronomy",
-      "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation",
-      "page_title": "NSF 26-526: NSF Graduate Research Fellowship Program (GRFP) | NSF - U.S. National Science Foundation",
-      "verified_on": "2026-12-05"
-    }
-  },
-  {
-    "id": "nsf_grfp_deadline_2026_chem_geo_math_physics",
-    "fund_ids": [
-      "nsf_grfp"
-    ],
-    "kind": "deadline",
-    "label": "NSF GRFP 2026 applications closed at 8 p.m. ET for Chemistry, Geosciences, Mathematical Sciences, and Physics and Astronomy",
-    "date": "2026-10-23",
-    "quote": {
-      "text": "Application Deadline(s) (received by 8 p.m. Eastern Time): October 19, 2026 Life Sciences October 20, 2026 Computer and Information Science and Engineering; Materials Research; Psychology; Social Sciences October 22, 2026 Engineering October 23, 2026 Chemistry; Geosciences; Mathematical Sciences; Physics and Astronomy",
-      "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation",
-      "page_title": "NSF 26-526: NSF Graduate Research Fellowship Program (GRFP) | NSF - U.S. National Science Foundation",
-      "verified_on": "2026-12-05"
-    }
-  },
-  {
-    "id": "doe_scgsr_deadline_2026_solicitation_2",
-    "fund_ids": [
-      "doe_scgsr"
-    ],
-    "kind": "deadline",
-    "label": "SCGSR 2026 Solicitation 2 applications closed at 5:00 p.m. ET. The next round is tentative, with no day posted.",
-    "date": "2026-11-04",
-    "quote": {
-      "text": "The online application system closes at 5:00 PM Eastern Time, so please plan accordingly. SCGSR Project Periods 2026 Solicitation 1 2026 Solicitation 2 2027 Solicitation 1*** On-line Application Opens February 11, 2026 August 12, 2026 February, 2027 Applications Due May 6, 2026 November 4, 2026 May, 2027",
-      "url": "https://science.osti.gov/wdts/scgsr/Key-Dates",
-      "page_title": "SCGSR Key Dates | U.S. DOE Office of Science (SC)",
       "verified_on": "2026-12-05"
     }
   },

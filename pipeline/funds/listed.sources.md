@@ -45,21 +45,6 @@ No dollar amount is recorded unless a page states it. Amounts are left out where
 | 2026-12-05 | [Dingman-Lamone Center Resources & Giving](https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving) | Quote: `The University Sustainability Fund provides funding for projects that promote environmental sustainability, and positively impact and enhance the student experience at UMD.` | |
 | 2026-12-05 | https://sustainability.umd.edu/sustainability-fund | Nothing. | BLOCKED: returns HTTP 403 to the reader. We link it as the fund's `url` because it is the owner's page, but took no text from it. |
 
-### Maryland Momentum Fund (`maryland_momentum_fund`)
-
-| Read on | Page | What we took | Problems |
-| --- | --- | --- | --- |
-| 2026-12-05 | [Dingman-Lamone Center Resources & Giving](https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving) | Reason: seed investment for technology ventures. Quote: `The $10 million University System of Maryland (USM) Maryland Momentum Fund provides early-stage seed investment funding for promising technology ventures that come out of any of the 12 constituent USM institutions, its research parks, and its students, faculty, or graduates.` | The page says "investment" and names no instrument, so `takes_equity: true` is the cautious reading. Eligibility and amounts are not on this page. |
-| 2026-12-05 | [Fund It, UMD Innovation Gateway](https://innovate.umd.edu/fund-it) | Quote: `A pre-seed to late-seed stage investment fund, the Maryland Momentum Fund helps promising early-stage companies bridge from grant funding and angel investment to a Series A round of investment.` | |
-| 2026-12-05 | https://momentum.usmd.edu/ | Nothing. | BLOCKED: `pipeline/read` fails with an HTTP/2 stream error (NGHTTP2_PROTOCOL_ERROR). The page loads in curl, but recheck cannot read it, so we quote only the two UMD pages above. |
-
-### USM Launch Fund (`usm_launch_fund`)
-
-| Read on | Page | What we took | Problems |
-| --- | --- | --- | --- |
-| 2026-12-05 | [Students, UMD Innovation Gateway](https://innovate.umd.edu/students) | Reason: none beyond "Not yet reviewed". Amounts and equity: `This capital is flexible and early, in the form of grants (non-dilutive) and investments (dilutive) ranging from less than $2,000 microgrants to grants and investments of generally up to $50,000.` Description: `USM Launch Fund connects early stage entrepreneurs — builders, creators, and innovators — to existing resources, mentorship, and capital.` | Grants and investments are mixed, so `takes_equity: true` with a strings_attached note. The page gives no eligibility. |
-| 2026-12-05 | https://www.usmd.edu/launch/ (the students page's link) | Nothing. | BLOCKED: `pipeline/read` fails with UNABLE_TO_VERIFY_LEAF_SIGNATURE (the site does not send its intermediate certificate). `NODE_OPTIONS=--use-system-ca` did not help. Eligibility, deadlines and who may apply are unknown. |
-
 ### Discovery Fund (`discovery_fund`)
 
 | Read on | Page | What we took | Problems |
@@ -88,13 +73,6 @@ No dollar amount is recorded unless a page states it. Amounts are left out where
 | --- | --- | --- | --- |
 | 2026-12-05 | [Maryland Industrial Partnerships (MIPS)](https://mips.umd.edu/) | Reason: company and faculty member file together. Quote: `The company and faculty member file one proposal together in the online application system.` Quote: `Academic-industrial partnerships: proposals filed jointly by the company and the faculty member, with matching funds` Quote: `MIPS provides the funding for the university side, matched by the participating company.` Amount: `MIPS contributes up to $100,000 per phase ($90,000 for start-ups); no cap on overall project size` Contact: `Call (301) 405-3891 or email mips@umd.edu to talk through the project with a MIPS staff member.` | The page calls it "Grants for technology product development" and names no equity. Fund It links it as mips.umd.edu. |
 
-### MEI2 Energy Seed Grant (`mei2_energy_seed_grant`)
-
-| Read on | Page | What we took | Problems |
-| --- | --- | --- | --- |
-| 2026-12-05 | [Energy Seed Grant, Maryland Energy Innovation Institute](https://energy.umd.edu/energy-seed-grant) | Reason: eligibility is faculty and their companies. Quote: `Eligibility: All full-time tenure-track or professional track faculty members at any higher education institution with graduate program(s) and relevance to energy technology within the state of Maryland or Maryland based companies affiliated with and commercializing inventions created by those faculty.` Amounts: `The annual call supports multiple seed grant awards with a maximum award ceiling of $100,000 USD as well as potential Phase 2 awards with a maximum ceiling of $200,000 USD for those projects that received a prior seed grant.` | The FY27 call opened Aug 1, 2026 and closed Nov 8, 2026 (`The deadline is November 8, 2026.`), so it is shut. Fund It still quotes the FY24 total of $650,000, which we did not use. The page also describes an Energy Bridge Fund for former seed grantees; not listed. |
-| 2026-12-05 | [Fund It, UMD Innovation Gateway](https://innovate.umd.edu/fund-it) | Names the program. | |
-
 ### Do Good Challenge (`dogood_challenge`)
 
 | Read on | Page | What we took | Problems |
@@ -114,31 +92,6 @@ No dollar amount is recorded unless a page states it. Amounts are left out where
 | Read on | Page | What we took | Problems |
 | --- | --- | --- | --- |
 | 2026-12-05 | [SPIRE, Office of Undergraduate Research](https://our.umd.edu/spire) (redirected from /smrp) | Reason: faculty-mentored research, no stacking. Quote: `SPIRE student researchers develop their own plan for a faculty-mentored research project and then pursue their project during an intensive eight-week period of summer research.` Quote: `You may not receive summer funding from both SPIRE and another UMD program.` Quote: `You may not receive SPIRE funding and a wage for your work on a single research project.` Amount: `The program provides an award of $3,000.` Dates: `Students will work during any eight-week period between June 1 and August 13, 2027.` Eligibility: `Be a currently enrolled undergraduate at the University of Maryland, College Park who will finish their undergraduate degree no earlier than December 2027.` | The lead called it a "stipend". The page calls it an "award of $3,000"; we use `kind: "stipend"` because it replaces a wage. The page says only "eligible to participate" through December 2027 graduation; applications open November 2026 with pre-proposals in February 2027. Contact our-office@umd.edu is in the FAQ text: `please inquire with OUR (our-office@umd.edu)`. |
-
-### UMD I-Corps (`umd_icorps`)
-
-| Read on | Page | What we took | Problems |
-| --- | --- | --- | --- |
-| 2026-12-05 | [UMD I-Corps](https://icorps.umd.edu/) | Reason: free training, no cash at the UMD tier. Quote: `Discover the commercial potential of your innovation through an NSF-backed program, for free.` Quote: `UMD I-Corps provides real world professional development training on how to incorporate research innovations into market ready solutions to solve societal problems.` Quote: `Open to UMD faculty, staff, postdocs, and students. Also open to University System of Maryland and regional researchers, deep tech entrepreneurs, and companies.` Grant: `Cost Free — team receives up to $50,000 Requires NSF lineage or a Hub nomination` | The $50,000 belongs to the separate National NSF I-Corps Teams tier. The page lists UMD I-Corps as "Free" with no payment to participants, so "no cash" is read from what the page lists, not from a sentence that says it. The page names no equity. |
-| 2026-12-05 | [I-Corps: Customer Discovery Training, UMD Innovation Gateway](https://innovate.umd.edu/resources/icorps) | Quote: `I-Corps provides entrepreneurial training to STEM researchers with inventions and innovative ideas.` Contact: `i-corps@umd.edu` | The innovate page does not say the training is free. |
-
-### TEDCO funds (`tedco_funds`)
-
-| Read on | Page | What we took | Problems |
-| --- | --- | --- | --- |
-| 2026-12-05 | [2025FY Operating Budget Analysis, Maryland Technology Development Corporation](https://mgaleg.maryland.gov/pubs/budgetfiscal/2025fy-budget-docs-operating-T50T01-Maryland-Technology-Development-Corporation.pdf) (PDF, Maryland Department of Legislative Services) | Reason: invests in Maryland-based technology companies. Quote: `The Maryland Technology Development Corporation (TEDCO) was launched in 1998 with the mission to provide early investment and to help build Maryland-based technology companies.` | A fiscal 2025 legislative analysis, not a TEDCO page. It says "early investment" and names no instrument; `takes_equity: true` is the cautious reading. It describes the Builder Fund and Inclusion Fund as investments for disadvantaged-background founders, which we did not encode. |
-| 2026-12-05 | [Dingman-Lamone Center Resources & Giving](https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving) | Quote: `TEDCO was created by the Maryland State Legislature in 1998 to facilitate the transfer and commercialization of technology from Maryland's research universities and federal labs into the marketplace and to assist in the creation and growth of technology-based businesses in all regions of the State.` | Describes the agency, not a fund. |
-| 2026-12-05 | https://www.tedcomd.com/, /funding, /social-impact-funds, /social-impact-funds/pre-seed-builder-fund, /seed-funds and a fact-sheet PDF under /sites/default/files/ | Nothing. | BLOCKED: every page returns HTTP 403 (Cloudflare challenge). Fund names, eligibility, amounts and deadlines are unknown. The lead "Needs a formed Maryland company" is unconfirmed. |
-| 2026-12-05 | https://tedco.org/ | Nothing. | Not Maryland's TEDCO. It is TEDCO Business Support Ltd in North East England. Do not use. |
-| 2026-12-05 | https://tedco.tfaforms.net/28 | Nothing. | Says the application "has moved to MyTEDCO" at https://my.tedco.app, which has no readable text. |
-
-### Maryland State Arts Council Grants for Artists (`msac_grants_for_artists`)
-
-| Read on | Page | What we took | Problems |
-| --- | --- | --- | --- |
-| 2026-12-05 | [GFA FY 2027 Grant Guidelines](https://msac.org/sites/default/files/2026-10/GFA%20FY%202027%20Grant%20Guidelines%20Final.pdf) (PDF) | Reason: enrolled students are not eligible. Quote: `Enrolled in any matriculated high school, undergraduate or graduate degree program at the time of application and through June 30, 2027.` Amount: `GFA grants are $2,500 and are available annually.` | The sentence is a bullet under "Applicants must not be:". The guidelines also require Maryland residents aged 18 or older, an independent artist with a sustained practice, and a wait of two fiscal years after a previous award. The deadline was Nov 20, 2026, so the cycle is closed. |
-| 2026-12-05 | [Grants for Artists, Maryland State Arts Council](https://msac.org/programs/grants-artists/grants-artists) | Description: `The purpose of the Grants for Artists program is to contribute to the sustainability of artists’ livelihoods by providing funds that support working or living expenses.` Quote: `Eligible applicants must be an independent artist, an artist making work unaffiliated with an institution or an organization, and meet the requirements listed below.` | The web page's eligibility list does not mention enrollment. Only the PDF does. The page shows "Application Closed". |
-| 2026-12-05 | https://msac.maryland.gov/ and https://msac.org/programs/independent-artist-award | Nothing. | BLOCKED: msac.maryland.gov does not resolve (DNS ENOTFOUND). The Independent Artist Award page returns HTTP 403. The lead's "individual grants" is read as Grants for Artists, the program the current MSAC page describes. |
 
 ### SBIR and STTR (`sbir_sttr`)
 

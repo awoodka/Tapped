@@ -58,6 +58,8 @@ Not encoded, on purpose:
 
 ## Do Good Mini-Grant (`dogood_minigrant`)
 
+Listed since 2026-12-05. The fall 2026 window ran August 24 to September 14, and the page posts no 2027 application date, so it is closed until fall 2027. Its ten rules, their test cases, its two past calendar entries and its payout lag days were removed then. They are in git at 0b122b6.
+
 | Read on | Page | What we took | Problems |
 | --- | --- | --- | --- |
 | 2026-12-05 | [Mini-Grants, Do Good Institute](https://dogood.umd.edu/research-impact/projects/mini-grants) | The fund page, with the FAQ on the same page. $500 award, fall semester only, Lead Applicant must be a degree-seeking UMD student, student-led and student-run, social or environmental cause, a disbursement option in place or started at application, the "cannot be used for" list, common past expenses, the three disbursement routes with lags and paperwork, the report requirement, the orientation, the promotion consent. | Fall 2026 dates (Aug 24 to Sep 14, 2026, notified Oct 2, orientation Oct 9, paperwork due Nov 24) are all in the past on the read date, and no 2027 application date is posted, so no application window is in the calendar. The page says "Receive $500" while the Innovate UMD page says "up to $500". The visible contact is "Program Coordinator, Juliana White (jwhite41@umd.edu)", but the email link on the page points to ccurtis5@umd.edu, and the bio block titles Juliana White "Program Associate, DGI". Logged in discrepancies as `dogood_minigrant_contact`. |
@@ -74,35 +76,13 @@ Not encoded, on purpose:
 | 2026-12-05 | [2026 - 2027 Disbursement 101 Guide](https://canva.link/p5vg7a3pbmvisg1) | Nothing. | Blocked: a Canva design that needs JavaScript. Only the title was readable, so none of its text is quoted. The FAQ on the Mini-Grants page is the quoted source for disbursement. |
 | 2026-12-05 | [2026 - 2027 Mini-Grants.mp4 (info session recording)](https://drive.google.com/file/d/1lEr37J-qC2BN6aerXaSXILi0pjd2f1zu/view?usp=sharing) | Nothing. | Blocked: Google sign-in. A video. |
 
-Payout numbers. The page gives weeks, counted from submitting the correct paperwork: 1-2 weeks for Student Organization USource and for Sponsoring Office USource, 6-8 weeks for a state-issued check. `lag_days_min` 7 is 1 week and `lag_days_max` 56 is 8 weeks, so the range spans all three routes.
-
 Amount. `amount_max` is 500 and there is no `amount_min`. The Mini-Grants page says "Receive $500" and "apply for $500". The Innovate UMD page says "up to $500". Both give $500 as the top, so "up to" is the safe reading.
 
 Equity. No page mentions equity. `takes_equity` is false because the pages call it a grant ("Mini-Grants provide funding") and name no ownership or repayment term. No equity string is attached because no sentence supports one.
 
-Calendar. No entries, on purpose.
-
-- The Mini-Grants page says "currently only offered in the fall semester", and the only dates it lists are fall 2026 dates that are already past on 2026-12-05 (applications closed September 14, 2026). The next cycle is fall 2027 and the page has no 2027 application date.
-- Dates that are posted for 2027 are February 1-5, 2027 Workshop Week and May 11, 2027 final impact reports due. Neither is an application window, deadline or cutoff. A report due date as a `deadline` entry would read as an application deadline, so the report date is in `strings_attached` instead.
-- The fall 2026 window is shown to students through the `mg_note_fall_2026_closed` note.
-
-Not encoded, on purpose:
-
-- Food. "Food and refreshments" is a common past expense, but "business meals or entertainment" is excluded, and the `food` category holds both. Food stays unknown, with a note.
-- Event costs. "Venue rentals" is a common past expense, but the `event_costs` category also holds AV, tables and registration fees, which the page does not name. A conference registration could be a "personal educational cost". Event costs stay unknown.
-- Equipment and hardware parts. "Technology or equipment needed for program delivery" is a common past expense, but "personal computers" are excluded, and the categories cannot tell them apart. They stay unknown, with a note on `equipment`.
-- Software, hosting, domains, incorporation, prototyping services, lodging. Nothing on the pages names them.
-- Materials and supplies for events or service projects, guest speaker or facilitator fees, incentives for research participants. No matching category.
-- Tuition, textbooks and direct donations are excluded by the page but have no category. They are in `strings_attached`.
-- Salaries and wages map to the `living_stipend` category (label "Living stipend or pay"). That category also covers "rent while working on the startup", which the page does not mention. The exclusion therefore reads slightly wider than the sentence for rent.
-- Reimbursement. The pages never say whether a purchase made before the award can be covered. No `already_purchased` rule, and the question is worth asking the office.
-- The Mini-Grants eligibility line "Teams who have competed previously in the Do Good Challenge and were not selected as a 1st place winner may reapply." There is no team fact for it, and the page never says a 1st place winner cannot apply.
-- Degree-seeking. `enrolled_umd` asks whether the person is enrolled at UMD College Park. The page says "degree-seeking student at the University of Maryland". The fact cannot tell degree-seeking from non-degree, and it is asked about the person answering, not the Lead Applicant. A student who is not enrolled but whose teammate is would be marked red by `mg_lead_applicant_umd_student`.
-- Student level. The page sets no undergraduate or graduate limit.
-
-Calendar (added by the data agent on review, 2026-12-05): the fall 2026 window (August 24 to September 14, 2026) is now recorded as `window_opens` and `window_closes` entries. They are past dates, so the engine reads the fund as closed with no posted next window, not as rolling.
-
 ## Mokhtarzada Hatchery (`hatchery`)
+
+Listed since 2026-12-05. The 2026-2027 teams were announced October 9, 2026, and no next window is posted, so it is closed until fall 2027. Its six rules, their test cases and its past calendar entry were removed then. They are in git at 0b122b6.
 
 | Read on | Page | What we took | Problems |
 | --- | --- | --- | --- |
@@ -122,18 +102,9 @@ Calendar (added by the data agent on review, 2026-12-05): the fall 2026 window (
 | 2026-12-05 | [2026-2027 application form](https://docs.google.com/forms/d/e/1FAIpQLScrCJoSct0_XEDBpUFFWl0l0g7GQJ4biOG86dbxUL1I0HnPew/closedform) (reached from `https://forms.gle/ZkkkmxoC6ZiQJqMe8`) | Says "Application for Mokhtarzada Hatchery is now closed!" Evidence that no window is open on 2026-12-05. | No date, so no calendar entry, and not quoted in a rule. The Squarespace announcement bar on every Hatchery page still carries "Application for the 2026–2027 Hatchery Cohort is Now Open" with this link. That text sits in the page's script data, not the page text, so `pipeline/recheck` cannot see it and it is not used as a quote. It is stale against the closed form and the announced cohort. |
 | 2026-12-05 | `https://www.hatchery.umd.edu/how-to-apply`, `/student-resources`, `/the-hatchery` | 404. Guessed from the menu labels. The real addresses are `/apply`, `/resources` and `/about-hatchery`. | Blocked. |
 
-Not encoded, on purpose:
+Payout. Pages publish no payment method, timing or bank account requirement. The fund's payout method says so, and the only prerequisite quoted is that the company exists first.
 
-- Calendar. No page gives a dated application window, deadline or selection date for a future year. The apply page says only that applications "usually open about two weeks before the start of the fall semester", and the FAQ says teams are selected "each fall semester". Neither has a year. The 2026-2027 selection already happened. The calendar stays empty. The Hatchery is not a rolling fund, so an empty calendar must not be read as "always open".
-- Eligibility as a `requires` rule. The page says "at least one team member" must be a degree-seeking UMD student. The `enrolled_umd` fact asks about the person using the app, so a recent graduate on a team with an enrolled teammate would get a wrong red. It is a note instead. The Computer Science wording conflicts across two Hatchery pages, so that note is marked conflicting.
-- Team size. The contract compares a number only for equality, so "two to four" cannot be a `requires` rule. It is a note.
-- Categories beyond the six in the covers rule. The only sentence is "Business-related expenses (not personnel)". Hardware parts, equipment, software, hosting, domains and prototyping are plainly business expenses. Travel, lodging, food, event costs, marketing and "other" may fall under university spending rules the pages do not mention, so they stay unknown. Incorporation and legal fees also stay unknown, because the FAQ says the company must exist before funding arrives. A laptop would count as equipment and could be read as personal, which the pages do not settle.
-- The living stipend exclusion covers the whole category, including living costs such as rent. The sentence says business-related expenses only and "not personnel", which fits pay for yourself or teammates. It does not mention rent by name.
-- Payout. Pages publish no payment method, timing or bank account requirement. The fund's payout method says so, and the only prerequisite quoted is that the company exists first.
-- "No equity" is true, but the FAQ also requires a pledge to "pay it forward" if or when the company has liquidity. It is in `strings_attached`, and `takes_equity` is false.
-- Cohort membership. Money goes only to teams the Hatchery selects each fall. The contract has no fact for "selected", so this is a note. A "green" means a cost type the Hatchery can pay, not that the team already has a grant.
-
-Calendar (added by the data agent on review, 2026-12-05): the 2026-2027 announcement on https://www.hatchery.umd.edu/news/umd-cs-announces-hatchery-teams-for-2026-2027 is dated "Oct 9" under a 2026-2027 heading. It is recorded as a `window_closes` entry so the engine reads the Hatchery as closed until a new window is posted, not as rolling.
+"No equity" is true, but the FAQ also requires a pledge to "pay it forward" if or when the company has liquidity. It is in `strings_attached`, and `takes_equity` is false.
 
 ## Listed funds (`status: "listed"`, never judged)
 
@@ -182,21 +153,6 @@ No dollar amount is recorded unless a page states it. Amounts are left out where
 | 2026-12-05 | [Dingman-Lamone Center Resources & Giving](https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving) | Quote: `The University Sustainability Fund provides funding for projects that promote environmental sustainability, and positively impact and enhance the student experience at UMD.` | |
 | 2026-12-05 | https://sustainability.umd.edu/sustainability-fund | Nothing. | BLOCKED: returns HTTP 403 to the reader. We link it as the fund's `url` because it is the owner's page, but took no text from it. |
 
-### Maryland Momentum Fund (`maryland_momentum_fund`)
-
-| Read on | Page | What we took | Problems |
-| --- | --- | --- | --- |
-| 2026-12-05 | [Dingman-Lamone Center Resources & Giving](https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving) | Reason: seed investment for technology ventures. Quote: `The $10 million University System of Maryland (USM) Maryland Momentum Fund provides early-stage seed investment funding for promising technology ventures that come out of any of the 12 constituent USM institutions, its research parks, and its students, faculty, or graduates.` | The page says "investment" and names no instrument, so `takes_equity: true` is the cautious reading. Eligibility and amounts are not on this page. |
-| 2026-12-05 | [Fund It, UMD Innovation Gateway](https://innovate.umd.edu/fund-it) | Quote: `A pre-seed to late-seed stage investment fund, the Maryland Momentum Fund helps promising early-stage companies bridge from grant funding and angel investment to a Series A round of investment.` | |
-| 2026-12-05 | https://momentum.usmd.edu/ | Nothing. | BLOCKED: `pipeline/read` fails with an HTTP/2 stream error (NGHTTP2_PROTOCOL_ERROR). The page loads in curl, but recheck cannot read it, so we quote only the two UMD pages above. |
-
-### USM Launch Fund (`usm_launch_fund`)
-
-| Read on | Page | What we took | Problems |
-| --- | --- | --- | --- |
-| 2026-12-05 | [Students, UMD Innovation Gateway](https://innovate.umd.edu/students) | Reason: none beyond "Not yet reviewed". Amounts and equity: `This capital is flexible and early, in the form of grants (non-dilutive) and investments (dilutive) ranging from less than $2,000 microgrants to grants and investments of generally up to $50,000.` Description: `USM Launch Fund connects early stage entrepreneurs — builders, creators, and innovators — to existing resources, mentorship, and capital.` | Grants and investments are mixed, so `takes_equity: true` with a strings_attached note. The page gives no eligibility. |
-| 2026-12-05 | https://www.usmd.edu/launch/ (the students page's link) | Nothing. | BLOCKED: `pipeline/read` fails with UNABLE_TO_VERIFY_LEAF_SIGNATURE (the site does not send its intermediate certificate). `NODE_OPTIONS=--use-system-ca` did not help. Eligibility, deadlines and who may apply are unknown. |
-
 ### Discovery Fund (`discovery_fund`)
 
 | Read on | Page | What we took | Problems |
@@ -225,13 +181,6 @@ No dollar amount is recorded unless a page states it. Amounts are left out where
 | --- | --- | --- | --- |
 | 2026-12-05 | [Maryland Industrial Partnerships (MIPS)](https://mips.umd.edu/) | Reason: company and faculty member file together. Quote: `The company and faculty member file one proposal together in the online application system.` Quote: `Academic-industrial partnerships: proposals filed jointly by the company and the faculty member, with matching funds` Quote: `MIPS provides the funding for the university side, matched by the participating company.` Amount: `MIPS contributes up to $100,000 per phase ($90,000 for start-ups); no cap on overall project size` Contact: `Call (301) 405-3891 or email mips@umd.edu to talk through the project with a MIPS staff member.` | The page calls it "Grants for technology product development" and names no equity. Fund It links it as mips.umd.edu. |
 
-### MEI2 Energy Seed Grant (`mei2_energy_seed_grant`)
-
-| Read on | Page | What we took | Problems |
-| --- | --- | --- | --- |
-| 2026-12-05 | [Energy Seed Grant, Maryland Energy Innovation Institute](https://energy.umd.edu/energy-seed-grant) | Reason: eligibility is faculty and their companies. Quote: `Eligibility: All full-time tenure-track or professional track faculty members at any higher education institution with graduate program(s) and relevance to energy technology within the state of Maryland or Maryland based companies affiliated with and commercializing inventions created by those faculty.` Amounts: `The annual call supports multiple seed grant awards with a maximum award ceiling of $100,000 USD as well as potential Phase 2 awards with a maximum ceiling of $200,000 USD for those projects that received a prior seed grant.` | The FY27 call opened Aug 1, 2026 and closed Nov 8, 2026 (`The deadline is November 8, 2026.`), so it is shut. Fund It still quotes the FY24 total of $650,000, which we did not use. The page also describes an Energy Bridge Fund for former seed grantees; not listed. |
-| 2026-12-05 | [Fund It, UMD Innovation Gateway](https://innovate.umd.edu/fund-it) | Names the program. | |
-
 ### Do Good Challenge (`dogood_challenge`)
 
 | Read on | Page | What we took | Problems |
@@ -251,31 +200,6 @@ No dollar amount is recorded unless a page states it. Amounts are left out where
 | Read on | Page | What we took | Problems |
 | --- | --- | --- | --- |
 | 2026-12-05 | [SPIRE, Office of Undergraduate Research](https://our.umd.edu/spire) (redirected from /smrp) | Reason: faculty-mentored research, no stacking. Quote: `SPIRE student researchers develop their own plan for a faculty-mentored research project and then pursue their project during an intensive eight-week period of summer research.` Quote: `You may not receive summer funding from both SPIRE and another UMD program.` Quote: `You may not receive SPIRE funding and a wage for your work on a single research project.` Amount: `The program provides an award of $3,000.` Dates: `Students will work during any eight-week period between June 1 and August 13, 2027.` Eligibility: `Be a currently enrolled undergraduate at the University of Maryland, College Park who will finish their undergraduate degree no earlier than December 2027.` | The lead called it a "stipend". The page calls it an "award of $3,000"; we use `kind: "stipend"` because it replaces a wage. The page says only "eligible to participate" through December 2027 graduation; applications open November 2026 with pre-proposals in February 2027. Contact our-office@umd.edu is in the FAQ text: `please inquire with OUR (our-office@umd.edu)`. |
-
-### UMD I-Corps (`umd_icorps`)
-
-| Read on | Page | What we took | Problems |
-| --- | --- | --- | --- |
-| 2026-12-05 | [UMD I-Corps](https://icorps.umd.edu/) | Reason: free training, no cash at the UMD tier. Quote: `Discover the commercial potential of your innovation through an NSF-backed program, for free.` Quote: `UMD I-Corps provides real world professional development training on how to incorporate research innovations into market ready solutions to solve societal problems.` Quote: `Open to UMD faculty, staff, postdocs, and students. Also open to University System of Maryland and regional researchers, deep tech entrepreneurs, and companies.` Grant: `Cost Free — team receives up to $50,000 Requires NSF lineage or a Hub nomination` | The $50,000 belongs to the separate National NSF I-Corps Teams tier. The page lists UMD I-Corps as "Free" with no payment to participants, so "no cash" is read from what the page lists, not from a sentence that says it. The page names no equity. |
-| 2026-12-05 | [I-Corps: Customer Discovery Training, UMD Innovation Gateway](https://innovate.umd.edu/resources/icorps) | Quote: `I-Corps provides entrepreneurial training to STEM researchers with inventions and innovative ideas.` Contact: `i-corps@umd.edu` | The innovate page does not say the training is free. |
-
-### TEDCO funds (`tedco_funds`)
-
-| Read on | Page | What we took | Problems |
-| --- | --- | --- | --- |
-| 2026-12-05 | [2025FY Operating Budget Analysis, Maryland Technology Development Corporation](https://mgaleg.maryland.gov/pubs/budgetfiscal/2025fy-budget-docs-operating-T50T01-Maryland-Technology-Development-Corporation.pdf) (PDF, Maryland Department of Legislative Services) | Reason: invests in Maryland-based technology companies. Quote: `The Maryland Technology Development Corporation (TEDCO) was launched in 1998 with the mission to provide early investment and to help build Maryland-based technology companies.` | A fiscal 2025 legislative analysis, not a TEDCO page. It says "early investment" and names no instrument; `takes_equity: true` is the cautious reading. It describes the Builder Fund and Inclusion Fund as investments for disadvantaged-background founders, which we did not encode. |
-| 2026-12-05 | [Dingman-Lamone Center Resources & Giving](https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving) | Quote: `TEDCO was created by the Maryland State Legislature in 1998 to facilitate the transfer and commercialization of technology from Maryland's research universities and federal labs into the marketplace and to assist in the creation and growth of technology-based businesses in all regions of the State.` | Describes the agency, not a fund. |
-| 2026-12-05 | https://www.tedcomd.com/, /funding, /social-impact-funds, /social-impact-funds/pre-seed-builder-fund, /seed-funds and a fact-sheet PDF under /sites/default/files/ | Nothing. | BLOCKED: every page returns HTTP 403 (Cloudflare challenge). Fund names, eligibility, amounts and deadlines are unknown. The lead "Needs a formed Maryland company" is unconfirmed. |
-| 2026-12-05 | https://tedco.org/ | Nothing. | Not Maryland's TEDCO. It is TEDCO Business Support Ltd in North East England. Do not use. |
-| 2026-12-05 | https://tedco.tfaforms.net/28 | Nothing. | Says the application "has moved to MyTEDCO" at https://my.tedco.app, which has no readable text. |
-
-### Maryland State Arts Council Grants for Artists (`msac_grants_for_artists`)
-
-| Read on | Page | What we took | Problems |
-| --- | --- | --- | --- |
-| 2026-12-05 | [GFA FY 2027 Grant Guidelines](https://msac.org/sites/default/files/2026-10/GFA%20FY%202027%20Grant%20Guidelines%20Final.pdf) (PDF) | Reason: enrolled students are not eligible. Quote: `Enrolled in any matriculated high school, undergraduate or graduate degree program at the time of application and through June 30, 2027.` Amount: `GFA grants are $2,500 and are available annually.` | The sentence is a bullet under "Applicants must not be:". The guidelines also require Maryland residents aged 18 or older, an independent artist with a sustained practice, and a wait of two fiscal years after a previous award. The deadline was Nov 20, 2026, so the cycle is closed. |
-| 2026-12-05 | [Grants for Artists, Maryland State Arts Council](https://msac.org/programs/grants-artists/grants-artists) | Description: `The purpose of the Grants for Artists program is to contribute to the sustainability of artists’ livelihoods by providing funds that support working or living expenses.` Quote: `Eligible applicants must be an independent artist, an artist making work unaffiliated with an institution or an organization, and meet the requirements listed below.` | The web page's eligibility list does not mention enrollment. Only the PDF does. The page shows "Application Closed". |
-| 2026-12-05 | https://msac.maryland.gov/ and https://msac.org/programs/independent-artist-award | Nothing. | BLOCKED: msac.maryland.gov does not resolve (DNS ENOTFOUND). The Independent Artist Award page returns HTTP 403. The lead's "individual grants" is read as Grants for Artists, the program the current MSAC page describes. |
 
 ### SBIR and STTR (`sbir_sttr`)
 
@@ -571,6 +495,8 @@ Solo Grants is run outside UMD by Solo Founders, so the fund has `level: "extern
 
 ## Terp Startup Accelerator (`terp_startup_accelerator`)
 
+Listed since 2026-12-05. The program page is offline and no 2027 cohort is posted. Its four rules and their test cases were removed then. They are in git at 0b122b6.
+
 | Read on | Page | What we took | Problems |
 | --- | --- | --- | --- |
 | 2026-12-05 | [Dingman-Lamone Center Resources & Giving](https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving) | Eligibility ("currently enrolled and matriculating student entrepreneurs") and the stipend of up to $5,000 for eight weeks over the summer. This is the sentence behind the covers rule. The "Competition Judge" role also names the "Terp Startup Accelerator Demo Day". | Calls the Pitch Dingman prize pool $30,000, while innovate.umd.edu/students says $150,000 and the Center's own program list says over $100,000. That belongs to the Pitch Dingman file. Not logged here. |
@@ -583,14 +509,8 @@ Solo Grants is run outside UMD by Solo Founders, so the fund has `level: "extern
 | 2026-12-05 | [Initiatives & Programs, Dingman-Lamone Center](https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs) and [Events](https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/events) | Nothing. | Neither mentions the Terp Startup Accelerator, so no application window is published there. |
 | 2026-12-05 | [Terp Startup Fellows](https://www.rhsmith.umd.edu/centers/dingman-center/initiatives-programs/terp-startup-fellows) | Nothing. | BLOCKED: HTTP 403, same Drupal "Access denied". A separate program (academic-year follow-on for accelerator alumni), so not part of this fund. |
 
-Not encoded, on purpose:
+**Payout.** The pages say "cash stipend" and nothing about method, timing, W-9 or any prerequisites, so the fund has no payout block.
 
-- **Eligibility as a `requires` rule.** "Currently enrolled and matriculating student entrepreneurs are eligible" says who is eligible, not that everyone else is out. The team fact `enrolled_umd` means "currently enrolled at UMD College Park", so a matriculating (admitted, not yet enrolled) student would answer no and get a wrong red, even though the quote names them as eligible. The 2025 Wayback copy of the Center page also allowed recent alumni. No rule means no wrong red. The tradeoff: an alum or other non-student who lists a stipend sees green, with the notes and the discrepancy as the only warnings.
-- **Calendar.** No page gives an application window, deadline or program dates for the 2027 cohort. The only dates are on past-cohort news (2016 to 2024), which are stale, so no calendar entries exist. The resources page names the "Terp Startup Accelerator Demo Day" without a date.
-- **Payout.** The pages say "cash stipend" and nothing about method, timing, W-9 or any prerequisites, so the fund has no payout block.
-- **Stipend per team or per student.** Logged in discrepancies. `amount_max` is 5000 either way.
-- **What the stipend may be spent on.** The pages never say. Only the `living_stipend` category is covered, as "a stipend ... to work on their business". Nothing else is covered or excluded.
-- **Summer-only, accepted-only and the $5,000 cap** are notes, not verdict rules. The contract cannot express "only in June to August" or "only if accepted" as a condition. See the contract gaps in the report.
-- **Contact.** rhsmith-dingman@umd.edu is published on the innovate.umd.edu pages above. It is not added to the `dingman` office, which has to match the other Dingman fund files exactly.
+**Stipend per team or per student.** Logged in discrepancies. `amount_max` is 5000 either way.
 
-Review decision (data agent, 2026-12-05): `tsa_covers_living_stipend` is marked `stale`, so every Terp Startup Accelerator verdict is unknown with a question to the Center. The program page returns 403 and the program is missing from the Center's current program listing. A green would promise a stipend from a program that may not run in 2027.
+**Contact.** rhsmith-dingman@umd.edu is published on the innovate.umd.edu pages above. It is not added to the `dingman` office, which has to match the other Dingman fund files exactly.

@@ -1,7 +1,6 @@
-import { costLine, page, type Fragment } from "../lib/author.ts";
+import { page, type Fragment } from "../lib/author.ts";
 
 const ON = "2026-12-05";
-const AS_OF = "2026-12-05";
 const RESOURCES = page(
   "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
   "Dingman-Lamone Center Resources & Giving | Robert H. Smith School of Business",
@@ -31,8 +30,6 @@ const ACCEPTED_SENTENCE = CENTER(
   "Student entrepreneurs who apply and are accepted into the Dingman-Lamone Center’s Terp Startup Accelerator program will receive access to coworking space in addition to a cash stipend of up to $5,000, access to workshops, mentors and more.",
 );
 
-const stipend = (id: string, fields = {}) => costLine(id, "Summer stipend while I work on the startup", { amount: 4000, category: "living_stipend", ...fields });
-
 export default {
   offices: [
     { id: "dingman", name: "Dingman-Lamone Center for Entrepreneurship", url: "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center", fund_ids: ["terp_startup_accelerator"] },
@@ -44,7 +41,8 @@ export default {
       office_id: "dingman",
       level: "umd",
       kind: "stipend",
-      status: "encoded",
+      status: "listed",
+      listed_reason: "Its program page is offline and no 2027 cohort is posted.",
       amount_max: 5000,
       takes_equity: false,
       summary: "An eight-week summer program from the Dingman-Lamone Center that pays accepted UMD student entrepreneurs a stipend of up to $5,000 to work on their business.",
@@ -72,44 +70,6 @@ export default {
       verified_on: ON,
     },
   ],
-  rules: [
-    {
-      id: "tsa_covers_living_stipend",
-      fund_id: "terp_startup_accelerator",
-      effect: "covers",
-      condition: { type: "category_in", categories: ["living_stipend"] },
-      message: "The Terp Startup Accelerator would pay a summer stipend of up to $5,000, but its program page is offline and no 2027 cohort is posted. Ask the Dingman-Lamone Center whether it runs in 2027.",
-      confidence: "stale",
-      quote: STIPEND_SENTENCE,
-    },
-    {
-      id: "tsa_note_stipend_cap",
-      fund_id: "terp_startup_accelerator",
-      effect: "notes",
-      condition: { type: "amount_above", amount: 5000 },
-      message: "The stipend is up to $5,000, so it cannot pay more than that.",
-      confidence: "confirmed",
-      quote: STIPEND_SENTENCE,
-    },
-    {
-      id: "tsa_note_apply_and_accepted",
-      fund_id: "terp_startup_accelerator",
-      effect: "notes",
-      condition: { type: "category_in", categories: ["living_stipend"] },
-      message: "Only students who apply and are accepted into the accelerator get the stipend.",
-      confidence: "confirmed",
-      quote: ACCEPTED_SENTENCE,
-    },
-    {
-      id: "tsa_note_summer_only",
-      fund_id: "terp_startup_accelerator",
-      effect: "notes",
-      condition: { type: "category_in", categories: ["living_stipend"] },
-      message: "The stipend is for the eight summer weeks of the program, not the rest of the year.",
-      confidence: "confirmed",
-      quote: SUMMER_SENTENCE,
-    },
-  ],
   discrepancies: [
     {
       id: "tsa_stipend_per_team_or_student",
@@ -135,19 +95,5 @@ export default {
         },
       ],
     },
-  ],
-  cases: [
-    { id: "tsa_covers_stipend", rule_id: "tsa_covers_living_stipend", as_of: AS_OF, cost: stipend("c1"), team: {}, expected: "unknown" },
-    { id: "tsa_covers_not_hardware", rule_id: "tsa_covers_living_stipend", as_of: AS_OF, cost: costLine("c1", "Sensors and enclosure"), team: {}, expected: "unknown" },
-    { id: "tsa_covers_no_category", rule_id: "tsa_covers_living_stipend", as_of: AS_OF, cost: stipend("c1", { category: null }), team: {}, expected: "unknown" },
-
-    { id: "tsa_cap_note_over", rule_id: "tsa_note_stipend_cap", as_of: AS_OF, cost: stipend("c1", { amount: 8000 }), team: {}, expected: "unknown" },
-    { id: "tsa_cap_note_under", rule_id: "tsa_note_stipend_cap", as_of: AS_OF, cost: stipend("c1", { amount: 4000 }), team: {}, expected: "unknown" },
-
-    { id: "tsa_accepted_note_stipend", rule_id: "tsa_note_apply_and_accepted", as_of: AS_OF, cost: stipend("c1"), team: {}, expected: "unknown" },
-    { id: "tsa_accepted_note_hosting", rule_id: "tsa_note_apply_and_accepted", as_of: AS_OF, cost: costLine("c1", "Hosting, 6 months", { amount: 360, category: "hosting_cloud" }), team: {}, expected: "unknown" },
-
-    { id: "tsa_summer_note_stipend", rule_id: "tsa_note_summer_only", as_of: AS_OF, cost: stipend("c1", { needed_by: "2027-06-01" }), team: {}, expected: "unknown" },
-    { id: "tsa_summer_note_travel", rule_id: "tsa_note_summer_only", as_of: AS_OF, cost: costLine("c1", "Summer in SF", { amount: 2400, category: "travel" }), team: {}, expected: "unknown" },
   ],
 } satisfies Fragment;

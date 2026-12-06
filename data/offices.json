@@ -44,15 +44,6 @@
     ]
   },
   {
-    "id": "usm",
-    "name": "University System of Maryland",
-    "url": "https://www.usmd.edu/",
-    "fund_ids": [
-      "maryland_momentum_fund",
-      "usm_launch_fund"
-    ]
-  },
-  {
     "id": "umd_innovation",
     "name": "UMD Office of Innovation (Innovation Gateway)",
     "email": "innovate@umd.edu",
@@ -89,45 +80,12 @@
     ]
   },
   {
-    "id": "mei2",
-    "name": "Maryland Energy Innovation Institute (MEI2)",
-    "url": "https://energy.umd.edu/",
-    "fund_ids": [
-      "mei2_energy_seed_grant"
-    ]
-  },
-  {
     "id": "our",
     "name": "Office of Undergraduate Research",
     "email": "our-office@umd.edu",
     "url": "https://our.umd.edu/",
     "fund_ids": [
       "spire"
-    ]
-  },
-  {
-    "id": "umd_icorps",
-    "name": "UMD I-Corps",
-    "email": "i-corps@umd.edu",
-    "url": "https://icorps.umd.edu/",
-    "fund_ids": [
-      "umd_icorps"
-    ]
-  },
-  {
-    "id": "tedco",
-    "name": "Maryland Technology Development Corporation (TEDCO)",
-    "url": "https://www.tedcomd.com/",
-    "fund_ids": [
-      "tedco_funds"
-    ]
-  },
-  {
-    "id": "msac",
-    "name": "Maryland State Arts Council",
-    "url": "https://msac.org/",
-    "fund_ids": [
-      "msac_grants_for_artists"
     ]
   },
   {
