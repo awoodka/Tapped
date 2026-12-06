@@ -106,6 +106,10 @@ function recordText({ fund: f, rules, calendar, office, discrepancies, amount_so
     `Summary: ${f.summary}`,
   ];
   if (f.listed_reason) lines.push(`Why it is only listed: ${f.listed_reason}`);
+  lines.push(office ? `Office: ${office.name}. Email: ${office.email ?? "none on file"}. ${office.url}` : "Office: none on file.");
+  for (const d of discrepancies) {
+    lines.push(`Sources disagree: ${d.topic}`, ...d.claims.map((c) => `- ${c.value}\n  Source: ${source(c.quote)}`));
+  }
   if (f.payout) {
     const lag = f.payout.lag_days_min !== undefined || f.payout.lag_days_max !== undefined ? ` Pays ${[f.payout.lag_days_min, f.payout.lag_days_max].filter((d) => d !== undefined).join(" to ")} days after approval.` : "";
     lines.push(`Payout: ${f.payout.method.replace(/\.$/, "")}. Needs: ${f.payout.prerequisites.join("; ") || "nothing listed"}.${lag}${f.payout.quote ? `\n  Source: ${source(f.payout.quote)}` : ""}`);
@@ -116,10 +120,6 @@ function recordText({ fund: f, rules, calendar, office, discrepancies, amount_so
   lines.push(rules.length ? `Rules (${rules.length}):` : "Rules: none. Tapped has no rule for this fund, so plan_funding does not judge it.", ...rules.map(ruleText));
   if (calendar.length) {
     lines.push("Calendar:", ...calendar.map((c) => `- ${c.label} (${c.kind}): ${c.date ?? [c.start, c.end].filter(Boolean).join(" to ")}.\n  Source: ${source(c.quote)}`));
-  }
-  lines.push(office ? `Office: ${office.name}. Email: ${office.email ?? "none on file"}. ${office.url}` : "Office: none on file.");
-  for (const d of discrepancies) {
-    lines.push(`Sources disagree: ${d.topic}`, ...d.claims.map((c) => `- ${c.value}\n  Source: ${source(c.quote)}`));
   }
   return lines.join("\n");
 }

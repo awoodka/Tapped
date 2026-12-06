@@ -143,6 +143,7 @@ test("a fund with disagreeing sources returns the discrepancy with every claim a
   const d = ds.discrepancies.find((x) => x.id === "pitch_dingman_total_prize_pool")!;
   const text = r.content[0].text!;
   assert.ok(text.includes(`Sources disagree: ${d.topic}\n`));
+  assert.ok(text.indexOf("Sources disagree:") < text.indexOf("Strings attached:"), "conflicts come before the fund's conditions");
   for (const claim of d.claims) {
     assert.ok(text.includes(claim.value), claim.value);
     assert.ok(text.includes(claim.quote.text), claim.quote.text);
