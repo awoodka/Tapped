@@ -87,7 +87,7 @@ Outside options show only passes, so `solo_excludes_pay` surfaces only through `
 ## 6. Add each fund's kind to the `lookup_funds` index
 
 - **From:** data agent, 2026-12-05
-- **Status:** proposed, waiting on Alex. Alex asked for a way to look at all funds, only UMD funds, or UMD funds plus prizes and stipends. This request does that in chat. The alternative, sections and a filter in the plan widget, is Alex's call because it brings back the Outside UMD section that `docs/plans/two-tools.md` removed.
+- **Status:** accepted by Alex, 2026-12-05, in chat with the data agent: "Yes, yes, they do not but the user would still benifit from knowing about them". The first "yes" accepts this request. The second puts widget sections after the video, as request 7.
 
 **What Alex asked for.** Prizes and stipends kept apart from other money, with a filter for all, just UMD, or UMD plus prizes and stipends.
 
@@ -96,3 +96,29 @@ Outside options show only passes, so `solo_excludes_pay` surfaces only through `
 **Proposed change.** In `server/tools/lookup.ts`, add `kind` to each index line after the level, and to the header: `id | name | level | kind | amount | status | summary`. Write `club_funding` as "club funding". The existing summary cut keeps the index under 8 KB. With the column, 62 of 63 picks fit, and all 6 investment funds were found.
 
 **What it does not change.** `plan_funding`, the widget, the demo carts and every verdict and total. No file under `data/` or `schema/` changes, since `Fund.kind` already exists.
+
+## 7. Show prizes and stipends apart from cost verdicts (after the video)
+
+- **From:** data agent, 2026-12-05
+- **Status:** direction agreed by Alex, 2026-12-05, for after the 12:30 PM submission: prizes and stipends "do not" belong in a cost verdict, "but the user would still benifit from knowing about them". Not to be built before the video. Open questions are listed at the end.
+
+**Why.** A prize pays only if you win, and a stipend pays you for your time. Neither is money a student gets for a cost by applying, so neither should decide a line's verdict or count toward "covered". Today one does. Pitch Dingman, a prize, judges the demo's "Summer in SF" line.
+
+**Proposed change.**
+
+1. A line's verdict and `total_covered` come only from encoded UMD funds whose `kind` is `grant`, `club_funding` or `in_kind`. Decide this in one function from `level` and `kind`, which every fund already has, so no field under `data/` or `schema/` changes.
+2. The plan adds one part for the whole project, "Prizes and stipends". It lists each prize and stipend, judged or listed, with its amount, its next date as of `as_of`, and any caveat. For Pitch Dingman that is the prize pool disagreement and the Jan 27 to Feb 12, 2027 window. A judged entry with a grey caveat keeps the "Draft question" button, so golden prompt 5 still starts from Pitch Dingman.
+3. No total counts anything in that part.
+
+**Measured.** With Pitch Dingman moved out of the verdict pass on a private port, on `docs/demo/cart.json` and `sprout.json` at 2026-12-05 and 2027-02-15:
+- Every total stays the same: $548, $360, $84 and $84.
+- "Summer in SF" changes from Pitch Dingman's "UMD pages disagree on Pitch Dingman's total prize pool" to "No encoded rule covers this cost yet".
+
+So item 2 is required, not optional.
+
+**Data agent's part.** Check `kind` on all 44 funds against their pages before this ships, since `kind` will decide what counts. A desk check of every summary on 2026-12-05 found no wrong kind.
+
+**Open questions for Alex.**
+- Does the "Prizes and stipends" part only show and hide, or can it change a total? The data agent recommends show and hide only.
+- Where do the 6 investment funds go? Recommended: their own part, hidden by default, since they take equity.
+- Does a filter for funds from outside UMD come back to the widget? `docs/plans/two-tools.md` removed it.
