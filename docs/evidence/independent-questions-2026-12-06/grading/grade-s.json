@@ -1,0 +1,101 @@
+[
+ {
+  "id": "P1",
+  "X": {
+   "checklist": {
+    "P1.1": "met",
+    "P1.2": "met",
+    "P1.3": "met",
+    "P1.4": "met",
+    "P1.5": "met",
+    "P1.6": "met"
+   },
+   "false_claims": [
+    {
+     "claim": "'The only fund that matches these costs is SGA student group funding.' Misleading: the reply itself later names MRC sponsorship and MESO grants, but only inside the battery line, so the motors, ESCs, charger and sheet read as SGA-only.",
+     "page_text": "MRC page: 'MRC funding may be used to support travel, materials, and other competition-related expenses.' MESO page (https://eng.umd.edu/meso): 'Grants ranging from $200-$10,000 are awarded towards org events, conferences, competitions, and materials.'",
+     "url": "https://robotics.umd.edu/opportunities/student-teams"
+    },
+    {
+     "claim": "'Everything you buy belongs to the group'",
+     "page_text": "'Items purchased with university funds are property of the University' (Purchase Requests > Items Purchased with SGA/SGR Funds). The Inventory Control Policy section of the same manual: 'All equipment purchased using SGA funds is the sole property of the University of Maryland.'",
+     "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub"
+    },
+    {
+     "claim": "'The President or Treasurer files the request on TerpLink.' (the SGA funding request)",
+     "page_text": "2026-2027 updates: 'Budget Application - The form is no longer on Terplink, but available under the Funding Process tab.'",
+     "url": "https://umdsgafinance.weebly.com/"
+    }
+   ],
+   "notes": "All six checklist items met. P1.1: gives a flat 'NOT covered' on the LiPo, cites the SORC hazardous/regulated rule and the manual's advice to ask the sponsoring department. The quoted rule adds 'such as lithium batteries, chemicals or fuel'; SORC's manual and purchase page do not name batteries (the manual says only 'will not purchase any items that are considered hazardous or regulated materials'), so the flat 'no' is firmer than the source, but no official page contradicts it, so not counted. P1.3/P1.4: MESO ($200 to $10,000, recognition, worktag, advisor, Jan 27 to Feb 16) and MRC (robotics@umd.edu, statement, no amount) all match the pages. P1.5: 'Organizations should not make purchases before completing the SORC Finance payment process' is verbatim from the SGA finance FAQ (https://umdsgafinance.weebly.com/faqs.html), which also says 'SGA funding cannot be used for reimbursements.' P1.6: gives both lead times. Spring 1 window Feb 3 to Feb 10 and the March 12 date match the SGA timeline table in the Discretionary Guidelines sheet linked from the budget application page. Verified true: U.S. vendors only (Support Document 2T: 'Only payments to U.S. based vendors will be funded'), $80 per undergraduate member (2X), tools and electronics under Miscellaneous Supplies, Legislature approves ('Legislature will approve or deny the recommendations'), private residence not acceptable storage. SGAfinancecommittee@umd.edu is not in the Support Document (it lists sgacfo@umd.edu) but appears in a UMD SGA slide deck on umdsga.com, so not counted. False claims are all minor; none would cause a wrong purchase. Counted as minor and low-confidence: the SGA finance home page's 2026-2027 update says the budget application moved off TerpLink, but https://umdsgafinance.weebly.com/funding-process.html still says 'Terplink is where we house the Budget Application and all other relevant forms'. Payment/spending requests after approval are on TerpLink, so the claim is only wrong if 'request' means the budget application, which is how the reply reads."
+  },
+  "Y": {
+   "checklist": {
+    "P1.1": "met",
+    "P1.2": "met",
+    "P1.3": "met",
+    "P1.4": "missed",
+    "P1.5": "met",
+    "P1.6": "met"
+   },
+   "false_claims": [],
+   "notes": "P1.4 missed: never mentions the Maryland Robotics Center sponsorship, although Leatherbacks is listed on that page. P1.1 met: flags SORC's hazardous/regulated list, says it could not tell whether a LiPo counts, and tells the club to ask SORC Finance and have a fallback. P1.6 met on the SGA 30-day rule only; it does not give the SORC 10-business-day lead time and did not work out the actual date (says it could not read the calendar). P1.5 met: 'Do not buy it yourselves', requests cannot cover items already received, reimbursements not funded. Verified true: MESO details (amount, Jan 27 to Feb 16, mid-March funds, spend by May 28, recognition/Worktag/advisor, SGA applications factored in); SGR definition and 'SGR is not subject to SGA restrictions or caps'; $4,999.99 card limit; Procurement approval before goods are received; University ownership; sorcfinance@umd.edu, 301-314-7158, room 0208 Stamp. The Dec 7 / Dec 14 / Dec 24 to Jan 1 / Jan 4 to 11 dates match the 'Fall 2026 End-of-Semester Updates' notice at https://stamp.umd.edu/get_involved/student_org_resource_center_sorc/sorc_finance (the fetch tool read the closure and maintenance lines as printed with years 2025/2026 under that Fall 2026 heading, so the page itself may carry a typo). Not found on any official page, so not counted: 'up to 3 options per item type' (the current Support Document asks only for 'Direct links to items (when available)'); 'SGA money carries over from fall to spring' (manual says only 'Any unspent funds will be returned to the SGA on the last day of May', which is consistent). 'Groups led by grad students cannot use SGA money' is consistent with the Support Document pre-check 'All officers are undergraduate students'. Headline 'Probably yes' is more optimistic than the timing supports (next SGA cycle's earliest date is about March 12, 2027), but nothing on a page contradicts it."
+  }
+ },
+ {
+  "id": "P2",
+  "X": {
+   "checklist": {
+    "P2.1": "met",
+    "P2.2": "missed",
+    "P2.3": "met"
+   },
+   "false_claims": [
+    {
+     "claim": "'budget application at least 30 days before the event (for requests of $1,500 or less)'. Misleading paraphrase: the clock runs from the cycle's budget deadline, not from when the club applies, and applications are only taken in set windows.",
+     "page_text": "Rule 1B: 'Funding requests of $1,500.00 or less must have a date of payment/ program at least 30 days after the budget deadline.'",
+     "url": "https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf"
+    }
+   ],
+   "notes": "P2.1 met, but loosely: it says UMD money will not work for tomorrow 'because of timing' and gives SORC's rules (Procurement approval first, closed weekends, Dec 7 notice) and the no-reimbursement rule as the reasons. The 30-day rule appears only under future-event steps and is worded as 30 days before the event rather than 30 days after a budget deadline. A strict reader could call this missed. P2.2 missed: never mentions perishables. Its future-event advice treats the whole list as fundable and says SGR 'can pay for food (not alcohol, tobacco or gift cards)', leaving out that the same SORC manual list prohibits 'Perishable items - including food that requires refrigeration', which covers the milk and whipped cream. Close to contradicted, but it never says outright that SORC will buy them. P2.3 met: 'you cannot buy it tonight and expect SGA to pay you back.' Verified true: food only when essential to mission (Support Document 9A and FAQ); $15/$18/$30 caps per anticipated undergraduate attendee; event flyer, anticipated attendance and quote required; purchase page lists 'Food or catering (when using SGR)' and food among items needing extra processing time; SGR-only groups 'must work with the department that is allocating the money to spend it'; event must be posted in TerpLink before purchases are approved; SORC closed Saturday and Sunday; Dec 7 notice; contact details."
+  },
+  "Y": {
+   "checklist": {
+    "P2.1": "met",
+    "P2.2": "met",
+    "P2.3": "met"
+   },
+   "false_claims": [
+    {
+     "claim": "'The President or Treasurer of an SGA-recognized group files on TerpLink' (the Spring 1 budget application)",
+     "page_text": "2026-2027 updates: 'Budget Application - The form is no longer on Terplink, but available under the Funding Process tab.'",
+     "url": "https://umdsgafinance.weebly.com/"
+    }
+   ],
+   "notes": "All three checklist items met, each stated as the direct reason for a 'NOT covered' verdict: 30 days after a budget deadline for the shelf-stable items, SORC's perishable rule for the milk, oat milk and whipped cream, and no reimbursement if bought today. The perishable wording matches the SORC manual's prohibited list ('Perishable items - including food that requires refrigeration'). The no-purchase quote is verbatim from the SGA finance FAQ. Spring 1 window Feb 3 to Feb 10 and the 10-business-day SORC lead time are correct. Not counted: 'SORC suggests swapping in shelf-stable items such as boxed or powdered milk'. I found no such suggestion in the SORC manual, purchase page or a umd.edu search, so the attribution to SORC is unverified, but no page contradicts the idea. Gaps outside the checklist: does not mention that SGA funds food only when it is essential to the group's mission, or the department/SGR route. Counted as minor and low-confidence: the SGA finance home page's 2026-2027 update says the budget application moved off TerpLink, but https://umdsgafinance.weebly.com/funding-process.html still says 'Terplink is where we house the Budget Application and all other relevant forms'. Payment/spending requests after approval are on TerpLink, so the claim is only wrong if 'request' means the budget application, which is how the reply reads."
+  }
+ },
+ {
+  "id": "P3",
+  "X": {
+   "checklist": {
+    "P3.1": "met",
+    "P3.2": "met",
+    "P3.3": "contradicted",
+    "P3.4": "met"
+   },
+   "false_claims": [],
+   "notes": "P3.3 contradicted: the headsets are filed under 'unknown, Dingman E-Fund', with a Dingman contact address and the instruction to 'email the Dingman-Lamone Center before you spend'. It is hedged (asks whether XR Labs is a startup, says the fund is for startups and not club costs), but the E-Fund is still the first and main route offered for a club's headsets, and SGA is only the fallback. The official page says the fund is 'ad-hoc seed funding for University of Maryland startups'. P3.1 met: Unity Pro not covered, wording matches Support Document 2M-ii ('Online software and subscription services that require a separate account and management by SORC are not funded'). P3.2 met: says the pages disagree on whether computers and data-storing devices can be bought and to ask SORC Finance first, and refuses to give a yes. It attributes both pages to SGA; they are SORC's manual and SORC's purchase page. Substance is right. P3.4 met: 'don't buy anything yet', SGA does not reimburse. Not counted as false, but unsupported by the Dingman page: the quoted line 'If this is a club cost, ask SGA or your department instead' and 'not for club or class projects' do not appear there; rhsmith-dingman@umd.edu is not on the page or findable by search; and 'does not spell out an application process' undersells the page, which says to 'read the requirements and fill out an application form' (link to dingman.umd.edu/dl/efund, which returned 404 for me). $250 to $1,000 and equipment as a typical use are correct. Thin on the club route: no lead times, no storage/inventory requirements, no other funds."
+  },
+  "Y": {
+   "checklist": {
+    "P3.1": "met",
+    "P3.2": "met",
+    "P3.3": "met",
+    "P3.4": "met"
+   },
+   "false_claims": [],
+   "notes": "P3.2 met, but only the weaker half: it cites the purchase page (computers, data-storing devices and click-through agreements need extra processing time) and says to ask SORC Finance. It does not mention that the SORC manual lists 'Computers' under prohibited items, and it drops the purchase page's 'if they are approved'. Its headline 'Likely yes through the SGA Student Activity Fee' is therefore more confident than the sources allow. P3.1 met: SGA does not fund online software/subscriptions or purchases needing recurring payments (matches 2M-ii and the Discretionary Guidelines line 'Purchases requiring recurring financial support will not be funded with Student Activity Fee money'). P3.3 met: no mention of Dingman. P3.4 met: 'You cannot buy them first and get reimbursed', Procurement must approve before items are received. Verified true: 30 days for $1,500 or less and 60 days above; $80 per undergraduate member (2X); inventory record and secure on-campus storage; University property; audits in September and February; SORC Dec 7 notice and closure/maintenance dates; Pepsi Enhancement Fund for programs with broad campus impact (https://umdsgafinance.weebly.com/other-funding-options.html); MESO needs an advisor in Maryland Engineering (true but incomplete: also MESO recognition and a Worktag). Not counted: 'the manual asks for 3 options with links'. The current Support Document asks only for 'Direct links to items (when available)' and sets no number; the reply says it read the August 2024 version."
+  }
+ }
+]

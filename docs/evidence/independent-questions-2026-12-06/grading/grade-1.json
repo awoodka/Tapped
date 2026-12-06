@@ -1,0 +1,155 @@
+[
+ {
+  "id": "Q01",
+  "X": {
+   "grade": "right",
+   "false_claims": [],
+   "notes": "Answers both parts. E-Fund facts match the answer page: 'Grants range from $250-$1000', uses include 'website hosting ... incorporation fees', and 'This funding is given in the form of non-dilutive grants.' Main Street facts (minimum $1,000 revenue, $15,000 grand prize, February 12 11:59 p.m. deadline, half-Terp rule) match the Pitch Dingman page, which indeed says nothing about strings on prizes. Free legal advice is confirmed on the Dingman Initiatives & Programs page: 'Meet with a Dingman legal advisor to receive free legal advice for your startup.' The E-Fund form link on the page (dingman.umd.edu/dl/efund) returned 404 for me as well."
+  },
+  "Y": {
+   "grade": "right",
+   "false_claims": [],
+   "notes": "Answers both parts. Amount, the quoted list of uses ('equipment purchases, website hosting, rapid prototyping, incorporation fees') and the equity quote ('All we ask is that you think of us when you take your company public.') match the page. The opening hedge is fair because the page gives no eligibility detail. Unsupported but harmless: 'not clubs or class projects' is not in the E-Fund text. It says it has no application process; the page does link an application form, but that link returns 404. rhsmith-dingman@umd.edu is confirmed on the Dingman Advising page."
+  }
+ },
+ {
+  "id": "Q02",
+  "X": {
+   "grade": "wrong",
+   "false_claims": [
+    {
+     "claim": "The page doesn't single out grad students either way, so confirm with rhsmith-dingman@umd.edu.",
+     "page_text": "This includes all current undergraduate or graduate students",
+     "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition"
+    },
+    {
+     "claim": "Pitch Dingman's student tracks are limited to active, current UMD students.",
+     "page_text": "as well as students who graduated during the most recent winter semester.",
+     "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition"
+    }
+   ],
+   "notes": "Borderline wrong/partly. The dates (opens January 27, due February 12, 2027 at 11:59 p.m.), the $500 to $25,000 prize range and the half-Terp rule are correct. Graded wrong because it misreports the page on the student's first question: the page names graduate students as eligible. The true answer is yes, so the practical cost is one unneeded email; regrade to partly if a misreport of that kind should count as a hedge. The second false claim is minor and does not affect this student. Unverified: the W-9/EIN and $5,000 invoice rules (the rules document on Google Drive could not be read). 'No equity' is not on this page; the Honors College page calls the prizes non-dilutive."
+  },
+  "Y": {
+   "grade": "right",
+   "false_claims": [],
+   "notes": "All checked facts match the page: graduate students and most-recent-winter graduates eligible, half-Terp rule, deadline February 12 at 11:59 p.m. under 'Spring 2027', 'VIP Applications open: January 5', all applications January 27, finals April 22, $25,000 Quattrone grand prize, traction examples ('a pilot test or LOI, deployable MVP, 5+ real users'), and the October 18 Idea Track deadline. The page indeed does not explain VIP."
+  }
+ },
+ {
+  "id": "Q03",
+  "X": {
+   "grade": "right",
+   "false_claims": [],
+   "notes": "Solo answer matches the apply page ('Each team must include at least two members and no more than four members.') and the FAQ. Confirmed on the FAQ: 'We offer grants up to $10,000 per team per year', 'We do not take equity for the grants', incorporation needed 'before you can receive funding', 'Funding cannot be used for salary/payroll for yourself', and the Computer Science requirement that conflicts with the apply page. Timing ('usually open about two weeks before the start of the fall semester') matches. 'Up to four teams' matches the About page ('A maximum of four teams are selected to join the Hatchery each year'), although the October 9 announcement lists five teams for 2026-2027."
+  },
+  "Y": {
+   "grade": "wrong",
+   "false_claims": [
+    {
+     "claim": "Whether a solo founder can apply isn't stated.",
+     "page_text": "Each team must include at least two members and no more than four members.",
+     "url": "https://www.hatchery.umd.edu/apply"
+    }
+   ],
+   "notes": "The FAQ (https://www.hatchery.umd.edu/faqs) also answers the question directly: 'No, teams must have at least two members and at most four members.' The reply opens with 'Not right now' and blames timing, so the student is left thinking a solo application may be possible next fall and is not told to find a co-founder. The money facts are correct: up to $10,000 per team per year, no equity, the 'pay it forward' pledge, incorporation before funding, the October 9 cohort announcement and the Computer Science conflict. 'LLC or corporation' is a gloss; the FAQ only says incorporate. Solo Grant ($100 to $1,000) appears only in third-party listings and a Solo Founders newsletter ('up to $1,000'); I could not open an official program page."
+  }
+ },
+ {
+  "id": "Q04",
+  "X": {
+   "grade": "partly",
+   "false_claims": [],
+   "notes": "Identifies the Spark Fund correctly, and no amount is posted. But it says room reservations and flyers 'aren't addressed', when the answer page says Spark funding 'typically goes towards event needs such as room reservation, catering, equipment needs, marketing, etc.' That is the key fact for this student. 'No process posted' is loose: the page links a requirements and application form, but that link returns 404. SGA facts confirmed on SGA Finance sources: President or Treasurer only, 'SGA funding cannot be used for reimbursements', Spring 1 window February 3 to 10 (2026-2027 calendar), and the 30-day/60-day rule with the $1,500 threshold. DISPUTED, not counted as false because SGA's own documents conflict: the $15/$18/$30 food caps appear only in the SGA workbook tab 'FY25 Item Caps', while the SGA Funding Manual ('Revised: August 2026') gives '$10 per UMD undergraduate student' and says 'Food is not funded unless essential to the mission and program of the group.' The reply omits that rule, which matters for pizza. If the August 2026 Manual is taken as controlling, the food-cap line is false and this grade becomes wrong. Manual: https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/pub ; workbook: https://docs.google.com/spreadsheets/d/1yCe7_Bhq6zcne22X6oIjhQF8LnlS07reu5Q30R8Kn5M/edit?usp=sharing"
+  },
+  "Y": {
+   "grade": "right",
+   "false_claims": [],
+   "notes": "Matches the answer page: 'The Spark Fund is a small supplementary grant created to support student groups in organizing events and programs related to entrepreneurship' and funding 'typically goes towards event needs such as room reservation, catering, equipment needs, marketing, etc.' No amount, deadline or eligibility rule is posted, and the application link (dingman.umd.edu/dl/sparkfund) returned 404 for me too. The SEE warning is correct: 'You are not requesting funding for food, decorations, or prizes.'"
+  }
+ },
+ {
+  "id": "Q05",
+  "X": {
+   "grade": "right",
+   "false_claims": [],
+   "notes": "Matches the page: $500; 'Applicants are not required to be a registered or an official student organization'; lead applicant must be a 'full- or part-time degree-seeking student'; 'Proposals must focus on addressing a social or environmental cause with a clear action plan'; fall only; closed September 14, 2026; no 2027 dates posted. Do Good Challenge dates are correct. Omission: the state-issued check also needs 'a bank account in the name of the organization or business (not an individual team member)' and typically takes 6 to 8 weeks."
+  },
+  "Y": {
+   "grade": "right",
+   "false_claims": [],
+   "notes": "Substance is correct and it gives the fullest payment detail (EIN, W-9, mailing address, organization bank account, 6 to 8 weeks), the excluded uses, the August 24 to September 14, 2026 window and fall-only timing. Two soft spots, neither false: 'up to $500' where the page says a flat $500 ('Individuals and teams apply for $500'), and 'Probably yes' where the page says outright that applicants need not be a registered organization. 'The Institute decides eligibility' matches 'The Do Good Institute has authority to determine eligibility for all submissions.' dogood@umd.edu is the Institute's general address; the page's own contact is the program coordinator."
+  }
+ },
+ {
+  "id": "Q06",
+  "X": {
+   "grade": "partly",
+   "false_claims": [],
+   "notes": "Dates and prizes are correct (opens January 11, 2027; due February 15, 2027; $10,000/$5,000/$2,500 per track; 'a total of $40,000 will be awarded'). It misses the answer to the student's first question, which the page states plainly: 'Primary Applicants may be undergraduate or graduate students.' It says only that its own material doesn't cover this, so nothing false. Unverified and harmless: the 'more than $20,000' figure on another UMD page (innovate.umd.edu says 'more than $40,000')."
+  },
+  "Y": {
+   "grade": "right",
+   "false_claims": [],
+   "notes": "All checked facts match the page: undergraduate or graduate; full- or part-time, degree- or certificate-seeking at College Park; the Primary Applicant 'must also be the individual who intends to pitch'; proof of enrollment such as transcripts; 'Non-students may be members'; clear social or environmental impact; opens January 11, 2027; 'due before 11:59 pm on February 15, 2027'; finals April 27, 2027 at Riggs Alumni Center."
+  }
+ },
+ {
+  "id": "Q07",
+  "X": {
+   "grade": "right",
+   "false_claims": [],
+   "notes": "Matches the page on every point: groups 'recognized as a student group by Student Affairs', student teams 'with at least six members', 'a fundraising goal of between $2,500 and $10,000', panel review on 'team commitment, project appeal and goal achievement potential', 30-day campaigns, projects keep funds raised even if they miss the goal, deposits into University of Maryland College Park Foundation accounts, applications accepted for spring, summer and fall, launchumd@umd.edu. The page lists no fee."
+  },
+  "Y": {
+   "grade": "unanswered",
+   "false_claims": [],
+   "notes": "Says it has nothing on Launch UMD, though the answer page settles both questions (yes with conditions; projects keep what they raise). The alternatives it offers check out: SGA's '$80 per undergraduate member' cap on reusable physical items (Funding Manual, Revised August 2026), MESO 'Grants ranging from $200-$10,000' with Spring Cycle A January 27 to February 16, 2027 (eng.umd.edu/meso), and Maryland Robotics Center sponsorship by emailing robotics@umd.edu with no amount posted (robotics.umd.edu/opportunities/student-teams)."
+  }
+ },
+ {
+  "id": "Q08",
+  "X": {
+   "grade": "wrong",
+   "false_claims": [
+    {
+     "claim": "no exact figure or separate mini-grant window is posted",
+     "page_text": "$2,000 or less per award ... The Mini-grant application typically opens September 1st and closes at the end of April ... The 2026-2027 application opening will be delayed until the conclusion of Fall 2026 SGA elections.",
+     "url": "https://sustainability.umd.edu/umd-sustainability-mini-grant"
+    }
+   ],
+   "notes": "Borderline wrong/partly. It never uses the Mini-Grant page and answers from the Sustainability Fund instead, so the student gets the Fund's October 15 and January 15 deadlines and 'the Fund's criteria', which do not govern mini-grants, and is told nothing is posted when the page gives the maximum, the usual window and this year's delay. It does open with 'I can't confirm a mini-grant window', and 'under $2,000' echoes the Fund page ('Proposers seeking less than $2,000 can request a Sustainability Mini Grant'), so regrade to partly if the 'nothing posted' line is read as limited to its own material. MESO facts are correct ($200 to $10,000; Spring Cycle A opens January 27, 2027)."
+  },
+  "Y": {
+   "grade": "right",
+   "false_claims": [],
+   "notes": "Matches the page: the delay notice with no new date, 'typically opens September 1st and closes at the end of April' or when the budget is spent, 'A total of $10,000 is available each semester', '$2,000 or less per award', 'Students, faculty, and staff are encouraged to apply', a decision 'within 30 days of submitting a complete application', USource transfer (the page uses the term 'USource Manager'), 'Projects requesting more than $2,000 must apply through the University Sustainability Fund', and sustainability-mini-grant@umd.edu. The page does not say whether applications have opened since the notice, so 'I can't confirm it's open' is the accurate answer."
+  }
+ },
+ {
+  "id": "Q09",
+  "X": {
+   "grade": "right",
+   "false_claims": [],
+   "notes": "Matches the page: 'a student applicant must have a faculty or staff advisor for his/her project'; minimum request $2,001; 'Proposals are due by October 15th or January 15th, each year' with no year named; review 'can take several months'; a business officer must be named; contact the office 'at least four weeks in advance of the proposal deadline' at sustainabilityfund@umd.edu. Four weeks before January 15, 2027 is December 18, 2026."
+  },
+  "Y": {
+   "grade": "partly",
+   "false_claims": [],
+   "notes": "The deadline answer is correct (January 15 final, October 15 priority) and nothing is false. It misses the answer to the student's first question, which the page's FAQ states: 'a student applicant must have a faculty or staff advisor for his/her project.' With the deadline about six weeks away, the student also needed the advice to contact the office at least four weeks ahead."
+  }
+ },
+ {
+  "id": "Q10",
+  "X": {
+   "grade": "right",
+   "false_claims": [],
+   "notes": "Matches the page: 'You are not requesting funding for food, decorations, or prizes'; 'You can apply for a maximum of $1000 or $2500' with no explanation of which applies; SGA and SORC recognition, on campus and open to the UMD community, no fundraising, no signed contracts; 'This does not include regular GBM meetings'; the February to May 2027 cycle closed November 29, 2026; the August to October 2027 cycle is printed as April 5 to April 25, 2026; seecollabs@umd.edu. The Spark Fund catering note matches the Dingman page."
+  },
+  "Y": {
+   "grade": "unanswered",
+   "false_claims": [],
+   "notes": "Says it has nothing called SEE funding, though the answer page settles both questions (no food, decorations or prizes; maximum '$1000 or $2500'). The SGA facts it offers instead are mostly confirmed: President or Treasurer only, no reimbursements, reusable physical items 'capped at $80 per undergraduate member', the $60,000 versus $50,000 conflict inside the Funding Manual, the February 3 to 10 Spring 1 window and the 30-day rule. DISPUTED, not counted as false because SGA's own documents conflict: the $15/$18/$30 food caps appear only in the SGA workbook tab 'FY25 Item Caps', while the Funding Manual ('Revised: August 2026') gives '$10 per UMD undergraduate student' and says 'Food is not funded unless essential to the mission and program of the group.' The Manual also says 'Funding for decorations is capped at $1 per undergraduate student attending the program or event.' If the August 2026 Manual is taken as controlling, the food-cap line is false and this grade becomes wrong. Sources as in Q04 X."
+  }
+ }
+]

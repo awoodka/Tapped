@@ -1,0 +1,160 @@
+[
+ {
+  "id": "Q11",
+  "X": {
+   "grade": "right",
+   "false_claims": [],
+   "notes": "Gives the answer the page gives: Self-Generated Revenue (money from other campus departments) is not bound by SGA limits and can pay for food and individual t-shirts, cannot be withdrawn, cannot be mixed with SGA funds, and needs a SORC account. Verified side facts: Pepsi Enhancement Fund is one submission of up to $2,000 per org, the Spring 2027 call closed Oct 21, 2026, calls are announced one semester ahead, contact pepsiawards@umd.edu (stamp.umd.edu/pepsi_enhancement_fund); Do Good Mini-Grants are $500, fall-only, closed Sept 14, 2026, and list food and refreshments as a common expense (dogood.umd.edu/research-impact/projects/mini-grants); SEE Collaborations Fund applicants must not be 'requesting funding for food, decorations, or prizes' (see.umd.edu/funding). Two imprecisions, neither harmful: the SORC page lists 'Do Good Challenge', not 'Do Good Mini-Grants', as a source; and 'SGA's rules exclude food' matches the SORC page's wording, though SGA's own guidelines fund food when it is essential to the group's mission. It leaves out that a SORC account is only given to groups that have received SGA funding, and the page's banned items (alcohol, tobacco, gift cards, charitable donations)."
+  },
+  "Y": {
+   "grade": "wrong",
+   "false_claims": [
+    {
+     "claim": "One correction: SGA does fund food, capped at $15 breakfast, $18 lunch and $30 dinner per expected undergrad",
+     "page_text": "SORC answer page lists food among 'items that are prohibited by SGA but can be purchased with SGR'. SGA's own guidelines: 'Food is not funded unless essential to the mission and program of the group'; SGA FAQ: 'Simply serving food at a meeting or program does not, by itself, make the expense eligible for funding.' The $15/$18/$30 caps are real ('Breakfast: $15 Lunch: $18 Dinner: $30 per anticipated UMD undergraduate attendee') but apply only once that condition is met, which the reply omits.",
+     "url": "https://stamp.umd.edu/get_involved/sorc_finance/selfgenerated_revenue ; https://umdsgafinance.weebly.com/faqs.html ; https://docs.google.com/spreadsheets/d/1yCe7_Bhq6zcne22X6oIjhQF8LnlS07reu5Q30R8Kn5M/edit?usp=sharing"
+    },
+    {
+     "claim": "I couldn't find another fund that pays for club food or shirts.",
+     "page_text": "'Some examples of items that are prohibited by SGA but can be purchased with SGR are:' food, items sold by the group, and giveaways such as 't-shirts for individual members'. The page names SGR sources: Pepsi Grant, UMD Launch, athletic-event concessions, SEE Review Board Funding, Rise Above Grants, career fair funding, Do Good Challenge, Dingman Spark Fund, and department contributions.",
+     "url": "https://stamp.umd.edu/get_involved/sorc_finance/selfgenerated_revenue"
+    },
+    {
+     "claim": "The Do Good Mini-Grant excludes business meals and entertainment (offered as a reason it won't pay for club food)",
+     "page_text": "The prohibited list does include 'business meals or entertainment', but the same page lists '...transportation, food and refreshments, printing...' among common expenses of past grantees.",
+     "url": "https://dogood.umd.edu/research-impact/projects/mini-grants"
+    }
+   ],
+   "notes": "Judgment call between wrong and unanswered. The reply tells the student no other fund exists, when the answer page says money from other campus departments can pay for both food and member t-shirts. Its opening 'correction' sends the student back to SGA without the condition that food must be essential to the group's mission, and its Do Good line implies food is excluded when the page lists it as a common expense. Verified and correct: SGA excludes 'Free items, giveaways, non-uniform wearing apparel'; Do Good is fall-only and closed; MESO grants are $200 to $10,000, Spring Cycle A Jan 27 to Feb 16, for MESO members or STEM affiliates (eng.umd.edu/meso); SGA Spring 1 window is Feb 3 to 10. Unsupported: 'not perishable food that needs refrigeration' appears in neither the SGA manual nor the caps sheet."
+  }
+ },
+ {
+  "id": "Q12",
+  "X": {
+   "grade": "unanswered",
+   "false_claims": [],
+   "notes": "Says it has nothing on GSG and no contact, so neither part of the question is answered. The answer page is clear: GSG funds recognized graduate student organizations, large requests at least six weeks before the event, smaller ones one month before, contact gsg-office@umd.edu. The SGA material it offers instead checks out: 'At least 51% of the primary beneficiaries must be undergraduate students'; 'Funding requests of $1,500.00 or less must have a date of payment/program at least 30 days after the budget deadline' and over $1,500 at least 60 days; Spring 1 closes Feb 10 and Spring 2 closes Mar 10 (a third spring window closes Apr 14, not relevant to a March event)."
+  },
+  "Y": {
+   "grade": "right",
+   "false_claims": [],
+   "notes": "Matches the page: GSG funds graduate student organizations' events; the one real requirement is being a recognized student organization (TerpLink); apply online; 'Requests for large amounts need to be submitted at least six weeks prior to the event' and 'Smaller amounts may be applied for one month prior to the event'; 'large' is not defined and no dollar cap is given; Research Fest is one of four past funded events shown; contact gsg-office@umd.edu. The mid-January arithmetic for an early-March event is correct."
+  }
+ },
+ {
+  "id": "Q13",
+  "X": {
+   "grade": "right",
+   "false_claims": [],
+   "notes": "All three parts answered correctly: Goldhaber is a matching grant of 'up to $250, $400, or $600 (depending on the location of the conference)'; 'Students must secure matching funds before applying' and 'Self funding is not eligible to be a matching grant'; 'Students may receive each award once during their graduate education at UMD'. Apply before travel, reimbursement through the unit, Concur and receipts all match. The examples of who can supply the match (department, college, advisor, outside source) are not on the web page; the guidelines PDF, which I could only see through a search summary, says 'internal or external source' and 'college, department, or other source', so this is consistent. Same summary gives the tiers: $250 east of the Mississippi, $400 west, $600 international."
+  },
+  "Y": {
+   "grade": "right",
+   "false_claims": [],
+   "notes": "All three parts answered correctly, same facts as above. ICSSA ('international professional conference', registration costs, 'The award maximum is $500') is correctly ruled out for a domestic conference. 'Your department pays first' matches 'Your unit will reimburse students the award amount, then units will request reimbursement from the Graduate School'. ARHU Round III is 'Friday, April 16, 2027' (arhu.umd.edu/academics/graduate-studies/fellowships-grants-awards); that award requires a national or international conference, which the reply doesn't mention."
+  }
+ },
+ {
+  "id": "Q14",
+  "X": {
+   "grade": "partly",
+   "false_claims": [],
+   "notes": "Amounts are right ($1,500 and $2,000) and so are the strings: no 'Financial compensation directly to the applicant', 'All funds must be used within one year of disbursement', and funds to a student account 'may be taxable and can affect financial aid'. 'Fall 2026 round has ended' is confirmed ('The Fall 2026 grant application period has ended', deadline Oct 15, 2026) and no Spring 2027 round is posted. But the student asked which grants, and the reply says ArtsAMP isn't split into named grants. The answer page names three student grants open to graduate students: Collaborative Student MicroGrants (up to $1,500), Student Impact Grants (up to $1,500) and Graduate Student Research Grants (up to $2,000, 'Open to graduate students only'). It also hedges on whether an installation counts for the $2,000 tier, where the grant page describes arts-centred interdisciplinary work, not research in a narrow sense."
+  },
+  "Y": {
+   "grade": "right",
+   "false_claims": [],
+   "notes": "Names all three student grants with the right caps and states $2,000 as the maximum. Details verified on the Spring 2026 student page (arts.umd.edu/student-artsamp-grants-spring-2026): Graduate Student Research Grant is $2,000 per project for an individual or a team of two full-time College Park graduate students; Collaborative Student MicroGrant is $1,500 and must 'Connect the arts to another discipline in a significant way', with reviewers asking 'Are they equal partners in the project?'; Student Impact Grant is $1,500 for community impact; food, alcohol, travel and payment to the applicant are not allowed; that round closed Mar 1, 2026. It says honestly that it couldn't confirm an open round. It missed that a Fall 2026 round also ran and closed Oct 15, 2026, with the same caps, so nothing is open now."
+  }
+ },
+ {
+  "id": "Q15",
+  "X": {
+   "grade": "right",
+   "false_claims": [
+    {
+     "claim": "The Sadat Arts for Justice and Peace competition (prizes, deadline Feb 15, 2027) — incomplete for a painter",
+     "page_text": "'the visual art category requires a three-step submission process.' 'Students must submit the Intent to Submit Artwork Form by February 5, 2027'; the Artwork Detail Submission Form is due by February 15, 2027.",
+     "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition"
+    }
+   ],
+   "notes": "Core answer matches the page: 'Five (5) mini-grants of $500-$1,000 USD each', open to 'individual UMD student artists and UMD student organizations', 'Applicants do not need to be affiliated with a student organization', theme of Black life and vitality, deadline 'Sunday, December 6, 2026 at 11:59PM ET', applied for through the form linked from the page. ArtsAMP facts are right (up to $1,500, individuals accepted, arts must connect to another discipline, Spring 2026 round ran Feb 3 to Mar 1). Sadat eligibility is right ('declared Studio Arts or Immersive Media Design major OR currently enrolled in a Department of Arts course'). I kept the grade at right because Sadat is a side option the reply presents as restricted, but a painter relying on Feb 15 would miss the Feb 5 intent form. It doesn't mention the proposal materials (150 to 300 words, a 30 to 60 second video, a mood board, a work sample), which matter with hours left, or AADHum's $500 microgrants, which are open year-round."
+  },
+  "Y": {
+   "grade": "right",
+   "false_claims": [
+    {
+     "claim": "The Sadat competition ($250 to $2,500, due Feb 15, 2027) — incomplete for a painter",
+     "page_text": "'the visual art category requires a three-step submission process.' 'Students must submit the Intent to Submit Artwork Form by February 5, 2027'; the Artwork Detail Submission Form is due by February 15, 2027.",
+     "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition"
+    }
+   ],
+   "notes": "Core answer matches the page: $500 to $1,000, five awarded, individual student artists, Black life and vitality, due Sunday Dec 6 at 11:59 PM ET. Sadat prize range ($250 to $2,500) and eligibility are right; same Feb 5 gap as the other reply, and I kept the grade at right for the same reason. ArtsAMP status is right (Fall 2026 period ended, no spring dates posted). AADHum amount and contact are right ('$500 microgrants to support student creativity at the intersections of Black study, art, and technology', aadhum@umd.edu), but the reply hedges where the page is clear: 'Applications are accepted year-round and reviewed on the first of every month from August through April' (aadhum.umd.edu/programs/microgrants), so that one is open now, not merely undated. It also leaves out the technology angle and the proposal materials Vital Signs requires."
+  }
+ },
+ {
+  "id": "Q16",
+  "X": {
+   "grade": "unanswered",
+   "false_claims": [],
+   "notes": "Says it found no fund for internship transportation or work clothes and nothing from the student's college. The answer page is exactly that fund: BSOS Undergraduate Experience Funds cover 'travel/transportation expenses, professional attire', typically $250 to $500, and Government and Politics is a BSOS major. No false claim. The Dingman fellowship details it offers are accurate ('up to a $5,000 stipend in place of a salary offered by the startup', 'Open to current UMD undergraduate students', VC- or angel-funded startups or early-stage social enterprises; rhsmith-dingman@umd.edu is the centre's listed contact), but it is a poor fit for this question. Telling the student to ask their college is sensible."
+  },
+  "Y": {
+   "grade": "right",
+   "false_claims": [],
+   "notes": "Every fact matches the page: for BSOS students 'with financial need'; covers 'travel/transportation expenses, professional attire'; 'Typical awards will fall within the $250-$500 range'; at least one semester completed and one left; apply on Scholarship Universe; rolling, with spring review after January 15 and February 15 and summer applications by April 15; 'Preference will be given for unpaid experiences in not-for-profit, government, or educational organizations'; funds go to the Student Financial Account and may affect aid; bsos-scholarships@umd.edu. Bright Futures is also right: need-based, $100 to $1,000, unpaid summer internships, information due in late spring 2027 (careers.umd.edu). It could have added that for-profit internships are normally not funded and that the application needs a budget."
+  }
+ },
+ {
+  "id": "Q17",
+  "X": {
+   "grade": "right",
+   "false_claims": [],
+   "notes": "Answers both parts with the page's facts: 'Have completed at least 14 credit hours', 'Have a GPA of 3.0 or higher', 'In terms where the budget allows, a lower GPA may be accepted', 'Apply anyway if you're close'; no class-year rule; $1,200 a semester or $4,000 for summer credited to the student account; mentor match of $300 (fall or spring) or $1,000 (summer); 'Maximum of two ASPIRE awards per student' and 'One application per student per term'; run by the Idea Factory; apply by email to jnaft@umd.edu; '4:00 p.m. February 10, 2027 (Spring 2027)'. It doesn't mention that the page's deadline table still shows Spring 2027 as 'To be confirmed', or that a summer award may reduce need-based aid."
+  },
+  "Y": {
+   "grade": "partly",
+   "false_claims": [],
+   "notes": "Nothing false, but it says it has no GPA or credit requirement, which is half of what the student asked and is stated plainly on the page (14 completed credit hours, 3.0 GPA, lower accepted when the budget allows). Pay, mentor match, two-award limit and the aid warning are right, and it correctly notes that the page gives Feb 10, 2027 at 4:00 p.m. in one place and 'To be confirmed' in another. LSURF details are verified (eng.umd.edu/cmse/current-students/undergraduate-research-program): '$6,000 (taxable) stipend', 'June 7–August 14, 2027', 'Application Deadline: April 17th, 2027', engineering majors only this cycle, 'U.S. Citizen or U.S. Permanent Resident', 'Minimum cumulative GPA of 2.8' for summer, and 'The URP does not match students with research advisors'."
+  }
+ },
+ {
+  "id": "Q18",
+  "X": {
+   "grade": "partly",
+   "false_claims": [],
+   "notes": "The pay is right ($3,000, self-designed, faculty-mentored, eight weeks) and so are both funding limits ('You may not receive summer funding from both SPIRE and another UMD program'; 'You may not receive SPIRE funding and a wage for your work on a single research project'). But it says it can't confirm whether SPIRE is STEM-only or whether psychology is eligible, where the page is explicit: 'We welcome SPIRE proposals from students in all academic and artistic fields.' It also says no deadline is listed; the page gives the timeline by month (pre-proposal and mentor agreement February 2027, proposal March 2027). It omits the 12-credit, graduation-date and existing-mentor requirements. The BSOS Summer Research Initiative details are verified (bsos.umd.edu/diversity/summer-research-initiative): '$4,000 stipend (before taxes)', housing and round-trip travel, eight weeks, 'rising juniors and seniors', supplemental application due February 10, 2027. That programme places students with a faculty mentor's research, which is what the student said they didn't want."
+  },
+  "Y": {
+   "grade": "right",
+   "false_claims": [],
+   "notes": "Answers both parts correctly and adds the eligibility the student needs, all matching the page: all academic and artistic fields; students 'develop their own plan for a faculty-mentored research project'; 'The program provides an award of $3,000'; 'any eight-week period between June 1 and August 13, 2027'; 20 hours a week; 'Students must have an existing relationship with a UMD-based research mentor'; at least 12 UMD course credits; degree finished 'no earlier than December 2027'; required presentation at the Summer Undergraduate Research Conference; applications open November 2026, pre-proposal and mentor agreement February 2027, proposal March 2027, notification April 2027. Correctly notes the page gives months only. It leaves out the rule against combining SPIRE with other UMD summer funding and the IRB requirement for human-subjects work, which a psychology project would likely trigger."
+  }
+ },
+ {
+  "id": "Q19",
+  "X": {
+   "grade": "right",
+   "false_claims": [],
+   "notes": "Answers the question directly and correctly, all matching the fund's site: 'These investments are equity purchases or notes that are convertible into equity'; 'investments in the range of $150,000 to $250,000, with a maximum of $500,000'; 'A pre-seed to late-seed stage investment fund'; a third party must invest an equal or greater amount 'at the same commercial terms', 'secured within six months of Momentum Fund approval'; located in Maryland; a founder who is 'a substantial equity holder' and a USM 'employee, alum, or student', or USM intellectual property, or a USM research park or incubator; opportunities sought 'from all USM institutions'. 'Applications are reviewed on an ongoing basis' and mdmomentum@usmd.edu are both on momentum.usmd.edu/steps-for-funding. Small simplification: the match must be equal or greater, not just equal."
+  },
+  "Y": {
+   "grade": "unanswered",
+   "false_claims": [],
+   "notes": "Says the fund isn't in the information it can see, so the equity question goes unanswered, though the fund's own page settles it (equity purchases or convertible notes). No false claim. The comparison funds check out against UMD pages: Chesapeake Bay Seed Capital Fund offers dilutive capital with an initial check up to $150,000; the Discovery Fund's first check is up to $150,000 through preferred equity, convertible debt or SAFEs (it also has non-dilutive grants, which the reply doesn't mention); the Dingman E-Fund gives $250 to $1,000 non-dilutive grants. I confirmed these through search summaries, not the pages themselves. Advice to check the fund's own terms is sensible."
+  }
+ },
+ {
+  "id": "Q20",
+  "X": {
+   "grade": "right",
+   "false_claims": [],
+   "notes": "Answers the question correctly: '$37,000 stipend plus $16,000 cost of education (COE) paid to the institution for each year of funding support'; 'COE payment covers all tuition and mandatory fees (no cost to student)'; 'Five-year award with three years of financial support'. It also catches what matters most on Dec 6: every field deadline (Oct 19 to 23, 2026, including Oct 20 for Psychology and Social Sciences and Oct 22 for Engineering) is marked closed. The eligibility point is right too: graduate students 'Can apply only once, in the first year of their first graduate program', with 'less than one academic year completed' (nsf.gov/funding/initiatives/grfp/eligibility). nsfgrfp.org isn't listed on the NSF pages I read; NSF's programme page gives grfp@nsf.gov."
+  },
+  "Y": {
+   "grade": "right",
+   "false_claims": [],
+   "notes": "Answers the question correctly with the same amounts, the three funded years, and the allowance going to the school in place of tuition and mandatory fees. Citizenship and degree rules match ('U.S. citizen, national, or a permanent resident'; 'research-based master's or doctoral degree program' in STEM), and grfp@nsf.gov is the contact on NSF's programme page. Two soft spots, neither false: 'with a thesis' isn't on the pages I read, and it asks the student to confirm whether they can still apply this cycle when the page marks every field's applications as closed. It does say the 2026 deadlines have passed and flags the second-year rule, so the student gets the warning."
+  }
+ }
+]

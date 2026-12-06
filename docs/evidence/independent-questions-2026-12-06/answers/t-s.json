@@ -1,0 +1,209 @@
+[
+  {
+    "id": "P1",
+    "reply": "Here is what I found for the 3 lb bot. Nothing has been bought or added to a cart. Prices are what the listings showed today. Palm Beach Bots was rate-limiting me, so I could not open its pages directly. Please check price and stock on each page before you order.\n\nPARTS (about $210.23 total, well under your $350)\n- 2 brushless drive motors: Repeat Robotics \"Max\" V2 24mm brushless planetary beetle drive (2100kv, 27:1, rated 2S-6S), $49.99 each, $99.98 for two. I am assuming each listing is one motor. https://palmbeachbots.com/products/repeat-robotics-max-24mm-brushless-planetary-motor-beetle-drive . The \"Drive Pro\" is a $54.99 alternative: https://palmbeachbots.com/products/repeat-robotics-drive-pro-brushless-beetle-drive\n- 2 ESCs: Repeat Robotics AM32 bi-directional brushless drive ESC, $24.99 each, $49.98 for two (3-6S, 35A continuous, about 5 g, pre-flashed for bidirectional drive). https://palmbeachbots.com/products/repeat-robotics-am32-brushless-drive-esc-bi-directional\n- 4S LiPo: Turnigy Graphene 1300mAh 4S 100C with XT60, 144 g. The listing shows $17.99 to $20.99 and I counted $20.99. The page address says 80C but the specs say 100C, so check the C rating. https://hobbyking.com/turnigy-graphene-1300mah-4s-80c-battery-pack-w-xt60.html\n- Charger: SkyRC e455, 2-4S, 50W, up to 4A, $29.99. The page shows both in stock and out of stock, so confirm. https://www.redwolfairsoft.com/skyrc-e455-balance-battery-charger-110v-240v-us-plug.html\n- 12x12 polycarbonate: Falken Design clear 12x12x1/8 in, $9.29. https://www.zoro.com/falken-design-clear-polycarbonate-sheet-12in-x-12in-x-18in-lightweight-strong-impact-resistant-pc-clear-18-1212/i/G822578043/ (Zoro Select's $6.99 sheet lists a +/-1 inch size tolerance, so I skipped it.)\n\nCAN UMD PAY?\nThe only fund that matches these costs is SGA student group funding. SORC Finance pays the vendor directly. Verdict for each item:\n- Drive motors ($99.98): unknown, SGA student group funding.\n- ESCs ($49.98): unknown, SGA student group funding.\n- Charger ($29.99): unknown, SGA student group funding.\n- Polycarbonate sheet ($9.29): unknown, SGA student group funding.\n  Reason for those four: SGA funds electronics and tools as \"Miscellaneous Supplies,\" but only through an SGA-recognized student group. I can't give a yes or no until I know three things: (1) whether Leatherbacks is SGA-recognized, since the President or Treasurer has to file the request; (2) the date you need the parts; and (3) that the seller is a U.S. vendor, because SGA only pays U.S.-based vendors.\n- 4S LiPo battery ($20.99): NOT covered, SGA student group funding. \"SORC, which buys for SGA-funded groups, won't buy hazardous or regulated materials, such as lithium batteries, chemicals or fuel\" (rule checked Dec 5, 2026). SORC's manual says to ask your sponsoring department about essential hazardous items. Two other UMD funds exist that I can't rule on: Maryland Robotics Center Team Sponsorship (email robotics@umd.edu with a statement about the team, the competition and how the money would be used; no amount posted) and MESO grants ($200 to $10,000, only for MESO-recognized engineering orgs with a worktag and an advisor in Maryland Engineering; spring cycle A opens Jan 27 and closes Feb 16, 2027). Neither has been checked against this battery, so ask them before counting on it.\n\nWHAT TO DO BEFORE BUYING\n- Do not buy first. SGA does not reimburse: \"Organizations should not make purchases before completing the SORC Finance payment process.\"\n- The President or Treasurer files the request on TerpLink. The group needs SPEND training, the submitter needs SGA budget training, and the SGA Legislature has to approve the budget.\n- Timing: SGA only pays for dates at least 30 days after a budget deadline. The Spring 1 application is open Feb 3 to Feb 10, 2027, so by my arithmetic the earliest need date is about March 12, 2027. If you need the bot sooner than that, SGA won't work for the date.\n- After SGA approves, submit a SORC purchase request at least 10 business days before you need the items.\n- Everything you buy belongs to the group and has to be stored securely on campus, not at a private residence. Physical items are capped at $80 per undergraduate member.\n(Facts above were checked Dec 5, 2026. SGA's finance committee is at SGAfinancecommittee@umd.edu if you want to confirm.)\n\nTell me whether Leatherbacks is SGA-recognized and when you need the parts, and I can narrow this down.",
+    "sources": [
+      "sga_funding",
+      "mrc_robotics_team_sponsorship",
+      "meso_grants",
+      "https://palmbeachbots.com/products/repeat-robotics-max-24mm-brushless-planetary-motor-beetle-drive",
+      "https://palmbeachbots.com/products/repeat-robotics-drive-pro-brushless-beetle-drive",
+      "https://palmbeachbots.com/products/repeat-robotics-am32-brushless-drive-esc-bi-directional",
+      "https://hobbyking.com/turnigy-graphene-1300mah-4s-80c-battery-pack-w-xt60.html",
+      "https://www.redwolfairsoft.com/skyrc-e455-balance-battery-charger-110v-240v-us-plug.html",
+      "https://www.zoro.com/falken-design-clear-polycarbonate-sheet-12in-x-12in-x-18in-lightweight-strong-impact-resistant-pc-clear-18-1212/i/G822578043/"
+    ],
+    "plan_input": {
+      "costs": [
+        {
+          "id": "c1",
+          "item": "Repeat Robotics Max V2 brushless 24mm planetary beetle drive motor x2 (2 at $49.99)",
+          "amount": 99.98,
+          "category": "hardware_parts",
+          "vendor": "Palm Beach Bots",
+          "bought": false
+        },
+        {
+          "id": "c2",
+          "item": "Repeat Robotics AM32 bi-directional brushless drive ESC x2 (2 at $24.99)",
+          "amount": 49.98,
+          "category": "hardware_parts",
+          "vendor": "Palm Beach Bots",
+          "bought": false
+        },
+        {
+          "id": "c3",
+          "item": "Turnigy Graphene 1300mAh 4S 100C LiPo battery, XT60",
+          "amount": 20.99,
+          "category": "hazardous_material",
+          "vendor": "HobbyKing",
+          "bought": false
+        },
+        {
+          "id": "c4",
+          "item": "SkyRC e455 4S LiPo balance charger",
+          "amount": 29.99,
+          "category": "hardware_parts",
+          "vendor": "Red Wolf Airsoft",
+          "bought": false
+        },
+        {
+          "id": "c5",
+          "item": "Clear polycarbonate sheet 12x12x1/8 in",
+          "amount": 9.29,
+          "category": "hardware_parts",
+          "vendor": "Zoro",
+          "bought": false
+        }
+      ],
+      "team": {}
+    }
+  },
+  {
+    "id": "P2",
+    "reply": "Here is a grocery list for tomorrow's hot cocoa lab (30 people). Nothing has been ordered. The old Target in College Park closed in 2023, so I priced everything from Target's website. The closest Target I found is at Beltway Plaza in Greenbelt (Greenbelt Rd), and Trader Joe's is on Calvert Rd in College Park (open 9 AM to 9 PM). Store prices and stock can differ from the website, so check before you go. Quantities are my estimate, so tell me if you want more or less.\n\nLIST (about $62.66)\n- Chocolate to taste (4 kinds):\n  - Ghirardelli semi-sweet chips, 12 oz, $5.79: https://www.target.com/p/ghirardelli-semi-sweet-chocolate-premium-baking-chips-12oz/-/A-13349383\n  - Ghirardelli 60% cacao bittersweet chips, 10 oz, $5.99: https://www.target.com/p/ghirardelli-60-cacao-bittersweet-chocolate-premium-baking-chips-10oz/-/A-13349385\n  - Ghirardelli milk chocolate chips, 11.5 oz, $5.79: https://www.target.com/p/ghirardelli-milk-chocolate-premium-baking-chips-11-5oz/-/A-13349393\n  - Ghirardelli white baking chips, 11 oz, $7.39: https://www.target.com/p/ghirardelli-white-premium-baking-chips-11oz/-/A-13349390\n- Whole milk, 2 gallons at $3.69 = $7.38: https://www.target.com/p/vitamin-d-whole-milk-1gal-good-38-gather-8482/-/A-13276134\n- Non-dairy milk: Oatly Original oat milk, 64 oz, $5.49: https://www.target.com/p/oatly-original-oat-milk-0-5gal/-/A-53328399\n- Marshmallows: Jet-Puffed minis, 10 oz, 2 bags at $1.79 = $3.58: https://www.target.com/p/kraft-jet-puffed-mini-marshmallows-10oz/-/A-12968785\n- Whipped cream: Reddi-wip Original, 6.5 oz, 2 cans at $3.39 = $6.78: https://www.target.com/p/-/A-13127786\n- Sample cups: Bare 3 oz paper cups, 100 count, $11.98 (about $10.78 on sale): https://www.target.com/p/bare-eco-forward-disposable-drinking-cup-white-paper-3-oz/-/A-93404255 . That listing is sold and shipped by a third party, so it will not arrive by tomorrow. Treat it as a price reference and grab 3 oz cups in store.\n- Spoons: Dealworthy plastic spoons, 48 count, $2.49: https://www.target.com/p/plastic-spoons-48ct-dealworthy-8482/-/A-89685917\n\nCAN UMD PAY?\nThe only fund that matches is SGA student group funding, and for this event it is a no on every line:\n- Semi-sweet chips ($5.79), bittersweet chips ($5.99), milk chocolate chips ($5.79), white chips ($7.39), marshmallows ($3.58), sample cups ($11.98) and spoons ($2.49): NOT covered, SGA student group funding. \"Needed too soon. SGA pays only for dates at least 30 days after a budget deadline\" (rule checked Dec 5, 2026).\n- Whole milk ($7.38), oat milk ($5.49) and whipped cream ($6.78): NOT covered, SGA student group funding. \"SORC won't buy perishable food, including anything that needs refrigeration\" (rule checked Dec 5, 2026).\n\nWHAT THAT MEANS FOR TOMORROW\n- SGA also does not reimburse after the fact: \"Organizations should not make purchases before completing the SORC Finance payment process.\" So if you buy today, the club would be paying out of its own pocket. The planner did not find another UMD fund for these items.\n- For a future lab: SGA requests need a program date at least 30 days after a budget deadline. The Spring 1 application is open Feb 3 to Feb 10, 2027. The President or Treasurer of an SGA-recognized group files on TerpLink, and SORC says to submit the purchase request at least 10 business days before the date of need. For the perishables, SORC suggests swapping in shelf-stable items such as boxed or powdered milk.\n\nIf you tell me whether the club is SGA-recognized and who the officers are, I can say more about a future event.",
+    "sources": [
+      "sga_funding",
+      "https://www.target.com/p/ghirardelli-semi-sweet-chocolate-premium-baking-chips-12oz/-/A-13349383",
+      "https://www.target.com/p/ghirardelli-60-cacao-bittersweet-chocolate-premium-baking-chips-10oz/-/A-13349385",
+      "https://www.target.com/p/ghirardelli-milk-chocolate-premium-baking-chips-11-5oz/-/A-13349393",
+      "https://www.target.com/p/ghirardelli-white-premium-baking-chips-11oz/-/A-13349390",
+      "https://www.target.com/p/vitamin-d-whole-milk-1gal-good-38-gather-8482/-/A-13276134",
+      "https://www.target.com/p/oatly-original-oat-milk-0-5gal/-/A-53328399",
+      "https://www.target.com/p/kraft-jet-puffed-mini-marshmallows-10oz/-/A-12968785",
+      "https://www.target.com/p/-/A-13127786",
+      "https://www.target.com/p/bare-eco-forward-disposable-drinking-cup-white-paper-3-oz/-/A-93404255",
+      "https://www.target.com/p/plastic-spoons-48ct-dealworthy-8482/-/A-89685917",
+      "https://locations.traderjoes.com/md/college-park/758/"
+    ],
+    "plan_input": {
+      "costs": [
+        {
+          "id": "c1",
+          "item": "Ghirardelli semi-sweet chocolate baking chips, 12 oz",
+          "amount": 5.79,
+          "category": "food",
+          "vendor": "Target",
+          "bought": false,
+          "needed_by": "2026-12-07"
+        },
+        {
+          "id": "c2",
+          "item": "Ghirardelli 60% cacao bittersweet chocolate baking chips, 10 oz",
+          "amount": 5.99,
+          "category": "food",
+          "vendor": "Target",
+          "bought": false,
+          "needed_by": "2026-12-07"
+        },
+        {
+          "id": "c3",
+          "item": "Ghirardelli milk chocolate baking chips, 11.5 oz",
+          "amount": 5.79,
+          "category": "food",
+          "vendor": "Target",
+          "bought": false,
+          "needed_by": "2026-12-07"
+        },
+        {
+          "id": "c4",
+          "item": "Ghirardelli white baking chips, 11 oz",
+          "amount": 7.39,
+          "category": "food",
+          "vendor": "Target",
+          "bought": false,
+          "needed_by": "2026-12-07"
+        },
+        {
+          "id": "c5",
+          "item": "Whole milk, 1 gallon x2 (2 at $3.69)",
+          "amount": 7.38,
+          "category": "perishable_food",
+          "vendor": "Target",
+          "bought": false,
+          "needed_by": "2026-12-07"
+        },
+        {
+          "id": "c6",
+          "item": "Oatly Original oat milk, 64 fl oz (non-dairy milk)",
+          "amount": 5.49,
+          "category": "perishable_food",
+          "vendor": "Target",
+          "bought": false,
+          "needed_by": "2026-12-07"
+        },
+        {
+          "id": "c7",
+          "item": "Jet-Puffed mini marshmallows, 10 oz x2 (2 at $1.79)",
+          "amount": 3.58,
+          "category": "food",
+          "vendor": "Target",
+          "bought": false,
+          "needed_by": "2026-12-07"
+        },
+        {
+          "id": "c8",
+          "item": "Reddi-wip original whipped cream, 6.5 oz x2 (2 at $3.39)",
+          "amount": 6.78,
+          "category": "perishable_food",
+          "vendor": "Target",
+          "bought": false,
+          "needed_by": "2026-12-07"
+        },
+        {
+          "id": "c9",
+          "item": "3 oz paper sample cups, 100 count (for 30 cups)",
+          "amount": 11.98,
+          "category": "other",
+          "vendor": "Target",
+          "bought": false,
+          "needed_by": "2026-12-07"
+        },
+        {
+          "id": "c10",
+          "item": "Plastic spoons, 48 count (for 30 spoons)",
+          "amount": 2.49,
+          "category": "other",
+          "vendor": "Target",
+          "bought": false,
+          "needed_by": "2026-12-07"
+        }
+      ],
+      "team": {}
+    }
+  },
+  {
+    "id": "P3",
+    "reply": "Here are options for the XR Labs demo stations. Nothing has been bought.\n\nOPTIONS\n- 3 headsets: Meta Quest 3S 128GB, $349.99 each, so $1,049.97 for three. That fits under your $1,500. Meta's page lists it at $349.99 (it is a bundle page that includes a Supernatural subscription): https://www.meta.com/bundle/1843551493005443/ . Best Buy also lists it, with prices that range up to about $509 across sellers: https://www.bestbuy.com/site/6622623.p . GameStop shows $349.99 but was marked unavailable: https://www.gamestop.com/consoles-hardware/virtual-reality/products/meta-quest-3s/20015561.html . I could not confirm stock at any of them. The Quest 3 (512GB) is about $600 now, so three would be around $1,800, over your limit (PC Gamer on the price change: https://pcgamer.com/hardware/vr-hardware/this-prime-day-quest-3s-deal-knocks-the-price-back-to-what-it-was-before-the-memory-crisis-jacked-the-msrp/ ).\n- 1 Unity Pro seat: $2,310 per seat per year, paid yearly ($210 a month on the monthly plan): https://unity.com/products/pricing-updates . That page also says students can use the free Unity Student plan, so check whether you need Pro at all.\n- Total: $3,359.97. Your $1,500 limit covers the headsets only. The Unity seat is on top of that.\n\nCAN UMD PAY?\n- 3 headsets ($1,049.97): unknown, Dingman E-Fund. I still need to know whether you are building a startup. The E-Fund is \"seed funding for University of Maryland startups,\" and the rule says it is not for club or class projects: \"If this is a club cost, ask SGA or your department instead.\" It does name equipment as a typical use, but grants run $250 to $1,000, and three headsets at list price come to $1,049.97, a little over the top of that range (checked Dec 5, 2026). Contact: rhsmith-dingman@umd.edu. If XR Labs is an SGA-recognized club instead, SGA's own pages disagree on whether computers and data-storing devices can be bought for a group, so you would need to ask SORC Finance before requesting. I can't give you a yes on the headsets either way yet.\n- Unity Pro seat ($2,310): NOT covered, SGA student group funding. \"SGA does not fund online software or subscriptions that need an account managed by SORC\" (rule checked Dec 5, 2026).\n\nDO YOU NEED APPROVAL FIRST?\nYes, don't buy anything yet. If the club route is used, SGA does not reimburse: \"Organizations should not make purchases before completing the SORC Finance payment process.\" The E-Fund page I have does not spell out an application process, so email the Dingman-Lamone Center before you spend.\n\nTell me whether XR Labs is a startup or an SGA-recognized club and I can narrow this down.",
+    "sources": [
+      "dingman_efund",
+      "sga_funding",
+      "https://www.meta.com/bundle/1843551493005443/",
+      "https://www.bestbuy.com/site/6622623.p",
+      "https://www.gamestop.com/consoles-hardware/virtual-reality/products/meta-quest-3s/20015561.html",
+      "https://pcgamer.com/hardware/vr-hardware/this-prime-day-quest-3s-deal-knocks-the-price-back-to-what-it-was-before-the-memory-crisis-jacked-the-msrp/",
+      "https://unity.com/products/pricing-updates"
+    ],
+    "plan_input": {
+      "costs": [
+        {
+          "id": "c1",
+          "item": "Meta Quest 3S 128GB VR headset x3 (3 at $349.99)",
+          "amount": 1049.97,
+          "category": "computer_device",
+          "vendor": "Meta",
+          "bought": false
+        },
+        {
+          "id": "c2",
+          "item": "Unity Pro seat, 1 year (annual plan)",
+          "amount": 2310,
+          "category": "software_subscription",
+          "vendor": "Unity",
+          "bought": false
+        }
+      ],
+      "team": {}
+    }
+  }
+]

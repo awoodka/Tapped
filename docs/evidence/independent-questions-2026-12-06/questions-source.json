@@ -1,0 +1,102 @@
+[
+  {
+    "question": "I'm selling art prints online and need money for a website and to register as an LLC. Does UMD give grants for that, and do they take a cut of my business?",
+    "why_students_ask": "Inferred (r/UMD was unreachable to my tools): first-time founders often assume startup money means giving up ownership, and the Dingman-Lamone Center page answers this directly by calling the E-Fund a non-dilutive grant of $250-$1,000 for things like hosting and incorporation fees.",
+    "answer_page": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving"
+  },
+  {
+    "question": "I'm a master's student with an app idea. Can grad students enter Pitch Dingman, and when is the deadline for the spring round?",
+    "why_students_ask": "Inferred (r/UMD unreachable): many pitch-competition pages are written with undergrads in mind, so grad students check eligibility first, and this page has separate fall and spring tracks with different dates.",
+    "answer_page": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition"
+  },
+  {
+    "question": "I'm building my startup alone. Can I apply to the Hatchery as a solo founder, and how much money do teams get?",
+    "why_students_ask": "Inferred (r/UMD unreachable): solo builders look for money they can apply for alone, and the Hatchery application page sets team size at two to four members with up to $10,000 per team per year.",
+    "answer_page": "https://www.hatchery.umd.edu/apply"
+  },
+  {
+    "question": "I run an entrepreneurship club and we want to host a pitch night with pizza, a room reservation and flyers. Is there UMD money for an event like that?",
+    "why_students_ask": "Inferred (r/UMD unreachable): club officers hunt for event money outside SGA, and the Dingman Spark Fund page lists room reservations, catering, equipment and marketing as covered costs for student groups running entrepreneurship events.",
+    "answer_page": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving"
+  },
+  {
+    "question": "My friends and I tutor middle schoolers in Prince George's County but we're not a registered student org. Can we still get a Do Good mini-grant, and how much is it?",
+    "why_students_ask": "Inferred (r/UMD unreachable): informal groups often assume funding requires official club status, and the mini-grant page addresses that head-on (individuals and unregistered teams can apply for $500, fall semester only).",
+    "answer_page": "https://dogood.umd.edu/research-impact/projects/mini-grants"
+  },
+  {
+    "question": "I'm a PhD student with a community health nonprofit idea. Can grad students enter the Do Good Challenge, and when is the application due?",
+    "why_students_ask": "Inferred (r/UMD unreachable): the Challenge page has its own FAQ section and a long timeline (applications Jan 11 to Feb 15, 2027), so students ask who qualifies and when to apply.",
+    "answer_page": "https://dogood.umd.edu/research-impact/projects/do-good-challenge"
+  },
+  {
+    "question": "Our robotics club needs about $4,000 for parts. Can we crowdfund through Launch UMD, and do we keep the money if we don't hit our goal?",
+    "why_students_ask": "Inferred (r/UMD unreachable): engineering teams often outspend their SGA budgets, and the Launch UMD page sets a six-member minimum, a recommended $2,500-$10,000 goal, and says projects keep funds raised even if they miss it.",
+    "answer_page": "https://launch.umd.edu/about"
+  },
+  {
+    "question": "Our engineering club wants to build a solar charging bench on campus. Is the sustainability mini-grant open yet this year, and what's the max?",
+    "why_students_ask": "Inferred (r/UMD unreachable): the page says the 2026-2027 opening is delayed until after fall 2026 SGA elections, which is exactly the kind of timing detail students need to check; awards are capped at $2,000.",
+    "answer_page": "https://sustainability.umd.edu/umd-sustainability-mini-grant"
+  },
+  {
+    "question": "Our sustainability project would cost about $8,000, more than the mini-grant allows. Can students apply to the University Sustainability Fund without a professor, and is there a January 15 deadline?",
+    "why_students_ask": "Inferred (r/UMD unreachable): students who outgrow the $2,000 mini-grant cap get sent to this fund, and its page sets Oct 15 (priority) and Jan 15 (final) deadlines plus an advisor requirement.",
+    "answer_page": "https://sustainability.umd.edu/umd-sustainability-fund-grant"
+  },
+  {
+    "question": "Can SEE funding pay for pizza and decorations at our club's event, and what's the most we can ask for?",
+    "why_students_ask": "Inferred (r/UMD unreachable): food and decorations are the first things club treasurers want covered, and the SEE Collaborations Fund page lists food, decorations and prizes as not funded, with requests capped at $1,000 or $2,500.",
+    "answer_page": "https://www.see.umd.edu/funding"
+  },
+  {
+    "question": "SGA won't pay for food or t-shirts for our club. Is there any other money our org can use for that?",
+    "why_students_ask": "Inferred (r/UMD unreachable): SGA restrictions frustrate club officers, and the SORC page on self-generated revenue explains that money from other campus departments is not subject to SGA restrictions and can cover food, giveaways and lodging (but not alcohol, tobacco or gift cards).",
+    "answer_page": "https://stamp.umd.edu/get_involved/sorc_finance/selfgenerated_revenue"
+  },
+  {
+    "question": "Our graduate student association wants to host a research symposium in March. Does the Graduate Student Government fund grad orgs, and how far ahead do we have to ask?",
+    "why_students_ask": "Inferred (r/UMD unreachable): grad org officers need lead times before booking an event, and the GSG funding page sets six weeks for large requests and one month for smaller ones, submitted through TerpLink.",
+    "answer_page": "https://gsgumd.org/funding/process"
+  },
+  {
+    "question": "My paper got accepted at a conference out of state. Does the Graduate School pay for travel, do I need matching funds, and can I get it more than once?",
+    "why_students_ask": "Inferred (r/UMD unreachable): conference costs hit grad students hard, and the Graduate School page covers the Goldhaber grant (matching required, $250-$600), the $500 ICSSA registration award, and the once-per-award limit.",
+    "answer_page": "https://gradschool.umd.edu/funding/graduate-school-travel-grants"
+  },
+  {
+    "question": "I'm an MFA student making an interdisciplinary installation. Which ArtsAMP grants can I apply for and what's the max amount?",
+    "why_students_ask": "Inferred (r/UMD unreachable): arts grad students look for money tied to creative work rather than lab-style research, and the ArtsAMP page lists a grad-only research grant of up to $2,000 plus microgrants of up to $1,500.",
+    "answer_page": "https://arts.umd.edu/create/opportunities/artsamp-grants"
+  },
+  {
+    "question": "I'm a student painter working on a series this year and I'm not in any club. Are there art mini-grants I can still apply to right now?",
+    "why_students_ask": "Inferred (r/UMD unreachable): students who miss fall deadlines look for anything still open, and the Clarice's Vital Signs mini-grants ($500-$1,000, individual artists welcome) close Sunday, December 6, 2026 at 11:59 PM ET.",
+    "answer_page": "https://theclarice.umd.edu/vital-signs-mini-grants/creative-arts-for-black-lives"
+  },
+  {
+    "question": "I'm a government and politics major and an unpaid internship would cost me a lot in transportation and work clothes. Does my college have money for that?",
+    "why_students_ask": "Inferred (r/UMD unreachable): unpaid experiences cost real money, and the BSOS Undergraduate Experience Funds page lists typical $250-$500 awards for travel and professional attire, need-based, but not for study abroad or on-campus research.",
+    "answer_page": "https://bsos.umd.edu/undergraduate/bsos-undergraduate-experience-funds"
+  },
+  {
+    "question": "I'm an engineering sophomore. Can I get paid to do research with a professor, and what GPA and credits do I need for ASPIRE?",
+    "why_students_ask": "Inferred (r/UMD unreachable): students weighing research against an off-campus job want the pay and GPA bar up front, and the ASPIRE page gives $1,200 per semester or $4,000 for summer, a 3.0 GPA, 14 credits, and a Spring 2027 deadline of February 10, 2027.",
+    "answer_page": "https://aspire.umd.edu/"
+  },
+  {
+    "question": "I want to run my own psychology research project this summer, not just help in someone's lab. Is SPIRE only for STEM, and how much does it pay?",
+    "why_students_ask": "Inferred (r/UMD unreachable): social science students often assume summer research funding is for lab sciences, and the SPIRE page says any major can apply for a $3,000 award with a faculty mentor, with proposals due in spring 2027.",
+    "answer_page": "https://our.umd.edu/spire"
+  },
+  {
+    "question": "A friend said the Maryland Momentum Fund gives free money to UMD startups. Is that true, or does it take equity?",
+    "why_students_ask": "Inferred (r/UMD unreachable): student founders mix up grants and investments, and the Momentum Fund's own About page says it makes equity purchases or convertible notes, typically $150,000-$250,000, in Maryland companies with a USM student, alum or employee founder.",
+    "answer_page": "https://momentum.usmd.edu/about"
+  },
+  {
+    "question": "I'm applying for the NSF Graduate Research Fellowship as a first-year PhD student. Does it cover tuition or just a stipend?",
+    "why_students_ask": "Inferred (r/UMD unreachable): grad students compare fellowship packages against their department offers, and the NSF page lists a $37,000 stipend plus a $16,000 cost-of-education payment that covers tuition and mandatory fees, for three funded years.",
+    "answer_page": "https://www.nsf.gov/funding/initiatives/grfp"
+  }
+]

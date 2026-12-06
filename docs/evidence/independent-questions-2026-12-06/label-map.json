@@ -1,0 +1,94 @@
+{
+ "Q01": {
+  "X": "web",
+  "Y": "tapped"
+ },
+ "Q02": {
+  "X": "tapped",
+  "Y": "web"
+ },
+ "Q03": {
+  "X": "web",
+  "Y": "tapped"
+ },
+ "Q04": {
+  "X": "tapped",
+  "Y": "web"
+ },
+ "Q05": {
+  "X": "web",
+  "Y": "tapped"
+ },
+ "Q06": {
+  "X": "tapped",
+  "Y": "web"
+ },
+ "Q07": {
+  "X": "web",
+  "Y": "tapped"
+ },
+ "Q08": {
+  "X": "tapped",
+  "Y": "web"
+ },
+ "Q09": {
+  "X": "web",
+  "Y": "tapped"
+ },
+ "Q10": {
+  "X": "web",
+  "Y": "tapped"
+ },
+ "Q11": {
+  "X": "web",
+  "Y": "tapped"
+ },
+ "Q12": {
+  "X": "tapped",
+  "Y": "web"
+ },
+ "Q13": {
+  "X": "web",
+  "Y": "tapped"
+ },
+ "Q14": {
+  "X": "tapped",
+  "Y": "web"
+ },
+ "Q15": {
+  "X": "web",
+  "Y": "tapped"
+ },
+ "Q16": {
+  "X": "tapped",
+  "Y": "web"
+ },
+ "Q17": {
+  "X": "web",
+  "Y": "tapped"
+ },
+ "Q18": {
+  "X": "tapped",
+  "Y": "web"
+ },
+ "Q19": {
+  "X": "web",
+  "Y": "tapped"
+ },
+ "Q20": {
+  "X": "web",
+  "Y": "tapped"
+ },
+ "P1": {
+  "X": "tapped",
+  "Y": "web"
+ },
+ "P2": {
+  "X": "web",
+  "Y": "tapped"
+ },
+ "P3": {
+  "X": "tapped",
+  "Y": "web"
+ }
+}

@@ -2,6 +2,16 @@
 
 Written 2026-12-05 by the data agent, from the blind comparison in `docs/evidence/tapped-vs-web-2026-12-05/`. Each point says whether it has been measured.
 
+## What the 2026-12-06 test changed
+
+`docs/evidence/independent-questions-2026-12-06/` ran measures 1 and 3 below with stand-in models, graded blind against official pages.
+
+- **On questions Tapped didn't write, a thorough web agent won clearly.** Web got 20 of 20 right. Tapped got 5 right, 6 partly, 5 unanswered and 4 wrong. The gaps were coverage (programs not listed) and records missing facts that the model then reported as "the page doesn't say". Drops 15 and 16 and request 12 fix what they could. Point 1 below holds for the facts Tapped has, but its coverage is narrower than the web's.
+- **On club carts the two were close.** Tapped met 12 of 13 checklist items, web 11 of 13. Point 4 shows up as per-item verdicts with quotes, not as a large accuracy gap over a careful web agent.
+- **Point 5 held.** About 1 tool call per question against about 6.
+
+So the defensible claim is narrower than "more accurate than web search". For a UMD club cart, Tapped gives a per-item verdict with the quoted rule in one call, and it has not told a student to apply to a closed program. A careful web agent can reach similar answers with about six times the work. The real-ChatGPT test (measure 2) is still the one that matters, since real ChatGPT may search less carefully than the stand-in did.
+
 ## Where Tapped stands out
 
 1. **Every fact has a receipt.** Each amount, date and rule in a Tapped answer carries a quote from an official page and the date it was checked. Quotes are rechecked live, and where official pages disagree the record shows each claim. *Measured:* in 75 graded answers built from Tapped's data, the grader found 0 false claims. In 50 web-search answers it found 2. One was a link to apply for a program with no 2027 cohort, and the other said only one option was open. The web did find one disagreement Tapped had missed, SGA's two yearly caps, which drop 11 now records.

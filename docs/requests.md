@@ -182,3 +182,12 @@ With prizes out of verdicts, "Summer in SF" changes from Pitch Dingman's "UMD pa
 **Proposed change.** Your call on the rule. One option is to rank a `conflicting` judgment whose rule is not about the cost below a failed team rule, and below a no-rule fund that has a note firing on this cost.
 
 **What it does not change.** Verdicts and totals. Only which fund a grey or red line names.
+
+## 12. Say a missing fact is missing from Tapped, not from the page
+
+- **From:** data agent, 2026-12-06
+- **Status:** done by the product agent (a092cff), live since 7dcb6eb.
+
+**What happened.** In the blind test in `docs/evidence/independent-questions-2026-12-06/`, three of Tapped's four wrong answers said an official page was silent on a fact it states, because Tapped's record lacked the fact.
+
+**Change.** Each `lookup_funds` record now says: "A fact missing here is one Tapped didn't record, not one the source leaves out: say Tapped's records don't include it and give the fund's URL. Never say the page or program is silent on it or doesn't allow it."
