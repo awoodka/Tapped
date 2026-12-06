@@ -1,11 +1,13 @@
 import assert from "node:assert/strict";
+import { randomBytes } from "node:crypto";
 import { test } from "node:test";
 import { fileURLToPath } from "node:url";
-import type { CostLine, Rule } from "../schema/types.ts";
+import type { CalendarEntry, CostLine, Fund, Rule } from "../schema/types.ts";
 import { loadDataset } from "../server/data/load.ts";
 import { judge } from "../server/engine/judge.ts";
 import { checkLine, plan } from "../server/engine/plan.ts";
 import type { Dataset, PlanInput, Team } from "../server/engine/types.ts";
+import { connectInMemory } from "../server/in-memory.ts";
 import { nextWindow } from "../server/engine/windows.ts";
 
 const ds = loadDataset(fileURLToPath(new URL("./fixtures", import.meta.url)));
@@ -370,4 +372,251 @@ test("lead time counts from the fund's next deadline, not from as_of", () => {
   const rolling: Dataset = { ...ds, calendar: ds.calendar.filter((e) => !e.fund_ids.includes("fund_beta")) };
   assert.equal(verdictFor("2026-12-21", rolling), "fail");
   assert.equal(verdictFor("2026-12-22", rolling), "pass");
+});
+
+// Funds from outside UMD: one person applies personally, so they ride beside a line and never decide it.
+const quote = (text: string) => ({ text, url: "https://example.org/fixture/solo", page_title: "Fixture solo page", verified_on: "2026-11-20" });
+const soloFund: Fund = {
+  id: "fund_solo",
+  name: "Solo Fund",
+  office_id: "office_beta",
+  level: "external",
+  kind: "grant",
+  status: "encoded",
+  amount_min: 100,
+  amount_max: 1000,
+  takes_equity: false,
+  summary: "Fixture microgrant from outside UMD.",
+  url: "https://example.org/fixture/solo",
+  verified_on: "2026-11-20",
+};
+const soloRules: Rule[] = [
+  {
+    id: "solo_parts",
+    fund_id: "fund_solo",
+    effect: "covers",
+    condition: { type: "category_in", categories: ["hardware_parts"] },
+    message: "Solo covers parts.",
+    confidence: "confirmed",
+    quote: quote("FIXTURE: Solo pays for parts."),
+  },
+  {
+    id: "solo_no_travel",
+    fund_id: "fund_solo",
+    effect: "excludes",
+    condition: { type: "category_in", categories: ["travel"] },
+    message: "Solo does not pay for travel.",
+    confidence: "confirmed",
+    quote: quote("FIXTURE: Solo does not pay for travel."),
+  },
+  {
+    id: "solo_note",
+    fund_id: "fund_solo",
+    effect: "notes",
+    condition: { type: "always" },
+    message: "Solo wires money the week it says yes.",
+    confidence: "confirmed",
+    quote: quote("FIXTURE: Solo wires the money."),
+  },
+];
+const withSolo = (fundOver: Partial<Fund> = {}, calendar: CalendarEntry[] = []): Dataset => ({
+  ...ds,
+  funds: [...ds.funds, { ...soloFund, ...fundOver }],
+  rules: [...ds.rules, ...soloRules],
+  calendar: [...ds.calendar, ...calendar],
+});
+const solo = withSolo();
+const soloIds = (data: Dataset, c: CostLine, team: Team = TEAM, as_of = AS_OF) =>
+  run([c], as_of, team, data).result.lines[0].outside.map((o) => o.fund_id);
+const withoutOutside = (r: ReturnType<typeof run>["result"]) => ({ ...r, lines: r.lines.map(({ outside: _, ...l }) => l) });
+
+test("an outside fund that covers a cost rides on the line and never sets its verdict or fund", () => {
+  const { result, judgments } = run([cost()], AS_OF, TEAM, solo);
+  const [line] = result.lines;
+  assert.equal(line.fund_id, "fund_alpha");
+  assert.equal(line.verdict, "pass");
+  assert.deepEqual(line.outside, [
+    {
+      fund_id: "fund_solo",
+      fund_name: "Solo Fund",
+      rule_ids: ["solo_parts"],
+      message: "Solo covers parts.",
+      quote: quoteOf(soloRules[0].quote),
+      amount_min: 100,
+      amount_max: 1000,
+      deadline: null,
+      office_id: "office_beta",
+    },
+  ]);
+  assert.ok(Object.values(judgments).every((js) => js.every((j) => j.fund_id !== "fund_solo")));
+});
+
+test("a red or grey line from UMD funds still carries the outside option", () => {
+  const alphaAndSolo: Dataset = { ...alphaOnly, funds: [...alphaOnly.funds, soloFund], rules: solo.rules };
+
+  const red = run([cost()], "2026-12-16", TEAM, alphaAndSolo);
+  assert.equal(red.result.lines[0].verdict, "fail");
+  assert.equal(red.result.lines[0].fund_id, "fund_alpha");
+  assert.deepEqual(red.result.lines[0].outside.map((o) => o.fund_id), ["fund_solo"]);
+  assert.equal(red.result.total_covered, 0);
+
+  const grey = run([cost()], AS_OF, {}, alphaAndSolo).result.lines[0];
+  assert.equal(grey.verdict, "unknown");
+  assert.equal(grey.fund_id, "fund_alpha");
+  assert.deepEqual(grey.outside.map((o) => o.fund_id), ["fund_solo"]);
+});
+
+test("with no UMD fund encoded, an outside fund still leaves the line grey and unjudged", () => {
+  const onlySolo: Dataset = { ...solo, funds: solo.funds.filter((f) => f.id === "fund_solo" || f.status === "listed") };
+  const { result } = run([cost()], AS_OF, TEAM, onlySolo);
+  const [line] = result.lines;
+  assert.equal(line.verdict, "unknown");
+  assert.equal(line.fund_id, null);
+  assert.equal(line.message, "No encoded rule covers this cost yet.");
+  assert.deepEqual(line.outside.map((o) => o.fund_id), ["fund_solo"]);
+  assert.equal(result.total_covered, 0);
+  assert.equal(result.do_this_first, null);
+});
+
+test("an outside fund is offered only for an item that is not yet bought", () => {
+  assert.deepEqual(soloIds(solo, cost({ bought: false })), ["fund_solo"]);
+  assert.deepEqual(soloIds(solo, cost({ bought: true })), []);
+  assert.deepEqual(soloIds(solo, cost({ bought: null })), []);
+  assert.equal(judge(solo, cost({ bought: true }), solo.funds.find((f) => f.id === "fund_solo")!, TEAM, AS_OF).verdict, "pass", "only the gate holds it back");
+});
+
+test("an outside fund is offered only when the item fits its maximum per application", () => {
+  assert.deepEqual(soloIds(solo, cost({ amount: 1000 })), ["fund_solo"]);
+  assert.deepEqual(soloIds(solo, cost({ amount: 1000.01 })), []);
+  assert.deepEqual(soloIds(solo, cost({ amount: 300 })), ["fund_solo"]);
+  const noMax = withSolo({ amount_max: undefined });
+  assert.deepEqual(soloIds(noMax, cost({ amount: 50000 })), ["fund_solo"]);
+  assert.equal(run([cost({ amount: 50000 })], AS_OF, TEAM, noMax).result.lines[0].outside[0].amount_max, null);
+});
+
+test("an outside fund's failing or unknown verdict is not shown on a line", () => {
+  const trip = cost({ category: "travel", item: "Train to pitch", amount: 200 });
+  assert.deepEqual(soloIds(solo, trip), []);
+  assert.deepEqual(soloIds(solo, cost({ category: null })), []);
+  assert.deepEqual(soloIds(solo, cost({ category: "hosting_cloud" })), []);
+});
+
+test("an outside fund with no open window is not offered, and its deadline shows when it has one", () => {
+  const closes = (date: string): CalendarEntry => ({
+    id: "cal_solo_closes",
+    fund_ids: ["fund_solo"],
+    kind: "deadline",
+    label: "Solo applications close",
+    date,
+    quote: quote("FIXTURE: Solo closes."),
+  });
+  const dated = withSolo({}, [closes("2026-12-20")]);
+  assert.deepEqual(run([cost()], AS_OF, TEAM, dated).result.lines[0].outside[0].deadline, { date: "2026-12-20", label: "Solo applications close" });
+  assert.deepEqual(soloIds(dated, cost(), TEAM, "2026-12-21"), []);
+});
+
+test("adding an outside fund changes no verdict, total, first step, equity flag, note or judgment", () => {
+  const costs = [
+    cost({ id: "a", amount: 700 }),
+    cost({ id: "b", category: "travel", amount: 200 }),
+    cost({ id: "c", category: null }),
+    cost({ id: "d", bought: true }),
+    cost({ id: "e", category: "hosting_cloud", vendor_country: "DE" }),
+    cost({ id: "f", amount: 100 }),
+  ];
+  for (const as_of of [AS_OF, "2026-12-16"]) {
+    const before = run(costs, as_of);
+    const after = run(costs, as_of, TEAM, solo);
+    assert.deepEqual(withoutOutside(after.result), withoutOutside(before.result), `as_of ${as_of}`);
+    assert.deepEqual(after.judgments, before.judgments, `as_of ${as_of}`);
+    assert.ok(after.result.lines.some((l) => l.outside.length > 0), "the outside fund is seen");
+  }
+  const { result } = run(costs, AS_OF, TEAM, solo);
+  assert.ok(!result.notes.some((n) => n.rule_id === "solo_note"));
+  assert.equal(result.not_encoded_count, 1);
+});
+
+test("an outside fund does not use up a UMD fund's cap or trigger its not_combined ban", () => {
+  const both = [cost({ id: "a", amount: 700 }), cost({ id: "b", amount: 500 })];
+  const alphaAndSolo: Dataset = { ...alphaOnly, funds: [...alphaOnly.funds, soloFund], rules: solo.rules };
+  const { result } = run(both, AS_OF, TEAM, alphaAndSolo);
+  assert.deepEqual(result.lines.map((l) => l.verdict), ["pass", "fail"]);
+  assert.equal(result.total_covered, 700);
+  assert.deepEqual(result.lines.map((l) => l.outside.length), [1, 1]);
+});
+
+test("check_line for an outside fund is labelled outside UMD and blocked by the gates", () => {
+  const ask = (c: CostLine, fund_id = "fund_solo") => checkLine(solo, { cost: c, team: TEAM, as_of: AS_OF, fund_id });
+
+  const pass = ask(cost());
+  assert.equal(pass.outside_umd, true);
+  assert.equal(pass.line.verdict, "pass");
+  assert.equal(pass.line.fund_id, "fund_solo");
+  assert.equal(pass.line.message, "Solo covers parts.");
+  assert.deepEqual(pass.line.quote, quoteOf(soloRules[0].quote));
+  assert.deepEqual(pass.judgments.map((j) => [j.fund_id, j.verdict]), [["fund_solo", "pass"]]);
+
+  const bought = ask(cost({ bought: true }));
+  assert.equal(bought.outside_umd, true);
+  assert.equal(bought.line.verdict, "unknown");
+  assert.equal(bought.line.fund_id, "fund_solo");
+  assert.match(bought.line.message, /already bought/);
+
+  const unknown = ask(cost({ bought: null }));
+  assert.equal(unknown.line.verdict, "unknown");
+  assert.match(unknown.line.message, /whether this item is already bought/);
+
+  const over = ask(cost({ amount: 1200 }));
+  assert.equal(over.line.verdict, "unknown");
+  assert.equal(over.line.message, "This item costs $1,200, over Solo Fund's $1,000 maximum per application.");
+
+  const ruledOut = ask(cost({ category: "travel", item: "Train to pitch" }));
+  assert.equal(ruledOut.line.verdict, "fail");
+  assert.deepEqual(ruledOut.line.rule_ids, ["solo_no_travel"]);
+  assert.equal(ruledOut.outside_umd, true);
+
+  assert.throws(() => ask(cost({ needed_by: "soon" })));
+});
+
+test("check_line without a fund_id is decided by UMD funds and carries the outside options", () => {
+  const all = checkLine(solo, { cost: cost(), team: TEAM, as_of: AS_OF });
+  assert.equal(all.outside_umd, false);
+  assert.equal(all.line.fund_id, "fund_alpha");
+  assert.deepEqual(all.line.outside.map((o) => o.fund_id), ["fund_solo"]);
+  assert.deepEqual(all.judgments.map((j) => j.fund_id), ["fund_alpha", "fund_beta"]);
+
+  const alphaOnlyCheck = checkLine(solo, { cost: cost(), team: TEAM, as_of: AS_OF, fund_id: "fund_alpha" });
+  assert.equal(alphaOnlyCheck.outside_umd, false);
+  assert.deepEqual(alphaOnlyCheck.line.outside, []);
+});
+
+test("plan_funding keeps outside funds out of also-checked and names them apart in the text for the model", async () => {
+  const ctx = {
+    ds: solo,
+    proof: { rules: solo.rules.length, rule_cases: 0, rule_cases_passing: 0, funds_encoded: 3, funds_listed: 1 },
+    today: () => AS_OF,
+    now: () => Date.parse("2026-12-05T17:00:00Z"),
+    confirmKey: randomBytes(32),
+  };
+  const client = await connectInMemory(ctx);
+  type Result = { structuredContent?: Record<string, any>; _meta?: Record<string, any>; content: { type: string; text?: string }[] };
+  const args = { costs: [cost()], team: TEAM, as_of: AS_OF };
+  const first = (await client.callTool({ name: "plan_funding", arguments: args })) as Result;
+  const path = (await client.callTool({ name: "plan_funding", arguments: { ...args, confirm_token: first._meta!.confirm_token } })) as Result;
+
+  assert.equal(path.structuredContent!.stage, "path");
+  assert.deepEqual(path.structuredContent!.lines[0].outside.map((o: { fund_id: string }) => o.fund_id), ["fund_solo"]);
+  const also = path._meta!.also_checked.c1 as { fund_name: string }[];
+  assert.deepEqual(also.map((a) => a.fund_name), ["Beta Fund"]);
+
+  const text = path.content[0].text!;
+  assert.match(text, /\$300 of \$300 covered/);
+  assert.match(text, /Also from outside UMD, apply personally, not counted in the total: Solo Fund \(\$100 to \$1,000 per application\)\./);
+
+  const checked = (await client.callTool({ name: "check_line", arguments: { cost: cost(), team: TEAM, as_of: AS_OF, fund_id: "fund_solo" } })) as Result;
+  assert.equal(checked.structuredContent!.outside_umd, true);
+  assert.match(checked.content[0].text!, /Solo Fund is from outside UMD\. You apply to it personally, and no total counts it\./);
+  const blocked = (await client.callTool({ name: "check_line", arguments: { cost: cost({ bought: true }), team: TEAM, as_of: AS_OF, fund_id: "fund_solo" } })) as Result;
+  assert.equal(blocked.structuredContent!.line.verdict, "unknown");
+  assert.match(blocked.content[0].text!, /already bought/);
 });
