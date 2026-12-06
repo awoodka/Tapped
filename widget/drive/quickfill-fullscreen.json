@@ -5,6 +5,7 @@
   {"js": "document.querySelector('[data-act=all]').click()", "wait": 300},
   {"expect": "document.body.dataset.layout === 'wide' && document.querySelectorAll('.qf').length === 1"},
   {"expect": "document.querySelector('.pane.left .cov').nextElementSibling.classList.contains('qf') && !document.querySelector('.pane.right .qf')"},
+  {"js": "document.querySelector('[data-act=qf-start]').click()"},
   {"expect": "document.querySelector('.qf-q').innerText === 'Are you currently enrolled at UMD College Park?' && row('Motor driver').getAttribute('aria-current') === 'true'"},
   {"shot": "qf-wide"},
   {"js": "chip('Yes').click(); window.busy = [...document.querySelectorAll('.qf .chip')].every(b => b.disabled)"},
