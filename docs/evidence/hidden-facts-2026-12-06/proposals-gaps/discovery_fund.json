@@ -1,0 +1,30 @@
+{
+  "fund_id": "discovery_fund",
+  "facts": [],
+  "silent": [
+    {
+      "field": "wont_pay_for",
+      "checked": [
+        "https://innovate.umd.edu/resources/discoveryfund",
+        "https://today.umd.edu/discovery-fund-to-seed-local-innovation-ecosystem",
+        "https://qsf.umd.edu/capital-connections/discovery-fund"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://innovate.umd.edu/resources/discoveryfund",
+      "result": "used"
+    },
+    {
+      "url": "https://today.umd.edu/discovery-fund-to-seed-local-innovation-ecosystem",
+      "result": "used"
+    },
+    {
+      "url": "https://qsf.umd.edu/capital-connections/discovery-fund",
+      "result": "used"
+    }
+  ],
+  "notes": [],
+  "leads": []
+}

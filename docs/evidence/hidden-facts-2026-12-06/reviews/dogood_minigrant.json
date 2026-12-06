@@ -1,0 +1,28 @@
+{
+  "fund_id": "dogood_minigrant",
+  "decisions": [
+    { "index": 0, "action": "rewrite", "statement": "Proposals are reviewed on how organized they are, their connection to a social or environmental issue, how likely they are to create significant impact, and the proposed use of funds.", "merge_as": "condition", "reason": "the quote names review criteria; it does not say reviewers score them" },
+    { "index": 1, "action": "drop", "reason": "older cycle on the same point as index 3; this quote also never states the 55 teams or an acceptance rate" },
+    { "index": 2, "action": "drop", "reason": "older cycle on the same point as index 3, which covers the newer 2025-26 round with both numbers" },
+    { "index": 3, "action": "keep", "statement": "In 2025-26 the program received over 90 applications and supported 55 teams.", "merge_as": "condition" },
+    { "index": 4, "action": "rewrite", "statement": "The program looks for teams that think critically about how they'll measure their impact, with thoughtful indicators, not necessarily big, complex data.", "merge_as": "condition", "reason": "the quote says nothing about understanding who you serve, and does not name the coordinator as the speaker" },
+    { "index": 5, "action": "rewrite", "statement": "Mini-Grants are best suited for proposals in the implementation phase of development.", "merge_as": "condition", "reason": "the quote does not mention Impact Bootcamp, Accelerator Fellows or the Do Good Challenge" },
+    { "index": 6, "action": "rewrite", "statement": "An individual or a team can apply, newly formed or existing. You don't need to be a registered student organization.", "merge_as": "condition", "reason": "the quote also lets individuals apply, which is more useful" },
+    { "index": 7, "action": "rewrite", "statement": "A team can receive a Mini-Grant any number of times. Returning applicants are encouraged to submit new or expanded proposals each year.", "merge_as": "condition", "reason": "the quote encourages new proposals; it does not say returning teams should" },
+    { "index": 8, "action": "keep", "statement": "A Do Good Challenge team that did not win 1st place can still apply for a Mini-Grant.", "merge_as": "condition" },
+    { "index": 9, "action": "rewrite", "statement": "Proposals must be student-led and student-run. Faculty, staff and outside partners are encouraged to act strictly as advisors or mentors.", "merge_as": "condition", "reason": "the quote encourages an advisory role; it does not say they may only advise" },
+    { "index": 10, "action": "rewrite", "statement": "For specific questions or feedback on your application, you can schedule a 1:1 information call with the Program Coordinator.", "merge_as": "condition", "reason": "the quote says nothing about the portal or an 11:59pm deadline" },
+    { "index": 11, "action": "rewrite", "statement": "Teams are advised to make their treasurer, or someone who knows their finances, the Lead Applicant. The Lead Applicant is responsible for making sure grant paperwork is submitted.", "merge_as": "condition", "reason": "the quote does not say the Lead Applicant is the main contact or must answer messages" },
+    { "index": 12, "action": "rewrite", "statement": "A team without any existing accounts must have started creating an EIN for its application to be considered.", "merge_as": "condition", "reason": "the quote does not mention staff help with a state-issued check" },
+    { "index": 13, "action": "drop", "reason": "already in Tapped's record (past grantees' common expenses)" },
+    { "index": 14, "action": "rewrite", "statement": "In the first weeks of spring, the Do Good Institute holds workshops only for Mini-Grant teams to help with the May grant reports. Accepted teams can also get optional coaching.", "merge_as": "condition", "reason": "the quote does not say grantees must attend the workshops" },
+    { "index": 15, "action": "drop", "reason": "already in Tapped's record (mandatory in-person orientation, October 9, 2026)" },
+    { "index": 16, "action": "rewrite", "statement": "For the fall 2026 cohort, grantee disbursement paperwork was due November 24, 2026.", "merge_as": "calendar", "kind": "cutoff", "date": "2026-11-24", "label": "Do Good Mini-Grant fall 2026 grantee disbursement paperwork due", "reason": "the quote does not say money is withheld without the paperwork" },
+    { "index": 17, "action": "rewrite", "statement": "Fall 2026 applicants were notified on October 2, 2026.", "merge_as": "condition", "reason": "the quote says applicants were notified, not that they were told the result; reads better without the bracket" },
+    { "index": 18, "action": "drop", "reason": "already in Tapped's record (status: the fall 2026 window ran Aug 24 to Sep 14); the 2027 guess is not in the quote" },
+    { "index": 19, "action": "drop", "reason": "already in Tapped's record (status: the fall 2026 window ran Aug 24 to Sep 14)" },
+    { "index": 20, "action": "drop", "reason": "already in Tapped's record (summary says fall semester only)" },
+    { "index": 21, "action": "drop", "reason": "already in Tapped's record (payout quote covers staff help with checks and the sponsoring-office talk)" },
+    { "index": 22, "action": "drop", "reason": "already in Tapped's record as discrepancy dogood_minigrant_contact" }
+  ]
+}

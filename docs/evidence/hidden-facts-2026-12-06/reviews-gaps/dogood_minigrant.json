@@ -1,0 +1,6 @@
+{
+  "fund_id": "dogood_minigrant",
+  "decisions": [
+    { "index": 0, "action": "drop", "reason": "already in Tapped's record: the same list of uses Mini-Grants cannot pay for" }
+  ]
+}

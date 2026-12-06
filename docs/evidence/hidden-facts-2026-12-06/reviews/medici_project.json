@@ -1,0 +1,13 @@
+{
+  "fund_id": "medici_project",
+  "decisions": [
+    { "index": 0, "action": "keep", "statement": "The grant is paid by Venmo.", "merge_as": "condition" },
+    { "index": 1, "action": "rewrite", "statement": "After you submit the form on the Medici page, a 1517 team member reviews it and gets in touch within two weeks.", "merge_as": "condition", "reason": "the quote is the page form's confirmation; the original made it a promise about every submission, including emailed applications" },
+    { "index": 2, "action": "rewrite", "statement": "1517 wants to know who you are (how you got into your topic, unique hobbies), why you want to eat, drink and breathe your project, and how a grant would help your future.", "merge_as": "condition", "reason": "email and the five-minute Loom video are already in Tapped's record and not in this quote" },
+    { "index": 3, "action": "keep", "statement": "You can spend it as you see fit, but 1517 hopes it goes toward moving the project forward.", "merge_as": "condition" },
+    { "index": 4, "action": "drop", "reason": "Tapped's record already names high school students, college students and dropouts; form checkboxes do not state who is eligible" },
+    { "index": 5, "action": "rewrite", "statement": "The money is not an award for what you've done; it is a stipend toward your future potential.", "merge_as": "condition", "reason": "the original added 'no reporting or ownership stated', which the quote does not say" },
+    { "index": 6, "action": "rewrite", "statement": "Projects do not have to be a startup; if one becomes a startup, 1517 can invest further capital.", "merge_as": "condition", "reason": "the original added mentors, teammates and a peer community, which this quote does not mention" },
+    { "index": 7, "action": "rewrite", "statement": "If the form on the Medici page keeps giving an error, email info@1517fund.com.", "merge_as": "condition", "reason": "the quote is the form's error message; the original added partner addresses it does not give" }
+  ]
+}

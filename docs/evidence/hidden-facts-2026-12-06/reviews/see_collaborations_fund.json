@@ -1,0 +1,32 @@
+{
+  "fund_id": "see_collaborations_fund",
+  "decisions": [
+    { "index": 0, "action": "keep", "statement": "Apply at least 3 weeks before the event, except for emergency requests.", "merge_as": "condition" },
+    { "index": 1, "action": "rewrite", "statement": "Your group's treasurer and event program coordinator must present the proposal, and all your members must leave the room while SEE decides and votes.", "merge_as": "condition", "reason": "the quote does not say 'approved on paper' or give a 3-week timing for the presentation" },
+    { "index": 2, "action": "keep", "statement": "Funding needs a two-thirds vote of the SEE Executive Board and General Body.", "merge_as": "condition" },
+    { "index": 3, "action": "rewrite", "statement": "An SGA-recognized group must be in good standing to apply.", "merge_as": "condition", "reason": "the quote says nothing about student activities fees (that is index 4); recognition is already in the record, so this keeps only 'in good standing'" },
+    { "index": 4, "action": "keep", "statement": "Only SGA-recognized organizations eligible for undergraduate student activities fees can be funded.", "merge_as": "condition" },
+    { "index": 5, "action": "drop", "reason": "about the SGA as an organization, not the student groups that apply" },
+    { "index": 6, "action": "rewrite", "statement": "Emergency funding can't exceed $1,000 and must be requested at least one week before the event.", "merge_as": "condition", "reason": "'for unexpected costs' is not in the quote; index 7 shares this quote and is merged here" },
+    { "index": 7, "action": "drop", "reason": "merged into index 6, which carries the same quote's one-week lead time" },
+    { "index": 8, "action": "keep", "statement": "Emergency money is only for programs SEE already co-sponsored or that cannot meet their costs.", "merge_as": "condition" },
+    { "index": 9, "action": "keep", "statement": "Emergency requests need a unanimous yes from the SGA representative, SEE President, Collaborations Director and Program Coordinator.", "merge_as": "condition" },
+    { "index": 10, "action": "keep", "statement": "In the fall, one group cannot claim more than 35% of the year's whole collaboration budget.", "merge_as": "condition" },
+    { "index": 11, "action": "keep", "statement": "SEE funding is meant to be supplemental, unless the program is new.", "merge_as": "condition" },
+    { "index": 12, "action": "rewrite", "statement": "For an annual program, an organization is not eligible for SEE co-sponsorship funding in the fourth year.", "merge_as": "condition", "reason": "the quote only says no funding in the fourth year; the full, half and quarter schedule is not in it" },
+    { "index": 13, "action": "keep", "statement": "A group can co-sponsor only one program with SEE per semester.", "merge_as": "condition" },
+    { "index": 14, "action": "drop", "reason": "the captured quote starts mid-sentence and leaves out 'no funding can [be] made available', so it does not support the statement; the bylaws (Section H, Subsection 5) do, so re-capture the full sentence" },
+    { "index": 15, "action": "drop", "reason": "already in Tapped's record, which says events must be held on campus; the ISR definition is not in the quote" },
+    { "index": 16, "action": "keep", "statement": "Only payments to U.S.-based vendors are funded.", "merge_as": "condition" },
+    { "index": 17, "action": "keep", "statement": "Half of what SEE gives must be repaid from the event's revenue, other than merchandise sales, before the group keeps any earnings.", "merge_as": "condition" },
+    { "index": 18, "action": "keep", "statement": "The group signs a co-sponsorship agreement with SEE's Program Coordinator before SEE recognizes the event.", "merge_as": "condition" },
+    { "index": 19, "action": "keep", "statement": "SEE's Collaborations Fund must be credited in all promotional material and at the program.", "merge_as": "condition" },
+    { "index": 20, "action": "keep", "statement": "If a contract costs more than the funding approved, the group must transfer the difference to SEE before the contract is completed.", "merge_as": "condition" },
+    { "index": 21, "action": "keep", "statement": "SEE pays co-sponsored expenses itself and never transfers money into the group's account.", "merge_as": "condition" },
+    { "index": 22, "action": "rewrite", "statement": "No contracts may be signed before SEE grants co-sponsorship.", "merge_as": "condition", "reason": "the quote does not say who handles contracts; this is stricter than the record's 'before applying', so it stays" },
+    { "index": 23, "action": "rewrite", "statement": "During the first three weeks of the semester, the SEE Executive Board can pass Collaborations Fund proposals while the General Body is being recruited.", "merge_as": "condition", "reason": "the quote does not say 'alone' or when the group presents" },
+    { "index": 24, "action": "keep", "statement": "SEE can also give advising and production resources, not only money.", "merge_as": "condition" },
+    { "index": 25, "action": "drop", "reason": "describes a free SEE service, not the money" },
+    { "index": 26, "action": "keep", "statement": "Funding questions go to seecollabs@umd.edu.", "merge_as": "condition" }
+  ]
+}

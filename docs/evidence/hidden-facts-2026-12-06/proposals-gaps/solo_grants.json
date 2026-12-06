@@ -1,0 +1,57 @@
+{
+ "fund_id": "solo_grants",
+ "facts": [
+  {
+   "field": "lead_time",
+   "statement": "On average it takes about ten days from application to funded, and the money is wired the same week the answer is yes.",
+   "quote": {
+    "text": "Decision — on average, about ten days from application to funded; money wired the same week we say yes.",
+    "url": "https://sologrants.com/guide/solo-grant"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "lead_time",
+   "statement": "The team reads every application and replies by email before any interview and decision.",
+   "quote": {
+    "text": "Review — we read everything and reply by email.",
+    "url": "https://sologrants.com/guide/solo-grant"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "lead_time",
+   "statement": "Applications are reviewed on a rolling basis, so there is no deadline to wait for.",
+   "quote": {
+    "text": "Process: rolling applications, 15-minute interview",
+    "url": "https://sologrants.com/guide/solo-grant"
+   },
+   "hidden_in": "fund_page"
+  }
+ ],
+ "silent": [],
+ "pages": [
+  {
+   "url": "https://sologrants.com/guide/solo-grant",
+   "result": "used"
+  },
+  {
+   "url": "https://sologrants.com/",
+   "result": "used"
+  },
+  {
+   "url": "https://sologrants.com/guide/writing",
+   "result": "used"
+  },
+  {
+   "url": "https://sologrants.com/guide/santiago",
+   "result": "used"
+  },
+  {
+   "url": "https://airtable.com/appHaOk5VRk50CpcF/pag93ybs2R8OfxZXD/form",
+   "result": "blocked: Airtable form renders empty"
+  }
+ ],
+ "notes": [],
+ "leads": []
+}

@@ -1,0 +1,148 @@
+{
+  "fund_id": "arhu_grad_travel_award",
+  "decisions": [
+    {
+      "index": 0,
+      "action": "rewrite",
+      "statement": "The Round I deadline was October 16, 2026, and has passed.",
+      "reason": "the quote gives only the date; the midnight time comes from another fact, and the wording now says plainly that it is past",
+      "merge_as": "calendar",
+      "kind": "deadline",
+      "date": "2026-10-16",
+      "label": "ARHU graduate travel award Round I deadline"
+    },
+    {
+      "index": 1,
+      "action": "rewrite",
+      "statement": "The Round II deadline was December 4, 2026, and has passed.",
+      "reason": "the quote gives only the date; the midnight time comes from another fact",
+      "merge_as": "calendar",
+      "kind": "deadline",
+      "date": "2026-12-04",
+      "label": "ARHU graduate travel award Round II deadline"
+    },
+    {
+      "index": 2,
+      "action": "drop",
+      "reason": "the opening of a round that has already closed; fact 1 records that Round II has passed"
+    },
+    {
+      "index": 3,
+      "action": "rewrite",
+      "statement": "The online application system closes at midnight on each round's deadline.",
+      "reason": "the quote does not say the DGS recommendation is due then",
+      "merge_as": "condition"
+    },
+    {
+      "index": 4,
+      "action": "drop",
+      "reason": "Tapped's summary already says the conference must be national or international"
+    },
+    {
+      "index": 5,
+      "action": "rewrite",
+      "statement": "You can apply before you hear whether your presentation is accepted, but note this on the application form.",
+      "reason": "the quote does not say to send the acceptance later",
+      "merge_as": "condition"
+    },
+    {
+      "index": 6,
+      "action": "keep",
+      "statement": "The committee cannot award money to students who will have graduated by the time of the travel.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 7,
+      "action": "rewrite",
+      "statement": "The committee recommends applying in the round just before your travel, but travel any time in the current academic year, or just before it, is eligible in all three rounds.",
+      "reason": "adds the committee's recommendation the quote leads with",
+      "merge_as": "condition"
+    },
+    {
+      "index": 8,
+      "action": "drop",
+      "reason": "already in Tapped's record (covers conference fees and travel)"
+    },
+    {
+      "index": 9,
+      "action": "rewrite",
+      "statement": "Priority goes to students at the end of their graduate careers attending national or international conferences of major professional organizations, and to students without a past ARHU travel award.",
+      "reason": "the quote says at the end of their careers, not near it",
+      "merge_as": "condition"
+    },
+    {
+      "index": 10,
+      "action": "keep",
+      "statement": "A 50-50 department match is not required, but applications that show matching support get priority.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 11,
+      "action": "drop",
+      "reason": "fact 9 already gives priority to students without a past ARHU travel award"
+    },
+    {
+      "index": 12,
+      "action": "rewrite",
+      "statement": "Your DGS ranks each application from 1 (highest) to 5 (lowest).",
+      "reason": "the quote does not say a unit cannot rank everyone a 1",
+      "merge_as": "condition"
+    },
+    {
+      "index": 13,
+      "action": "drop",
+      "reason": "already in Tapped's record (your DGS must add a required recommendation)"
+    },
+    {
+      "index": 14,
+      "action": "rewrite",
+      "statement": "Your DGS's comment briefly covers any matching funds, the merit of your work, and the conference's value at your career stage.",
+      "reason": "the original left out the merit of the student's work",
+      "merge_as": "condition"
+    },
+    {
+      "index": 15,
+      "action": "keep",
+      "statement": "Award money is for the specific presentation in your application; it cannot be moved to another trip if you do not use it.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 16,
+      "action": "drop",
+      "reason": "generic; applying online adds nothing a student can act on"
+    },
+    {
+      "index": 17,
+      "action": "keep",
+      "statement": "You can save a draft and come back, then ask your DGS to add their required recommendation once you submit.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 18,
+      "action": "rewrite",
+      "statement": "The application asks for a CV (5 pages max), a research description of up to two paragraphs for non-specialists, a conference description, its value to your career, estimated costs, and your acceptance if available.",
+      "reason": "the quote sets a 5-page maximum, not a 5-page CV; other funding is kept in fact 19",
+      "merge_as": "condition"
+    },
+    {
+      "index": 19,
+      "action": "keep",
+      "statement": "You are encouraged to apply for outside funding, such as the Graduate School's Goldhaber travel award, and list it on the application.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 20,
+      "action": "rewrite",
+      "statement": "The old application portal, apply.arhu.umd.edu, is being shut down by the end of the fall 2026 semester.",
+      "reason": "the quote does not name the new portal address",
+      "merge_as": "condition"
+    },
+    {
+      "index": 21,
+      "action": "rewrite",
+      "statement": "Questions about the travel awards go to Betsy Yuen at myuen@umd.edu.",
+      "reason": "the quote does not mention the ARHU Webmaster Team",
+      "merge_as": "condition"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "fund_id": "hatchery",
+  "decisions": [
+    { "index": 0, "action": "drop", "reason": "repeats first-sweep fact 14, which cites this same FAQ quote (business expenses, not personnel)" }
+  ]
+}

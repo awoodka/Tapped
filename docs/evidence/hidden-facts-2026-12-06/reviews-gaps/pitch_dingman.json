@@ -1,0 +1,9 @@
+{
+  "fund_id": "pitch_dingman",
+  "decisions": [
+    { "index": 0, "action": "drop", "reason": "repeats first-sweep fact 29: the fall Idea Track prize list" },
+    { "index": 1, "action": "rewrite", "statement": "For 2026-27, Quattrone Tech Track prizes are a $25,000 grand prize, $10,000 second, $5,000 third, $1,000 Audience Choice, a $1,000 Tom's Industrious Entrepreneur Award and a $500 Semifinalist Prize.", "merge_as": "condition", "reason": "names the track and cycle (page heading '2026-27 Competition Tracks', Track 2) and adds the two $1,000 awards the original left out" },
+    { "index": 2, "action": "drop", "reason": "in the rules this sentence introduces the $400,000 raised or $100,000 revenue exclusion, which first-sweep fact 1 states; 'your application has to explain' is not in the quote" },
+    { "index": 3, "action": "rewrite", "statement": "The 2026-27 rules suggest your pitch cover how you will use the prize money to grow and your targets for the next six months. The competition page asks for milestones for the next three months.", "merge_as": "condition", "reason": "the rules list this as a topic to consider, not a required question; the competition page's own list says 'milestones for the next three months', so the statement names both" }
+  ]
+}

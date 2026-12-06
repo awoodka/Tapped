@@ -1,0 +1,39 @@
+{
+  "fund_id": "spire",
+  "facts": [
+    {
+      "field": "lead_time",
+      "statement": "Decisions come in April 2027, and the research window starts June 1, 2027.",
+      "quote": {
+        "text": "Applicants will be notified in April 2027 regarding the status of their applications.",
+        "url": "https://our.umd.edu/spire"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "pays_for",
+      "statement": "SPIRE pays participants a stipend.",
+      "quote": {
+        "text": "Program participants receive a stipend.",
+        "url": "https://our.umd.edu/post/upcoming-spire-pre-proposal-deadline"
+      },
+      "hidden_in": "other_page",
+      "source_dated": "Jan 24, 2025"
+    }
+  ],
+  "silent": [],
+  "pages": [
+    {
+      "url": "https://our.umd.edu/spire",
+      "result": "used"
+    },
+    {
+      "url": "https://our.umd.edu/post/upcoming-spire-pre-proposal-deadline",
+      "result": "used"
+    }
+  ],
+  "notes": [
+    "The FAQ lists what SPIRE cannot pay for (REU not self-proposed, study abroad), already filed as wont_pay_for."
+  ],
+  "leads": []
+}

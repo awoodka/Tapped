@@ -1,0 +1,23 @@
+{
+  "fund_id": "mrc_robotics_team_sponsorship",
+  "facts": [
+    {
+      "field": "pays_for",
+      "statement": "MRC sponsorship money can cover travel, materials and other competition costs.",
+      "quote": {
+        "text": "MRC funding may be used to support travel, materials, and other competition-related expenses.",
+        "url": "https://robotics.umd.edu/opportunities/student-teams"
+      },
+      "hidden_in": "fund_page"
+    }
+  ],
+  "silent": [],
+  "pages": [
+    {
+      "url": "https://robotics.umd.edu/opportunities/student-teams",
+      "result": "used"
+    }
+  ],
+  "notes": [],
+  "leads": []
+}

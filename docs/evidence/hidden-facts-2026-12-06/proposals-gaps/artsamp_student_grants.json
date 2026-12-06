@@ -1,0 +1,50 @@
+{
+ "fund_id": "artsamp_student_grants",
+ "facts": [
+  {
+   "field": "tax",
+   "statement": "Grant money paid straight into your student account may be taxable and can affect your financial aid, so check with financial aid first.",
+   "quote": {
+    "text": "Funds can be transferred directly into a student account. Please note, funds received directly into a student account may be taxable and can affect financial aid. Please consult with financial aid for additional information on how it would affect your individual situation.",
+    "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants"
+   },
+   "hidden_in": "other_page",
+   "source_dated": "Fall 2026"
+  },
+  {
+   "field": "tax",
+   "statement": "The Spring 2026 round used the same warning that money paid into a student account may be taxable.",
+   "quote": {
+    "text": "Funds can be transferred directly into a student account. Please note, funds received directly into a student account may be taxable and can affect financial aid. Please consult with financial aid for additional information on how it would affect your individual situation.",
+    "url": "https://arts.umd.edu/student-artsamp-grants-spring-2026"
+   },
+   "hidden_in": "other_page",
+   "source_dated": "Spring 2026"
+  }
+ ],
+ "silent": [],
+ "pages": [
+  {
+   "url": "https://arts.umd.edu/create/opportunities/artsamp-grants",
+   "result": "used"
+  },
+  {
+   "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants",
+   "result": "used"
+  },
+  {
+   "url": "https://arts.umd.edu/student-artsamp-grants-spring-2026",
+   "result": "used"
+  },
+  {
+   "url": "https://arts.umd.edu/funding/artsamp-grants/grant-faq",
+   "result": "read, nothing on tax"
+  },
+  {
+   "url": "https://umd.edu/faqs-heoaconsumer-information",
+   "result": "read, generic consumer information"
+  }
+ ],
+ "notes": [],
+ "leads": []
+}

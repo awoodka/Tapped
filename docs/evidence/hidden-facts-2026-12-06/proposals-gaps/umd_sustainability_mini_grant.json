@@ -1,0 +1,41 @@
+{
+  "fund_id": "umd_sustainability_mini_grant",
+  "facts": [],
+  "silent": [
+    {
+      "field": "dates",
+      "checked": [
+        "https://sustainability.umd.edu/sustainability-grants/umd-sustainability-mini-grant",
+        "https://docs.google.com/document/d/1E2z03IsUgcIByBC9382CDTJfECMy4igJukQ-B0vqlPU/export?format=txt",
+        "https://sustainability.umd.edu/grants",
+        "https://docs.google.com/forms/d/e/1FAIpQLSe0hjeQY_uOeJLAcFCBiGM3O5hAFo81AEPfuBn-6zn2Rp-ORA/viewform"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sustainability.umd.edu/sustainability-grants/umd-sustainability-mini-grant",
+      "result": "used"
+    },
+    {
+      "url": "https://docs.google.com/document/d/1E2z03IsUgcIByBC9382CDTJfECMy4igJukQ-B0vqlPU/export?format=txt",
+      "result": "used"
+    },
+    {
+      "url": "https://sustainability.umd.edu/grants",
+      "result": "used"
+    },
+    {
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSe0hjeQY_uOeJLAcFCBiGM3O5hAFo81AEPfuBn-6zn2Rp-ORA/viewform",
+      "result": "used: closed notice"
+    },
+    {
+      "url": "https://forms.gle/iUzVtTytwhYqexeG9",
+      "result": "blocked: no text"
+    }
+  ],
+  "notes": [
+    "The FAQ says 'typically opens September 1st and closes at the end of April, or, once the allocated budget for the year is spent' with no year, and the 2026-27 opening is delayed until Fall 2026 SGA elections end, with no date."
+  ],
+  "leads": []
+}

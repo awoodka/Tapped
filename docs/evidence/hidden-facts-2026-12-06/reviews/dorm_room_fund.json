@@ -1,0 +1,12 @@
+{
+  "fund_id": "dorm_room_fund",
+  "decisions": [
+    { "index": 0, "action": "rewrite", "statement": "Undergraduates, graduate students, MBAs and PhDs qualify, as do alumni of the Dorm Room Fund community, such as former student investors and portfolio-company operators.", "merge_as": "condition", "reason": "the original said 'count' without saying for what, and left out who the community alumni are" },
+    { "index": 1, "action": "keep", "statement": "You do not need a working product to apply.", "merge_as": "condition" },
+    { "index": 2, "action": "keep", "statement": "You meet two student investment partners first, then pitch your regional team.", "merge_as": "condition" },
+    { "index": 3, "action": "drop", "reason": "a marketing line ('standard terms, no surprises') with no term a student can check; 'no document is posted' is not in the quote" },
+    { "index": 4, "action": "rewrite", "statement": "Besides the check, founders get hundreds of thousands of dollars in credits from partners like Anthropic, OpenAI and AWS, plus 50+ founder-portal resources.", "merge_as": "condition", "reason": "the original was vague; the quote gives the scale and the partners" },
+    { "index": 5, "action": "keep", "statement": "You can reapply if you have made meaningful progress since your last application.", "merge_as": "condition" },
+    { "index": 6, "action": "keep", "statement": "After investing, the full-time team works with you on hiring, product, customer intros and fundraising.", "merge_as": "condition" }
+  ]
+}

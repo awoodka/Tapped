@@ -1,0 +1,21 @@
+{
+  "fund_id": "umd_sustainability_mini_grant",
+  "decisions": [
+    { "index": 0, "action": "rewrite", "statement": "Mini-Grant money should cover materials and/or skilled labor for the project, and only one-time costs, not ongoing costs after the award ends.", "merge_as": "condition", "reason": "the quote does not say materials and labor are the only costs it pays" },
+    { "index": 1, "action": "rewrite", "statement": "The Mini-Grant prefers innovative projects that don't include routine maintenance, equipment replacement or code-compliance work.", "merge_as": "condition", "reason": "the guidelines list this under preferred criteria, not as a requirement" },
+    { "index": 2, "action": "rewrite", "statement": "The Mini-Grant may cover the cost difference between conventional equipment or operations and sustainable alternatives.", "merge_as": "condition", "reason": "the quote says may, not can" },
+    { "index": 3, "action": "rewrite", "statement": "For off-campus projects, Mini-Grant funds should be used only for expenses that directly support UMD students' participation, learning or engagement.", "merge_as": "condition", "reason": "the quote also covers learning and engagement, not just taking part" },
+    { "index": 4, "action": "rewrite", "statement": "Students and student organizations must name a faculty or staff advisor who will advise throughout the project. Every proposal must name a USource Manager to oversee the funds.", "merge_as": "condition", "reason": "the quote binds every proposer to a USource Manager, not just students, and the advisor must stay through the project" },
+    { "index": 5, "action": "drop", "reason": "already in Tapped's record ($2,000 maximum; larger requests go to the University Sustainability Fund)" },
+    { "index": 6, "action": "rewrite", "statement": "The proposal needs an itemized budget with exact prices, documentation of costs such as invoices or links, and a reason for each item.", "merge_as": "condition", "reason": "the quote does not mention a PDF or a Google Form" },
+    { "index": 7, "action": "keep", "statement": "Explain your project's campus benefit with reference to the UN Sustainable Development Goals.", "merge_as": "condition" },
+    { "index": 8, "action": "rewrite", "statement": "The application asks whether your project has the necessary approval from relevant campus or community authorities, such as Facilities Management.", "merge_as": "condition", "reason": "the quote does not ask about a USource account" },
+    { "index": 9, "action": "rewrite", "statement": "Submit your application as a PDF document through the form linked in the Mini-Grant guidelines.", "merge_as": "condition", "reason": "reads badly (form submitted through a form)" },
+    { "index": 10, "action": "drop", "reason": "already in Tapped's record (rolling review, 30-day decision, $10,000 each semester); 'earlier is better' is not in the quote" },
+    { "index": 11, "action": "drop", "reason": "already in Tapped's record (final report with outcomes); the quote does not name the SGA Sustainability Committee" },
+    { "index": 12, "action": "keep", "statement": "Email the SGA Director of Sustainability at sgasustainability@umd.edu and copy sustainability-mini-grant@umd.edu.", "merge_as": "condition" },
+    { "index": 13, "action": "drop", "reason": "Tapped's summary already says projects must make the campus more sustainable; the quote is one outcome example and says nothing about students, skills or research" },
+    { "index": 14, "action": "drop", "reason": "already in Tapped's record (2026-27 opening delayed until Fall 2026 SGA elections end)" },
+    { "index": 15, "action": "rewrite", "statement": "A Fall 2023 class applied and got $2,000 from the Sustainability Mini-Grant.", "merge_as": "condition", "reason": "the page dates the class to Fall 2023; the quote does not call it the full grant" }
+  ]
+}

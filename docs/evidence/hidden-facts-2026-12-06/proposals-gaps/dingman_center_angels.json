@@ -1,0 +1,50 @@
+{
+  "fund_id": "dingman_center_angels",
+  "facts": [
+    {
+      "field": "typical_award",
+      "statement": "Dingman Center Angels typically invests $100,000 to $250,000 in a company.",
+      "quote": {
+        "text": "Typically, DCA invests between $100,000 and $250,000 in growth seed/early-stage companies and will often participate in syndicates with other local angel groups and VC’s for capital raises up to $2 million.",
+        "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/dingman-center-angels"
+      },
+      "hidden_in": "fund_page"
+    }
+  ],
+  "silent": [
+    {
+      "field": "pays_for",
+      "checked": [
+        "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/dingman-center-angels",
+        "https://drive.google.com/uc?export=download&id=13eZUboPOmCgGKx-Px21cZKuTnJ9a1Msw",
+        "https://innovate.umd.edu/resources/dingman-center-angels"
+      ]
+    },
+    {
+      "field": "dates",
+      "checked": [
+        "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/dingman-center-angels",
+        "https://innovate.umd.edu/resources/dingman-center-angels"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/dingman-center-angels",
+      "result": "used"
+    },
+    {
+      "url": "https://drive.google.com/uc?export=download&id=13eZUboPOmCgGKx-Px21cZKuTnJ9a1Msw",
+      "result": "read: Key Questions asks how you will use the funds, no restriction stated"
+    },
+    {
+      "url": "https://innovate.umd.edu/resources/dingman-center-angels",
+      "result": "read"
+    }
+  ],
+  "notes": [
+    "The page lists DCA meeting dates with no year: September 13, October 18, November 15, January 17, February 14, March 13, April 17, May 15. That conflicts with the same page's 'second Wednesday of each month', so no dated fact was filed.",
+    "pays_for: terms state no restriction on use of investment; Key Questions only ask how you will use the funds."
+  ],
+  "leads": []
+}

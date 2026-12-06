@@ -1,0 +1,8 @@
+{
+  "fund_id": "cmns_summer_award",
+  "decisions": [
+    { "index": 0, "action": "drop", "reason": "already in Tapped's record: cannot pay tuition for regular summer school courses" },
+    { "index": 1, "action": "drop", "reason": "already in Tapped's record: seniors graduating in May or August 2027 are not funded" },
+    { "index": 2, "action": "drop", "reason": "repeats first-sweep facts 10 and 11 (reviewed in February, decisions by March 19, 2027); the '6 weeks' is not in the quote" }
+  ]
+}

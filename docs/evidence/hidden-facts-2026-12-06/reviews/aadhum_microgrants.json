@@ -1,0 +1,21 @@
+{
+  "fund_id": "aadhum_microgrants",
+  "decisions": [
+    { "index": 0, "action": "rewrite", "statement": "Applications are accepted year-round and reviewed on the first of every month from August through April.", "merge_as": "condition", "reason": "the quote does not say there is no single deadline" },
+    { "index": 1, "action": "rewrite", "statement": "The project description is limited to 250 words.", "merge_as": "condition", "reason": "the quote covers only the project description limit, not the work plan, timeline or optional media" },
+    { "index": 2, "action": "rewrite", "statement": "The application asks you to walk through your approach, the campus resources you plan to use (libraries, labs, equipment) and any collaborators or mentors.", "merge_as": "condition", "reason": "the quote does not name the work plan section or its 250-word limit" },
+    { "index": 3, "action": "rewrite", "statement": "What matters most is that your project includes a clear deliverable or outcome.", "merge_as": "condition", "reason": "the one-day-sprint-to-semester range is not in the quote" },
+    { "index": 4, "action": "keep", "statement": "Projects can be anything from a virtual media installation to a collaborative crafting day.", "merge_as": "condition" },
+    { "index": 5, "action": "drop", "reason": "only restates that the grant pays for the project; the second sentence is about the page, not the quote" },
+    { "index": 6, "action": "keep", "statement": "You can fund a whole project or just a small part of a larger one.", "merge_as": "condition" },
+    { "index": 7, "action": "rewrite", "statement": "If your work keeps growing, you can reapply for more microgrants, as long as each application describes a new stage or deliverable.", "merge_as": "condition", "reason": "the quote does not say each new grant is $500" },
+    { "index": 8, "action": "drop", "reason": "Tapped's summary already says undergraduate and graduate students across the University System of Maryland and Morgan State can apply" },
+    { "index": 9, "action": "rewrite", "statement": "You can apply with a project from a class or thesis, but AADHum cannot give it priority.", "merge_as": "condition", "reason": "tightened to the quote's words; the page's FAQ question confirms what the quote's 'Yes' answers" },
+    { "index": 10, "action": "drop", "reason": "already in Tapped's record: each award goes to one student, so collaborators apply separately" },
+    { "index": 11, "action": "rewrite", "statement": "Projects that clearly outline how they will use the Singh Sandbox to reach their goals get additional consideration.", "merge_as": "condition", "reason": "the makerspace's equipment and training list is not in the quote" },
+    { "index": 12, "action": "keep", "statement": "AADHum would like to share your work on its website and newsletter, but you own it.", "merge_as": "condition" },
+    { "index": 13, "action": "rewrite", "statement": "Projects do not have to be completed within the academic year.", "merge_as": "condition", "reason": "the milestone-before-graduation part is already in Tapped's record" },
+    { "index": 14, "action": "drop", "reason": "aadhum@umd.edu is already the office email in Tapped's record" },
+    { "index": 15, "action": "drop", "reason": "a 2023 launch post; the current microgrants page covers the amount and timeline" }
+  ]
+}

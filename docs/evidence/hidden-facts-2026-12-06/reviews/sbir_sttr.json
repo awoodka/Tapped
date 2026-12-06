@@ -1,0 +1,29 @@
+{
+  "fund_id": "sbir_sttr",
+  "decisions": [
+    { "index": 0, "action": "keep", "statement": "The company must have fewer than 500 employees, and most applicants have fewer than 10.", "merge_as": "condition" },
+    { "index": 1, "action": "rewrite", "statement": "A nonprofit cannot receive an SBIR or STTR award directly, but it may be a minority investor, subcontractor or sub-grantee on a project.", "merge_as": "condition", "reason": "the record already says for-profit only; the new part is the roles a nonprofit may still play" },
+    { "index": 2, "action": "rewrite", "statement": "You must have a Unique Entity ID (UEI) from SAM.gov to receive an SBIR or STTR award.", "merge_as": "condition", "reason": "'so register the company first' is advice the quote does not give" },
+    { "index": 3, "action": "rewrite", "statement": "The principal investigator's primary employment must be with the company (or, in STTR only, the research institution) at the time of award and during the project.", "merge_as": "condition", "reason": "the original added 'more than half their time' and that students generally cannot lead; the quote says neither" },
+    { "index": 4, "action": "rewrite", "statement": "SBIR policy defines a 'student/faculty-owned' small business as one majority-owned by a student or faculty member of a college or university.", "merge_as": "condition", "reason": "the quote is a definition; 'recognized' implied a status the quote does not describe" },
+    { "index": 5, "action": "keep", "statement": "STTR requires the company to formally partner with a research institution such as a university.", "merge_as": "condition" },
+    { "index": 6, "action": "rewrite", "statement": "In STTR the company must do at least 40% of the R&D and its single partnering research institution at least 30%.", "merge_as": "condition", "reason": "the quote says a single partnering research institution, not 'university or lab'" },
+    { "index": 7, "action": "rewrite", "statement": "STTR partners must set up an agreement on who holds the intellectual property and who may carry out follow-on research or commercialization.", "merge_as": "condition", "reason": "added the follow-on rights the quote names" },
+    { "index": 8, "action": "rewrite", "statement": "In SBIR Phase I the company must do at least two-thirds of the research or analytical work itself.", "merge_as": "condition", "reason": "the quote covers research and/or analytical effort" },
+    { "index": 9, "action": "drop", "reason": "the apply page's Phase I range is already in Tapped's listed_sbir_phase1_ceiling discrepancy" },
+    { "index": 10, "action": "rewrite", "statement": "The apply page gives Phase II awards as $650,000 to $2.2 million over 24 months.", "merge_as": "condition", "reason": "reworded to read plainly" },
+    { "index": 11, "action": "rewrite", "statement": "The FAQ says SBIR Phase I awards normally do not exceed $150,000 over six months; the About page says agencies may award up to $335,937 as of October 16, 2026.", "merge_as": "condition", "reason": "the quote has no Phase II figure, and 'older figures' is not stated; names both sources instead" },
+    { "index": 12, "action": "rewrite", "statement": "Unless a statute limits it, agencies must allow a reasonable fee or profit on SBIR and STTR awards.", "merge_as": "condition", "reason": "'on top of costs' is not in the quote; restored the statute exception" },
+    { "index": 13, "action": "keep", "statement": "The award may not cover all your R&D costs.", "merge_as": "condition" },
+    { "index": 14, "action": "rewrite", "statement": "SBIR and STTR do not fund unsolicited proposals: a proposal must address a specific topic in a current agency solicitation.", "merge_as": "condition", "reason": "'you cannot pitch your own idea' goes beyond the quote" },
+    { "index": 15, "action": "keep", "statement": "No SBIR or STTR money is awarded in Phase III commercialization.", "merge_as": "condition" },
+    { "index": 16, "action": "rewrite", "statement": "A company may not do the same or essentially equivalent work under more than one contract or grant; collecting twice for the same work is fraud.", "merge_as": "condition", "reason": "the quote is about duplicate work across any awards, not only SBIR and STTR" },
+    { "index": 17, "action": "rewrite", "statement": "Awardees are paid through progress payments or a negotiated payment schedule; advance payments are optional.", "merge_as": "condition", "reason": "reworded to read plainly" },
+    { "index": 18, "action": "rewrite", "statement": "Read the entire solicitation before you apply; administrative mistakes can disqualify a proposal.", "merge_as": "condition", "reason": "closing dates and per-agency processes are not in the quote" },
+    { "index": 19, "action": "keep", "statement": "Past winners can apply for Phase I again with a new innovation, or for Phase II to continue earlier work.", "merge_as": "condition" },
+    { "index": 20, "action": "rewrite", "statement": "Some states have matching programs that cover the cost of creating a proposal.", "merge_as": "condition", "reason": "'Phase 0' is not in the quote" },
+    { "index": 21, "action": "keep", "statement": "Review times vary by agency, so check with the agency you apply to.", "merge_as": "condition" },
+    { "index": 22, "action": "drop", "reason": "generic: awards being competitive tells a student nothing to act on" },
+    { "index": 23, "action": "drop", "reason": "contact for other SBA programs, not for this money" }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+ "fund_id": "pitch_dingman",
+ "facts": [
+  {
+   "field": "typical_award",
+   "statement": "In the fall Idea Track, Best in Show wins $5,000 and each category prize is $3,000, with a $1,000 audience choice prize.",
+   "quote": {
+    "text": "Best in Show: $5,000 Best in Customer Discovery: $3,000 Best in Problem-Solution Fit: $3,000 Best in Go-To-Market Strategy: $3,000 Best in Innovative Solution: $3,000 Best in Sustainability: $3,000 Best in Social Impact: $3,000 Terp Town Audience Choice: $1,000",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "typical_award",
+   "statement": "Spring Tech Track prizes run from a $500 semifinalist prize up to a $25,000 grand prize, with $10,000 for second place and $5,000 for third.",
+   "quote": {
+    "text": "Grand Prize: $25,000 2nd Place: $10,000 3rd Place: $5,000 Audience Choice: $1000 Tom's Industrious Entrepreneur Award: $1000 Semifinalist Prize: $500",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "pays_for",
+   "statement": "The prize money is meant for early-stage venture needs, and your application has to explain how you will use it to grow the business.",
+   "quote": {
+    "text": "Ventures should have a clear need and use for these early stage award funds.",
+    "url": "https://drive.google.com/uc?export=download&id=1Y2DMvHv9aAfPwVinR_-3GPNNl6_pM-sG"
+   },
+   "hidden_in": "pdf"
+  },
+  {
+   "field": "pays_for",
+   "statement": "The application asks how you will use the prize money to grow your business and what your targets are for the next six months.",
+   "quote": {
+    "text": "Plan moving forward—how will you use the prize money to grow your business and what are your targets for the next six months?",
+    "url": "https://drive.google.com/uc?export=download&id=1Y2DMvHv9aAfPwVinR_-3GPNNl6_pM-sG"
+   },
+   "hidden_in": "pdf"
+  }
+ ],
+ "silent": [
+  {
+   "field": "wont_pay_for",
+   "checked": [
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition",
+    "https://drive.google.com/uc?export=download&id=1Y2DMvHv9aAfPwVinR_-3GPNNl6_pM-sG",
+    "http://go.umd.edu/pitchcomponents"
+   ],
+   "note": "The rules state no list of costs the prize cannot cover. They do say no prize is paid without W-9 and/or EIN forms."
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition",
+   "result": "used"
+  },
+  {
+   "url": "https://drive.google.com/uc?export=download&id=1Y2DMvHv9aAfPwVinR_-3GPNNl6_pM-sG",
+   "result": "used"
+  },
+  {
+   "url": "http://go.umd.edu/pitchcomponents",
+   "result": "blocked: needs sign-in (Google Drive viewer)"
+  }
+ ],
+ "notes": [],
+ "leads": []
+}

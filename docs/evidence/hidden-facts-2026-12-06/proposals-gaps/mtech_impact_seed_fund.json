@@ -1,0 +1,40 @@
+{
+  "fund_id": "mtech_impact_seed_fund",
+  "facts": [],
+  "silent": [
+    {
+      "field": "typical_award",
+      "checked": [
+        "https://ideafactory.umd.edu/learning/impact-seed-fund",
+        "https://mtech.umd.edu/learning/mtech-impact-seed-fund-apply",
+        "https://mtech.umd.edu/learning/mtech-impact-seed-fund"
+      ]
+    },
+    {
+      "field": "pays_for",
+      "checked": [
+        "https://ideafactory.umd.edu/learning/impact-seed-fund",
+        "https://mtech.umd.edu/learning/mtech-impact-seed-fund-apply",
+        "https://mtech.umd.edu/learning/mtech-impact-seed-fund"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://ideafactory.umd.edu/learning/impact-seed-fund",
+      "result": "used"
+    },
+    {
+      "url": "https://mtech.umd.edu/learning/mtech-impact-seed-fund-apply",
+      "result": "blocked: HTTP 404"
+    },
+    {
+      "url": "https://mtech.umd.edu/learning/mtech-impact-seed-fund",
+      "result": "blocked: HTTP 404"
+    }
+  ],
+  "notes": [
+    "Page also gives Opportunity Assessment Grants of $500 to $1,000 for ideas needing more research, besides Seed Fund Grants of $2,000 to $5,000 (amount field, not filed here). Page says a mentor oversees use of funds but lists no allowed uses."
+  ],
+  "leads": []
+}

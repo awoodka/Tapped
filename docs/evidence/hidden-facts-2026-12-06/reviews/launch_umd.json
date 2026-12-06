@@ -1,0 +1,11 @@
+{
+  "fund_id": "launch_umd",
+  "decisions": [
+    { "index": 0, "action": "rewrite", "statement": "A Launch UMD project is live for 30 days. Launch says the best projects set a specific deadline that creates urgency to give.", "merge_as": "condition", "reason": "the original said about 30 days; the quote says the live period is 30 days" },
+    { "index": 1, "action": "keep", "statement": "Gifts to Launch projects are tax-deductible as allowed by law.", "merge_as": "condition" },
+    { "index": 2, "action": "rewrite", "statement": "Donors should give to Launch UMD projects online, unless they make other arrangements with the project leaders.", "merge_as": "condition", "reason": "the quote never names mail or phone; it only says gifts should be made online" },
+    { "index": 3, "action": "keep", "statement": "Projects must appeal to a broad audience and have potential to go viral on social media.", "merge_as": "condition" },
+    { "index": 4, "action": "keep", "statement": "Explain in your application how your group is unique and what you would do with the money.", "merge_as": "condition" },
+    { "index": 5, "action": "rewrite", "statement": "Launch UMD campaign teams reach donors through their own personal networks, social media and email.", "merge_as": "condition", "reason": "the quote describes how the platform lets teams reach donors, not a rule teams must follow" }
+  ]
+}

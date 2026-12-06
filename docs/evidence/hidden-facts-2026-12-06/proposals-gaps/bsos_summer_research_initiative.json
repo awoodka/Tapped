@@ -1,0 +1,36 @@
+{
+ "fund_id": "bsos_summer_research_initiative",
+ "facts": [],
+ "silent": [
+  {
+   "field": "wont_pay_for",
+   "checked": [
+    "https://bsos.umd.edu/sites/bsos.umd.edu/files/2027%20SRI%20Overview%20and%20Application%20Instructions.docx.pdf",
+    "https://bsos.umd.edu/sites/bsos.umd.edu/files/2027%20SRI%20Supplemental%20Application%20Personal%20Statement%20Instructions.docx_0.pdf",
+    "https://bsos.umd.edu/diversity/summer-research-initiative",
+    "https://bsos.umd.edu/sri-application/"
+   ],
+   "note": "The pages list what the program covers (a $4,000 stipend before taxes, housing, program expenses, round trip travel to College Park and weekday group dinners) and do not list costs it excludes."
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://bsos.umd.edu/sites/bsos.umd.edu/files/2027%20SRI%20Overview%20and%20Application%20Instructions.docx.pdf",
+   "result": "used"
+  },
+  {
+   "url": "https://bsos.umd.edu/sites/bsos.umd.edu/files/2027%20SRI%20Supplemental%20Application%20Personal%20Statement%20Instructions.docx_0.pdf",
+   "result": "used"
+  },
+  {
+   "url": "https://bsos.umd.edu/diversity/summer-research-initiative",
+   "result": "used"
+  },
+  {
+   "url": "https://bsos.umd.edu/sri-application/",
+   "result": "used"
+  }
+ ],
+ "notes": [],
+ "leads": []
+}

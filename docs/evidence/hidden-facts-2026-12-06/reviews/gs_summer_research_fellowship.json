@@ -1,0 +1,125 @@
+{
+  "fund_id": "gs_summer_research_fellowship",
+  "decisions": [
+    {
+      "index": 0,
+      "action": "keep",
+      "statement": "Only doctoral students at mid-career can be nominated, meaning just before, during, or just after reaching candidacy.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 1,
+      "action": "rewrite",
+      "statement": "You need excellent qualifications, clear progress through your program, and a case that a summer of focused research will help you prepare for or complete a key program benchmark.",
+      "reason": "the quote says prepare for or complete a key benchmark, not reach a milestone",
+      "merge_as": "condition"
+    },
+    {
+      "index": 2,
+      "action": "keep",
+      "statement": "You can receive the fellowship only once, and it cannot be put off to a later year.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 3,
+      "action": "keep",
+      "statement": "You cannot be nominated for both the Summer Research and Summer Internship fellowships in the same award year, but separate years are allowed.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 4,
+      "action": "rewrite",
+      "statement": "Specializations and concentration areas within a degree program are not counted as separate programs.",
+      "reason": "the quote does not tie this to the two-nominee limit",
+      "merge_as": "condition"
+    },
+    {
+      "index": 5,
+      "action": "keep",
+      "statement": "The award is tied to the named student and cannot be passed to someone else.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 6,
+      "action": "drop",
+      "reason": "already in Tapped's record (no tuition remission)"
+    },
+    {
+      "index": 7,
+      "action": "rewrite",
+      "statement": "Teaching and administrative assistants can't teach or work during the award summer. Research assistants who must be in the lab for their project must be relieved of lab duties unrelated to it.",
+      "reason": "the quote limits the lab-duty rule to research assistants who must be in the lab for their project",
+      "merge_as": "condition"
+    },
+    {
+      "index": 8,
+      "action": "rewrite",
+      "statement": "At the end of the semester, you submit a brief but specific report.",
+      "reason": "the quote does not mention a report form",
+      "merge_as": "condition"
+    },
+    {
+      "index": 9,
+      "action": "drop",
+      "reason": "already in Tapped's record (your program nominates you; ask your department for its internal deadline)"
+    },
+    {
+      "index": 10,
+      "action": "rewrite",
+      "statement": "Your program submits the nomination as five separate files to the Graduate School Awards Portal by the deadline.",
+      "reason": "the quote does not list the five files",
+      "merge_as": "condition"
+    },
+    {
+      "index": 11,
+      "action": "keep",
+      "statement": "Your proposal is limited to 2 pages and must be written for a non-specialist, covering the research, the plan, the benchmark, and how the summer fits your timeline to degree.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 12,
+      "action": "keep",
+      "statement": "Your CV can be no more than two pages.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 13,
+      "action": "keep",
+      "statement": "Your advisor's letter must speak to your qualifications, the significance of your work, and your timely progress.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 14,
+      "action": "keep",
+      "statement": "The Director of Graduate Studies fills out a questionnaire about your field's norms; if your advisor is the DGS, the program chair does it.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 15,
+      "action": "drop",
+      "reason": "who sits on the committee gives a student nothing to act on; fact 16 keeps the selection criteria"
+    },
+    {
+      "index": 16,
+      "action": "keep",
+      "statement": "Decisions rest on your qualifications, the significance of your research, the quality and feasibility of your plan, and your timely progress.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 17,
+      "action": "drop",
+      "reason": "the quote only says the questionnaire informs the committee about field differences, which fact 14 already says; the listed questions are not in the quote"
+    },
+    {
+      "index": 18,
+      "action": "drop",
+      "reason": "describes how the school and program handle unused money after a decline, not anything a student claims or does"
+    },
+    {
+      "index": 19,
+      "action": "keep",
+      "statement": "Questions go to Robyn Kotzker, Program Director in the Office of Funding Opportunities (rkotzker@umd.edu, 5-0281).",
+      "merge_as": "condition"
+    }
+  ]
+}

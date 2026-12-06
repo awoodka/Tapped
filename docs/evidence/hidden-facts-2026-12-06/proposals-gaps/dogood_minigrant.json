@@ -1,0 +1,23 @@
+{
+  "fund_id": "dogood_minigrant",
+  "facts": [
+    {
+      "field": "wont_pay_for",
+      "statement": "Mini-Grants cannot pay for your personal education costs, business meals or entertainment, salaries or wages, or donations to another organization.",
+      "quote": {
+        "text": "Mini-Grants funds cannot be used for the following: students’ personal educational costs (such as tuition, textbooks, personal computers, or other supplies), business meals or entertainment, salaries/wages, or direct donations to another organization.",
+        "url": "https://dogood.umd.edu/research-impact/projects/mini-grants"
+      },
+      "hidden_in": "fund_page"
+    }
+  ],
+  "silent": [],
+  "pages": [
+    {
+      "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
+      "result": "used"
+    }
+  ],
+  "notes": [],
+  "leads": []
+}

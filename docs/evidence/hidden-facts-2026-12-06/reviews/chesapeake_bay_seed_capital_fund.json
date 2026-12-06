@@ -1,0 +1,18 @@
+{
+  "fund_id": "chesapeake_bay_seed_capital_fund",
+  "decisions": [
+    { "index": 0, "action": "rewrite", "statement": "Applications are submitted through Gust and accepted on a rolling basis.", "merge_as": "condition", "reason": "'public profile' is not in this quote" },
+    { "index": 1, "action": "drop", "reason": "fact 0 already says applications go through Gust" },
+    { "index": 2, "action": "drop", "reason": "fact 0 already says rolling; 'no deadline' is not in the quote" },
+    { "index": 3, "action": "keep", "statement": "Questions go to cbscf@umd.edu.", "merge_as": "condition" },
+    { "index": 4, "action": "rewrite", "statement": "Investment staff at Mtech and technical staff at the Maryland Department of Natural Resources choose investments together.", "merge_as": "condition", "reason": "names who in each office picks, as the quote does" },
+    { "index": 5, "action": "keep", "statement": "The company must show economic benefit to Maryland, including green jobs.", "merge_as": "condition" },
+    { "index": 6, "action": "keep", "statement": "The company needs potential to generate market returns.", "merge_as": "condition" },
+    { "index": 7, "action": "keep", "statement": "The company needs clear milestones it can reasonably reach, including funding.", "merge_as": "condition" },
+    { "index": 8, "action": "rewrite", "statement": "The fund invests in companies whose solutions can help improve air and water quality in the Chesapeake Bay watershed.", "merge_as": "condition", "reason": "the quote says 'can help improve', not 'improves'" },
+    { "index": 9, "action": "rewrite", "statement": "Work that cuts greenhouse gas emissions from energy, transportation or agriculture can qualify.", "merge_as": "condition", "reason": "'not only water cleanup' is not in the quote" },
+    { "index": 10, "action": "keep", "statement": "Technology that provides climate adaptation or resilience benefits also qualifies.", "merge_as": "condition" },
+    { "index": 11, "action": "drop", "reason": "the quote holds none of the listed industries; it only says the list is not all-inclusive" },
+    { "index": 12, "action": "keep", "statement": "Money comes as preferred equity, convertible debt or SAFE notes.", "merge_as": "condition" }
+  ]
+}

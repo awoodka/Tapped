@@ -1,0 +1,6 @@
+{
+  "fund_id": "dingman_spark_fund",
+  "decisions": [
+    { "index": 0, "action": "rewrite", "statement": "Spark Fund money typically goes to event needs such as room reservations, catering, equipment and marketing.", "merge_as": "condition", "reason": "'student-group' is not in the quote; the record already says the fund is for student groups" }
+  ]
+}

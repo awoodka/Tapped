@@ -1,0 +1,40 @@
+{
+ "fund_id": "z_fellows",
+ "facts": [],
+ "silent": [
+  {
+   "field": "dates",
+   "checked": [
+    "https://www.zfellows.com/",
+    "https://docs.google.com/forms/u/0/d/e/1FAIpQLSeKZ2LFKJFxACeeBN9WXA-lAaT6BelMCSjzD4lb5waJqNadyA/viewform",
+    "https://docs.google.com/forms/u/0/d/1z5HG9Pj0hIxS2oZL_wcJS5QqDZlcVbkhYGHp5Kp_IGM/viewform"
+   ],
+   "note": "No cohort dates or deadline are published. The FAQ says applications are reviewed on a rolling basis with no deadline, and the form says cohorts run roughly every other month in 2026."
+  },
+  {
+   "field": "pays_for",
+   "checked": [
+    "https://www.zfellows.com/",
+    "https://docs.google.com/forms/u/0/d/e/1FAIpQLSeKZ2LFKJFxACeeBN9WXA-lAaT6BelMCSjzD4lb5waJqNadyA/viewform",
+    "https://docs.google.com/forms/u/0/d/1z5HG9Pj0hIxS2oZL_wcJS5QqDZlcVbkhYGHp5Kp_IGM/viewform"
+   ],
+   "note": "The $10,000 is an investment that converts to stock at the next priced round. No restriction or list of allowed uses is published."
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.zfellows.com/",
+   "result": "used"
+  },
+  {
+   "url": "https://docs.google.com/forms/u/0/d/e/1FAIpQLSeKZ2LFKJFxACeeBN9WXA-lAaT6BelMCSjzD4lb5waJqNadyA/viewform",
+   "result": "used"
+  },
+  {
+   "url": "https://docs.google.com/forms/u/0/d/1z5HG9Pj0hIxS2oZL_wcJS5QqDZlcVbkhYGHp5Kp_IGM/viewform",
+   "result": "used"
+  }
+ ],
+ "notes": [],
+ "leads": []
+}

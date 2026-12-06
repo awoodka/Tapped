@@ -1,0 +1,57 @@
+{
+  "fund_id": "hatchery",
+  "facts": [
+    {
+      "field": "wont_pay_for",
+      "statement": "Hatchery grant money cannot pay salary or payroll, including for yourself.",
+      "quote": {
+        "text": "Business-related expenses (not personnel). Funding cannot be used for salary/payroll for yourself.",
+        "url": "https://www.hatchery.umd.edu/faqs"
+      },
+      "hidden_in": "other_page"
+    }
+  ],
+  "silent": [
+    {
+      "field": "typical_award",
+      "checked": [
+        "https://www.hatchery.umd.edu/faqs",
+        "https://www.hatchery.umd.edu/apply",
+        "https://www.hatchery.umd.edu/about-1",
+        "https://www.hatchery.umd.edu/news/umd-cs-announces-hatchery-teams-for-2026-2027",
+        "https://www.hatchery.umd.edu/news",
+        "https://www.hatchery.umd.edu/resources"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://www.hatchery.umd.edu/faqs",
+      "result": "used"
+    },
+    {
+      "url": "https://www.hatchery.umd.edu/apply",
+      "result": "used"
+    },
+    {
+      "url": "https://www.hatchery.umd.edu/about-1",
+      "result": "used"
+    },
+    {
+      "url": "https://www.hatchery.umd.edu/news/umd-cs-announces-hatchery-teams-for-2026-2027",
+      "result": "used"
+    },
+    {
+      "url": "https://www.hatchery.umd.edu/news",
+      "result": "used"
+    },
+    {
+      "url": "https://www.hatchery.umd.edu/resources",
+      "result": "used"
+    }
+  ],
+  "notes": [
+    "Only 'up to $10,000 per team per year' is published, no typical award."
+  ],
+  "leads": []
+}

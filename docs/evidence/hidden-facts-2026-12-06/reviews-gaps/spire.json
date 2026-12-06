@@ -1,0 +1,7 @@
+{
+  "fund_id": "spire",
+  "decisions": [
+    { "index": 0, "action": "rewrite", "statement": "SPIRE applicants are told the status of their applications in April 2027.", "merge_as": "condition", "reason": "the June 1, 2027 start is not in this quote; it is first-sweep fact 16" },
+    { "index": 1, "action": "drop", "reason": "already in Tapped's record: SPIRE is a $3,000 stipend" }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "fund_id": "chesapeake_bay_seed_capital_fund",
+  "decisions": [
+    { "index": 0, "action": "rewrite", "statement": "50% of the company's full-time employees must be located in Maryland.", "merge_as": "condition", "reason": "kept the quote's exact figure instead of 'at least half'" },
+    { "index": 1, "action": "drop", "reason": "already in Tapped's record (status: needs a seed-stage company past prototype)" },
+    { "index": 2, "action": "drop", "reason": "already in Tapped's record (status and summary: the company must help the Chesapeake Bay)" }
+  ]
+}

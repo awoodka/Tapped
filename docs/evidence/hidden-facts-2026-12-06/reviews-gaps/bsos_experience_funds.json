@@ -1,0 +1,8 @@
+{
+  "fund_id": "bsos_experience_funds",
+  "decisions": [
+    { "index": 0, "action": "drop", "reason": "repeats first-sweep fact 10: apply for more than one experience, funded for one" },
+    { "index": 1, "action": "drop", "reason": "repeats first-sweep facts 1 and 2 (new over continuing; nonprofit over for-profit); the nonprofit half is not in this quote" },
+    { "index": 2, "action": "drop", "reason": "already in Tapped's record: typical awards are $250 to $500" }
+  ]
+}

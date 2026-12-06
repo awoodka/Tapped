@@ -1,0 +1,7 @@
+{
+  "fund_id": "dingman_efund",
+  "decisions": [
+    { "index": 0, "action": "rewrite", "statement": "The E-Fund application asks for a project budget whose total equals the amount you request.", "merge_as": "condition", "reason": "the quote covers only the budget; the business description, project plan and timeline are in other sentences" },
+    { "index": 1, "action": "drop", "reason": "the quote only introduces a list; it does not say where the form is or what goes in it" }
+  ]
+}

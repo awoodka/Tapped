@@ -1,0 +1,109 @@
+{
+  "fund_id": "goldhaber_travel_grant",
+  "decisions": [
+    {
+      "index": 0,
+      "action": "keep",
+      "statement": "You must be a registered, degree-seeking graduate student at College Park when you travel. Alumni and non-degree students are not eligible.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 1,
+      "action": "keep",
+      "statement": "You must be presenting a paper, poster, or other research or creative work at a major scholarly, scientific, or professional conference.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 2,
+      "action": "drop",
+      "reason": "already in Tapped's record (secure matching funds before you apply); fact 11 covers outside sources"
+    },
+    {
+      "index": 3,
+      "action": "rewrite",
+      "statement": "It covers domestic and foreign travel to meetings, conferences and workshops that have officially published programs.",
+      "reason": "the quote does not mention presenting; that condition comes from fact 1",
+      "merge_as": "condition"
+    },
+    {
+      "index": 4,
+      "action": "rewrite",
+      "statement": "Requests to attend informal conferences, workshops or courses are not approved.",
+      "reason": "keeps the quote's own wording instead of choosing which words \"informal\" covers",
+      "merge_as": "condition"
+    },
+    {
+      "index": 5,
+      "action": "rewrite",
+      "statement": "Submit your application before the first day of the conference.",
+      "reason": "the quote does not say late applications are refused",
+      "merge_as": "condition"
+    },
+    {
+      "index": 6,
+      "action": "rewrite",
+      "statement": "Along with the signed cover sheet, you submit your conference invitation.",
+      "reason": "the quote does not name an online form; the signed cover sheet is already in Tapped's record",
+      "merge_as": "condition"
+    },
+    {
+      "index": 7,
+      "action": "keep",
+      "statement": "Tell your department's business office that you applied for the travel grant.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 8,
+      "action": "keep",
+      "statement": "The department endorsement on the cover sheet can come from the DGS, the chair, the business office or the program coordinator.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 9,
+      "action": "keep",
+      "statement": "If you pay your own travel costs, you submit a Concur report and your department pays you the Goldhaber amount, then the department claims it back from the Graduate School.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 10,
+      "action": "rewrite",
+      "statement": "The matching money must be paid to you in full first. For a $400 Goldhaber, the paperwork must show at least $800 paid to you.",
+      "reason": "splits the colon-joined sentence into two plain ones",
+      "merge_as": "condition"
+    },
+    {
+      "index": 11,
+      "action": "keep",
+      "statement": "Even if your match comes only from an outside source, your department still pays the Goldhaber and notes that the outside source paid its share.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 12,
+      "action": "drop",
+      "reason": "a step the department takes with the Graduate School, not one a student takes"
+    },
+    {
+      "index": 13,
+      "action": "keep",
+      "statement": "Awarded students must complete the Travel Award Acceptance Form.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 14,
+      "action": "keep",
+      "statement": "Awarded students must book travel in Concur and keep all receipts.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 15,
+      "action": "drop",
+      "reason": "the quote alone does not say what the receipts are not required for; fact 14 tells students to keep all receipts"
+    },
+    {
+      "index": 16,
+      "action": "keep",
+      "statement": "Questions about the Goldhaber go to gradtravelawards@umd.edu.",
+      "merge_as": "condition"
+    }
+  ]
+}

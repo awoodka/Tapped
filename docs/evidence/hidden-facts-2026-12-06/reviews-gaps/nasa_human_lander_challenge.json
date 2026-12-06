@@ -1,0 +1,6 @@
+{
+  "fund_id": "nasa_human_lander_challenge",
+  "decisions": [
+    { "index": 0, "action": "drop", "reason": "repeats first-sweep fact 41 (selection status on April 7, 2027); up to 12 finalists is in Tapped's record; the month counts are arithmetic not in the quote" }
+  ]
+}

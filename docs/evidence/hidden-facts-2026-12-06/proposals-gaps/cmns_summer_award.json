@@ -1,0 +1,53 @@
+{
+ "fund_id": "cmns_summer_award",
+ "facts": [
+  {
+   "field": "wont_pay_for",
+   "statement": "The award cannot pay for tuition for regular summer school courses.",
+   "quote": {
+    "text": "The award shall not be used to provide tuition support for regular summer school courses.",
+    "url": "https://cmns.umd.edu/undergraduate/current-students/scholarships/undergraduate-summer-research-travel-and-educational"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "wont_pay_for",
+   "statement": "Seniors graduating in May or August 2027 cannot receive the award.",
+   "quote": {
+    "text": "Returning/enrolled at UMD in Fall 2027; funds will not be awarded to seniors graduating in May or August 2027.",
+    "url": "https://cmns.umd.edu/undergraduate/current-students/scholarships/undergraduate-summer-research-travel-and-educational"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "lead_time",
+   "statement": "Applications for Summer 2027 are due by February 5, 2027 and reviewed during February, with decisions expected by March 19, 2027, so you hear back about 6 weeks after applying.",
+   "quote": {
+    "text": "Applications will be reviewed during February. We anticipate notifying awardees and announcing decisions by March 19, 2027.",
+    "url": "https://cmns.umd.edu/undergraduate/current-students/scholarships/undergraduate-summer-research-travel-and-educational"
+   },
+   "hidden_in": "fund_page"
+  }
+ ],
+ "silent": [],
+ "pages": [
+  {
+   "url": "https://cmns.umd.edu/undergraduate/current-students/scholarships/undergraduate-summer-research-travel-and-educational",
+   "result": "used"
+  },
+  {
+   "url": "https://cmns.umd.edu/news-events/news/six-science-terps-received-cmns-alumni-network-summer-awards",
+   "result": "read, nothing new"
+  },
+  {
+   "url": "https://cmns.umd.edu/news-events/news/cmns-alumni-network-summer-awards-2023",
+   "result": "read, nothing new"
+  },
+  {
+   "url": "https://cmns.umd.edu/undergraduate/current-students/scholarships-awards",
+   "result": "read, nothing new"
+  }
+ ],
+ "notes": [],
+ "leads": []
+}

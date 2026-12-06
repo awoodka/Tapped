@@ -1,0 +1,8 @@
+{
+  "fund_id": "gsg_event_funding",
+  "decisions": [
+    { "index": 0, "action": "drop", "reason": "already in Tapped's record: the checklist's examples of what GSG can fund, same list" },
+    { "index": 1, "action": "keep", "statement": "The request must include your group's mission and goals, an event description with marketing plan, and a line-item budget.", "merge_as": "condition" },
+    { "index": 2, "action": "drop", "reason": "already in Tapped's record: the request is made online; 'TerpLink' is not in the quote" }
+  ]
+}

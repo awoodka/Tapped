@@ -1,0 +1,286 @@
+{
+  "fund_id": "nasa_human_lander_challenge",
+  "decisions": [
+    {
+      "index": 0,
+      "action": "rewrite",
+      "statement": "Eligible foreign nationals at the proposing U.S. school can join a team but cannot win a NASA prize, meaning prize money, a NASA site visit or tour, or Forum attendance.",
+      "merge_as": "condition",
+      "reason": "the quote says foreign nationals, not international students in general"
+    },
+    {
+      "index": 1,
+      "action": "rewrite",
+      "statement": "Teams can mix full-time and part-time undergraduate and graduate students, including capstone teams, clubs and multi-university teams; foreign national students must be full-time.",
+      "merge_as": "condition",
+      "reason": "the acknowledgement form is not in this quote; fact 2 covers it"
+    },
+    {
+      "index": 2,
+      "action": "keep",
+      "statement": "Every foreign national team member must upload a signed Foreign National Acknowledgement Form with the proposal.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 3,
+      "action": "rewrite",
+      "statement": "During the challenge, a foreign national student must be enrolled full-time at the proposing school, hold a valid student visa, live in the U.S. and comply with technology export laws.",
+      "merge_as": "condition",
+      "reason": "added full-time enrollment at the proposing school, which the quote requires"
+    },
+    {
+      "index": 4,
+      "action": "keep",
+      "statement": "At least two student team members must be U.S. citizens or permanent residents.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 5,
+      "action": "keep",
+      "statement": "The team must be led by a U.S. citizen or permanent resident.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 6,
+      "action": "keep",
+      "statement": "All team members must be at least 18.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 7,
+      "action": "rewrite",
+      "statement": "The faculty advisor must be a U.S. citizen or permanent resident who teaches or does research at the lead school and can manage the team's administrative and financial duties.",
+      "merge_as": "condition",
+      "reason": "added the advisor's administrative and financial duties from the quote"
+    },
+    {
+      "index": 8,
+      "action": "drop",
+      "reason": "cap: foreign schools do not affect a UMD team"
+    },
+    {
+      "index": 9,
+      "action": "drop",
+      "reason": "cap: who-can-apply detail of little use to most UMD teams"
+    },
+    {
+      "index": 10,
+      "action": "drop",
+      "reason": "cap: who-can-apply detail of little use to most UMD teams"
+    },
+    {
+      "index": 11,
+      "action": "rewrite",
+      "statement": "If you or your employer already get government funding for similar projects, you are not eligible for an award.",
+      "merge_as": "condition",
+      "reason": "reworded to the quote"
+    },
+    {
+      "index": 12,
+      "action": "rewrite",
+      "statement": "Employees of NASA or the National Institute of Aerospace Associates, their immediate family and anyone living in their household are not eligible.",
+      "merge_as": "condition",
+      "reason": "Pathways interns are not in the quote"
+    },
+    {
+      "index": 13,
+      "action": "rewrite",
+      "statement": "HuLC prize money may not be used to support foreign nationals or federal employees acting within the scope of their employment.",
+      "merge_as": "condition",
+      "reason": "military academy students are not in the quote"
+    },
+    {
+      "index": 14,
+      "action": "rewrite",
+      "statement": "Teams should plan to pay their own travel and lodging for the Forum, plus a forum meal fee that is still to be set.",
+      "merge_as": "condition",
+      "reason": "the quote says the meal fee is TBD"
+    },
+    {
+      "index": 15,
+      "action": "rewrite",
+      "statement": "The Guidelines leave allocation of prize funds to the team's faculty advisor; the Participation Agreement says the lead school is solely responsible for allocating them.",
+      "merge_as": "condition",
+      "reason": "the two official documents name different deciders, so the statement names both"
+    },
+    {
+      "index": 16,
+      "action": "drop",
+      "reason": "folded into fact 15, which names both documents"
+    },
+    {
+      "index": 17,
+      "action": "rewrite",
+      "statement": "Students on the team may not serve as its financial point of contact.",
+      "merge_as": "condition",
+      "reason": "'must be a university employee' is not in the quote"
+    },
+    {
+      "index": 18,
+      "action": "rewrite",
+      "statement": "If the vendor W-9 form or financial contact is wrong when the proposal is submitted, prize payment could be delayed.",
+      "merge_as": "condition",
+      "reason": "the quote says 'could', and its 'this information' covers the W-9 and the financial contact"
+    },
+    {
+      "index": 19,
+      "action": "drop",
+      "reason": "the record already says the top three share $18,000 and prizes go to the school"
+    },
+    {
+      "index": 20,
+      "action": "drop",
+      "reason": "cap: how to apply ranks below the kept facts; the concept graphic is not in the quote"
+    },
+    {
+      "index": 21,
+      "action": "drop",
+      "reason": "cap: how to apply ranks below the 25 kept facts"
+    },
+    {
+      "index": 22,
+      "action": "drop",
+      "reason": "cap: how to apply ranks below the 25 kept facts"
+    },
+    {
+      "index": 23,
+      "action": "drop",
+      "reason": "cap: how to apply ranks below the 25 kept facts"
+    },
+    {
+      "index": 24,
+      "action": "drop",
+      "reason": "fact 44 states the deadline time"
+    },
+    {
+      "index": 25,
+      "action": "drop",
+      "reason": "cap: how to apply ranks below the kept facts; AIAA style and appendices are not in the quote"
+    },
+    {
+      "index": 26,
+      "action": "drop",
+      "reason": "cap: how to apply ranks below the kept facts; the separate-page disclosure is not in the quote"
+    },
+    {
+      "index": 27,
+      "action": "drop",
+      "reason": "cap: how to apply ranks below the 25 kept facts"
+    },
+    {
+      "index": 28,
+      "action": "drop",
+      "reason": "cap: selection ranks below the 25 kept facts"
+    },
+    {
+      "index": 29,
+      "action": "drop",
+      "reason": "cap: selection ranks below the 25 kept facts"
+    },
+    {
+      "index": 30,
+      "action": "drop",
+      "reason": "cap: selection ranks below the 25 kept facts"
+    },
+    {
+      "index": 31,
+      "action": "drop",
+      "reason": "cap: selection ranks below the kept facts; the parenthetical items are not in the quote"
+    },
+    {
+      "index": 32,
+      "action": "drop",
+      "reason": "cap: selection ranks below the 25 kept facts"
+    },
+    {
+      "index": 33,
+      "action": "drop",
+      "reason": "cap: selection ranks below the 25 kept facts"
+    },
+    {
+      "index": 34,
+      "action": "drop",
+      "reason": "cap: selection ranks below the kept facts; the compliance check is not in the quote"
+    },
+    {
+      "index": 35,
+      "action": "rewrite",
+      "statement": "Finalists give a 25-minute presentation, plus 20 minutes of Q&A, at the 2027 HuLC Forum in June.",
+      "merge_as": "condition",
+      "reason": "the paper and poster are not in this quote"
+    },
+    {
+      "index": 36,
+      "action": "rewrite",
+      "statement": "If your team is a finalist, only U.S. citizen and permanent resident members may attend the Forum, and at least two such student members must attend.",
+      "merge_as": "condition",
+      "reason": "reworded to the quote's finalist condition"
+    },
+    {
+      "index": 37,
+      "action": "rewrite",
+      "statement": "All finalists' technical papers, presentations and posters are posted and archived on the HuLC website.",
+      "merge_as": "condition",
+      "reason": "reworded to the quote"
+    },
+    {
+      "index": 38,
+      "action": "rewrite",
+      "statement": "Teams should wait until after the Forum to present or publish their work at outside conferences or other technical venues.",
+      "merge_as": "condition",
+      "reason": "the quote addresses teams, not only finalists"
+    },
+    {
+      "index": 39,
+      "action": "rewrite",
+      "statement": "On accepting an award, teams let NIA and NASA use their names, likenesses and unmarked submission materials for promotion, forever and without payment.",
+      "merge_as": "condition",
+      "reason": "the quote ties this to accepting an award and adds no payment"
+    },
+    {
+      "index": 40,
+      "action": "rewrite",
+      "statement": "Participants keep all rights to the inventions, software and works they create.",
+      "merge_as": "condition",
+      "reason": "the NASA license is not in the quote"
+    },
+    {
+      "index": 41,
+      "action": "keep",
+      "statement": "Teams are told their selection status on April 7, 2027.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 42,
+      "action": "rewrite",
+      "statement": "Finalist technical papers are due June 1, 2027.",
+      "merge_as": "calendar",
+      "kind": "cutoff",
+      "date": "2027-06-01",
+      "label": "NASA HuLC finalist technical papers due",
+      "reason": "reworded"
+    },
+    {
+      "index": 43,
+      "action": "rewrite",
+      "statement": "The deadline to register and pay for the 2027 HuLC Forum is May 20, 2027.",
+      "merge_as": "calendar",
+      "kind": "cutoff",
+      "date": "2027-05-20",
+      "label": "NASA HuLC Forum registration and payment due",
+      "reason": "the PDF-table note is for reviewers, not students"
+    },
+    {
+      "index": 44,
+      "action": "rewrite",
+      "statement": "HuLC deadlines are 11:59 p.m. Eastern on the stated date unless noted otherwise.",
+      "merge_as": "condition",
+      "reason": "the quote covers all listed deadlines, with exceptions"
+    },
+    {
+      "index": 45,
+      "action": "drop",
+      "reason": "cap: contact ranks last"
+    }
+  ]
+}

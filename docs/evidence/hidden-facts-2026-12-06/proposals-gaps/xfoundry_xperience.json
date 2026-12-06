@@ -1,0 +1,69 @@
+{
+ "fund_id": "xfoundry_xperience",
+ "facts": [
+  {
+   "field": "typical_award",
+   "statement": "The most recent Xperience winner listed, Team DefenX, had a prize of a $250K SAFE investment opportunity.",
+   "quote": {
+    "text": "Prize $250K SAFE investment opportunity",
+    "url": "https://www.xfoundry.org/xperience"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "typical_award",
+   "statement": "The Xperience page says winning ventures can secure up to $2M in investment and post-launch support.",
+   "quote": {
+    "text": "Pitch to real investors, with winning ventures securing up to $2M in investment and post-launch support.",
+    "url": "https://www.xfoundry.org/xperience"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "typical_award",
+   "statement": "The current Before You Share challenge page offers a proposed SAFE investment of up to $1 million to one qualifying winner, which is less than the up to $2M on the Xperience page.",
+   "quote": {
+    "text": "Over 18 months, teams develop and test their products, with a proposed SAFE investment of up to $1 million available to one qualifying winner, subject to investment conditions.",
+    "url": "https://www.xfoundry.org/before-you-share"
+   },
+   "hidden_in": "other_page",
+   "conflicts_with": "The Xperience page says winning ventures can secure up to $2M in investment and post-launch support."
+  },
+  {
+   "field": "typical_award",
+   "statement": "The Xperience investment is conditional. It is not a cash prize and is not guaranteed.",
+   "quote": {
+    "text": "*This is a proposed, conditional investment. Not a cash prize or guaranteed funding.",
+    "url": "https://www.xfoundry.org/before-you-share"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "typical_award",
+   "statement": "A past Xpand winner team reported $350K raised, as of May 2026.",
+   "quote": {
+    "text": "All figures reflect participation and outcomes as of May 2026.",
+    "url": "https://www.xfoundry.org/xcelerate"
+   },
+   "hidden_in": "other_page",
+   "source_dated": "as of May 2026"
+  }
+ ],
+ "silent": [],
+ "pages": [
+  {
+   "url": "https://www.xfoundry.org/xperience",
+   "result": "used"
+  },
+  {
+   "url": "https://www.xfoundry.org/before-you-share",
+   "result": "used"
+  },
+  {
+   "url": "https://www.xfoundry.org/xcelerate",
+   "result": "used"
+  }
+ ],
+ "notes": [],
+ "leads": []
+}

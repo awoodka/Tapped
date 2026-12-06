@@ -1,0 +1,37 @@
+{
+  "fund_id": "stewart_dugal_fellowships",
+  "facts": [
+    {
+      "field": "pays_for",
+      "statement": "The $5,000 is a stipend that stands in for the startup's intern salary.",
+      "quote": {
+        "text": "Fellows will be awarded up to $5,000 as the summer internship salary.",
+        "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-center/initiatives-programs/stewart-dugal-fellowships"
+      },
+      "hidden_in": "fund_page"
+    }
+  ],
+  "silent": [
+    {
+      "field": "dates",
+      "checked": [
+        "https://www.rhsmith.umd.edu/centers-initiatives/dingman-center/initiatives-programs/stewart-dugal-fellowships",
+        "https://form.fillout.com/t/poWQmjHFiGus"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-center/initiatives-programs/stewart-dugal-fellowships",
+      "result": "used"
+    },
+    {
+      "url": "https://form.fillout.com/t/poWQmjHFiGus",
+      "result": "used: page title says Application opens November 17th, 2025, not quotable as page text"
+    }
+  ],
+  "notes": [
+    "Fillout form title reads Application opens November 17th, 2025 (past window); the checker cannot quote it, so no dated fact filed."
+  ],
+  "leads": []
+}

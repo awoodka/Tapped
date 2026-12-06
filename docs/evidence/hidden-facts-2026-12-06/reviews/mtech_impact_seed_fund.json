@@ -1,0 +1,11 @@
+{
+  "fund_id": "mtech_impact_seed_fund",
+  "decisions": [
+    { "index": 0, "action": "rewrite", "statement": "Seed Fund Grants of $2,000 to $5,000 go to thoroughly researched, well-developed plans. Opportunity Assessment Grants of $500 to $1,000 go to promising ideas that need more research.", "merge_as": "condition", "reason": "the quote also names the $500 to $1,000 Opportunity Assessment Grants, which explains the low end of the range" },
+    { "index": 1, "action": "rewrite", "statement": "Proposals are accepted on a rolling basis, and a committee reviews each one.", "merge_as": "condition", "reason": "the quote does not say there is no deadline" },
+    { "index": 2, "action": "keep", "statement": "Plans about the environment, education, healthcare and underserved communities are favored, but any plan with some positive impact is eligible.", "merge_as": "condition" },
+    { "index": 3, "action": "keep", "statement": "A committee assigns a mentor to each winning company to oversee how the money is used.", "merge_as": "condition" },
+    { "index": 4, "action": "drop", "reason": "already in Tapped's record (status: aimed at Hinman CEOs)" },
+    { "index": 5, "action": "drop", "reason": "the quote ('Interested? Email') does not contain the address; Tapped's record already gives mtecheducation@umd.edu" }
+  ]
+}

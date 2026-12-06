@@ -1,0 +1,150 @@
+{
+ "dingman_efund": [
+  "typical_award",
+  "how_to_apply"
+ ],
+ "dogood_minigrant": [
+  "wont_pay_for"
+ ],
+ "hatchery": [
+  "typical_award",
+  "wont_pay_for"
+ ],
+ "meso_grants": [
+  "pays_for",
+  "lead_time"
+ ],
+ "mrc_robotics_team_sponsorship": [
+  "pays_for"
+ ],
+ "dingman_spark_fund": [
+  "pays_for"
+ ],
+ "dingman_center_angels": [
+  "typical_award",
+  "dates",
+  "pays_for"
+ ],
+ "stewart_dugal_fellowships": [
+  "dates",
+  "pays_for"
+ ],
+ "fearless_founders_seed_funding": [
+  "lead_time"
+ ],
+ "discovery_fund": [
+  "wont_pay_for"
+ ],
+ "chesapeake_bay_seed_capital_fund": [
+  "who_can_apply"
+ ],
+ "mtech_impact_seed_fund": [
+  "typical_award",
+  "pays_for"
+ ],
+ "dogood_challenge": [
+  "pays_for",
+  "wont_pay_for"
+ ],
+ "dogood_accelerator_fellows": [
+  "typical_award",
+  "pays_for"
+ ],
+ "spire": [
+  "pays_for",
+  "lead_time"
+ ],
+ "sbir_sttr": [
+  "pays_for"
+ ],
+ "nasa_human_lander_challenge": [
+  "pays_for",
+  "lead_time"
+ ],
+ "umd_sustainability_mini_grant": [
+  "dates"
+ ],
+ "launch_umd": [
+  "who_can_apply",
+  "pays_for",
+  "lead_time"
+ ],
+ "gsg_event_funding": [
+  "dates",
+  "pays_for",
+  "how_to_apply"
+ ],
+ "bsos_experience_funds": [
+  "who_can_apply",
+  "typical_award",
+  "dates"
+ ],
+ "pitch_dingman": [
+  "typical_award",
+  "pays_for",
+  "wont_pay_for"
+ ],
+ "inflection_grants": [
+  "who_can_apply",
+  "pays_for",
+  "how_to_apply"
+ ],
+ "z_fellows": [
+  "dates",
+  "pays_for"
+ ],
+ "xfoundry_xperience": [
+  "typical_award"
+ ],
+ "xfoundry_horizons_challenge": [
+  "pays_for"
+ ],
+ "cmns_summer_award": [
+  "wont_pay_for",
+  "lead_time"
+ ],
+ "honors_research_grant": [
+  "how_to_apply"
+ ],
+ "aspire": [
+  "typical_award",
+  "pays_for"
+ ],
+ "bsos_summer_research_initiative": [
+  "wont_pay_for"
+ ],
+ "clark_lsurf_urp": [
+  "typical_award",
+  "pays_for",
+  "tax"
+ ],
+ "aadhum_microgrants": [
+  "dates"
+ ],
+ "artsamp_student_grants": [
+  "tax"
+ ],
+ "sadat_arts_justice_peace": [
+  "pays_for"
+ ],
+ "goldhaber_travel_grant": [
+  "dates"
+ ],
+ "icssa": [
+  "dates",
+  "pays_for",
+  "wont_pay_for"
+ ],
+ "nsf_grfp": [
+  "pays_for"
+ ],
+ "sga_funding": [
+  "pays_for"
+ ],
+ "solo_grants": [
+  "lead_time"
+ ],
+ "terp_startup_accelerator": [
+  "typical_award"
+ ]
+}

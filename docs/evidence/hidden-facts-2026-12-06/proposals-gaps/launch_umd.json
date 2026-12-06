@@ -1,0 +1,69 @@
+{
+  "fund_id": "launch_umd",
+  "facts": [
+    {
+      "field": "who_can_apply",
+      "statement": "Launch UMD is open to UMD College Park students, faculty and staff raising money for university-based or affiliated projects, not independent ventures or charities.",
+      "quote": {
+        "text": "Launch UMD is open to all students, faculty and staff at the University of Maryland, College Park who are raising money for University-based and affiliated initiatives and projects. Launch cannot be used to fund independent business or charity ventures, regardless of whether or not the people leading those ventures are members of the UMD community.",
+        "url": "https://launch.umd.edu/about"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "who_can_apply",
+      "statement": "You must be affiliated with an academic unit or be a student group recognized by Student Affairs, and student teams need at least six members.",
+      "quote": {
+        "text": "Anyone on campus can apply to Launch UMD, provided that they are either officially affiliated with an academic unit or recognized as a student group by Student Affairs. Launch welcomes applications from faculty, staff and student teams with at least six members.",
+        "url": "https://launch.umd.edu/about"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "pays_for",
+      "statement": "Launch UMD campaigns can raise money for projects, programs, events, research and service initiatives.",
+      "quote": {
+        "text": "Launch UMD is the crowdfunding platform of the University of Maryland that empowers students, faculty, staff, alumni, and campus organizations to raise funds for projects, programs, events, research, service initiatives, and other impactful opportunities.",
+        "url": "https://launch.umd.edu/about"
+      },
+      "hidden_in": "fund_page"
+    }
+  ],
+  "silent": [
+    {
+      "field": "lead_time",
+      "checked": [
+        "https://launch.umd.edu/about",
+        "https://launch.umd.edu/faq",
+        "https://launch.umd.edu/g/givingtuesdaystudents",
+        "https://airtable.com/apppJIzH7YAuwIKh5/pagqSl4Frw7tWFEWn/form"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://launch.umd.edu/about",
+      "result": "used"
+    },
+    {
+      "url": "https://launch.umd.edu/faq",
+      "result": "used"
+    },
+    {
+      "url": "https://launch.umd.edu/g/givingtuesdaystudents",
+      "result": "used"
+    },
+    {
+      "url": "https://airtable.com/apppJIzH7YAuwIKh5/pagqSl4Frw7tWFEWn/form",
+      "result": "blocked: JavaScript form, no text"
+    },
+    {
+      "url": "https://launch.umd.edu/apply",
+      "result": "blocked: HTTP 404"
+    }
+  ],
+  "notes": [
+    "No review time is published, only that projects run live for 30 days."
+  ],
+  "leads": []
+}

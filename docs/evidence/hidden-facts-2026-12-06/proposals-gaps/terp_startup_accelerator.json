@@ -1,0 +1,56 @@
+{
+ "fund_id": "terp_startup_accelerator",
+ "facts": [
+  {
+   "field": "typical_award",
+   "statement": "Demo Day prizes for the 2024 cohort ranged from $1,000 to $2,000, on top of the stipend of up to $5,000.",
+   "quote": {
+    "text": "The Dingman Center awarded five Demo Day prizes – ranging from $1,000 to $2,000 – to acknowledge ventures that demonstrated exceptional progress and potential in key areas of business development.",
+    "url": "https://www.rhsmith.umd.edu/news/terp-startup-accelerator-celebrates-decade-helping-student-entrepreneurs"
+   },
+   "hidden_in": "other_page",
+   "source_dated": "September 10, 2024"
+  },
+  {
+   "field": "typical_award",
+   "statement": "Each team in the 2023 cohort got a stipend of up to $5,000. No page says what a typical stipend is.",
+   "quote": {
+    "text": "Each student venture team will also receive a stipend of up to $5,000 and a dedicated advisor to help them grow their businesses.",
+    "url": "https://www.rhsmith.umd.edu/news/dingman-center-announces-its-terp-startup-accelerator-2023-cohort"
+   },
+   "hidden_in": "other_page",
+   "source_dated": "May 15, 2023"
+  }
+ ],
+ "silent": [],
+ "pages": [
+  {
+   "url": "https://innovate.umd.edu/resources/terpstartupaccelerator",
+   "result": "used"
+  },
+  {
+   "url": "https://www.rhsmith.umd.edu/news/terp-startup-accelerator-celebrates-decade-helping-student-entrepreneurs",
+   "result": "used"
+  },
+  {
+   "url": "https://www.rhsmith.umd.edu/news/dingman-center-announces-its-terp-startup-accelerator-2023-cohort",
+   "result": "used"
+  },
+  {
+   "url": "https://go.umd.edu/TerpStartup18",
+   "result": "read, nothing on stipend size"
+  },
+  {
+   "url": "https://www.rhsmith.umd.edu/centers/dingman-center/initiatives-programs/terp-startup-accelerator",
+   "result": "blocked: 404"
+  },
+  {
+   "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/terp-startup-fellows",
+   "result": "blocked: 404"
+  }
+ ],
+ "notes": [
+  "Whether the stipend is the same for every team is not stated; only the \"up to $5,000\" ceiling is published."
+ ],
+ "leads": []
+}

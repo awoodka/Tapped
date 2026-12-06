@@ -1,0 +1,57 @@
+{
+ "fund_id": "bsos_experience_funds",
+ "facts": [
+  {
+   "field": "who_can_apply",
+   "statement": "You can apply for more than one experience in a cycle, but you can only be funded for one.",
+   "quote": {
+    "text": "Students may apply for funding for more than one learning experience per application cycle, but may only receive funding for one experience.",
+    "url": "https://bsos.umd.edu/undergraduate/bsos-undergraduate-experience-funds"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "New experiences are preferred over continuing ones, and unpaid experiences at nonprofit, government or educational organizations are preferred over for-profit ones.",
+   "quote": {
+    "text": "Preference will be given for NEW, rather than continuing, experiences (i.e. starting a new internship, as opposed to continuing in a position from a previous semester or summer).",
+    "url": "https://bsos.umd.edu/undergraduate/bsos-undergraduate-experience-funds"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "typical_award",
+   "statement": "Typical awards are $250 to $500, and the selection committee repeats this in its application tips.",
+   "quote": {
+    "text": "Typical awards fall between the $250-$500 range to offset expected costs.",
+    "url": "https://docs.google.com/document/d/1s057BMvmGrHZUBXAAzpiJ1MeP3Pbb5U_zpKmQNvoBbg/export?format=txt"
+   },
+   "hidden_in": "google_doc",
+   "source_dated": "Fall 2023"
+  }
+ ],
+ "silent": [
+  {
+   "field": "dates",
+   "checked": [
+    "https://bsos.umd.edu/undergraduate/bsos-undergraduate-experience-funds",
+    "https://docs.google.com/document/d/1s057BMvmGrHZUBXAAzpiJ1MeP3Pbb5U_zpKmQNvoBbg/export?format=txt"
+   ],
+   "note": "Review dates are published but without a year, so they cannot be recorded as dated facts: after September 15 and October 15 (fall), after January 15 and February 15 (spring), and an April 15 submission date for summer experiences."
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://bsos.umd.edu/undergraduate/bsos-undergraduate-experience-funds",
+   "result": "used"
+  },
+  {
+   "url": "https://docs.google.com/document/d/1s057BMvmGrHZUBXAAzpiJ1MeP3Pbb5U_zpKmQNvoBbg/export?format=txt",
+   "result": "used"
+  }
+ ],
+ "notes": [
+  "Review dates without a year: 'applications will be reviewed after September 15 and October 15', 'reviewed after January 15 and February 15', 'please submit your application by April 15 for consideration'."
+ ],
+ "leads": []
+}

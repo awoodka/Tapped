@@ -1,0 +1,103 @@
+{
+ "fund_id": "sga_funding",
+ "facts": [
+  {
+   "field": "pays_for",
+   "statement": "The fee money must go toward creating a supportive campus environment for undergraduates, who pay the fee.",
+   "quote": {
+    "text": "The policy says funding cannot discriminate and must go toward creating a supportive campus environment for the undergraduate student who contribute to the funding.",
+    "url": "https://umdsgafinance.weebly.com/policy-on-the-disbursement-of-the-student-activities-fee.html"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "pays_for",
+   "statement": "SGA can fund catered meals and packaged food only when the food is essential to the group's mission, up to $10 per UMD undergraduate attendee.",
+   "quote": {
+    "text": "Food is not funded unless essential to the mission and program of the group $10 per UMD undergraduate student",
+    "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/export?format=txt"
+   },
+   "hidden_in": "google_doc"
+  },
+  {
+   "field": "pays_for",
+   "statement": "SGA can fund guest speakers, DJs and performers, photographers and event staffing as contracted services, up to $20 per undergraduate member on TerpLink with a $20,000 yearly cap.",
+   "quote": {
+    "text": "Contractual Services: $20 per undergraduate member on TerpLink Photographers/videographers: $500 Yearly Cap: $20,000",
+    "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/export?format=txt"
+   },
+   "hidden_in": "google_doc"
+  },
+  {
+   "field": "pays_for",
+   "statement": "SGA can fund commercial printing such as posters, flyers and brochures, up to $1 per anticipated UMD undergraduate attendee.",
+   "quote": {
+    "text": "Commercial printing or reproduction. Posters Flyers Brochures Generic business cards for the org Pamphlets",
+    "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/export?format=txt"
+   },
+   "hidden_in": "google_doc"
+  },
+  {
+   "field": "pays_for",
+   "statement": "SGA can fund general advertising only for items that stay with the group, such as reusable banners, signs and table throws, capped at $150 per item staying with the org.",
+   "quote": {
+    "text": "Items to promote but stay with org: Reusable banners and signs Tablecloths and table runners Reusable backdrops",
+    "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/export?format=txt"
+   },
+   "hidden_in": "google_doc"
+  }
+ ],
+ "silent": [],
+ "pages": [
+  {
+   "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/export?format=txt",
+   "result": "used"
+  },
+  {
+   "url": "https://umdsgafinance.weebly.com/",
+   "result": "used"
+  },
+  {
+   "url": "https://umdsgafinance.weebly.com/policy-on-the-disbursement-of-the-student-activities-fee.html",
+   "result": "used"
+  },
+  {
+   "url": "https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf",
+   "result": "used"
+  },
+  {
+   "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub",
+   "result": "used"
+  },
+  {
+   "url": "https://umdsgafinance.weebly.com/application-steps.html",
+   "result": "used"
+  },
+  {
+   "url": "https://umdsgafinance.weebly.com/funding-process.html",
+   "result": "used"
+  },
+  {
+   "url": "https://umdsgafinance.weebly.com/management-of-funds.html",
+   "result": "used"
+  },
+  {
+   "url": "https://umdsgafinance.weebly.com/emergency-funding.html",
+   "result": "used"
+  },
+  {
+   "url": "https://umdsgafinance.weebly.com/funding-for-club-sports.html",
+   "result": "used"
+  },
+  {
+   "url": "https://umdsgafinance.weebly.com/budget-application.html",
+   "result": "used"
+  },
+  {
+   "url": "https://umdsgafinance.weebly.com/application-resources.html",
+   "result": "used"
+  }
+ ],
+ "notes": [],
+ "leads": []
+}

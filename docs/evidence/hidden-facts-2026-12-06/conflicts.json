@@ -1,0 +1,299 @@
+{
+  "note": "Statements in reviews/ that named two disagreeing official sources but carried one quote. merge.ts turns each into a discrepancy with one quote per side, and drops or restates the original condition.",
+  "discrepancies": [
+    {
+      "id": "sweep_fearless_founders_cohort_size",
+      "fund_id": "fearless_founders_seed_funding",
+      "topic": "How many students New Venture Practicum accepts",
+      "replaces": [
+        [
+          "proposals",
+          1
+        ]
+      ],
+      "claims": [
+        {
+          "value": "About 20 students every fall (practicum page)",
+          "fact": [
+            "proposals",
+            0
+          ]
+        },
+        {
+          "value": "About 25 students each semester (fall 2026 interest form)",
+          "fact": [
+            "proposals",
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sweep_fearless_founders_practicum_term",
+      "fund_id": "fearless_founders_seed_funding",
+      "topic": "Which semester New Venture Practicum runs",
+      "replaces": [
+        [
+          "proposals",
+          10
+        ]
+      ],
+      "claims": [
+        {
+          "value": "A spring semester course (initiatives page)",
+          "fact": [
+            "proposals",
+            10
+          ]
+        },
+        {
+          "value": "Accepts students every fall (practicum page)",
+          "fact": [
+            "proposals",
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sweep_sadat_visual_art_eligibility",
+      "fund_id": "sadat_arts_justice_peace",
+      "topic": "Who can enter the 2027 visual art category",
+      "replaces": [
+        [
+          "proposals",
+          7
+        ]
+      ],
+      "claims": [
+        {
+          "value": "Studio Arts or Immersive Media Design majors, or students in a Department of Arts course (competition page)",
+          "fact": [
+            "proposals",
+            6
+          ]
+        },
+        {
+          "value": "Also Studio Art and Immersive Media Design minors (Intent to Submit form)",
+          "fact": [
+            "proposals",
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sweep_sbir_phase_one_limit",
+      "fund_id": "sbir_sttr",
+      "topic": "The largest SBIR Phase I award",
+      "replaces": [
+        [
+          "proposals",
+          11
+        ]
+      ],
+      "claims": [
+        {
+          "value": "Normally no more than $150,000 over six months (SBIR FAQ)",
+          "fact": [
+            "proposals",
+            11
+          ]
+        },
+        {
+          "value": "Up to $335,937 without SBA approval, as of October 16, 2026 (SBIR About page)",
+          "quote": {
+            "text": "As of October 16, 2026, agencies may issue a Phase I award (including modifications) up to $335,937 and a Phase II award (including modifications) up to $2,239,578 without seeking SBA approval.",
+            "url": "https://www.sbir.gov/about"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sweep_sga_paying_members",
+      "fund_id": "sga_funding",
+      "topic": "Whether a group can pay its own member for a service",
+      "replaces": [
+        [
+          "proposals",
+          36
+        ]
+      ],
+      "claims": [
+        {
+          "value": "Allowed with SGA Legislature pre-approval (SGA Funding Process manual)",
+          "fact": [
+            "proposals",
+            36
+          ]
+        },
+        {
+          "value": "SORC Finance can't pay USM students or staff as contracted vendors (SORC Finance Manual)",
+          "fact": [
+            "proposals",
+            37
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sweep_sorc_transfer_time",
+      "fund_id": "sorc_self_generated_revenue",
+      "topic": "How long a campus department's transfer takes to reach a group's account",
+      "replaces": [
+        [
+          "proposals",
+          5
+        ]
+      ],
+      "claims": [
+        {
+          "value": "Up to a month (SGR page)",
+          "fact": [
+            "proposals",
+            5
+          ]
+        },
+        {
+          "value": "Up to a week (SORC Finance Manual)",
+          "fact": [
+            "proposals",
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sweep_sorc_inactive_account",
+      "fund_id": "sorc_self_generated_revenue",
+      "topic": "Where SGR goes when an account is inactive for three years",
+      "replaces": [
+        [
+          "proposals",
+          20,
+          "SGR can stay in your SORC account from year to year, up to three years. An account inactive for three years is closed."
+        ]
+      ],
+      "claims": [
+        {
+          "value": "To the University (SORC Finance Manual)",
+          "fact": [
+            "proposals",
+            20
+          ]
+        },
+        {
+          "value": "To the SORC operating account (SGR page)",
+          "fact": [
+            "proposals",
+            21
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sweep_stewart_money",
+      "fund_id": "stewart_dugal_fellowships",
+      "topic": "Whether the Stewart fellowship matches or replaces the startup's pay",
+      "replaces": [
+        [
+          "proposals",
+          16
+        ]
+      ],
+      "claims": [
+        {
+          "value": "Matching funds from the Dingman-Lamone Center (programs page)",
+          "fact": [
+            "proposals",
+            16
+          ]
+        },
+        {
+          "value": "A stipend of up to $5,000 in place of a salary from the startup (fellowship page)",
+          "fact": [
+            "proposals",
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sweep_sustainability_minimum",
+      "fund_id": "umd_sustainability_fund",
+      "topic": "The smallest University Sustainability Fund award",
+      "replaces": [
+        [
+          "proposals",
+          0
+        ]
+      ],
+      "claims": [
+        {
+          "value": "$2,001 to $600,000 per award (grants page)",
+          "fact": [
+            "proposals",
+            0
+          ]
+        },
+        {
+          "value": "Requests of no less than $2,000 (Sustainability Fund Grant page)",
+          "quote": {
+            "text": "Minimum Request - The proposer requests no less than $2,000 and no more than the total amount available in the Sustainability Fund. Proposers seeking less than $2,000 can request a Sustainability Mini Grant from the Student Government Association’s Sustainability Committee.",
+            "url": "https://sustainability.umd.edu/about/grants"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sweep_pitch_dingman_plan_horizon",
+      "fund_id": "pitch_dingman",
+      "topic": "How far ahead the pitch's plan should look",
+      "replaces": [
+        [
+          "proposals-gaps",
+          3
+        ]
+      ],
+      "claims": [
+        {
+          "value": "Targets for the next six months (2026-27 rules)",
+          "fact": [
+            "proposals-gaps",
+            3
+          ]
+        },
+        {
+          "value": "Milestones for the next three months (competition page)",
+          "quote": {
+            "text": "Plan moving forward – What are your milestones for the next three months?",
+            "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition"
+          }
+        }
+      ]
+    }
+  ],
+  "restate": [
+    {
+      "set": "proposals",
+      "fund_id": "hatchery",
+      "index": 3,
+      "statement": "At least one member must be a current degree-seeking UMD student; the others can be current students or last spring's UMD graduates.",
+      "why": "the Computer Science part is already discrepancy hatchery_cs_requirement"
+    },
+    {
+      "set": "proposals",
+      "fund_id": "umd_sustainability_fund",
+      "index": 1,
+      "statement": "SustainableUMD's grants page says about $680,000 is available this fiscal year.",
+      "why": "the Innovation Gateway figures had no quote"
+    },
+    {
+      "set": "proposals",
+      "fund_id": "gsg_event_funding",
+      "index": 18,
+      "statement": "GSG's Budget and Finance Committee gives its decision within seven calendar days of the original submission (2018 bylaws).",
+      "why": "the 5% threshold is not in this quote"
+    }
+  ]
+}

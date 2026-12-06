@@ -1,0 +1,22 @@
+{
+  "fund_id": "vital_signs_mini_grants",
+  "decisions": [
+    { "index": 0, "action": "drop", "reason": "the December 6, 2026 11:59 PM ET deadline is already in Tapped's calendar" },
+    { "index": 1, "action": "keep", "statement": "You do not need to belong to a student organization, and any level of artistic experience is welcome.", "merge_as": "condition" },
+    { "index": 2, "action": "keep", "statement": "Projects can be just an idea, in progress, or already finished, but ideas and works in progress get priority.", "merge_as": "condition" },
+    { "index": 3, "action": "keep", "statement": "Projects must be creative or artistic, such as visual art, music, plays, dance, poetry, podcasts or film.", "merge_as": "condition" },
+    { "index": 4, "action": "drop", "reason": "only restates that the grant pays for the project; the second sentence is about the page, not the quote" },
+    { "index": 5, "action": "drop", "reason": "already in Tapped's record: recipients handle supplies, space, websites and marketing for presenting the project" },
+    { "index": 6, "action": "rewrite", "statement": "The amount awarded may be less than the full amount you request.", "merge_as": "condition", "reason": "the form's $500 to $1,000 request scale is not in the quote" },
+    { "index": 7, "action": "rewrite", "statement": "The application asks how the grant would make a significant difference in your ability to complete your project.", "merge_as": "condition", "reason": "the quote shows one question, not the list of five the statement gave" },
+    { "index": 8, "action": "rewrite", "statement": "If you work in a medium you have experience with, the application asks for work samples.", "merge_as": "condition", "reason": "the written piece, video and mood board options are not in this quote" },
+    { "index": 9, "action": "rewrite", "statement": "A proposal can be a 150-300 word written document describing your project's concept, themes and genre or form.", "merge_as": "condition", "reason": "the bare word count was vague; the page lists this under media accepted for proposals" },
+    { "index": 10, "action": "rewrite", "statement": "A proposal can also be a 30-60 second film of yourself and/or other elements showing your project's concept, themes and genre or form.", "merge_as": "condition", "reason": "the bare length was vague; the page lists this under media accepted for proposals" },
+    { "index": 11, "action": "keep", "statement": "Reviewers come from the Clarice, MICA, Belonging and Community at UMD, the Driskell Center, AADHum and the Nyumburu Cultural Center.", "merge_as": "condition" },
+    { "index": 12, "action": "keep", "statement": "Recipients are invited to show finished work or works in progress at a showcase.", "merge_as": "condition" },
+    { "index": 13, "action": "rewrite", "statement": "Recipients can be paired with an Artist Advisor; the two meet at least two times and/or check in by email for feedback as needed.", "merge_as": "condition", "reason": "the quote does not say where advisors are based; the page calls the pairing an opportunity, so 'must meet' overstated it" },
+    { "index": 14, "action": "keep", "statement": "Projects do not need to be finished by the end of the academic year.", "merge_as": "condition" },
+    { "index": 15, "action": "drop", "reason": "vitalsigns-theclarice@umd.edu is already the office email in Tapped's record" },
+    { "index": 16, "action": "rewrite", "statement": "The application form asks you to email supplemental materials to tylerc@umd.edu.", "merge_as": "condition", "reason": "reworded as the form's instruction" }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+ "fund_id": "clark_lsurf_urp",
+ "facts": [
+  {
+   "field": "typical_award",
+   "statement": "The summer program pays a flat $6,000 stipend, while fall and spring stipends vary by hours and are above minimum wage.",
+   "quote": {
+    "text": "Summer: Students will be given a $6,000 (taxable) stipend for research. Fall & Spring: variable taxable stipend, above minimum wage per hour",
+    "url": "https://eng.umd.edu/cmse/student-programs/lsamp/research"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "tax",
+   "statement": "Both the summer and the fall and spring stipends are taxable.",
+   "quote": {
+    "text": "Summer: Students will be given a $6,000 (taxable) stipend for research. Fall & Spring: variable taxable stipend, above minimum wage per hour",
+    "url": "https://eng.umd.edu/cmse/student-programs/lsamp/research"
+   },
+   "hidden_in": "fund_page"
+  }
+ ],
+ "silent": [
+  {
+   "field": "pays_for",
+   "checked": [
+    "https://eng.umd.edu/cmse/student-programs/lsamp/research",
+    "https://futureumdengr.wufoo.com/forms/zd0rg6e1qp0smy/",
+    "https://futureumdengr.wufoo.com/forms/mequ6a80hnrnji/"
+   ],
+   "note": "The stipend is pay for doing research. No page says what the money may be spent on."
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://eng.umd.edu/cmse/student-programs/lsamp/research",
+   "result": "used"
+  },
+  {
+   "url": "https://futureumdengr.wufoo.com/forms/zd0rg6e1qp0smy/",
+   "result": "used"
+  },
+  {
+   "url": "https://futureumdengr.wufoo.com/forms/mequ6a80hnrnji/",
+   "result": "blocked: closed Summer 2026 form"
+  },
+  {
+   "url": "https://eng.umd.edu/services/exception/faqs",
+   "result": "read, unrelated exception-to-policy FAQ"
+  }
+ ],
+ "notes": [],
+ "leads": []
+}

@@ -1,0 +1,47 @@
+{
+ "fund_id": "goldhaber_travel_grant",
+ "facts": [],
+ "silent": [
+  {
+   "field": "dates",
+   "checked": [
+    "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants",
+    "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants/goldhaber-icssa-reimbursement",
+    "https://docs.google.com/document/d/1kyWVV3JJuF420gK8lZwfzDlApohpVWzVgkdqXbFIpCc/export?format=txt"
+   ],
+   "note": "The Graduate School Spring 2027 deadlines table lists the Goldhaber with a \"Rolling deadline\", and the travel grants page says applications must be submitted before the travel dates. No calendar date is published."
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants",
+   "result": "used"
+  },
+  {
+   "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants/goldhaber-icssa-reimbursement",
+   "result": "used"
+  },
+  {
+   "url": "https://gradschool.umd.edu/node/182",
+   "result": "same page as the reimbursement instructions"
+  },
+  {
+   "url": "https://docs.google.com/document/d/1kyWVV3JJuF420gK8lZwfzDlApohpVWzVgkdqXbFIpCc/export?format=txt",
+   "result": "used"
+  },
+  {
+   "url": "https://umdsurvey.umd.edu/jfe/form/SV_bskFW12EuMJZ6EC",
+   "result": "blocked: Qualtrics form renders empty"
+  },
+  {
+   "url": "https://umdsurvey.umd.edu/jfe/form/SV_42C1T4qAZh0ISLI",
+   "result": "blocked: Qualtrics form renders empty"
+  },
+  {
+   "url": "https://umdsurvey.umd.edu/jfe/form/SV_0SyU7ETCRgRNZWu",
+   "result": "blocked: Qualtrics form renders empty"
+  }
+ ],
+ "notes": [],
+ "leads": []
+}

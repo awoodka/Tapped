@@ -1,0 +1,91 @@
+{
+ "fund_id": "inflection_grants",
+ "facts": [
+  {
+   "field": "who_can_apply",
+   "statement": "The grant is for people under 25 who have unusual backgrounds or perspectives and think differently about problems.",
+   "quote": {
+    "text": "Have unusual backgrounds or perspectives Think differently about problems Could make big changes with support See opportunities others miss Are under 25 years old",
+    "url": "https://www.inflectiongrants.com/"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "pays_for",
+   "statement": "The money is yours to spend on personal growth, such as learning skills, research, building things, making art or doing science.",
+   "quote": {
+    "text": "Use it to learn new skills, research, build things, make art, do science, push boundaries, and improve yourself.",
+    "url": "https://www.inflectiongrants.com/"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "pays_for",
+   "statement": "The grant is paid as cash, described as fuel that is yours to spend on personal growth.",
+   "quote": {
+    "text": "We grant you cash. This is your fuel. It’s yours to spend on personal growth.",
+    "url": "https://www.inflectiongrants.com/"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "Apply through the Apply button on the Inflection Grants site, and applications are reviewed on a rolling basis.",
+   "quote": {
+    "text": "Applications are reviewed on a rolling basis.",
+    "url": "https://www.inflectiongrants.com/"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "The grant is open to anyone under 25 for whom up to $2,000 would help fuel a passion, an idea or themselves.",
+   "quote": {
+    "text": "Apply if you’re under 25, and up to $2000 would help fuel your passion, your idea, or yourself.",
+    "url": "https://www.inflectiongrants.com/"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "Edge City said in June 2025 that it would accept applications for the next cohort in the fall, so open windows may be seasonal despite the rolling review.",
+   "quote": {
+    "text": "Apply: If you’re under 25 and a $2,000 grant could change your trajectory, we’ll be accepting application for the next cohort this coming fall.",
+    "url": "https://edgeesmeralda2025.substack.com/p/announcing-our-first-inflection-grantees"
+   },
+   "hidden_in": "other_site",
+   "source_dated": "Jun 26, 2025"
+  }
+ ],
+ "silent": [],
+ "pages": [
+  {
+   "url": "https://www.inflectiongrants.com/",
+   "result": "used"
+  },
+  {
+   "url": "https://edgeesmeralda2025.substack.com/p/announcing-our-first-inflection-grantees",
+   "result": "used"
+  },
+  {
+   "url": "https://airtable.com/appci7xgbOZKP1u37/pagoGa7QCJGmmcEUz/form",
+   "result": "blocked: Airtable form renders empty"
+  },
+  {
+   "url": "https://airtable.com/appHaOk5VRk50CpcF/pag93ybs2R8OfxZXD/form",
+   "result": "blocked: Airtable form renders empty"
+  },
+  {
+   "url": "https://edgecity.notion.site/Inflection-Grants-187d45cdfc5980779d53dee3fc7fe23e",
+   "result": "blocked: Notion renders empty"
+  },
+  {
+   "url": "https://edgecity.notion.site/354d45cdfc59804480eecf3ed847633c?pvs=105",
+   "result": "blocked: Notion renders empty"
+  }
+ ],
+ "notes": [
+  "The Apply button opens an Airtable form that renders blank to the checker and Notion pages render as \"Notion\" only, so the application questions are unread."
+ ],
+ "leads": []
+}

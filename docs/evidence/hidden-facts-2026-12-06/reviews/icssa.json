@@ -1,0 +1,108 @@
+{
+  "fund_id": "icssa",
+  "decisions": [
+    {
+      "index": 0,
+      "action": "keep",
+      "statement": "You must show proof you were accepted to present and be enrolled at UMD when you travel.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 1,
+      "action": "keep",
+      "statement": "The guidelines say it must be a major international conference held outside the U.S., and you must be presenting a paper, poster or other research or creative work.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 2,
+      "action": "drop",
+      "reason": "Tapped's record already says once; fact 3 now names both the Graduate School's once-only rule and ARHU's twice rule"
+    },
+    {
+      "index": 3,
+      "action": "rewrite",
+      "statement": "ARHU's page says you can get the ICSSA twice, once before candidacy (master's or doctoral) and once after (doctoral only). The Graduate School's guidelines say doctoral students get it once.",
+      "reason": "two official sources disagree, so the statement names both plainly",
+      "merge_as": "condition"
+    },
+    {
+      "index": 4,
+      "action": "keep",
+      "statement": "You can apply for the ICSSA at the same time as the Goldhaber.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 5,
+      "action": "keep",
+      "statement": "No department cost-share is required, and the award cannot be transferred to someone else.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 6,
+      "action": "keep",
+      "statement": "Submit before the first day of the conference.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 7,
+      "action": "rewrite",
+      "statement": "ARHU's page says ICSSA funds are given out first come, first served.",
+      "reason": "the quote gives no advice to apply early",
+      "merge_as": "condition"
+    },
+    {
+      "index": 8,
+      "action": "keep",
+      "statement": "The application is a cover sheet co-signed by you and your department, plus your conference invitation.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 9,
+      "action": "rewrite",
+      "statement": "If your actual registration fee differs from the amount in your award letter, the ICSSA can be adjusted, up to $500.",
+      "reason": "the quote says the award can be adjusted, not that it is",
+      "merge_as": "condition"
+    },
+    {
+      "index": 10,
+      "action": "keep",
+      "statement": "If you pay the fee, you give your department a Concur report and it reimburses you, then claims the money from the Graduate School.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 11,
+      "action": "drop",
+      "reason": "describes how the department recovers money from the Graduate School, not a student step"
+    },
+    {
+      "index": 12,
+      "action": "rewrite",
+      "statement": "You submit a receipt showing the registration fee, and then your department pays you the award.",
+      "reason": "the quote does not mention the department's later reimbursement request",
+      "merge_as": "condition"
+    },
+    {
+      "index": 13,
+      "action": "drop",
+      "reason": "a step the department takes with the Graduate School, not one a student takes"
+    },
+    {
+      "index": 14,
+      "action": "keep",
+      "statement": "Awarded students must complete the Travel Award Acceptance Form.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 15,
+      "action": "keep",
+      "statement": "Awarded students must book travel in Concur and keep all receipts.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 16,
+      "action": "keep",
+      "statement": "Questions go to Robyn Kotzker (x 5-0281, rkotzker@umd.edu) or gradtravelawards@umd.edu.",
+      "merge_as": "condition"
+    }
+  ]
+}

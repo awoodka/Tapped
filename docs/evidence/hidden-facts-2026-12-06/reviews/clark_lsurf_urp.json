@@ -1,0 +1,22 @@
+{
+  "fund_id": "clark_lsurf_urp",
+  "decisions": [
+    { "index": 0, "action": "rewrite", "statement": "Applications need a personal essay of up to 500 words on why you should be chosen as an LSURF Undergraduate Research Program participant.", "merge_as": "condition", "reason": "expectations and goals are not in the quote" },
+    { "index": 1, "action": "keep", "statement": "Applications also need a research interests statement of up to 500 words.", "merge_as": "condition" },
+    { "index": 2, "action": "keep", "statement": "You need two letters of recommendation, each submitted separately by the recommender through an online form.", "merge_as": "condition" },
+    { "index": 3, "action": "rewrite", "statement": "You must include citizenship documentation, either a copy of a US birth certificate, a US passport or a US Permanent Residency Card.", "merge_as": "condition", "reason": "the quote is only about citizenship documents; the resume and transcript are not in it" },
+    { "index": 4, "action": "keep", "statement": "Incomplete applications are not considered.", "merge_as": "condition" },
+    { "index": 5, "action": "rewrite", "statement": "The recommendation form asks for a candid opinion of your potential to conduct undergraduate research and pursue graduate studies.", "merge_as": "condition", "reason": "the quote does not say the recommender uploads a PDF" },
+    { "index": 6, "action": "keep", "statement": "Summer participants should plan on about 25 to 30 hours a week of research.", "merge_as": "condition" },
+    { "index": 7, "action": "keep", "statement": "You must submit a faculty-approved written research report and present at the culminating symposium.", "merge_as": "condition" },
+    { "index": 8, "action": "rewrite", "statement": "You must take part in all URP activities and workshops.", "merge_as": "condition", "reason": "department seminars are a separate line on the page, not in this quote" },
+    { "index": 9, "action": "rewrite", "statement": "Your research must be with a UMD College Park faculty member in CMNS, the Clark School of Engineering or the College of Agriculture and Natural Resources.", "merge_as": "condition", "reason": "the quote names a UMD College Park faculty member" },
+    { "index": 10, "action": "rewrite", "statement": "Priority goes to community college students interested in transferring to UMD College Park.", "merge_as": "condition", "reason": "the quote is only the priority line; the list of other eligible schools is not in it" },
+    { "index": 11, "action": "drop", "reason": "already in Tapped's record: 2.8 minimum GPA; the 3.0 academic-year figure is not in the quote and not about this summer fund" },
+    { "index": 12, "action": "drop", "reason": "applies only to non-UMD applicants; Tapped serves UMD students" },
+    { "index": 13, "action": "drop", "reason": "about the fall and spring academic-year program, not this summer fund (the page lists it under Fall & Spring)" },
+    { "index": 14, "action": "drop", "reason": "contact: the record's office already gives lsamp@umd.edu" },
+    { "index": 15, "action": "drop", "reason": "an encouragement in the page's community blurb, not a condition on the money" },
+    { "index": 16, "action": "rewrite", "statement": "The program does not match you with an advisor, but the program coordinator can help you connect with professors.", "merge_as": "condition", "reason": "the no-matching rule is already in the record; the coordinator's help is the new part" }
+  ]
+}

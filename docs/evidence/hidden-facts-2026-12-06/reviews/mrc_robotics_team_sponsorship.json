@@ -1,0 +1,9 @@
+{
+  "fund_id": "mrc_robotics_team_sponsorship",
+  "decisions": [
+    { "index": 0, "action": "drop", "reason": "about K-12 and high school teams; Tapped lists this only for UMD robotics student teams, so it changes nothing for a UMD student" },
+    { "index": 1, "action": "rewrite", "statement": "Sponsored teams should send MRC their competition results, including winning team names, a team member list and photos for MRC's website and social media.", "merge_as": "condition", "reason": "the quote says should, not must" },
+    { "index": 2, "action": "keep", "statement": "Recipients are invited to present their competition at the MRC Student Seminar Series.", "merge_as": "condition" },
+    { "index": 3, "action": "drop", "reason": "on the page, 'To apply, contact team advisor' is about joining a listed team, not requesting sponsorship (Terrapin Rockets actually says to visit its website); the record already says how to request sponsorship" }
+  ]
+}

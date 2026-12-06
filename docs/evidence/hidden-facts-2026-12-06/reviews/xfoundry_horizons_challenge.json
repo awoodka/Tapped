@@ -1,0 +1,18 @@
+{
+  "fund_id": "xfoundry_horizons_challenge",
+  "decisions": [
+    { "index": 0, "action": "rewrite", "statement": "2026 cohort A submissions are due December 19, 2026.", "merge_as": "calendar", "kind": "deadline", "date": "2026-12-19", "label": "Horizons Challenge II cohort A submissions due", "reason": "the original added the registration close, which comes from another quote" },
+    { "index": 1, "action": "rewrite", "statement": "2026 cohort A registration ran September 1 to November 27, 2026.", "merge_as": "condition", "reason": "the original said 'is closed', which this quote does not state; the window is past, so it stays off the calendar" },
+    { "index": 2, "action": "keep", "statement": "Finalists for both cohorts are announced March 23, 2027.", "merge_as": "condition" },
+    { "index": 3, "action": "keep", "statement": "Live finals are April 6 to 7, 2027 at the NEXPLORE Summit.", "merge_as": "condition" },
+    { "index": 4, "action": "rewrite", "statement": "Open to undergraduate and graduate students currently enrolled at an accredited partner university or community college in North America.", "merge_as": "condition", "reason": "the original left out that both undergraduates and graduate students qualify" },
+    { "index": 5, "action": "keep", "statement": "Teams submit a problem analysis, a pitch deck, a five-minute video pitch with transcript and a two-to-three-minute team video.", "merge_as": "condition" },
+    { "index": 6, "action": "keep", "statement": "Judges score need-statement quality, supporting research, synthesis and team capability.", "merge_as": "condition" },
+    { "index": 7, "action": "rewrite", "statement": "After finalists present at the NEXPLORE Summit, the audience votes on the focus area for the next Xperience Competition.", "merge_as": "condition", "reason": "the original said the vote picks the 'winning topic'; the quote says it picks the next Xperience focus area" },
+    { "index": 8, "action": "drop", "reason": "fact 3 already says finals are live at the NEXPLORE Summit and gives the dates" },
+    { "index": 9, "action": "keep", "statement": "There is no participation fee for students from a sponsored university.", "merge_as": "condition" },
+    { "index": 10, "action": "rewrite", "statement": "Teams can take part with a solution already in mind.", "merge_as": "condition", "reason": "the original added 'the challenge is only about defining the problem', which the quote does not say" },
+    { "index": 11, "action": "drop", "reason": "already in Tapped's record: a one-semester competition" },
+    { "index": 12, "action": "keep", "statement": "Email info@xfoundry.org.", "merge_as": "condition" }
+  ]
+}

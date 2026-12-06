@@ -1,0 +1,14 @@
+{
+  "fund_id": "meso_grants",
+  "decisions": [
+    { "index": 0, "action": "rewrite", "statement": "The Clark School expects orgs to use other existing funding sources, and it factors this in when reviewing future MESO grant applications.", "merge_as": "condition", "reason": "the quote says various existing funding resources; it does not name SGA" },
+    { "index": 1, "action": "keep", "statement": "Requests above $10,000 are decided case by case.", "merge_as": "condition" },
+    { "index": 2, "action": "rewrite", "statement": "MESO grants take the place of Dean's Office funding from now on.", "merge_as": "condition", "reason": "the state budget background is not a rule about the money; kept only the replacement of Dean's Office funding" },
+    { "index": 3, "action": "keep", "statement": "Starting Fall 2026, a group must be actively MESO-recognized to get MESO benefits.", "merge_as": "condition" },
+    { "index": 4, "action": "drop", "reason": "already in Tapped's record, which says MESO members and STEM affiliates are both eligible" },
+    { "index": 5, "action": "rewrite", "statement": "The MESO grant application asks for a budget on MESO's template at go.umd.edu/MESObudget.", "merge_as": "condition", "reason": "adds the template link the quote gives" },
+    { "index": 6, "action": "keep", "statement": "Confirm your Worktag number with your advisor before applying.", "merge_as": "condition" },
+    { "index": 7, "action": "drop", "reason": "describes the office's coaching, not the money" },
+    { "index": 8, "action": "rewrite", "statement": "Email meso@umd.edu with questions about the MESO grant application.", "merge_as": "condition", "reason": "names what the address is for; the record has no MESO contact" }
+  ]
+}

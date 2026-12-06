@@ -1,0 +1,280 @@
+{
+  "fund_id": "venturewell_eteam",
+  "decisions": [
+    {
+      "index": 0,
+      "action": "drop",
+      "reason": "facts 1 and 3 cover who may apply more precisely; 'international students' is not in this quote"
+    },
+    {
+      "index": 1,
+      "action": "rewrite",
+      "statement": "VentureWell gives grants only to U.S.-based colleges and universities, but it funds U.S.-based teams with international student members or serving international markets.",
+      "merge_as": "condition",
+      "reason": "added the international-markets case the quote names"
+    },
+    {
+      "index": 2,
+      "action": "rewrite",
+      "statement": "Teams new to the program must start at Pioneer, the first stage; there are no exceptions.",
+      "merge_as": "condition",
+      "reason": "the dollar amounts and the Propel rule are not in this quote"
+    },
+    {
+      "index": 3,
+      "action": "rewrite",
+      "statement": "You need a student-led team of at least two enrolled students committed to developing and commercializing the technology.",
+      "merge_as": "condition",
+      "reason": "the PI and sign-off requirements are not in this quote"
+    },
+    {
+      "index": 4,
+      "action": "drop",
+      "reason": "fact 3 already says a team of at least two students is required"
+    },
+    {
+      "index": 5,
+      "action": "rewrite",
+      "statement": "Students must be enrolled when the grant period starts, which is when their university disburses the funds.",
+      "merge_as": "condition",
+      "reason": "the advice to graduating seniors is not in the quote"
+    },
+    {
+      "index": 6,
+      "action": "drop",
+      "reason": "cap: cross-university teams are rare; the sign-off rule in the statement is not in the quote"
+    },
+    {
+      "index": 7,
+      "action": "rewrite",
+      "statement": "Teams may work on technology invented by faculty or other students if the university intends to commercialize it and the student team plays meaningful roles.",
+      "merge_as": "condition",
+      "reason": "reworded to the quote's conditions"
+    },
+    {
+      "index": 8,
+      "action": "rewrite",
+      "statement": "The invention must be science- or engineering-based and different from competing technologies.",
+      "merge_as": "condition",
+      "reason": "reworded to the quote"
+    },
+    {
+      "index": 9,
+      "action": "rewrite",
+      "statement": "VentureWell does not fund web or mobile apps without strong innovation or impact, faculty-driven projects students don't lead, pure research with no market path, or therapeutics or drugs.",
+      "merge_as": "condition",
+      "reason": "'one-off projects' is not in the quote; restored the quote's qualifiers"
+    },
+    {
+      "index": 10,
+      "action": "rewrite",
+      "statement": "VentureWell funds biomedical devices, health diagnostics, global health tech, clean tech (energy, storage, agriculture, water), green chemistry and sustainable materials.",
+      "merge_as": "condition",
+      "reason": "'low-resource technologies' is not in the quote"
+    },
+    {
+      "index": 11,
+      "action": "rewrite",
+      "statement": "Propel offers an additional $20,000 in non-dilutive funding and three months of training.",
+      "merge_as": "condition",
+      "reason": "'for teams that finished Pioneer' is not in this quote"
+    },
+    {
+      "index": 12,
+      "action": "rewrite",
+      "statement": "Pioneer, the first stage, gives $5,000 in non-dilutive funding and an entrepreneurship training workshop.",
+      "merge_as": "condition",
+      "reason": "reworded to the quote"
+    },
+    {
+      "index": 13,
+      "action": "rewrite",
+      "statement": "Each year VentureWell funds about 50 Stage 1 (Pioneer) teams and 20 Stage 2 (Propel) teams.",
+      "merge_as": "condition",
+      "reason": "keeps the quote's stage names"
+    },
+    {
+      "index": 14,
+      "action": "rewrite",
+      "statement": "Part of the grant is meant to cover your team's required workshops; in Stage 1, money left after workshop costs can go toward developing your product.",
+      "merge_as": "condition",
+      "reason": "the quote says 'intended', not 'must'"
+    },
+    {
+      "index": 15,
+      "action": "rewrite",
+      "statement": "The required workshops have no registration fee, and teams are encouraged to use their grant for workshop travel, hotel and meals.",
+      "merge_as": "condition",
+      "reason": "the quote says no registration fee"
+    },
+    {
+      "index": 16,
+      "action": "keep",
+      "statement": "No overhead may be taken out of the grant.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 17,
+      "action": "rewrite",
+      "statement": "Your team works with your administrative contact on reimbursement for expenses or access to the grant funds.",
+      "merge_as": "condition",
+      "reason": "the sponsored programs office is not in this quote"
+    },
+    {
+      "index": 18,
+      "action": "drop",
+      "reason": "the record already says the grant is paid to the university; fact 17 says how the team reaches it"
+    },
+    {
+      "index": 19,
+      "action": "drop",
+      "reason": "cap: selection ranks below the 25 kept facts"
+    },
+    {
+      "index": 20,
+      "action": "drop",
+      "reason": "cap: selection ranks below the 25 kept facts"
+    },
+    {
+      "index": 21,
+      "action": "rewrite",
+      "statement": "VentureWell emails every team its status within 60 days of the deadline.",
+      "merge_as": "condition",
+      "reason": "reworded to the quote"
+    },
+    {
+      "index": 22,
+      "action": "drop",
+      "reason": "the dated windows in the record and facts 33 and 37 replace this rule of thumb"
+    },
+    {
+      "index": 23,
+      "action": "keep",
+      "statement": "Applications must be in by 11:59 p.m. Eastern on the deadline day.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 24,
+      "action": "drop",
+      "reason": "cap: how to apply ranks below the 25 kept facts"
+    },
+    {
+      "index": 25,
+      "action": "drop",
+      "reason": "cap: how to apply ranks below the 25 kept facts"
+    },
+    {
+      "index": 26,
+      "action": "drop",
+      "reason": "cap: how to apply ranks below the kept facts; the disqualification clause is not in the quote"
+    },
+    {
+      "index": 27,
+      "action": "drop",
+      "reason": "cap: how to apply ranks below the 25 kept facts"
+    },
+    {
+      "index": 28,
+      "action": "rewrite",
+      "statement": "Funded teams must attend the workshop for the program they are funded in, so make sure you are free on those dates.",
+      "merge_as": "condition",
+      "reason": "'no guests allowed' is not in this quote"
+    },
+    {
+      "index": 29,
+      "action": "rewrite",
+      "statement": "At the end of the grant your Principal Investigator files a final report on status, milestones, impact and use of funds, and students are expected to help.",
+      "merge_as": "condition",
+      "reason": "restored project status and 'expected to'"
+    },
+    {
+      "index": 30,
+      "action": "drop",
+      "reason": "cap: obligations already covered by facts 28 and 29"
+    },
+    {
+      "index": 31,
+      "action": "rewrite",
+      "statement": "For Spring 2027, the Pioneer workshop is April 21-22, 2027 in San Diego.",
+      "merge_as": "condition",
+      "reason": "a workshop is not one of the calendar kinds"
+    },
+    {
+      "index": 32,
+      "action": "rewrite",
+      "statement": "For Spring 2027, the Propel workshop is May 12-13, 2027 in San Francisco.",
+      "merge_as": "condition",
+      "reason": "a workshop is not one of the calendar kinds"
+    },
+    {
+      "index": 33,
+      "action": "rewrite",
+      "statement": "Summer 2027 applications open February 22, 2027.",
+      "merge_as": "calendar",
+      "kind": "window_opens",
+      "date": "2027-02-22",
+      "label": "VentureWell E-Team Summer 2027 applications open",
+      "reason": "reworded"
+    },
+    {
+      "index": 34,
+      "action": "rewrite",
+      "statement": "The Summer 2027 deadline to apply is April 25, 2027.",
+      "merge_as": "calendar",
+      "kind": "deadline",
+      "date": "2027-04-25",
+      "label": "VentureWell E-Team Summer 2027 deadline to apply",
+      "reason": "reworded"
+    },
+    {
+      "index": 35,
+      "action": "drop",
+      "reason": "cap: a later round's workshop ranks below the kept facts"
+    },
+    {
+      "index": 36,
+      "action": "drop",
+      "reason": "cap: a later round's workshop ranks below the kept facts"
+    },
+    {
+      "index": 37,
+      "action": "rewrite",
+      "statement": "Winter 2028 applications open July 26, 2027.",
+      "merge_as": "calendar",
+      "kind": "window_opens",
+      "date": "2027-07-26",
+      "label": "VentureWell E-Team Winter 2028 applications open",
+      "reason": "reworded"
+    },
+    {
+      "index": 38,
+      "action": "rewrite",
+      "statement": "The Winter 2028 deadline to apply is September 26, 2027.",
+      "merge_as": "calendar",
+      "kind": "deadline",
+      "date": "2027-09-26",
+      "label": "VentureWell E-Team Winter 2028 deadline to apply",
+      "reason": "reworded"
+    },
+    {
+      "index": 39,
+      "action": "drop",
+      "reason": "cap: a later round's workshop ranks below the kept facts"
+    },
+    {
+      "index": 40,
+      "action": "drop",
+      "reason": "cap: a later round's workshop ranks below the kept facts"
+    },
+    {
+      "index": 41,
+      "action": "drop",
+      "reason": "cap: the dated deadlines in the record and facts 34 and 38 are the specific ones a student needs"
+    },
+    {
+      "index": 42,
+      "action": "drop",
+      "reason": "cap: contact ranks last"
+    }
+  ]
+}

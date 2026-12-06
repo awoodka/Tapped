@@ -1,0 +1,10 @@
+{
+  "fund_id": "sga_funding",
+  "decisions": [
+    { "index": 0, "action": "drop", "reason": "a purpose line; Tapped's record already says undergraduates must be the primary beneficiaries, and first-sweep fact 45 covers programs that exclude people" },
+    { "index": 1, "action": "drop", "reason": "already in Tapped's record (rule sga_note_food_caps: food only when essential to the mission, $10 per UMD undergraduate); 'catered meals and packaged food' is not in the quote" },
+    { "index": 2, "action": "rewrite", "statement": "SGA caps contractual services at $20 per undergraduate member on TerpLink, with a $20,000 yearly cap (August 2026 manual).", "merge_as": "condition", "reason": "the list of speakers, DJs, staffing is not in the quote; the $500 photographer cap is first-sweep fact 35; the new part is the $20,000 yearly cap" },
+    { "index": 3, "action": "rewrite", "statement": "SGA can fund commercial printing of posters, flyers, brochures, pamphlets and generic business cards for the group.", "merge_as": "condition", "reason": "the $1 per attendee cap is not in this quote (it is first-sweep fact 15)" },
+    { "index": 4, "action": "drop", "reason": "repeats first-sweep facts 16 and 18 (banners and table throws that stay with the group); the $150 cap is not in this quote" }
+  ]
+}

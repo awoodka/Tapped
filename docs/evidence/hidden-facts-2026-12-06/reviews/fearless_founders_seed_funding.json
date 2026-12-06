@@ -1,0 +1,16 @@
+{
+  "fund_id": "fearless_founders_seed_funding",
+  "decisions": [
+    { "index": 0, "action": "drop", "reason": "fact 1 now states this figure alongside the interest form's conflicting one" },
+    { "index": 1, "action": "rewrite", "statement": "The practicum page says about 20 students are accepted every fall; the fall 2026 interest form says about 25 each semester.", "merge_as": "condition", "reason": "two official sources disagree, so the statement names both instead of preferring the form" },
+    { "index": 2, "action": "keep", "statement": "Applications are reviewed on a rolling basis, so apply early.", "merge_as": "condition" },
+    { "index": 3, "action": "rewrite", "statement": "New Venture Practicum is a 3-credit, permission-only course, cross-listed in Testudo as BMGT468R and ENES498R.", "merge_as": "condition", "reason": "the original hid the course numbers a student needs to find it in Testudo" },
+    { "index": 4, "action": "keep", "statement": "Course questions go to lbyram@umd.edu.", "merge_as": "condition" },
+    { "index": 5, "action": "rewrite", "statement": "To apply, you must have completed the New Venture Practicum interest form and have a business idea you are actively working on.", "merge_as": "condition", "reason": "the original was vague ('need the interest form')" },
+    { "index": 6, "action": "rewrite", "statement": "Applicants get bonus points for completed customer interviews, attending Dingman Fridays, or already working on a prototype.", "merge_as": "condition", "reason": "the original read badly ('a prototype earn bonus points')" },
+    { "index": 7, "action": "keep", "statement": "The course meets weekly with advising sessions and ends with a required final presentation.", "merge_as": "condition" },
+    { "index": 8, "action": "rewrite", "statement": "In the final class, students pitch for seed funding to move their business forward.", "merge_as": "condition", "reason": "the original said the funding 'is won' by pitching; the quote only says students pitch for it" },
+    { "index": 9, "action": "keep", "statement": "The practicum course is for undergraduates committed to an idea after validation.", "merge_as": "condition" },
+    { "index": 10, "action": "rewrite", "statement": "The initiatives page calls New Venture Practicum a spring semester course; the practicum page says it accepts students every fall.", "merge_as": "condition", "reason": "two official pages disagree on the semester, so the statement names both" }
+  ]
+}
