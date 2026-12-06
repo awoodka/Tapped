@@ -148,7 +148,7 @@ function renderEdit(s: EditState): string {
         .join("");
       const bought = c.bought === true ? "yes" : c.bought === false ? "no" : "";
       const blank = (field: string) => (fieldMissing(c, field) ? " missing" : "");
-      return `<div class="row">
+      return `<div class="row" data-cost="${esc(c.id)}">
         <input class="item" data-i="${i}" data-f="item" value="${esc(c.item)}" aria-label="Item">
         <input class="amount" data-i="${i}" data-f="amount" type="number" min="0" step="1" value="${esc(c.amount)}" aria-label="Amount in dollars">
         <div class="full">
@@ -261,6 +261,29 @@ function askBlock(l: PlanLine, s: PathState, owned: Primary["act"] | null): stri
     <div>${owned ? "" : `<button class="btn ghost" data-act="copy" data-line="${line}">Copy</button> `}<span class="small muted">Nothing is sent for you.</span></div></div>`;
 }
 
+// What GPT read for this line, from the costs the widget already holds. A blank part is spelled out and styled like a blank edit-view field.
+function readLine(l: PlanLine, s: PathState): string {
+  const c = s.meta.costs.find((x) => x.id === l.cost_id);
+  if (!c) return "";
+  const category = c.category == null ? "Category unknown" : s.meta.categories.find((k) => k.id === c.category)?.label ?? c.category;
+  const bought =
+    c.bought === true ? (c.bought_on ? `Already bought on ${fmtDate(c.bought_on)}` : "Already bought") : c.bought === false ? "Not bought yet" : "Bought? unknown";
+  const vendor = c.vendor_country
+    ? c.vendor ? `${c.vendor}, ${c.vendor_country}` : `Vendor in ${c.vendor_country}`
+    : c.vendor ? `Vendor country unknown (${c.vendor})` : "Vendor country unknown";
+  const needBy = c.needed_by ? `Need by ${fmtDate(c.needed_by)}` : "Need-by date unknown";
+  const parts: [string, string][] = [
+    ["category", category],
+    ["bought", bought],
+    ["vendor_country", vendor],
+    ["needed_by", needBy],
+  ];
+  const text = parts
+    .map(([field, t], i) => `<span class="seg"><span${fieldMissing(c, field) ? ` class="missing"` : ""}>${esc(t)}</span>${i < parts.length - 1 ? " ·" : ""}</span>`)
+    .join(" ");
+  return `<div class="read">Read by GPT as: ${text} <button class="linkbtn" data-act="edit-line" data-line="${esc(l.cost_id)}">Edit</button></div>`;
+}
+
 const fact = (label: string, body: string) => `<div class="fact"><span class="k">${label}</span><div>${body}</div></div>`;
 
 // One detail for every layout: the inline accordion, the wide right pane, and the phone's detail view.
@@ -292,7 +315,7 @@ function detail(l: PlanLine, s: PathState, owned: Primary["act"] | null = null):
   else if (l.verdict === "pass" && l.prerequisites.length) facts.push(fact("Before it pays", l.prerequisites.map((p) => `<div>${esc(p)}</div>`).join("")));
   else if (l.verdict === "unknown" && l.missing.length) facts.push(answerBox(l, s, owned !== "answer"));
   else if (l.verdict === "unknown" && office) facts.push(fact("Ask", esc(office.name)));
-  const who = [`<span>Read by GPT</span>`];
+  const who: string[] = [];
   if (l.rule_ids.length) who.push(`<span>Decided by rule ${esc(l.rule_ids.join(", "))}</span>`);
   else if (l.verdict !== "unknown") who.push(`<span>Decided by the calendar</span>`);
   if (l.quote) who.push(`<span>Verified ${esc(shortDate(l.quote.verified_on))}</span>`);
@@ -306,10 +329,11 @@ function detail(l: PlanLine, s: PathState, owned: Primary["act"] | null = null):
   return `<div class="detail" data-line="${esc(l.cost_id)}">
     <div class="dtop"><h2>${esc(l.item)}</h2><span class="amt">${money(l.amount)}</span></div>
     <div><span class="pill ${l.verdict}">${glyph(l.verdict)}${v.label}</span></div>
+    ${readLine(l, s)}
     <div class="dmsg">${esc(l.message)}</div>
     <div class="fgrid">${facts.join("")}</div>
     ${quote}${claims}${open}
-    <div class="who">${who.join("")}</div>
+    ${who.length ? `<div class="who">${who.join("")}</div>` : ""}
     ${askBlock(l, s, owned)}
     ${also ? `<details class="also"><summary>Also checked ${others.length} other funds</summary>${also}</details>` : ""}
   </div>`;
@@ -549,6 +573,14 @@ function openLine(id: string | null, expand: string | null) {
   else expandInline(expand);
 }
 
+// From a line's "Edit": bring that cost's card into view and focus its first blank field, else its item.
+function focusCost(id: string) {
+  const row = root.querySelector<HTMLElement>(`.row[data-cost="${CSS.escape(id)}"]`);
+  if (!row) return;
+  row.scrollIntoView({ block: "nearest" });
+  row.querySelector<HTMLElement>("label.missing select, label.missing input, input.item")?.focus({ preventScroll: true });
+}
+
 function step(delta: number) {
   if (state.kind !== "path") return;
   const { selected, plan } = state;
@@ -646,8 +678,9 @@ root.addEventListener("click", (e) => {
   else if (act === "answer" && state.kind === "path") applyAnswer(state, el.dataset.line!);
   else if (act === "copy") copyDraft(el.dataset.line!, el);
   else if (act === "open" && el.dataset.url) app.openLink({ url: el.dataset.url }).catch(() => window.open(el.dataset.url, "_blank"));
-  else if (act === "edit" && state.kind === "path") {
+  else if ((act === "edit" || act === "edit-line") && state.kind === "path") {
     set({ kind: "edit", draft: { ...structuredClone(state.draft), as_of: state.plan.as_of }, meta: state.meta, busy: false, error: null, back: state });
+    if (act === "edit-line") focusCost(el.dataset.line!);
   } else if (act === "add-row" && state.kind === "edit") {
     const n = state.draft.costs.length + 1;
     state.draft.costs.push({ id: `c${n}-${Date.now() % 100000}`, item: "", amount: 0, category: null, bought: null, vendor_country: null, needed_by: null });

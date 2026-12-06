@@ -25,6 +25,8 @@
   {"expect": "document.querySelector('.detail').innerText.includes('Already purchased')"},
   {"expect": "document.querySelector('.detail').innerText.includes('Open the source page')"},
   {"expect": "row('Motor driver').getAttribute('aria-current') === 'true'"},
+  {"expect": "document.querySelector('.detail .read').innerText.startsWith('Read by GPT as: Hardware') && document.querySelector('.detail .read').innerText.includes('Digi-Key, US') && document.querySelector('.detail .read').innerText.includes('Already bought on Oct 14, 2026')"},
+  {"expect": "![...document.querySelectorAll('.detail .who span')].some(s => s.innerText === 'Read by GPT')"},
   {"shot": "demo-wide"},
   {"js": "document.querySelector('[data-act=edit]').click()", "wait": 200},
   {"expect": "!!document.querySelector('[data-act=recheck]') && document.body.dataset.layout === 'flow'"},
@@ -40,9 +42,17 @@
   {"shot": "demo-feb15"},
   {"js": "row('Summer').click()", "wait": 300},
   {"expect": "document.querySelector('.detail').innerText.includes('Sources disagree')"},
+  {"expect": "document.querySelector('.detail .read').innerText.startsWith('Read by GPT as: Travel') && document.querySelector('.detail .read').innerText.includes('Not bought yet') && document.querySelector('.detail .read').innerText.includes('Vendor in US') && document.querySelector('.detail .read').innerText.includes('Need by Jun 1, 2027')"},
+  {"expect": "document.querySelector('.detail .read .missing') === null"},
+  {"shot": "rbg-wide-summer"},
   {"expect": "document.querySelector('.detail .fact:last-child').textContent.startsWith('Ask')"},
   {"js": "document.querySelector('.detail [data-act=ask]').click()", "wait": 1500},
   {"expect": "document.querySelector('.draft').innerText.includes('rhsmith-dingman@umd.edu')"},
   {"expect": "document.querySelector('.draft pre').innerText.includes('$30,000')"},
-  {"shot": "demo-draft"}
+  {"shot": "demo-draft"},
+  {"js": "document.querySelector('.detail [data-act=edit-line]').click()", "wait": 200},
+  {"expect": "!!document.querySelector('[data-act=recheck]') && document.body.dataset.layout === 'flow'"},
+  {"expect": "document.activeElement.closest('.row').dataset.cost === 'c4' && document.activeElement.closest('.row').querySelector('input.item').value.includes('Summer')"},
+  {"js": "document.querySelector('[data-act=cancel-edit]').click()", "wait": 200},
+  {"expect": "document.body.dataset.layout === 'wide' && document.querySelector('.detail h2').innerText.includes('Summer')"}
 ]
