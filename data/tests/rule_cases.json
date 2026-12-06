@@ -1811,6 +1811,38 @@
     "expected": "pass"
   },
   {
+    "id": "solo_hosting_not_named",
+    "rule_id": "solo_covers_build_costs",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Hosting, 6 months",
+      "amount": 360,
+      "category": "hosting_cloud",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {},
+    "expected": "unknown"
+  },
+  {
+    "id": "solo_laptop_not_named",
+    "rule_id": "solo_covers_build_costs",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Laptop",
+      "amount": 900,
+      "category": "equipment",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {},
+    "expected": "unknown"
+  },
+  {
     "id": "solo_travel_not_named",
     "rule_id": "solo_covers_build_costs",
     "as_of": "2026-12-05",

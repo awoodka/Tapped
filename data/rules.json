@@ -613,12 +613,10 @@
       "type": "category_in",
       "categories": [
         "hardware_parts",
-        "hosting_cloud",
-        "prototyping_fabrication",
-        "equipment"
+        "prototyping_fabrication"
       ]
     },
-    "message": "Solo Grant names this use: parts, compute, PCBs, materials or the tool that finishes a prototype. You apply as yourself, outside UMD.",
+    "message": "Solo Grant names this use: parts, PCBs and materials for a build.",
     "confidence": "confirmed",
     "quote": {
       "text": "Whatever moves the build forward. Parts, compute, PCBs, materials, reagents, or the one tool that finally finishes the prototype.",

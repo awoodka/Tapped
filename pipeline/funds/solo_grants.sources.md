@@ -1,6 +1,6 @@
 ## Solo Grant (`solo_grants`)
 
-Solo Grants is run outside UMD by Solo Founders, so the fund has `level: "external"`. Encoded on branch `solo-grants-encoded`: `solo_covers_build_costs` maps parts to `hardware_parts`, compute to `hosting_cloud`, PCBs to `prototyping_fabrication` and "the one tool" to `equipment`, and `solo_excludes_pay` maps salaries and runway to `living_stipend`. Merge it only after request 5, which keeps outside funds from taking a UMD fund's verdict.
+Solo Grants is run outside UMD by Solo Founders, so the fund has `level: "external"`. Encoded on branch `solo-grants-encoded`. `solo_covers_build_costs` maps "Parts" and "materials" to `hardware_parts` and "PCBs" to `prototyping_fabrication`. It leaves out `hosting_cloud`, because "compute" and the guide's "first month of hosting" are narrower than six months of hosting. It also leaves out `equipment`, because "the one tool that finally finishes the prototype" is narrower than a laptop or camera. Both stay grey. `solo_excludes_pay` maps salaries and runway to `living_stipend`. Merge only after request 5, which keeps outside funds from taking a UMD fund's verdict.
 
 | Read on | Page | What we took | Problems |
 | --- | --- | --- | --- |
