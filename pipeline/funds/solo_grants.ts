@@ -28,7 +28,7 @@ export default {
         quote: GUIDE("on average, about ten days from application to funded; money wired the same week we say yes."),
       },
       strings_attached: [
-        { text: "No equity, no repayment and no reporting.", quote: HOME("There’s no accelerator to join, no reporting, no board seat, no repayment.") },
+        { text: "No equity, no repayment and no reporting.", quote: HOME("We take no equity, have no ownership, and we don’t have any rights to invest in whatever you might build in the future. There’s no accelerator to join, no reporting, no board seat, no repayment.") },
         { text: "You apply with a budget of what the money will buy.", quote: HOME("You tell us the number by sending a budget, a short list of what the money buys: parts, compute, PCBs, materials, whatever it is.") },
         { text: "It weighs need: work status, dependents and income.", quote: HOME("We take real life into account: work status, dependents, what you have coming in.") },
         { text: "For one person's build, whether hardware, software, research or a creative project.", quote: HOME("One person building a real thing. Hardware, software, research, a creative project, it doesn’t matter, and it doesn’t have to become a business.") },
