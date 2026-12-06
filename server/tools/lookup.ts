@@ -12,6 +12,7 @@ export interface IndexEntry {
   id: string;
   name: string;
   level: string;
+  kind: string;
   amount: string;
   status: string;
   summary: string;
@@ -46,6 +47,8 @@ function amountText({ amount_min: lo, amount_max: hi }: Fund): string {
 // Only encoded UMD funds decide a verdict. An encoded fund from elsewhere has rules on file that no plan uses.
 const statusText = (f: Fund) => (f.status === "listed" ? "listed only" : f.level === "umd" ? "judged by Tapped" : "rules on file, not judged");
 
+const kindText = (f: Fund) => f.kind.replace(/_/g, " ");
+
 const bytes = (s: string) => Buffer.byteLength(s);
 
 function cutToBytes(text: string, max: number): string {
@@ -55,13 +58,13 @@ function cutToBytes(text: string, max: number): string {
   return `${words.join(" ")}…`;
 }
 
-const indexLine = (e: IndexEntry) => [e.id, e.name, e.level, e.amount, e.status, e.summary].join(" | ");
+const indexLine = (e: IndexEntry) => [e.id, e.name, e.level, e.kind, e.amount, e.status, e.summary].join(" | ");
 
 const INDEX_HEADER =
-  "Tapped fund index. One line per fund: id | name | level | amount | status | summary. 'judged by Tapped' funds have rules that plan_funding applies; 'listed only' funds have no rules. Call lookup_funds again with fund_ids (up to 5) for full records.";
+  "Tapped fund index. One line per fund: id | name | level | kind | amount | status | summary. 'judged by Tapped' funds have rules that plan_funding applies; 'listed only' funds have no rules. Call lookup_funds again with fund_ids (up to 5) for full records.";
 
 function buildIndex(ds: Dataset): IndexEntry[] {
-  const entries = sortedFunds(ds).map((f) => ({ id: f.id, name: f.name, level: LEVEL_LABEL[f.level], amount: amountText(f), status: statusText(f), summary: f.summary }));
+  const entries = sortedFunds(ds).map((f) => ({ id: f.id, name: f.name, level: LEVEL_LABEL[f.level], kind: kindText(f), amount: amountText(f), status: statusText(f), summary: f.summary }));
   const fixed = entries.reduce((n, e) => n + bytes(indexLine({ ...e, summary: "" })) + 1, bytes(INDEX_HEADER) + 1);
   const room = INDEX_BYTE_LIMIT - 1 - fixed;
   const used = (cap: number) => entries.reduce((n, e) => n + Math.min(bytes(e.summary), cap), 0);
@@ -90,7 +93,7 @@ function recordText({ fund: f, rules, calendar, office, discrepancies }: FundRec
   const lines = [
     `FUND ${f.id}: ${f.name}`,
     `URL: ${f.url}`,
-    `Level: ${LEVEL_LABEL[f.level]}. Kind: ${f.kind}. Status: ${statusText(f)}. Amount: ${amountText(f)}. Takes equity: ${f.takes_equity ? "yes" : "no"}. Verified on ${f.verified_on}.`,
+    `Level: ${LEVEL_LABEL[f.level]}. Kind: ${kindText(f)}. Status: ${statusText(f)}. Amount: ${amountText(f)}. Takes equity: ${f.takes_equity ? "yes" : "no"}. Verified on ${f.verified_on}.`,
     `Summary: ${f.summary}`,
   ];
   if (f.listed_reason) lines.push(`Why it is only listed: ${f.listed_reason}`);
@@ -137,7 +140,7 @@ const anyObject = z.looseObject({});
 export const lookupOutputSchema = z.looseObject({
   mode: z.enum(["index", "records"]),
   index: z
-    .array(z.looseObject({ id: z.string(), name: z.string(), level: z.string(), amount: z.string(), status: z.string(), summary: z.string() }))
+    .array(z.looseObject({ id: z.string(), name: z.string(), level: z.string(), kind: z.string(), amount: z.string(), status: z.string(), summary: z.string() }))
     .optional(),
   records: z
     .array(
