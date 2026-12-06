@@ -12,8 +12,10 @@ import { widgetHtml } from "./widget-html.ts";
 
 // ChatGPT keeps a widget's HTML by address, so a new widget needs a new address. The old
 // address keeps answering, with the new HTML, for any chat whose tool list still names it.
-const WIDGET_URI = "ui://tapped/funding-path-v3.html";
-const OLD_WIDGET_URIS = ["ui://tapped/funding-path-v2.html"];
+// tests/widget-uri.test.ts fails when the widget source no longer matches this hash.
+export const WIDGET_URI = "ui://tapped/funding-path-v4.html";
+export const WIDGET_SOURCE_HASH = "bdc2b580ead2";
+const OLD_WIDGET_URIS = ["ui://tapped/funding-path-v2.html", "ui://tapped/funding-path-v3.html"];
 
 // Which tool ran and how it ended, never what the builder typed: no items, amounts, questions or team facts.
 const trace = (tool: string, outcome: string) => console.log(`${new Date().toISOString()} ${tool} ${outcome}`);
@@ -168,7 +170,7 @@ export function createMcpServer(ctx: ServerContext): McpServer {
     {
       title: "Plan funding for project costs",
       description:
-        "Use whenever a UMD student shares project costs, a cart screenshot or a budget and wants to know what can pay for them. Pass the costs and team facts as you read them. Tapped shows them to the builder to confirm, then its rules decide every verdict inside the widget. It never returns verdicts to you, so never state one yourself, and never use check_line to build a plan instead." +
+        "Use whenever a UMD student shares project costs, a cart screenshot or a budget and wants to know what can pay for them. Pass the costs and team facts as you read them. Tapped shows them to the builder to confirm, then its rules decide every verdict inside the widget. It never returns verdicts to you, so never state one yourself, and never use check_line to build a plan instead. Call it again every time the user shares, repeats or changes costs, even if Tapped already showed a path in this chat. Never write your own plan, table, total or list of next steps." +
         ` Category ids: ${categoryList}. Team fact ids: ${factList}.`,
       inputSchema: z.object({
         costs: z.array(costSchema).min(1).max(20),
@@ -273,7 +275,7 @@ export function createMcpServer(ctx: ServerContext): McpServer {
     {
       title: "Ask Tapped's sources",
       description:
-        "Use for any factual question about UMD, Maryland or federal funding for student builders. Answer only from the returned entries and show their quotes. If found is false, say this is not in Tapped's data and offer ask_office. Do not browse the web or use prior knowledge for these facts.",
+        "Use for any factual question about UMD, Maryland or federal funding for student builders. Answer only from the returned entries and show their quotes. If found is false, say this is not in Tapped's data and offer ask_office. Do not browse the web or use prior knowledge for these facts. Never use it to decide whether a cost is covered or to build a plan: for costs, call plan_funding.",
       inputSchema: z.object({
         question: z.string().min(2),
         fund_id: z.string().optional().describe("Limit the search to one fund id."),

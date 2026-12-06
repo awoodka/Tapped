@@ -474,7 +474,7 @@ function pathSummary(p: PathContent): string {
     (l) => `- ${l.item} ($${l.amount}): ${l.verdict}${l.fund_name ? ` via ${l.fund_name}` : ""}. ${l.message}${l.rule_ids.length ? ` [rule ${l.rule_ids.join(", ")}]` : ""}`,
   );
   return [
-    `Tapped funding path as of ${p.as_of}, decided by Tapped's rules engine after the builder confirmed the costs in the widget. Explain only from this; do not change any verdict.`,
+    `Tapped funding path as of ${p.as_of}, decided by Tapped's rules engine after the builder confirmed the costs in the widget. Explain only from this; do not change any verdict, and do not rewrite it as your own plan, table or totals. If the user sends costs again or changes any, call plan_funding again.`,
     `Covered ${p.total_covered} of ${p.total}.`,
     p.do_this_first ? `Do this first: ${p.do_this_first.step}${p.do_this_first.date ? ` by ${p.do_this_first.date}` : ""}.` : "",
     ...lines,
