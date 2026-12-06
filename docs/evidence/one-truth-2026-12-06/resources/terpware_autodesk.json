@@ -1,0 +1,40 @@
+{
+  "id": "terpware_autodesk",
+  "name": "TERPware: Autodesk Software for Students and Educators",
+  "office": "Division of IT / Engineering IT",
+  "categories": [
+    "software_subscription"
+  ],
+  "price": "free",
+  "summary": "Free Autodesk software for UMD students, including AutoCAD, AutoCAD Mechanical, Electrical and Revit, through TERPware. Sign in on the Autodesk site and pick the free software.",
+  "facts": [
+    {
+      "text": "Autodesk offers free access for learning.",
+      "quote": {
+        "text": "Get free access for learning.",
+        "url": "https://terpware.umd.edu/Windows/Title/3013"
+      }
+    },
+    {
+      "text": "Open to UMD students, faculty and staff, on university or personal machines.",
+      "quote": {
+        "text": "Students, Faculty and Staff of the University of Maryland College Park (UMD). This can be installed on machines that are owned by the university or the individual.",
+        "url": "https://terpware.umd.edu/Windows/Title/3013"
+      }
+    },
+    {
+      "text": "Steps: pick a product link, sign in or register with Autodesk, select the free software, download.",
+      "quote": {
+        "text": "Select the free software you want.",
+        "url": "https://terpware.umd.edu/Windows/Title/3013"
+      }
+    }
+  ],
+  "url": "https://terpware.umd.edu/Windows/Title/3013",
+  "pages": [
+    {
+      "url": "https://terpware.umd.edu/Windows/Title/3013",
+      "result": "read"
+    }
+  ]
+}

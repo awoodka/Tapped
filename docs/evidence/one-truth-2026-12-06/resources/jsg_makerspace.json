@@ -1,0 +1,99 @@
+{
+  "id": "jsg_makerspace",
+  "name": "John and Stella Graves Makerspace (UMD Libraries)",
+  "office": "UMD Libraries, STEM Library",
+  "categories": [
+    "three_d_printing",
+    "prototyping_fabrication",
+    "equipment"
+  ],
+  "price": "free",
+  "summary": "Free 3D printing, laser cutting and vinyl cutting for current UMD students after online training; book project time. First floor of the STEM Library in Kirwan Hall.",
+  "facts": [
+    {
+      "text": "The makerspace has no fee for any of its services.",
+      "quote": {
+        "text": "The Makerspace is entirely cost-free.",
+        "url": "https://www.lib.umd.edu/visit/tech/makerspace"
+      }
+    },
+    {
+      "text": "Library 3D printing is free to UMD students, staff and faculty.",
+      "quote": {
+        "text": "3D printing services are free to students, staff, and faculty at the University of Maryland.",
+        "url": "https://umd.libanswers.com/faq/66468"
+      }
+    },
+    {
+      "text": "Only people with an active UMD affiliation can use it; alumni cannot.",
+      "quote": {
+        "text": "The John and Stella Graves Makerspace is only open to all students, staff, and faculty with an active affiliation with the University of Maryland.",
+        "url": "https://www.lib.umd.edu/visit/tech/makerspace/makerspace-policies"
+      }
+    },
+    {
+      "text": "Training is required before using the equipment.",
+      "quote": {
+        "text": "Patrons must receive the appropriate training before making use of the Makerspace’s technology.",
+        "url": "https://www.lib.umd.edu/visit/tech/makerspace/makerspace-policies"
+      }
+    },
+    {
+      "text": "How to start: finish the online training module, then book project time on the Makerspace website.",
+      "quote": {
+        "text": "Patrons must complete the online training module in the JSG Makerspace's ELMS-Canvas page.",
+        "url": "https://umd.libanswers.com/faq/66468"
+      }
+    },
+    {
+      "text": "Print time is capped at 12 hours per person per day.",
+      "quote": {
+        "text": "Each patron is allowed no more than 12 hours daily of printer use (see Pruxa XL policies for its specific guidelines).",
+        "url": "https://www.lib.umd.edu/visit/tech/makerspace/makerspace-policies"
+      }
+    },
+    {
+      "text": "Non-PLA filament needs staff approval and only PLA may run overnight.",
+      "quote": {
+        "text": "Prints in filaments other than PLA need to be approved by Makerspace staff prior to use.",
+        "url": "https://www.lib.umd.edu/visit/tech/makerspace/makerspace-policies"
+      }
+    },
+    {
+      "text": "Items made to sell for profit are not allowed.",
+      "quote": {
+        "text": "Are created with the intent to sell for profit",
+        "url": "https://www.lib.umd.edu/visit/tech/makerspace/makerspace-policies"
+      }
+    },
+    {
+      "text": "Laser and vinyl cutting use booked project time, with Glowforge Proofgrade material provided.",
+      "quote": {
+        "text": "We provide Glowforge’s Proofgrade and other materials for patrons to use on the glowforge and vinyl cutter.",
+        "url": "https://www.lib.umd.edu/visit/tech/makerspace/makerspace-policies"
+      }
+    },
+    {
+      "text": "Location: first floor of the STEM Library in Kirwan Hall.",
+      "quote": {
+        "text": "Library 3D Printing is now run out of the John and Stella Graves Makerspace located on the first floor of the STEM Library in Kirwan Hall.",
+        "url": "https://umd.libanswers.com/faq/66468"
+      }
+    }
+  ],
+  "url": "https://www.lib.umd.edu/visit/tech/makerspace",
+  "pages": [
+    {
+      "url": "https://www.lib.umd.edu/visit/tech/makerspace",
+      "result": "read"
+    },
+    {
+      "url": "https://umd.libanswers.com/faq/66468",
+      "result": "read"
+    },
+    {
+      "url": "https://www.lib.umd.edu/visit/tech/makerspace/makerspace-policies",
+      "result": "read"
+    }
+  ]
+}

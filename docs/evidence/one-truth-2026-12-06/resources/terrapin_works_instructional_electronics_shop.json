@@ -1,0 +1,69 @@
+{
+  "id": "terrapin_works_instructional_electronics_shop",
+  "name": "Terrapin Works Instructional Electronics Shop",
+  "office": "Terrapin Works, Clark School of Engineering",
+  "categories": [
+    "equipment"
+  ],
+  "price": "free",
+  "summary": "Free walk-in electronics benches with oscilloscopes, power supplies and soldering stations, open weekdays 2 to 7 pm after safety training. Clark Hall 1115.",
+  "facts": [
+    {
+      "text": "Free access to basic electronics tools.",
+      "quote": {
+        "text": "providing free access to basic electronics tools and equipment for completing projects.",
+        "url": "https://terrapinworks.umd.edu/facilities/instructional-electronics-shop"
+      }
+    },
+    {
+      "text": "Open to all students and researchers.",
+      "quote": {
+        "text": "The Instructional Electronics Shop (IES) is an open-access electronics shop available to all students and researchers",
+        "url": "https://terrapinworks.umd.edu/facilities/instructional-electronics-shop"
+      }
+    },
+    {
+      "text": "Join the TW Canvas course and finish safety training first.",
+      "quote": {
+        "text": "To begin using the shop, please join the TW Canvas course and complete the safety training along with the \"IES Basics\" and \"Soldering\" modules.",
+        "url": "https://terrapinworks.umd.edu/facilities/instructional-electronics-shop"
+      }
+    },
+    {
+      "text": "Walk-ins weekdays 2 pm to 7 pm.",
+      "quote": {
+        "text": "The IES is open from 2 pm-7 pm Weekdays unless we are running a workshop, walk-ins are encouraged.",
+        "url": "https://terrapinworks.umd.edu/facilities/instructional-electronics-shop"
+      }
+    },
+    {
+      "text": "The pricing page confirms electronics shop use is free.",
+      "quote": {
+        "text": "Use of our electronics equipment in the Instructional Electronics Shop is FREE!",
+        "url": "https://terrapinworks.umd.edu/pricing"
+      }
+    },
+    {
+      "text": "Location: Clark Hall room 1115.",
+      "quote": {
+        "text": "Instructional Electronics Shop (IES) – An open-access electronics lab with oscilloscopes, power supplies, waveform generators, and soldering stations in Clark Hall Room 1115.",
+        "url": "https://innovate.umd.edu/node/91"
+      }
+    }
+  ],
+  "url": "https://terrapinworks.umd.edu/facilities/instructional-electronics-shop",
+  "pages": [
+    {
+      "url": "https://terrapinworks.umd.edu/facilities/instructional-electronics-shop",
+      "result": "read"
+    },
+    {
+      "url": "https://terrapinworks.umd.edu/pricing",
+      "result": "read"
+    },
+    {
+      "url": "https://innovate.umd.edu/node/91",
+      "result": "read"
+    }
+  ]
+}

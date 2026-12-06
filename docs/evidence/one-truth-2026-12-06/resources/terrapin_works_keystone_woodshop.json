@@ -1,0 +1,66 @@
+{
+  "id": "terrapin_works_keystone_woodshop",
+  "name": "Terrapin Works Keystone Woodshop",
+  "office": "Terrapin Works, Clark School of Engineering",
+  "categories": [
+    "prototyping_fabrication",
+    "equipment"
+  ],
+  "price": "free",
+  "summary": "Free woodshop for UMD students, faculty and staff after safety training, including the CNC router. Reserve a time. J.M. Patterson Building room 1210.",
+  "facts": [
+    {
+      "text": "No cost for any woodshop equipment, including the CNC router.",
+      "quote": {
+        "text": "There is no associated cost for any of our equipment, including the CNC Router.",
+        "url": "https://terrapinworks.umd.edu/pricing"
+      }
+    },
+    {
+      "text": "Open to UMD students, faculty and staff, not external users.",
+      "quote": {
+        "text": "Note: The woodshop is open to the University Students, Faculty, and Staff but not for external users.",
+        "url": "https://terrapinworks.umd.edu/facilities/keystone-woodshop"
+      }
+    },
+    {
+      "text": "Safety training is required before using equipment.",
+      "quote": {
+        "text": "Attend safety training sessions before using any equipment-Reserve Trainings here",
+        "url": "https://terrapinworks.umd.edu/facilities/keystone-woodshop"
+      }
+    },
+    {
+      "text": "No prior experience is needed.",
+      "quote": {
+        "text": "No prior experience is necessary to start training and working in the woodshop.",
+        "url": "https://terrapinworks.umd.edu/facilities/keystone-woodshop"
+      }
+    },
+    {
+      "text": "Wood only; metal and plastic are not approved materials.",
+      "quote": {
+        "text": "Using unapproved materials (metal, plastic, etc.) If unsure talk to staff",
+        "url": "https://terrapinworks.umd.edu/facilities/keystone-woodshop"
+      }
+    },
+    {
+      "text": "Location.",
+      "quote": {
+        "text": "J.M. Patterson Building (JMP) Room 1210",
+        "url": "https://terrapinworks.umd.edu/facilities/keystone-woodshop"
+      }
+    }
+  ],
+  "url": "https://terrapinworks.umd.edu/facilities/keystone-woodshop",
+  "pages": [
+    {
+      "url": "https://terrapinworks.umd.edu/facilities/keystone-woodshop",
+      "result": "read"
+    },
+    {
+      "url": "https://terrapinworks.umd.edu/pricing",
+      "result": "read"
+    }
+  ]
+}

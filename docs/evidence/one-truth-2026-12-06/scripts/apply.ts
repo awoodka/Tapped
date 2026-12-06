@@ -48,13 +48,28 @@ for (const file of files("resolutions")) {
   resolutions.push({ discrepancy_id: d.id, truth: r.truth, quote: winner, policy: r.policy, why: r.why, overruled });
 }
 
+// The data agent reviews every resource file: resources-review.json drops a resource, rewrites its summary or a fact
+// whose text says more than its quote, drops a fact, or adds one. A resource the review doesn't mention is refused.
+type FactEdit = { text: string } | `drop: ${string}`;
+interface ResourceReview { keep?: string; drop?: string; summary?: string; facts?: Record<string, FactEdit>; add?: ResourceFile["facts"] }
+const review = json<Record<string, ResourceReview>>(join(HERE, "resources-review.json"));
 const resources: Resource[] = [];
+const droppedResources: string[] = [];
 for (const file of files("resources")) {
   const r = json<ResourceFile>(join(HERE, "resources", file));
+  const rv = review[r.id];
+  if (!rv) throw new Error(`resource ${r.id} has no entry in resources-review.json`);
+  if (rv.drop) { droppedResources.push(r.id); continue; }
+  for (const i of Object.keys(rv.facts ?? {})) if (!r.facts[Number(i)]) throw new Error(`review of ${r.id} names fact ${i}, which does not exist`);
   const facts = [];
-  for (const f of r.facts) facts.push({ text: f.text, quote: await quote(f.quote.text, f.quote.url, `resource ${r.id}`) });
-  resources.push({ id: r.id, name: r.name, office: r.office, categories: r.categories, price: r.price, summary: r.summary, facts, url: r.url });
+  for (const [i, f] of [...r.facts.entries(), ...(rv.add ?? []).map((a, j) => [r.facts.length + j, a] as const)]) {
+    const edit = rv.facts?.[String(i)];
+    if (typeof edit === "string") continue;
+    facts.push({ text: edit?.text ?? f.text, quote: await quote(f.quote.text, f.quote.url, `resource ${r.id}`) });
+  }
+  resources.push({ id: r.id, name: r.name, office: r.office, categories: r.categories, price: r.price, summary: rv.summary ?? r.summary, facts, url: r.url });
 }
+for (const id of Object.keys(review)) if (id !== "_about" && !resources.some((r) => r.id === id) && !droppedResources.includes(id)) throw new Error(`resources-review.json names ${id}, which has no resource file`);
 
 writeFileSync(`${OUT}.json`, JSON.stringify({ resolutions, resources } satisfies Fragment, null, 2) + "\n");
 writeFileSync(`${OUT}.ts`, `import { readFileSync } from "node:fs";
@@ -73,4 +88,4 @@ Conflicts between official sources settled into one answer, per Alex: "I need th
 | --- | --- | --- | --- |
 ${[...newPages.entries()].map(([url, use]) => `| ${READ_ON} | [${esc(titles.get(url)!)}](${url}) | ${esc(use)} | Read with \`pipeline/read\`. |`).join("\n")}
 `);
-console.log(JSON.stringify({ resolutions: resolutions.length, resources: resources.length, new_pages: newPages.size, skipped }));
+console.log(JSON.stringify({ resolutions: resolutions.length, resources: resources.length, dropped_resources: droppedResources, facts: resources.reduce((n, r) => n + r.facts.length, 0), new_pages: newPages.size, skipped }));

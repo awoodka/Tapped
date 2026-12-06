@@ -1,0 +1,108 @@
+{
+  "id": "terrapin_works_basic_3d_printing",
+  "name": "Terrapin Works Basic 3D Printing",
+  "office": "Terrapin Works, Clark School of Engineering",
+  "categories": [
+    "three_d_printing"
+  ],
+  "price": "paid",
+  "summary": "Staff-run print service: PLA is 10 cents per gram, ABS and PETG 20 cents, flexible filament 30 cents, plus 6% Maryland sales tax. Pick up at Clark Hall 2123.",
+  "facts": [
+    {
+      "text": "PLA costs 10 cents per gram.",
+      "quote": {
+        "text": "10¢/g: PLA",
+        "url": "https://terrapinworks.umd.edu/pricing"
+      }
+    },
+    {
+      "text": "ABS, PETG and Polysmooth cost 20 cents per gram.",
+      "quote": {
+        "text": "20¢/g: ABS, PETG, Polysmooth",
+        "url": "https://terrapinworks.umd.edu/pricing"
+      }
+    },
+    {
+      "text": "Flexible filament costs 30 cents per gram.",
+      "quote": {
+        "text": "30¢/g: Flexible Filament (NinjaFlex, SemiFlex, Cheetah)",
+        "url": "https://terrapinworks.umd.edu/pricing"
+      }
+    },
+    {
+      "text": "The FAQ gives the basic print range.",
+      "quote": {
+        "text": "$0.10 - $0.20 per gram.",
+        "url": "https://terrapinworks.umd.edu/about/faq"
+      }
+    },
+    {
+      "text": "Prints are subject to 6% Maryland sales tax unless paid by Worktag.",
+      "quote": {
+        "text": "Purchases of goods (3D prints, etc.) are subject to Maryland’s 6% sales tax.",
+        "url": "https://terrapinworks.umd.edu/pricing"
+      }
+    },
+    {
+      "text": "UMD students get a payment account automatically and sign in with UMD credentials.",
+      "quote": {
+        "text": "UMD student, faculty and staff are automatically granted an account and can sign in using their UMD SSO credentials.",
+        "url": "https://terrapinworks.umd.edu/pricing"
+      }
+    },
+    {
+      "text": "The service is aimed at hobby projects, prototypes and course work, and is open to all customers.",
+      "quote": {
+        "text": "We recommend Basic 3D Prints to anyone who is working on hobby projects, prototypes, course deliverables, or new to the 3D printing scene.",
+        "url": "https://terrapinworks.umd.edu/node/1312"
+      }
+    },
+    {
+      "text": "AFL manufacturing services are open to all customers.",
+      "quote": {
+        "text": "AFL manufacturing services are available to all customers, any self service tools including the computers and handtools are for UMD students, faculty and staff only.",
+        "url": "https://terrapinworks.umd.edu/facilities/advanced-fabrication-lab"
+      }
+    },
+    {
+      "text": "Order online through PaperCut with a .stl file.",
+      "quote": {
+        "text": "Have a 3D file of type .stl ready. Printables and Thingiverse are good sources of files and inspiration.",
+        "url": "https://terrapinworks.umd.edu/node/1312"
+      }
+    },
+    {
+      "text": "Pick up at the Advanced Fabrication Lab, Clark Hall room 2123.",
+      "quote": {
+        "text": "You can pick up your prints in the Advanced Fabricaion Lab (AFL) located at AJC 2123.",
+        "url": "https://terrapinworks.umd.edu/node/1312"
+      }
+    },
+    {
+      "text": "The Basic 3D printing page says the Rapid Prototyping Center prints free for trained users who run prints themselves. It does not say this applies to the paid Basic service above.",
+      "quote": {
+        "text": "The Rapid Prototyping Center offers free 3D printing for users who get trained and run the prints themselves.",
+        "url": "https://terrapinworks.umd.edu/node/1312"
+      }
+    }
+  ],
+  "url": "https://terrapinworks.umd.edu/services/basic-3d-printing",
+  "pages": [
+    {
+      "url": "https://terrapinworks.umd.edu/pricing",
+      "result": "read"
+    },
+    {
+      "url": "https://terrapinworks.umd.edu/about/faq",
+      "result": "read"
+    },
+    {
+      "url": "https://terrapinworks.umd.edu/node/1312",
+      "result": "read"
+    },
+    {
+      "url": "https://terrapinworks.umd.edu/facilities/advanced-fabrication-lab",
+      "result": "read"
+    }
+  ]
+}

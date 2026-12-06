@@ -1,0 +1,148 @@
+{
+  "_about": "Data agent's review of resources/, 2026-12-06. Each statement must say only what its quote says. apply.ts applies these edits; the agent's raw files stay as written.",
+  "architecture_fab_lab": {
+    "drop": "Training happens only through coursework in the first architecture studio, so the page gives students outside architecture no way in, and the price rate is not stated."
+  },
+  "cs_google_cloud_education_credits": {
+    "drop": "The page states two different limits in one paragraph (up to $1000 a year, and a $150 total including the initial credits), the form is titled 'Education Grants for CS', and the page has no date. Not reliable enough to tell a student."
+  },
+  "terpware": {
+    "drop": "The catalog page states no price, and the free claim came from a 2013 news story. Titles with a stated price or license have their own entries."
+  },
+  "terrapin_works_ai_makerspace": {
+    "drop": "No price is stated (the 'price' fact's quote is about staff help), and running models locally on campus does not replace a cost category Tapped tracks."
+  },
+  "jsg_makerspace": {
+    "summary": "Free 3D printing, laser cutting and vinyl cutting for current UMD students, staff and faculty after an online training module. First floor of the STEM Library in Kirwan Hall.",
+    "facts": {
+      "4": {
+        "text": "Before using it, complete the online training module on the JSG Makerspace's ELMS-Canvas page."
+      },
+      "6": {
+        "text": "Prints in filament other than PLA need staff approval first."
+      },
+      "7": {
+        "text": "The makerspace does not allow prints created with the intent to sell for profit."
+      },
+      "8": {
+        "text": "The makerspace provides Glowforge Proofgrade and other materials for its Glowforge laser and vinyl cutter."
+      }
+    }
+  },
+  "singh_sandbox_makerspace": {
+    "summary": "Student makerspace with 3D printers, free within reason while you are learning a tool. For big projects, bring your own material. Open to the whole UMD community. Iribe Center 1231.",
+    "facts": {
+      "0": {
+        "text": "Using the Sandbox is free while you are learning a tool."
+      },
+      "2": {
+        "text": "Open to the whole UMD community, undergraduates included."
+      },
+      "4": {
+        "text": "Complete the steps on the Sandbox's Getting Started page before using its tools."
+      }
+    },
+    "add": [
+      {
+        "text": "Free use is within reason, at the manager's discretion.",
+        "quote": {
+          "text": "*within reason, subject to the Manager’s discretion",
+          "url": "https://www.sandbox.umd.edu/faqs"
+        }
+      }
+    ]
+  },
+  "terpware_autodesk": {
+    "summary": "Free Autodesk software for learning, for UMD students, faculty and staff, on university or personal computers, through TERPware.",
+    "facts": {
+      "2": {
+        "text": "On Autodesk's site, select the free software you want."
+      }
+    }
+  },
+  "terpware_matlab": {
+    "summary": "UMD has a campus-wide MATLAB and Simulink license that all students can use on their personal computers. The TERPware page does not state a price."
+  },
+  "terrapin_works_advanced_3d_printing": {
+    "summary": "Staff-run advanced 3D printing at Terrapin Works, open to all customers. The price depends on the machine, and staff estimate each request.",
+    "facts": {
+      "1": "drop: a bare '$104.00' quote doesn't say what it prices",
+      "2": "drop: a bare '$13.50' quote doesn't say what it prices",
+      "3": "drop: a bare '$107.88' quote doesn't say what it prices"
+    }
+  },
+  "terrapin_works_alex_garage": {
+    "summary": "Terrapin Works makerspace in the IDEA Factory for trained UMD students, with 3D printing, laser cutting and a waterjet. Terrapin Works says trained users print free at its Rapid Prototyping Center, whose web address now leads here.",
+    "facts": {
+      "3": {
+        "text": "Open 12 to 5 PM Tuesday, Thursday and Friday, and 1 to 5 PM Monday and Wednesday."
+      },
+      "4": {
+        "text": "Terrapin Works' Basic 3D printing page says its Rapid Prototyping Center prints free, with free filament, for users who get trained and run their own prints. That center's web address now redirects to the ALEx Garage page."
+      }
+    },
+    "add": [
+      {
+        "text": "Location: E.A. Fernandez IDEA Factory, room 1113.",
+        "quote": {
+          "text": "E.A. Fernandez IDEA Factory 1113",
+          "url": "https://terrapinworks.umd.edu/facilities/alex-garage"
+        }
+      }
+    ]
+  },
+  "terrapin_works_basic_3d_printing": {
+    "facts": {
+      "3": "drop: the FAQ's $0.10 to $0.20 range leaves out the 30 cent flexible filament on the pricing page, which governs",
+      "4": {
+        "text": "3D prints are subject to Maryland's 6% sales tax."
+      },
+      "5": {
+        "text": "UMD students get an account automatically and sign in with their UMD credentials."
+      },
+      "6": {
+        "text": "Terrapin Works recommends Basic 3D Prints for hobby projects, prototypes, course work and people new to 3D printing."
+      },
+      "8": {
+        "text": "Have a .stl file ready to order."
+      }
+    }
+  },
+  "terrapin_works_instructional_fabrication_lab": {
+    "summary": "Free training and free use of manual metalworking machines for UMD students once trained, while the lab is staffed. No CNC or waterjet training. You supply the material. Clark Hall 1119.",
+    "facts": {
+      "4": {
+        "text": "Students can run most hand-operated metalworking machines themselves after training (not CNC); reserving equipment is required."
+      },
+      "5": "drop: the bare '$45.00/hr' quote appears for several machines on the page",
+      "7": "drop: the quote is the heading 'Equipment Training'"
+    }
+  },
+  "terrapin_works_keystone_woodshop": {
+    "summary": "Free woodshop, including the CNC router, for UMD students, faculty and staff after safety training. No experience needed. J.M. Patterson Building room 1210.",
+    "facts": {
+      "4": {
+        "text": "Metal and plastic are not approved materials in the woodshop; ask staff if unsure."
+      },
+      "5": {
+        "text": "Location: J.M. Patterson Building room 1210."
+      }
+    }
+  },
+  "terrapin_works_laser_cutting": {
+    "summary": "Students can book Terrapin Works' Epilog laser cutter at an hourly rate the page doesn't state. PaperCut gives a cost estimate before you cut."
+  },
+  "terrapin_works_pcb_prototyping": {
+    "facts": {
+      "1": {
+        "text": "The Electrical Prototyping Lab has equipment for student use."
+      }
+    }
+  },
+  "terpware_solidworks": {
+    "keep": "each statement matches its quote"
+  },
+  "terrapin_works_instructional_electronics_shop": {
+    "keep": "each statement matches its quote"
+  }
+}

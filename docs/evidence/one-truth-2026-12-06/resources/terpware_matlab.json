@@ -1,0 +1,33 @@
+{
+  "id": "terpware_matlab",
+  "name": "TERPware: MATLAB for Students",
+  "office": "Division of IT / Engineering IT",
+  "categories": [
+    "software_subscription"
+  ],
+  "price": "not_stated",
+  "summary": "UMD has a campus-wide MATLAB license that students can use on personal computers. The page does not state a price. Sign in to TERPware to get it.",
+  "facts": [
+    {
+      "text": "Campus-wide license; all students can use it on personal computers.",
+      "quote": {
+        "text": "The University of Maryland has a campus-wide license that provides access to MATLAB, Simulink, and a variety of add-on products. All faculty, researchers, and students can use MATLAB on their personal computers and laptops.",
+        "url": "https://terpware.umd.edu/Windows/Title/1849"
+      }
+    },
+    {
+      "text": "Access is verified through a university account.",
+      "quote": {
+        "text": "User will be prompted to verify university account upon license expiration.",
+        "url": "https://terpware.umd.edu/Windows/Title/1849"
+      }
+    }
+  ],
+  "url": "https://terpware.umd.edu/Windows/Title/1849",
+  "pages": [
+    {
+      "url": "https://terpware.umd.edu/Windows/Title/1849",
+      "result": "read"
+    }
+  ]
+}

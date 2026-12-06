@@ -1,0 +1,62 @@
+{
+  "id": "architecture_fab_lab",
+  "name": "Architecture Fab Lab",
+  "office": "School of Architecture, Planning and Preservation",
+  "categories": [
+    "three_d_printing",
+    "prototyping_fabrication"
+  ],
+  "price": "paid",
+  "summary": "Prusa 3D printing priced by material use only (rate not stated), plus laser engravers and a CNC shop. Training comes through architecture studio coursework. Campus Drive.",
+  "facts": [
+    {
+      "text": "3D prints are priced by material use only; no rate is stated.",
+      "quote": {
+        "text": "3D Prints are processed by MAPP Fab Lab Staff and are priced based on material use only.",
+        "url": "https://arch.umd.edu/student-experience/spaces-and-studio/fab-lab"
+      }
+    },
+    {
+      "text": "Training is required and happens in the first architecture studio, so access for non-architecture students is not stated.",
+      "quote": {
+        "text": "Training is required before you are able to use the Fab Lab facilities. Training happens via coursework in your first architecture studio on campus.",
+        "url": "https://arch.umd.edu/student-experience/spaces-and-studio/fab-lab"
+      }
+    },
+    {
+      "text": "Equipment: four laser engravers and six Prusa 3D printers.",
+      "quote": {
+        "text": "(6) Prusa MK4/MK4S 3D Printers",
+        "url": "https://arch.umd.edu/student-experience/spaces-and-studio/fab-lab"
+      }
+    },
+    {
+      "text": "Bring a .stl file on a USB drive; no emailed files.",
+      "quote": {
+        "text": "Students interested in 3D Printing should prepare a .stl file and bring it to the lab on a USB Flash Drive.",
+        "url": "https://arch.umd.edu/student-experience/spaces-and-studio/fab-lab"
+      }
+    },
+    {
+      "text": "Laser cutters are first come, first served; laser price is not stated.",
+      "quote": {
+        "text": "All laser cutters are first come, first served.",
+        "url": "https://arch.umd.edu/student-experience/spaces-and-studio/fab-lab"
+      }
+    },
+    {
+      "text": "Location.",
+      "quote": {
+        "text": "3835 Campus Drive, College Park, MD 20742",
+        "url": "https://arch.umd.edu/student-experience/spaces-and-studio/fab-lab"
+      }
+    }
+  ],
+  "url": "https://arch.umd.edu/student-experience/spaces-and-studio/fab-lab",
+  "pages": [
+    {
+      "url": "https://arch.umd.edu/student-experience/spaces-and-studio/fab-lab",
+      "result": "read"
+    }
+  ]
+}

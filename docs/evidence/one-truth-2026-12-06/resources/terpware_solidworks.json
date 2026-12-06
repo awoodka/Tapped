@@ -1,0 +1,33 @@
+{
+  "id": "terpware_solidworks",
+  "name": "TERPware: SolidWorks Student Access License",
+  "office": "Division of IT / Engineering IT",
+  "categories": [
+    "software_subscription"
+  ],
+  "price": "not_stated",
+  "summary": "SolidWorks student license for UMD engineering students only, installable on personal machines. The page does not state a price.",
+  "facts": [
+    {
+      "text": "Limited to UMD engineering students; installable on individually owned machines.",
+      "quote": {
+        "text": "Engineering students of the University of Maryland College Park (UMD) only. This can be installed on machines that are owned by the individual.",
+        "url": "https://terpware.umd.edu/Windows/Title/3560"
+      }
+    },
+    {
+      "text": "Access is by sign-in on TERPware.",
+      "quote": {
+        "text": "Sign in for access",
+        "url": "https://terpware.umd.edu/Windows/Title/3560"
+      }
+    }
+  ],
+  "url": "https://terpware.umd.edu/Windows/Title/3560",
+  "pages": [
+    {
+      "url": "https://terpware.umd.edu/Windows/Title/3560",
+      "result": "read"
+    }
+  ]
+}
