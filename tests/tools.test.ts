@@ -80,7 +80,8 @@ test("the index marks which funds Tapped judges and which are listed only", asyn
   const line = (id: string) => lines.find((l) => l.startsWith(`${id}|`))!;
   assert.match(line("dingman_efund"), /^dingman_efund\|Dingman E-Fund\|UMD\|grant\|\$250 to \$1,000\|judged by Tapped\|\S/);
   assert.match(line("hatchery"), /\|listed only\|\S/);
-  assert.match(line("solo_grants"), /\|External\|.*\|rules on file, not judged\|\S/);
+  assert.match(line("solo_grants"), /\|External\|.*\|judged if outside on\|\S/);
+  assert.match(line("pitch_dingman"), /\|prize\|.*\|rules on file, not judged\|\S/);
 });
 
 test("each index line names the fund's kind after its level, in words", async () => {
@@ -301,8 +302,8 @@ test("a grey line never asks a question whose answer couldn't let its fund pay f
   const r = await call("plan_funding", { costs: noTeam.costs, team: {} });
   const lines = (r.structuredContent as unknown as PathContent).lines;
   const summer = lines.find((l) => l.item === "Summer in SF")!;
-  assert.equal(summer.fund_id, "pitch_dingman");
-  assert.deepEqual(summer.missing, ["enrolled_umd"]);
+  assert.equal(summer.verdict, "unknown");
+  assert.deepEqual(summer.missing, [], "no UMD fund that pays costs covers travel, so no answer helps");
   const hosting = lines.find((l) => l.item.startsWith("Hosting"))!;
   assert.equal(hosting.fund_id, "dingman_efund");
   assert.deepEqual(hosting.missing, ["startup"]);

@@ -52,6 +52,7 @@ test("a covered cost goes green on the fund with the soonest deadline, quoting i
       missing: [],
       office_id: "office_alpha",
       discrepancy_ids: [],
+      outside_umd: false,
     },
   ]);
   assert.deepEqual(result.do_this_first, { step: "Apply to Alpha Fund for Motor boards", date: "2026-12-15" });
@@ -243,6 +244,7 @@ test("not_combined_with bans a second fund across the whole plan", () => {
     missing: [],
     office_id: "office_beta",
     discrepancy_ids: [],
+    outside_umd: false,
   });
 });
 
@@ -355,7 +357,7 @@ test("lead time counts from the fund's next deadline, not from as_of", () => {
   assert.equal(verdictFor("2026-12-22", rolling), "pass");
 });
 
-// Funds from outside UMD: one person applies personally, so they ride beside a line and never decide it.
+// Funds from outside UMD: one person applies personally, so they count only when the student turns them on.
 const quote = (text: string) => ({ text, url: "https://example.org/fixture/solo", page_title: "Fixture solo page", verified_on: "2026-11-20" });
 const soloFund: Fund = {
   id: "fund_solo",
@@ -402,7 +404,7 @@ const soloRules: Rule[] = [
 ];
 const solo: Dataset = { ...ds, funds: [...ds.funds, soloFund], rules: [...ds.rules, ...soloRules] };
 
-test("a fund from outside UMD is never judged: no verdict, total, first step, equity flag, note or judgment changes", () => {
+test("with outside funds off, as by default, a fund from outside UMD changes no verdict, total, first step, equity flag, note or judgment", () => {
   const costs = [
     cost({ id: "a", amount: 700 }),
     cost({ id: "b", category: "travel", amount: 200 }),
@@ -413,6 +415,7 @@ test("a fund from outside UMD is never judged: no verdict, total, first step, eq
   ];
   for (const as_of of [AS_OF, "2026-12-16"]) {
     assert.deepEqual(run(costs, as_of, TEAM, solo), run(costs, as_of), `as_of ${as_of}`);
+    assert.deepEqual(plan(solo, { costs, team: TEAM, as_of, include_outside: false }), run(costs, as_of), `as_of ${as_of}, off`);
   }
   const { result } = run(costs, AS_OF, TEAM, solo);
   assert.ok(!result.notes.some((n) => n.rule_id === "solo_note"));
@@ -425,4 +428,38 @@ test("an encoded fund from outside UMD does not use up a UMD fund's cap or trigg
   const { result } = run(both, AS_OF, TEAM, alphaAndSolo);
   assert.deepEqual(result.lines.map((l) => l.verdict), ["pass", "fail"]);
   assert.equal(result.total_covered, 700);
+});
+
+test("with outside funds on, a fund from outside UMD pays only a not-yet-bought line no UMD fund pays, and the total says how much", () => {
+  const costs = [
+    cost({ id: "a", amount: 700 }),
+    cost({ id: "b", amount: 500, vendor_country: "DE" }),
+    cost({ id: "c", bought: true }),
+    cost({ id: "d", category: "travel", amount: 200 }),
+    cost({ id: "e", amount: 200, vendor_country: "DE", bought: null }),
+  ];
+  const off = run(costs, AS_OF, TEAM, solo).result;
+  const on = plan(solo, { costs, team: TEAM, as_of: AS_OF, include_outside: true }).result;
+  assert.deepEqual(
+    on.lines.map((l) => [l.cost_id, l.verdict, l.fund_id, l.outside_umd]),
+    [
+      ["a", "pass", "fund_alpha", false],
+      ["b", "pass", "fund_solo", true],
+      ["c", "fail", "fund_alpha", false],
+      ["d", "fail", "fund_beta", false],
+      ["e", "fail", "fund_beta", false],
+    ],
+  );
+  assert.deepEqual([off.total_covered, off.outside_covered, off.include_outside], [700, 0, false]);
+  assert.deepEqual([on.total_covered, on.outside_covered, on.include_outside], [1200, 500, true]);
+  for (const i of [0, 2, 3, 4]) assert.deepEqual(on.lines[i], off.lines[i], `line ${costs[i].id} keeps its UMD story`);
+});
+
+test("a prize or a stipend never decides a line, even with a rule that covers it", () => {
+  for (const kind of ["prize", "stipend"] as const) {
+    const data: Dataset = { ...ds, funds: ds.funds.map((f) => (f.id === "fund_alpha" ? { ...f, kind } : f)) };
+    const { result, judgments } = run([cost()], AS_OF, TEAM, data);
+    assert.equal(result.lines[0].fund_id, "fund_beta", kind);
+    assert.ok(!judgments.c1.some((j) => j.fund_id === "fund_alpha"), kind);
+  }
 });

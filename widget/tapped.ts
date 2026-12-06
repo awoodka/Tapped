@@ -1,10 +1,10 @@
 import { App } from "@modelcontextprotocol/ext-apps";
 import type { CostLine, TeamFact, Verdict } from "../schema/types.ts";
 import type { PlanLine, Team } from "../server/engine/types.ts";
-import { lineText } from "../server/line-text.ts";
+import { lineText, outsideText } from "../server/line-text.ts";
 import type { OfficeDraft, PathContent, WidgetMeta } from "../server/tool-types.ts";
 
-type Draft = { costs: CostLine[]; team: Team; as_of: string };
+type Draft = { costs: CostLine[]; team: Team; as_of: string; include_outside: boolean };
 type OfficeAsk = { status: "loading" } | { status: "ready"; draft: OfficeDraft } | { status: "error"; message: string };
 type PathState = {
   kind: "path";
@@ -126,14 +126,14 @@ function fromResult(result: ToolResult, carry?: Carry): State {
     if (state.kind !== "loading") return { ...state, busy: false, error: text || "Tapped could not read that result." };
     return { kind: "loading" };
   }
-  const draft: Draft = { costs: structuredClone(meta.costs), team: { ...meta.team }, as_of: sc.as_of };
+  const draft: Draft = { costs: structuredClone(meta.costs), team: { ...meta.team }, as_of: sc.as_of, include_outside: sc.include_outside === true };
   // A chat saved before the confirm stage was removed re-renders its old result here: show it as the edit view.
   if (!sc.lines) return { kind: "edit", draft, meta, busy: false, error: null, back: null };
   const plan = sc as PathContent;
   const known = (id: string | null | undefined) => (id && plan.lines.some((l) => l.cost_id === id) ? id : null);
   return {
     kind: "path",
-    draft: carry ? { ...carry.draft, as_of: plan.as_of } : draft,
+    draft: carry ? { ...carry.draft, as_of: plan.as_of, include_outside: plan.include_outside === true } : draft,
     meta,
     plan,
     busy: false,
@@ -413,7 +413,7 @@ function detail(l: PlanLine, s: PathState, owned: Primary["act"] | null = null):
         .join("")}</div>`,
     )
     .join("");
-  const facts = [fact("Fund", esc(l.fund_name ?? "None encoded"))];
+  const facts = [fact("Fund", esc(l.fund_name ? `${l.fund_name}${l.outside_umd ? ", from outside UMD. You apply personally." : ""}` : "None encoded"))];
   if (l.verdict === "pass" || (l.verdict === "unknown" && l.deadline)) {
     facts.push(
       fact(
@@ -451,7 +451,9 @@ function detail(l: PlanLine, s: PathState, owned: Primary["act"] | null = null):
 
 function lineRow(l: PlanLine, s: PathState, on: boolean): string {
   const reason =
-    l.verdict === "pass" ? `${l.fund_name ?? "Covered"} · ${l.deadline ? `apply by ${shortDate(l.deadline.date)}` : "rolling"}` : l.message;
+    l.verdict === "pass"
+      ? `${l.fund_name ?? "Covered"} · ${l.outside_umd ? "outside UMD · " : ""}${l.deadline ? `apply by ${shortDate(l.deadline.date)}` : "rolling"}`
+      : l.message;
   const accordion = layout() === "inline" && !display.canFullscreen;
   return `<button class="line${on ? " on" : ""}" data-act="select" data-id="${esc(l.cost_id)}" data-verdict="${l.verdict}" data-fk="row:${esc(l.cost_id)}"${
     on ? ` aria-current="true"` : ""
@@ -467,7 +469,8 @@ function totalAndBar(p: PathContent): string {
   const share = (n: number) => (p.total > 0 ? Math.min(100, (n / p.total) * 100).toFixed(2) : "0");
   const red = sum("fail");
   const grey = sum("unknown");
-  return `<div class="total"><strong>${money(p.total_covered)} of ${money(p.total)}</strong> covered so far${p.takes_equity ? "" : ", no equity"}</div>
+  const outside = p.outside_covered > 0 ? `, ${money(p.outside_covered)} from outside UMD` : "";
+  return `<div class="total"><strong>${money(p.total_covered)} of ${money(p.total)}</strong> covered so far${outside}${p.takes_equity ? "" : ", no equity"}</div>
     <div class="cov" role="img" aria-label="${money(p.total_covered)} covered, ${money(red)} not covered, ${money(grey)} unknown, of ${money(p.total)}"><i class="g" style="width:${share(
       p.total_covered,
     )}%"></i><i class="r" style="width:${share(red)}%"></i><i class="u" style="width:${share(grey)}%"></i></div>`;
@@ -557,6 +560,13 @@ function quickFill(s: PathState): string {
   </div>`;
 }
 
+// Off when a plan opens: money from outside UMD means the student applies personally, so the student decides whether it counts.
+function outsideSwitch(p: PathContent, s: PathState): string {
+  return `<label class="switch small"><input type="checkbox" data-act-change="outside" data-fk="outside"${p.include_outside ? " checked" : ""}${
+    s.busy ? " disabled" : ""
+  }> Include funds from outside UMD</label>`;
+}
+
 function dateControl(p: PathContent, s: PathState, labelled: boolean): string {
   return `<div class="date">${labelled ? `<span class="muted">As of</span>` : ""}
     <button data-act="month" data-dir="-1" data-fk="month-" aria-label="One month earlier"${s.busy ? " disabled" : ""}>‹</button>
@@ -604,6 +614,7 @@ function inlineCard(s: PathState): string {
   return `<div class="path inline">
     ${header(p)}
     ${totalAndBar(p)}
+    ${outsideSwitch(p, s)}
     ${assumedNote(s)}${quickFill(s)}
     ${errBox(s)}
     <div class="lines">${rows}${more > 0 ? `<button class="more" data-act="more">+${more} more</button>` : ""}</div>
@@ -621,6 +632,7 @@ function listPane(s: PathState, selectedId: string | null): string {
   return `${header(p)}
     ${assumptions(s)}
     ${totalAndBar(p)}
+    ${outsideSwitch(p, s)}
     ${quickFill(s)}
     ${dateControl(p, s, true)}
     ${errBox(s)}
@@ -697,6 +709,7 @@ function pathSummary(p: PathContent): string {
   return [
     `Tapped funding path as of ${p.as_of}, decided by Tapped's rules. Explain only from this; do not change any verdict, and do not rewrite it as your own plan, table or totals. If the user sends costs again or changes any, call plan_funding again.`,
     `Covered ${p.total_covered} of ${p.total}.`,
+    outsideText(p),
     p.do_this_first ? `Do this first: ${p.do_this_first.step}${p.do_this_first.date ? ` by ${p.do_this_first.date}` : ""}.` : "",
     ...lines,
   ]
@@ -731,7 +744,7 @@ async function runPlan(draft: Draft, assume: Record<string, string> = {}) {
   };
   set({ ...state, busy: true, error: null });
   try {
-    const result = await callTool("plan_funding", { costs: draft.costs, team: draft.team, as_of: draft.as_of });
+    const result = await callTool("plan_funding", { costs: draft.costs, team: draft.team, as_of: draft.as_of, include_outside: draft.include_outside });
     const next = fromResult(result, carry);
     set(next);
     if (next.kind === "path") tellModel(next);
@@ -945,6 +958,10 @@ root.addEventListener("keydown", (e) => {
 
 root.addEventListener("change", (e) => {
   const el = e.target as HTMLInputElement | HTMLSelectElement;
+  if (el.dataset.actChange === "outside" && state.kind === "path") {
+    runPlan({ ...state.draft, include_outside: (el as HTMLInputElement).checked });
+    return;
+  }
   if (el.dataset.actChange === "as_of" && state.kind === "path" && /^\d{4}-\d{2}-\d{2}$/.test(el.value)) {
     runPlan({ ...state.draft, as_of: el.value });
     return;

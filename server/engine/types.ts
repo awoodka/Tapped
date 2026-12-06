@@ -34,6 +34,7 @@ export interface PlanInput {
   costs: CostLine[];
   team: Team;
   as_of: string;
+  include_outside?: boolean;
 }
 
 export type Judgment =
@@ -74,6 +75,7 @@ export interface PlanLine {
   missing: string[];
   office_id: string | null;
   discrepancy_ids: string[];
+  outside_umd: boolean;
 }
 
 export interface PlanNote {
@@ -88,6 +90,8 @@ export interface PlanResult {
   do_this_first: { step: string; date: string | null } | null;
   total: number;
   total_covered: number;
+  include_outside: boolean;
+  outside_covered: number;
   takes_equity: boolean;
   not_encoded_count: number;
   notes: PlanNote[];

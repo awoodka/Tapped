@@ -7,16 +7,16 @@ import type { Dataset, Judgment, Team } from "./engine/types.ts";
 import { draftOfficeQuestion } from "./tools/office.ts";
 import { fundIdEnum, lookupFunds, lookupOutputSchema } from "./tools/lookup.ts";
 import { normalizeCosts, normalizeTeam, pathOutputSchema, planInputSchema, usedTeamFacts } from "./tools/plan-funding.ts";
-import { lineText } from "./line-text.ts";
+import { lineText, outsideText } from "./line-text.ts";
 import type { AlsoChecked, PathContent, Proof, WidgetMeta } from "./tool-types.ts";
 import { widgetHtml } from "./widget-html.ts";
 
 // ChatGPT keeps a widget's HTML by address, so a new widget needs a new address. The old
 // address keeps answering, with the new HTML, for any chat whose tool list still names it.
 // tests/widget-uri.test.ts fails when the widget source no longer matches this hash.
-export const WIDGET_URI = "ui://tapped/funding-path-v12.html";
-export const WIDGET_SOURCE_HASH = "a8dd11d5193d";
-const OLD_WIDGET_URIS = ["ui://tapped/funding-path-v2.html", "ui://tapped/funding-path-v3.html", "ui://tapped/funding-path-v4.html", "ui://tapped/funding-path-v5.html", "ui://tapped/funding-path-v6.html", "ui://tapped/funding-path-v7.html", "ui://tapped/funding-path-v8.html", "ui://tapped/funding-path-v9.html", "ui://tapped/funding-path-v10.html", "ui://tapped/funding-path-v11.html"];
+export const WIDGET_URI = "ui://tapped/funding-path-v13.html";
+export const WIDGET_SOURCE_HASH = "90ccbd6139c0";
+const OLD_WIDGET_URIS = ["ui://tapped/funding-path-v2.html", "ui://tapped/funding-path-v3.html", "ui://tapped/funding-path-v4.html", "ui://tapped/funding-path-v5.html", "ui://tapped/funding-path-v6.html", "ui://tapped/funding-path-v7.html", "ui://tapped/funding-path-v8.html", "ui://tapped/funding-path-v9.html", "ui://tapped/funding-path-v10.html", "ui://tapped/funding-path-v11.html", "ui://tapped/funding-path-v12.html"];
 
 // Which tool ran and how it ended, never what the builder typed: no items, amounts, questions or team facts.
 const trace = (tool: string, outcome: string) => console.log(`${new Date().toISOString()} ${tool} ${outcome}`);
@@ -76,6 +76,7 @@ function widgetMeta(ctx: ServerContext, teamFacts: TeamFact[], costs: CostLine[]
 function pathText(p: PathContent): string {
   return [
     `Funding path as of ${p.as_of}, decided by Tapped's rules. $${p.total_covered} of $${p.total} covered.`,
+    outsideText(p),
     ...p.lines.map(lineText),
     ...(p.ignored.length ? [`Tapped left out: ${p.ignored.join("; ")}. Say so in one short clause.`] : []),
     "The widget already shows this to the builder. Reply in one or two sentences. Do not restate the verdicts, totals or a table, and never add or change a verdict. Explain a verdict only from its rule and quote.",
@@ -112,10 +113,10 @@ export function createMcpServer(ctx: ServerContext): McpServer {
         "openai/toolInvocation/invoked": "Funding path ready",
       },
     },
-    async ({ costs, team, as_of }) => {
+    async ({ costs, team, as_of, include_outside }) => {
       const cleanCosts = normalizeCosts(costs);
       const cleanTeam = normalizeTeam(teamFacts, team);
-      const out = plan(ds, { costs: cleanCosts.value, team: cleanTeam.value, as_of: as_of ?? ctx.today() });
+      const out = plan(ds, { costs: cleanCosts.value, team: cleanTeam.value, as_of: as_of ?? ctx.today(), include_outside: include_outside === true });
       trace("plan_funding", `${cleanCosts.value.length} costs`);
       const fundName = new Map(ds.funds.map((f) => [f.id, f.name]));
       const also: Record<string, AlsoChecked[]> = {};

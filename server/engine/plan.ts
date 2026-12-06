@@ -44,8 +44,10 @@ function compareDeadlines(a: Deadline, b: Deadline): number {
   return a.date < b.date ? -1 : a.date > b.date ? 1 : 0;
 }
 
-// Only UMD funds that are encoded decide a verdict or a total. Every other fund is listed or looked up, never judged.
-const isUmd = (f: Fund) => f.status === "encoded" && f.level === "umd";
+// A prize pays for winning and a stipend for a person's time, so neither decides a cost.
+const paysCosts = (f: Fund) => f.status === "encoded" && f.kind !== "prize" && f.kind !== "stipend";
+export const isUmd = (f: Fund) => paysCosts(f) && f.level === "umd";
+export const isOutside = (f: Fund) => paysCosts(f) && f.level !== "umd";
 
 // A pass with no open window is a fail. The deadline comes back only with a pass.
 function judgeInWindow(ds: Dataset, cost: CostLine, fund: Fund, team: Team, as_of: string): { j: Judgment; deadline: Deadline } {
@@ -134,6 +136,7 @@ function lineFor(ds: Dataset, cost: CostLine, j: Judgment, deadline: Deadline): 
     office_id: fund.office_id,
     discrepancy_ids:
       j.reason === "conflicting" ? ds.discrepancies.filter((d) => d.fund_id === fund.id).map((d) => d.id) : [],
+    outside_umd: fund.level !== "umd",
   };
   switch (j.reason) {
     case "covered":
@@ -185,6 +188,7 @@ function unjudgedLine(cost: CostLine): PlanLine {
     missing: [],
     office_id: null,
     discrepancy_ids: [],
+    outside_umd: false,
   };
 }
 
@@ -201,18 +205,24 @@ function assertInput({ costs, as_of }: PlanInput) {
 export function plan(ds: Dataset, input: PlanInput): PlanOutput {
   assertInput(input);
   const { costs, team, as_of } = input;
-  const funds = ds.funds.filter(isUmd);
+  const include_outside = input.include_outside === true;
+  const umdCount = ds.funds.filter(isUmd).length;
+  const funds = [...ds.funds.filter(isUmd), ...(include_outside ? ds.funds.filter(isOutside) : [])];
+  const outside = (fi: number) => fi >= umdCount;
 
+  // A fund from outside UMD is offered only for an item not yet bought; a student applies to it personally, before buying.
   const candidates: Candidate[] = [];
-  const judgments: Judgment[][] = costs.map((cost, ci) =>
-    funds.map((fund, fi): Judgment => {
+  const judgments: (Judgment | null)[][] = costs.map((cost, ci) =>
+    funds.map((fund, fi): Judgment | null => {
+      if (outside(fi) && cost.bought !== false) return null;
       const { j, deadline } = judgeInWindow(ds, cost, fund, team, as_of);
       if (j.verdict === "pass") candidates.push({ ci, fi, deadline });
       return j;
     }),
   );
 
-  candidates.sort((a, b) => compareDeadlines(a.deadline, b.deadline) || a.ci - b.ci || a.fi - b.fi);
+  // UMD money first: a fund from outside UMD only takes a line no UMD fund covers.
+  candidates.sort((a, b) => Number(outside(a.fi)) - Number(outside(b.fi)) || compareDeadlines(a.deadline, b.deadline) || a.ci - b.ci || a.fi - b.fi);
 
   const assigned: (Candidate | null)[] = costs.map(() => null);
   const remaining = new Map<string, number>();
@@ -241,12 +251,16 @@ export function plan(ds: Dataset, input: PlanInput): PlanOutput {
 
   const lines = costs.map((cost, ci): PlanLine => {
     const a = assigned[ci];
-    if (a) return lineFor(ds, cost, judgments[ci][a.fi], a.deadline);
+    if (a) return lineFor(ds, cost, judgments[ci][a.fi]!, a.deadline);
+    // An unpaid line tells a UMD fund's story, so turning outside funds on never turns grey to red.
     const score = (j: Judgment) => rank(j, j.reason === "missing_input" ? fitFor(ds, j.fund_id, cost, team, as_of) : "maybe");
     let pick: Judgment | null = null;
-    for (const j of judgments[ci]) if (pick === null || score(j) < score(pick)) pick = j;
+    for (const j of judgments[ci].slice(0, umdCount)) if (j && (pick === null || score(j) < score(pick))) pick = j;
+    // When no answer could let any fund pay, the line asks nothing: no rule covers it.
+    if (pick?.reason === "missing_input" && fitFor(ds, pick.fund_id, cost, team, as_of) === "never") pick = { verdict: "unknown", fund_id: pick.fund_id, reason: "no_rule" };
     return pick ? lineFor(ds, cost, pick, null) : unjudgedLine(cost);
   });
+  const covered = (pick: (fi: number) => boolean) => sumUsd(costs.filter((_, ci) => assigned[ci] !== null && pick(assigned[ci]!.fi)));
 
   return {
     result: {
@@ -254,12 +268,14 @@ export function plan(ds: Dataset, input: PlanInput): PlanOutput {
       lines,
       do_this_first: doThisFirst(ds, costs, funds, assigned, lines),
       total: sumUsd(costs),
-      total_covered: sumUsd(costs.filter((_, ci) => assigned[ci])),
+      total_covered: covered(() => true),
+      include_outside,
+      outside_covered: covered(outside),
       takes_equity: assigned.some((a) => a !== null && funds[a.fi].takes_equity),
       not_encoded_count: ds.funds.filter((f) => f.status === "listed").length,
       notes: notesFor(ds, costs, team, as_of, funds, assigned),
     },
-    judgments: Object.fromEntries(costs.map((cost, ci) => [cost.id, judgments[ci]])),
+    judgments: Object.fromEntries(costs.map((cost, ci) => [cost.id, judgments[ci].filter((j) => j !== null)])),
   };
 }
 

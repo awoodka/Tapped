@@ -1,4 +1,4 @@
-import type { PlanLine } from "./engine/types.ts";
+import type { PlanLine, PlanResult } from "./engine/types.ts";
 
 const WORD = { pass: "covered", fail: "not covered", unknown: "unknown" } as const;
 const dollars = (n: number) => `$${n.toLocaleString("en-US", { maximumFractionDigits: 2 })}`;
@@ -6,6 +6,12 @@ const dollars = (n: number) => `$${n.toLocaleString("en-US", { maximumFractionDi
 // One line as the model reads it: the same words in the tool result and in the widget's note to the model.
 export function lineText(l: PlanLine): string {
   const source = [l.rule_ids.length ? `rule ${l.rule_ids.join(", ")}` : "", l.quote ? `verified ${l.quote.verified_on}` : ""].filter(Boolean).join(", ");
-  const fund = l.fund_name ? ` (${l.fund_name})` : "";
+  const fund = l.fund_name ? ` (${l.fund_name}${l.outside_umd ? ", from outside UMD: the student applies personally" : ""})` : "";
   return `[${l.cost_id}] ${l.item} (${dollars(l.amount)}): ${WORD[l.verdict]}${fund}. ${l.message}${source ? ` ${source}` : ""}`;
 }
+
+// Prizes and stipends never decide a cost. Funds from outside UMD count only when the student turns them on.
+export const outsideText = (p: Pick<PlanResult, "include_outside" | "outside_covered">) =>
+  p.include_outside
+    ? `Funds from outside UMD are on: $${p.outside_covered} of the covered amount comes from them, and the student applies to each personally.`
+    : "Funds from outside UMD are off. The builder can turn them on in the widget, or ask you to include them.";

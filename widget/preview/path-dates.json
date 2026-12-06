@@ -31,7 +31,8 @@
     },
     "missing": [],
     "office_id": "sga_cofa",
-    "discrepancy_ids": []
+    "discrepancy_ids": [],
+    "outside_umd": false
    },
    {
     "cost_id": "c2",
@@ -50,7 +51,8 @@
      "needed_by"
     ],
     "office_id": "sga_cofa",
-    "discrepancy_ids": []
+    "discrepancy_ids": [],
+    "outside_umd": false
    },
    {
     "cost_id": "c3",
@@ -69,7 +71,8 @@
      "needed_by"
     ],
     "office_id": "sga_cofa",
-    "discrepancy_ids": []
+    "discrepancy_ids": [],
+    "outside_umd": false
    },
    {
     "cost_id": "c4",
@@ -92,7 +95,8 @@
     },
     "missing": [],
     "office_id": "sga_cofa",
-    "discrepancy_ids": []
+    "discrepancy_ids": [],
+    "outside_umd": false
    },
    {
     "cost_id": "c5",
@@ -115,7 +119,8 @@
     },
     "missing": [],
     "office_id": "dingman",
-    "discrepancy_ids": []
+    "discrepancy_ids": [],
+    "outside_umd": false
    }
   ],
   "do_this_first": {
@@ -124,8 +129,10 @@
   },
   "total": 327,
   "total_covered": 174,
+  "include_outside": false,
+  "outside_covered": 0,
   "takes_equity": false,
-  "not_encoded_count": 44,
+  "not_encoded_count": 50,
   "notes": [
    {
     "rule_id": "global_note_1099_prizes",
@@ -263,6 +270,10 @@
    {
     "id": "prototyping_fabrication",
     "label": "Prototyping and fabrication services"
+   },
+   {
+    "id": "three_d_printing",
+    "label": "3D printing"
    },
    {
     "id": "incorporation_legal",
@@ -444,6 +455,31 @@
     "url": "https://www.dormroomfund.com/",
     "office_id": "dorm_room_fund"
    },
+   "umd_sustainability_mini_grant": {
+    "name": "UMD Sustainability Mini-Grant",
+    "url": "https://sustainability.umd.edu/sustainability-grants/umd-sustainability-mini-grant",
+    "office_id": "sga_sustainability"
+   },
+   "launch_umd": {
+    "name": "Launch UMD",
+    "url": "https://launch.umd.edu/about",
+    "office_id": "launch_umd"
+   },
+   "see_collaborations_fund": {
+    "name": "SEE Collaborations Fund",
+    "url": "https://www.see.umd.edu/funding",
+    "office_id": "see"
+   },
+   "gsg_event_funding": {
+    "name": "Graduate Student Government event funding",
+    "url": "https://www.gsgumd.org/funding/process",
+    "office_id": "gsg"
+   },
+   "bsos_experience_funds": {
+    "name": "BSOS Undergraduate Experience Funds",
+    "url": "https://bsos.umd.edu/undergraduate/bsos-undergraduate-experience-funds",
+    "office_id": "bsos_scholarships"
+   },
    "pitch_dingman": {
     "name": "Pitch Dingman Competition",
     "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition",
@@ -569,6 +605,11 @@
     "url": "https://umdsgafinance.weebly.com/",
     "office_id": "sga_cofa"
    },
+   "sorc_self_generated_revenue": {
+    "name": "Self-Generated Revenue (SGR)",
+    "url": "https://stamp.umd.edu/get_involved/sorc_finance/selfgenerated_revenue",
+    "office_id": "sorc_finance"
+   },
    "solo_grants": {
     "name": "Solo Grant",
     "url": "https://sologrants.com/guide/solo-grant",
@@ -640,6 +681,26 @@
    "mrc": {
     "name": "Maryland Robotics Center",
     "email": "robotics@umd.edu"
+   },
+   "sga_sustainability": {
+    "name": "SGA Sustainability Committee, Mini-Grant Coordinator",
+    "email": "sustainability-mini-grant@umd.edu"
+   },
+   "launch_umd": {
+    "name": "Launch UMD, University of Maryland crowdfunding",
+    "email": "launchumd@umd.edu"
+   },
+   "see": {
+    "name": "Student Entertainment Events (SEE)",
+    "email": "seecollabs@umd.edu"
+   },
+   "gsg": {
+    "name": "Graduate Student Government (GSG)",
+    "email": "gsg-office@umd.edu"
+   },
+   "bsos_scholarships": {
+    "name": "BSOS Scholarships, College of Behavioral and Social Sciences",
+    "email": "bsos-scholarships@umd.edu"
    },
    "fund_1517": {
     "name": "1517 Fund",
@@ -906,6 +967,38 @@
      }
     ]
    },
+   "listed_sustainability_grant_boundary": {
+    "topic": "Where the University Sustainability Fund ends and the Sustainability Mini-Grant begins",
+    "claims": [
+     {
+      "value": "Mini-Grants are $2,000 or less, per the Sustainability Mini-Grant page",
+      "quote": {
+       "text": "Sustainability Mini Grants are intended to provide small grants ($2,000 or less) to encourage the development or maintenance of projects or programs that improve the sustainability of the UMD campus and/or enhance opportunities for students to learn about sustainability issues.",
+       "url": "https://sustainability.umd.edu/sustainability-grants/umd-sustainability-mini-grant",
+       "page_title": "UMD Sustainability Mini-Grant | SustainableUMD",
+       "verified_on": "2026-12-06"
+      }
+     },
+     {
+      "value": "The Fund takes requests of no less than $2,000, per the Sustainability Fund grant page",
+      "quote": {
+       "text": "Minimum Request - The proposer requests no less than $2,000 and no more than the total amount available in the Sustainability Fund. Proposers seeking less than $2,000 can request a Sustainability Mini Grant from the Student Government Association’s Sustainability Committee.",
+       "url": "https://sustainability.umd.edu/about/grants",
+       "page_title": "Sustainability Fund Grant | SustainableUMD",
+       "verified_on": "2026-12-06"
+      }
+     },
+     {
+      "value": "Fund grants are over $2,000 and Mini-Grants are less than $2,000, per the UMD Innovation Gateway",
+      "quote": {
+       "text": "Sustainability Fund Grants (over $2,000) Sustainability Fund Mini-Grants (less than $2,000)",
+       "url": "https://innovate.umd.edu/resources/sustainability-fund",
+       "page_title": "Sustainability Fund | University of Maryland Innovation Gateway",
+       "verified_on": "2026-12-06"
+      }
+     }
+    ]
+   },
    "listed_sbir_phase1_ceiling": {
     "topic": "The largest SBIR or STTR Phase I award",
     "claims": [
@@ -1089,6 +1182,29 @@
      }
     ]
    },
+   "sga_food_cap": {
+    "topic": "SGA's cap on food",
+    "claims": [
+     {
+      "value": "$10 per UMD undergraduate student (Funding Manual, revised August 2026)",
+      "quote": {
+       "text": "Food is not funded unless essential to the mission and program of the group $10 per UMD undergraduate student",
+       "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/mobilebasic",
+       "page_title": "Manual: SGA Funding Process",
+       "verified_on": "2026-12-05"
+      }
+     },
+     {
+      "value": "$15 breakfast, $18 lunch, $30 dinner per anticipated UMD undergraduate (Finance Manual Support Document, undated)",
+      "quote": {
+       "text": "Based on University per diem guidelines ○ Breakfast: $15 per anticipated UMD undergraduate attendance ○ Lunch: $18 per anticipated UMD undergraduate attendance ○ Dinner: $30 per anticipated UMD undergraduate attendance",
+       "url": "https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf",
+       "page_title": "Finance Manual Support Document",
+       "verified_on": "2026-12-05"
+      }
+     }
+    ]
+   },
    "sga_sorc_computers": {
     "topic": "Whether SORC Finance will buy computers for a student group",
     "claims": [
@@ -1190,6 +1306,236 @@
      }
     ]
    },
+   "sweep_fearless_founders_cohort_size": {
+    "topic": "How many students New Venture Practicum accepts",
+    "claims": [
+     {
+      "value": "About 20 students every fall (practicum page)",
+      "quote": {
+       "text": "We accept about 20 students every fall.",
+       "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/new-venture-practicum",
+       "page_title": "New Venture Practicum | Robert H. Smith School of Business",
+       "verified_on": "2026-12-06"
+      }
+     },
+     {
+      "value": "About 25 students each semester (fall 2026 interest form)",
+      "quote": {
+       "text": "We accept about 25 students each semester who are working on a venture idea.",
+       "url": "https://docs.google.com/forms/d/e/1FAIpQLSfdSrpwpwLOZ_y0okeNeODrzovVssPdhGtNWRP4U095rxtVAg/viewform",
+       "page_title": "Fearless Founders: New Venture Practicum Interest Survey - Fall 2026",
+       "verified_on": "2026-12-06"
+      }
+     }
+    ]
+   },
+   "sweep_fearless_founders_practicum_term": {
+    "topic": "Which semester New Venture Practicum runs",
+    "claims": [
+     {
+      "value": "A spring semester course (initiatives page)",
+      "quote": {
+       "text": "New Venture Practicum is a three-credit spring semester course, cross-listed in Testudo as permission-only BMGT468R/ENES498R.",
+       "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs",
+       "page_title": "Initiatives & Programs | Robert H. Smith School of Business",
+       "verified_on": "2026-12-06"
+      }
+     },
+     {
+      "value": "Accepts students every fall (practicum page)",
+      "quote": {
+       "text": "We accept about 20 students every fall.",
+       "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/new-venture-practicum",
+       "page_title": "New Venture Practicum | Robert H. Smith School of Business",
+       "verified_on": "2026-12-06"
+      }
+     }
+    ]
+   },
+   "sweep_sadat_visual_art_eligibility": {
+    "topic": "Who can enter the 2027 visual art category",
+    "claims": [
+     {
+      "value": "Studio Arts or Immersive Media Design majors, or students in a Department of Arts course (competition page)",
+      "quote": {
+       "text": "Be an undergraduate or graduate student that is a declared Studio Arts or Immersive Media Design major OR currently enrolled in a Department of Arts course.",
+       "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition",
+       "page_title": "2027 Sadat Arts for Justice and Peace Competition | Arts for All",
+       "verified_on": "2026-12-06"
+      }
+     },
+     {
+      "value": "Also Studio Art and Immersive Media Design minors (Intent to Submit form)",
+      "quote": {
+       "text": "Studio Art Major/Minor Immersive Media Design Major/Minor Enrolled in a studio art course in academic year 2026-27",
+       "url": "https://docs.google.com/forms/d/e/1FAIpQLSeMqqAsBSIcjQD-eKGvrd1ADTARX0-LxItWhybUrT5Zpm37nA/viewform",
+       "page_title": "2027 Sadat Prize: Intent to Submit Artwork",
+       "verified_on": "2026-12-06"
+      }
+     }
+    ]
+   },
+   "sweep_sbir_phase_one_limit": {
+    "topic": "The largest SBIR Phase I award",
+    "claims": [
+     {
+      "value": "Normally no more than $150,000 over six months (SBIR FAQ)",
+      "quote": {
+       "text": "SBIR Phase I awards normally do not exceed $150,000 and have a six-month period of performance.",
+       "url": "https://www.sbir.gov/faq",
+       "page_title": "FAQ - General Questions | SBIR",
+       "verified_on": "2026-12-06"
+      }
+     },
+     {
+      "value": "Up to $335,937 without SBA approval, as of October 16, 2026 (SBIR About page)",
+      "quote": {
+       "text": "As of October 16, 2026, agencies may issue a Phase I award (including modifications) up to $335,937 and a Phase II award (including modifications) up to $2,239,578 without seeking SBA approval.",
+       "url": "https://www.sbir.gov/about",
+       "page_title": "About | SBIR",
+       "verified_on": "2026-12-06"
+      }
+     }
+    ]
+   },
+   "sweep_sga_paying_members": {
+    "topic": "Whether a group can pay its own member for a service",
+    "claims": [
+     {
+      "value": "Allowed with SGA Legislature pre-approval (SGA Funding Process manual)",
+      "quote": {
+       "text": "A student member of an organization who is providing a service that is directly related to the mission of that organization may not receive monetary compensation without pre-approval from the SGA Legislature.",
+       "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/export?format=txt",
+       "page_title": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/export?format=txt",
+       "verified_on": "2026-12-06"
+      }
+     },
+     {
+      "value": "SORC Finance can't pay USM students or staff as contracted vendors (SORC Finance Manual)",
+      "quote": {
+       "text": "SORC Finance is unable to pay undergraduate students, graduate students, or professional staff in the University System of Maryland (USM) or employed by the State of Maryland as contracted vendors due to employment and tax implications.",
+       "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub",
+       "page_title": "SORC Finance Manual 2026-2027",
+       "verified_on": "2026-12-06"
+      }
+     }
+    ]
+   },
+   "sweep_sorc_transfer_time": {
+    "topic": "How long a campus department's transfer takes to reach a group's account",
+    "claims": [
+     {
+      "value": "Up to a month (SGR page)",
+      "quote": {
+       "text": "If a university department is transferring funds to your account, it can take up to a month for the funds to appear in your Workday USource account",
+       "url": "https://stamp.umd.edu/get_involved/sorc_finance/selfgenerated_revenue",
+       "page_title": "Self-Generated Revenue | Adele H. Stamp Student Union",
+       "verified_on": "2026-12-06"
+      }
+     },
+     {
+      "value": "Up to a week (SORC Finance Manual)",
+      "quote": {
+       "text": "If a university department is transferring funds to your account, it can take up to a week for the funds to appear in your Workday account",
+       "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub",
+       "page_title": "SORC Finance Manual 2026-2027",
+       "verified_on": "2026-12-06"
+      }
+     }
+    ]
+   },
+   "sweep_sorc_inactive_account": {
+    "topic": "Where SGR goes when an account is inactive for three years",
+    "claims": [
+     {
+      "value": "To the University (SORC Finance Manual)",
+      "quote": {
+       "text": "SGR can remain in your organization’s SORC Finance account from year to year, up to three years. Accounts that remain inactive for three years will be closed and any SGR in the account at that time will be transferred to the University.",
+       "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub",
+       "page_title": "SORC Finance Manual 2026-2027",
+       "verified_on": "2026-12-06"
+      }
+     },
+     {
+      "value": "To the SORC operating account (SGR page)",
+      "quote": {
+       "text": "However, groups whose accounts remain inactive for three years will be closed and any SGR in the account at that time will be transferred to the SORC operating account.",
+       "url": "https://stamp.umd.edu/get_involved/sorc_finance/selfgenerated_revenue",
+       "page_title": "Self-Generated Revenue | Adele H. Stamp Student Union",
+       "verified_on": "2026-12-06"
+      }
+     }
+    ]
+   },
+   "sweep_stewart_money": {
+    "topic": "Whether the Stewart fellowship matches or replaces the startup's pay",
+    "claims": [
+     {
+      "value": "Matching funds from the Dingman-Lamone Center (programs page)",
+      "quote": {
+       "text": "while receiving matching funds from the Dingman-Lamone Center",
+       "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs",
+       "page_title": "Initiatives & Programs | Robert H. Smith School of Business",
+       "verified_on": "2026-12-06"
+      }
+     },
+     {
+      "value": "A stipend of up to $5,000 in place of a salary from the startup (fellowship page)",
+      "quote": {
+       "text": "provide up to a $5,000 stipend in place of a salary offered by the startup.",
+       "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-center/initiatives-programs/stewart-dugal-fellowships",
+       "page_title": "Kathryn Stewart and Dugal Impact Fellowships | Robert H. Smith School of Business",
+       "verified_on": "2026-12-06"
+      }
+     }
+    ]
+   },
+   "sweep_sustainability_minimum": {
+    "topic": "The smallest University Sustainability Fund award",
+    "claims": [
+     {
+      "value": "$2,001 to $600,000 per award (grants page)",
+      "quote": {
+       "text": "$2,001 - $600,000 per award",
+       "url": "https://sustainability.umd.edu/about/grants",
+       "page_title": "Sustainability Fund Grant | SustainableUMD",
+       "verified_on": "2026-12-06"
+      }
+     },
+     {
+      "value": "Requests of no less than $2,000 (Sustainability Fund Grant page)",
+      "quote": {
+       "text": "Minimum Request - The proposer requests no less than $2,000 and no more than the total amount available in the Sustainability Fund. Proposers seeking less than $2,000 can request a Sustainability Mini Grant from the Student Government Association’s Sustainability Committee.",
+       "url": "https://sustainability.umd.edu/about/grants",
+       "page_title": "Sustainability Fund Grant | SustainableUMD",
+       "verified_on": "2026-12-06"
+      }
+     }
+    ]
+   },
+   "sweep_pitch_dingman_plan_horizon": {
+    "topic": "How far ahead the pitch's plan should look",
+    "claims": [
+     {
+      "value": "Targets for the next six months (2026-27 rules)",
+      "quote": {
+       "text": "Plan moving forward—how will you use the prize money to grow your business and what are your targets for the next six months?",
+       "url": "https://drive.google.com/uc?export=download&id=1Y2DMvHv9aAfPwVinR_-3GPNNl6_pM-sG",
+       "page_title": "Rules Overview PDC 2026-27",
+       "verified_on": "2026-12-06"
+      }
+     },
+     {
+      "value": "Milestones for the next three months (competition page)",
+      "quote": {
+       "text": "Plan moving forward – What are your milestones for the next three months?",
+       "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition",
+       "page_title": "Pitch Dingman Competition | Robert H. Smith School of Business",
+       "verified_on": "2026-12-06"
+      }
+     }
+    ]
+   },
    "tsa_stipend_per_team_or_student": {
     "topic": "Whether the Terp Startup Accelerator stipend of up to $5,000 goes to each venture team or to each student",
     "claims": [
@@ -1244,12 +1590,6 @@
      "verdict": "unknown",
      "label": "no rule for this",
      "message": "No encoded rule covers this cost yet."
-    },
-    {
-     "fund_name": "Pitch Dingman Competition",
-     "verdict": "unknown",
-     "label": "sources disagree",
-     "message": "UMD pages disagree on Pitch Dingman's total prize pool, from $30,000 to over $170,000. Prize money only comes if you win."
     }
    ],
    "c2": [
@@ -1258,12 +1598,6 @@
      "verdict": "unknown",
      "label": "no rule for this",
      "message": "No encoded rule covers this cost yet."
-    },
-    {
-     "fund_name": "Pitch Dingman Competition",
-     "verdict": "unknown",
-     "label": "sources disagree",
-     "message": "UMD pages disagree on Pitch Dingman's total prize pool, from $30,000 to over $170,000. Prize money only comes if you win."
     }
    ],
    "c3": [
@@ -1272,12 +1606,6 @@
      "verdict": "unknown",
      "label": "no rule for this",
      "message": "No encoded rule covers this cost yet."
-    },
-    {
-     "fund_name": "Pitch Dingman Competition",
-     "verdict": "unknown",
-     "label": "sources disagree",
-     "message": "UMD pages disagree on Pitch Dingman's total prize pool, from $30,000 to over $170,000. Prize money only comes if you win."
     }
    ],
    "c4": [
@@ -1286,21 +1614,9 @@
      "verdict": "unknown",
      "label": "no rule for this",
      "message": "No encoded rule covers this cost yet."
-    },
-    {
-     "fund_name": "Pitch Dingman Competition",
-     "verdict": "unknown",
-     "label": "sources disagree",
-     "message": "UMD pages disagree on Pitch Dingman's total prize pool, from $30,000 to over $170,000. Prize money only comes if you win."
     }
    ],
    "c5": [
-    {
-     "fund_name": "Pitch Dingman Competition",
-     "verdict": "unknown",
-     "label": "sources disagree",
-     "message": "UMD pages disagree on Pitch Dingman's total prize pool, from $30,000 to over $170,000. Prize money only comes if you win."
-    },
     {
      "fund_name": "SGA student group funding",
      "verdict": "unknown",
@@ -1310,11 +1626,11 @@
    ]
   },
   "proof": {
-   "rules": 24,
-   "rule_cases": 63,
-   "rule_cases_passing": 63,
+   "rules": 26,
+   "rule_cases": 69,
+   "rule_cases_passing": 69,
    "funds_encoded": 4,
-   "funds_listed": 44
+   "funds_listed": 50
   }
  }
 }

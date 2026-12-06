@@ -43,6 +43,10 @@ export function planInputSchema(ds: Dataset) {
     costs: z.array(cost).min(1).max(20),
     team: teamSchemaFor(usedTeamFacts(ds)),
     as_of: date().optional().describe("Set only by the widget's date control. Leave out."),
+    include_outside: z
+      .boolean()
+      .optional()
+      .describe("true only if the user asks to include funds from outside UMD. The widget's switch sets it otherwise. Leave out by default."),
   });
 }
 
@@ -112,6 +116,8 @@ export const pathOutputSchema = z.looseObject({
   do_this_first: z.looseObject({ step: z.string(), date: z.string().nullable() }).nullable(),
   total: z.number(),
   total_covered: z.number(),
+  include_outside: z.boolean(),
+  outside_covered: z.number(),
   takes_equity: z.boolean(),
   not_encoded_count: z.number(),
   notes: z.array(anyObject),
