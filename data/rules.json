@@ -82,6 +82,7 @@
         "computer_device",
         "hosting_cloud",
         "prototyping_fabrication",
+        "three_d_printing",
         "incorporation_legal"
       ]
     },
@@ -241,6 +242,46 @@
     "confidence": "confirmed",
     "quote": {
       "text": "Perishable items – including food that requires refrigeration",
+      "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub",
+      "page_title": "SORC Finance Manual 2026-2027",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "sga_no_3d_printing",
+    "fund_id": "sga_funding",
+    "effect": "excludes",
+    "condition": {
+      "type": "category_in",
+      "categories": [
+        "three_d_printing"
+      ]
+    },
+    "message": "SGA doesn't pay for 3D printing services.",
+    "fix": "Pay for the printing from another source. The ban covers Student Activities Fee money only.",
+    "confidence": "confirmed",
+    "quote": {
+      "text": "3D printing services are not eligible for funding from the Student Activities Fee.",
+      "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/mobilebasic",
+      "page_title": "Manual: SGA Funding Process",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "sga_no_lodging",
+    "fund_id": "sga_funding",
+    "effect": "excludes",
+    "condition": {
+      "type": "category_in",
+      "categories": [
+        "lodging"
+      ]
+    },
+    "message": "SGA money can't pay for hotels or lodging under any circumstances.",
+    "fix": "Use the group's self-generated revenue. SORC allows it for hotels and lodging.",
+    "confidence": "confirmed",
+    "quote": {
+      "text": "Only SGR can be used to pay for hotels and lodging. SAF funds CANNOT be used to pay for hotels/lodging expenses under any circumstances.",
       "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub",
       "page_title": "SORC Finance Manual 2026-2027",
       "verified_on": "2026-12-05"
@@ -427,7 +468,8 @@
       "categories": [
         "hardware_parts",
         "hazardous_material",
-        "prototyping_fabrication"
+        "prototyping_fabrication",
+        "three_d_printing"
       ]
     },
     "message": "Solo Grant names this use: parts, PCBs and materials for a build.",

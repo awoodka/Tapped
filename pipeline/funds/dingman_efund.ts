@@ -37,7 +37,7 @@ export default {
       id: "efund_covers_listed_uses",
       fund_id: "dingman_efund",
       effect: "covers",
-      condition: { type: "category_in", categories: ["equipment", "computer_device", "hosting_cloud", "prototyping_fabrication", "incorporation_legal"] },
+      condition: { type: "category_in", categories: ["equipment", "computer_device", "hosting_cloud", "prototyping_fabrication", "three_d_printing", "incorporation_legal"] },
       message: "Dingman E-Fund names this use: equipment, website hosting, rapid prototyping or incorporation fees.",
       confidence: "confirmed",
       quote: RESOURCES(
@@ -64,6 +64,7 @@ export default {
     { id: "efund_parts_not_named", rule_id: "efund_covers_listed_uses", as_of: AS_OF, cost: costLine("c1", "Sensors and enclosure"), team: { startup: true }, expected: "unknown" },
     { id: "efund_travel_not_named", rule_id: "efund_covers_listed_uses", as_of: AS_OF, cost: costLine("c1", "Summer in SF", { amount: 2400, category: "travel" }), team: { startup: true }, expected: "unknown" },
     { id: "efund_no_category", rule_id: "efund_covers_listed_uses", as_of: AS_OF, cost: costLine("c1", "Something from a receipt", { category: null }), team: { startup: true }, expected: "unknown" },
+    { id: "efund_3d_printing", rule_id: "efund_covers_listed_uses", as_of: AS_OF, cost: costLine("c1", "3D-printed cases", { amount: 60, category: "three_d_printing" }), team: { startup: true }, expected: "pass" },
     { id: "efund_laptop", rule_id: "efund_covers_listed_uses", as_of: AS_OF, cost: costLine("c1", "Laptop for the demo booth", { amount: 900, category: "computer_device" }), team: { startup: true }, expected: "pass" },
     { id: "efund_startup_yes", rule_id: "efund_startups_only", as_of: AS_OF, cost: costLine("c1", "Hosting, 6 months", { amount: 360, category: "hosting_cloud" }), team: { startup: true }, expected: "pass" },
     { id: "efund_startup_club", rule_id: "efund_startups_only", as_of: AS_OF, cost: costLine("c1", "Polycarbonate sheet, 12x12", { amount: 30, category: "prototyping_fabrication" }), team: { startup: false, club_route: true }, expected: "fail" },

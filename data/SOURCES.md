@@ -581,6 +581,7 @@ Not encoded, on purpose:
 
 - Food is funded only when "essential to the mission statement and purpose of that group" (9A). Tapped has no team fact for that, so food stays unknown with a note on the caps.
 - `lead_time_days` counts from the fund's next deadline since request 1 was accepted on 2026-12-05, which matches SGA rule 1B. Before that it counted from `as_of`, which could give false greens.
+- 2026-12-06, drop 17: `sga_no_3d_printing` quotes the SGA Funding Process manual (the mobilebasic page above), and `sga_no_lodging` quotes the SORC Finance Manual 2026-2027. Both sentences were on pages already read for drops 14 and 15 and were missed then; the hidden-facts sweep found them.
 
 ## Solo Grant (`solo_grants`)
 

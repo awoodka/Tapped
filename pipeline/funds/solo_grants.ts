@@ -41,7 +41,7 @@ export default {
       id: "solo_covers_build_costs",
       fund_id: "solo_grants",
       effect: "covers",
-      condition: { type: "category_in", categories: ["hardware_parts", "hazardous_material", "prototyping_fabrication"] },
+      condition: { type: "category_in", categories: ["hardware_parts", "hazardous_material", "prototyping_fabrication", "three_d_printing"] },
       message: "Solo Grant names this use: parts, PCBs and materials for a build.",
       confidence: "confirmed",
       quote: HOME("Whatever moves the build forward. Parts, compute, PCBs, materials, reagents, or the one tool that finally finishes the prototype."),
@@ -60,6 +60,7 @@ export default {
   cases: [
     { id: "solo_parts", rule_id: "solo_covers_build_costs", as_of: AS_OF, cost: costLine("c1", "Sensors and enclosure"), team: {}, expected: "pass" },
     { id: "solo_lipo_battery", rule_id: "solo_covers_build_costs", as_of: AS_OF, cost: costLine("c1", "4S LiPo battery", { amount: 60, category: "hazardous_material" }), team: {}, expected: "pass" },
+    { id: "solo_3d_printed_cases", rule_id: "solo_covers_build_costs", as_of: AS_OF, cost: costLine("c1", "3D-printed cases", { amount: 60, category: "three_d_printing" }), team: {}, expected: "pass" },
     { id: "solo_pcb_run", rule_id: "solo_covers_build_costs", as_of: AS_OF, cost: costLine("c1", "PCB board run", { amount: 140, category: "prototyping_fabrication" }), team: {}, expected: "pass" },
     { id: "solo_hosting_not_named", rule_id: "solo_covers_build_costs", as_of: AS_OF, cost: costLine("c1", "Hosting, 6 months", { amount: 360, category: "hosting_cloud" }), team: {}, expected: "unknown" },
     { id: "solo_laptop_not_named", rule_id: "solo_covers_build_costs", as_of: AS_OF, cost: costLine("c1", "Laptop", { amount: 900, category: "equipment" }), team: {}, expected: "unknown" },
