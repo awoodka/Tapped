@@ -271,6 +271,8 @@ function openQuestions(s: PathState): Question[] {
   return [...team, ...cost];
 }
 
+const liveQuestions = (s: PathState) => openQuestions(s).filter((q) => !s.skipped.has(keyId(q.key)));
+
 function renderEdit(s: EditState): string {
   const cats = s.meta.categories;
   const rows = s.draft.costs
@@ -393,29 +395,6 @@ function askBlock(l: PlanLine, s: PathState, owned: Primary["act"] | null): stri
     <div>${owned ? "" : `<button class="btn ghost" data-act="copy" data-line="${line}">Copy</button> `}<span class="small muted">Nothing is sent for you.</span></div></div>`;
 }
 
-// What GPT read for this line, from the costs the widget already holds. A blank part is spelled out and styled like a blank edit-view field.
-function readLine(l: PlanLine, s: PathState): string {
-  const c = s.meta.costs.find((x) => x.id === l.cost_id);
-  if (!c) return "";
-  const category = c.category == null ? "Category unknown" : s.meta.categories.find((k) => k.id === c.category)?.label ?? c.category;
-  const bought =
-    c.bought === true ? (c.bought_on ? `Already bought on ${fmtDate(c.bought_on)}` : "Already bought") : c.bought === false ? "Not bought yet" : "Bought? unknown";
-  const vendor = c.vendor_country
-    ? c.vendor ? `${c.vendor}, ${c.vendor_country}` : `Vendor in ${c.vendor_country}`
-    : c.vendor ? `Vendor country unknown (${c.vendor})` : "Vendor country unknown";
-  const needBy = c.needed_by ? `Need by ${fmtDate(c.needed_by)}${s.assumed[c.id] === c.needed_by ? " (assumed)" : ""}` : "Need-by date unknown";
-  const parts: [string, string][] = [
-    ["category", category],
-    ["bought", bought],
-    ["vendor_country", vendor],
-    ["needed_by", needBy],
-  ];
-  const text = parts
-    .map(([field, t], i) => `<span class="seg"><span${fieldMissing(c, field) ? ` class="missing"` : ""}>${esc(t)}</span>${i < parts.length - 1 ? " ·" : ""}</span>`)
-    .join(" ");
-  return `<div class="read">Read by GPT as: ${text} <button class="linkbtn" data-act="edit-line" data-line="${esc(l.cost_id)}">Edit</button></div>`;
-}
-
 const fact = (label: string, body: string) => `<div class="fact"><span class="k">${label}</span><div>${body}</div></div>`;
 
 // One detail for every layout: the inline accordion, the wide right pane, and the phone's detail view.
@@ -461,7 +440,6 @@ function detail(l: PlanLine, s: PathState, owned: Primary["act"] | null = null):
   return `<div class="detail" data-line="${esc(l.cost_id)}">
     <div class="dtop"><h2>${esc(l.item)}</h2><span class="amt">${money(l.amount)}</span></div>
     <div><span class="pill ${l.verdict}">${glyph(l.verdict)}${v.label}</span></div>
-    ${readLine(l, s)}
     <div class="dmsg">${esc(l.message)}</div>
     <div class="fgrid">${facts.join("")}</div>
     ${quote}${claims}${open}
@@ -482,14 +460,6 @@ function lineRow(l: PlanLine, s: PathState, on: boolean): string {
     <span class="ltxt"><span class="sr">${VERDICT[l.verdict].label}. </span><span class="litem">${esc(l.item)}</span><span class="lsub">${esc(reason)}</span></span>
     <span class="amt">${money(l.amount)}</span>${CHEVRON}
   </button>`;
-}
-
-function firstStep(p: PathContent): string {
-  return p.do_this_first
-    ? `<div class="first"><b>Do this first</b><span class="step">${esc(p.do_this_first.step)}</span>${
-        p.do_this_first.date ? `<span class="when">by ${esc(fmtDate(p.do_this_first.date))}</span>` : ""
-      }</div>`
-    : "";
 }
 
 function totalAndBar(p: PathContent): string {
@@ -519,29 +489,47 @@ function revealInput(kind: Reveal, s: PathState): string {
     .join("")}</select>`;
 }
 
-// Which need-by dates came from one answer for several costs, or from "Same as", with a way back to each cost's own date.
-function assumedNote(s: PathState): string {
+// Which need-by dates came from one answer for several costs, or from "Same as", grouped by date.
+function assumedDates(s: PathState): string {
   const byDate = new Map<string, string[]>();
   for (const [id, date] of Object.entries(s.assumed)) byDate.set(date, [...(byDate.get(date) ?? []), itemName(s, id)]);
-  if (!byDate.size) return "";
-  const parts = [...byDate].map(([date, names]) => `${fmtDate(date)} for ${andList(names)}`).join("; ");
-  return `<div class="qf-assumed small">Need-by date assumed: ${esc(parts)}. <button class="linkbtn" data-act="edit-line" data-line="${esc(Object.keys(s.assumed)[0])}">Change dates</button></div>`;
+  return [...byDate].map(([date, names]) => `${fmtDate(date)} for ${andList(names)}`).join("; ");
+}
+
+// A way back to each cost's own date.
+function assumedNote(s: PathState): string {
+  const dates = assumedDates(s);
+  return dates
+    ? `<div class="qf-assumed small">Need-by date assumed: ${esc(dates)}. <button class="linkbtn" data-act="edit-line" data-line="${esc(Object.keys(s.assumed)[0])}">Change dates</button></div>`
+    : "";
+}
+
+// What the checks are running on without the builder having said so for each line: team facts that are set, and assumed dates.
+function assumptions(s: PathState): string {
+  const facts = s.meta.team_facts.flatMap((f) => {
+    const v = s.draft.team[f.id];
+    return v === undefined ? [] : [`${esc(f.label)}: ${typeof v === "boolean" ? (v ? "yes" : "no") : esc(ENUM_LABEL[v] ?? v)}`];
+  });
+  const dates = assumedDates(s);
+  const body = [...facts, ...(dates ? [`Need-by date: ${esc(dates)}`] : [])];
+  return `<div class="assumed small"><b>Assumed</b>${body.length ? body.map((x) => `<div>${x}</div>`).join("") : `<div class="muted">Nothing assumed yet.</div>`}
+    <button class="btn ghost" data-act="edit">Edit</button></div>`;
 }
 
 // Starts closed, with one button, so a card with blanks never opens on a question. Once opened it asks the first open question that is not skipped.
 // A category is always a select, so it has no chip to open.
 function quickFill(s: PathState): string {
-  const all = openQuestions(s);
-  const live = all.filter((q) => !s.skipped.has(keyId(q.key)));
-  const note = assumedNote(s);
-  if (!live.length)
-    return note + (all.length ? `<div class="qf-skipped"><button class="linkbtn" data-act="qf-unskip">Show ${plural(all.length, "skipped question", "skipped questions")}</button></div>` : "");
+  const live = liveQuestions(s);
+  if (!live.length) {
+    const n = openQuestions(s).length;
+    return n ? `<div class="qf-skipped"><button class="linkbtn" data-act="qf-unskip">Show ${plural(n, "skipped question", "skipped questions")}</button></div>` : "";
+  }
   const lines = new Set(live.flatMap((x) => x.decides)).size;
   if (!s.qfOpen)
-    return `${note}<div class="qf qf-closed" role="group" aria-label="Quick answers">
+    return `<div class="qf qf-closed" role="group" aria-label="Quick answers">
     <div class="qf-row"><div class="qf-q">Not enough information yet for ${plural(lines, "line", "lines")}</div>
-    <button class="btn" data-act="qf-start" data-fk="qf-start">Answer ${plural(live.length, "quick question", "quick questions")}</button></div>
-    <div class="qf-sub small muted">Each answer re-checks the rules. Or tell ChatGPT in one sentence.</div>
+    <button class="btn" data-act="qf-start" data-fk="qf-start">Answer ${plural(live.length, "quick question", "quick questions")}</button>
+    <button class="btn ghost" data-act="qf-skip-all">Skip</button></div>
   </div>`;
   const q = live[0];
   const decides = andList(q.decides.map((id) => itemName(s, id)));
@@ -559,12 +547,13 @@ function quickFill(s: PathState): string {
   const opened = q.choices[s.open ?? -1];
   const reveal = opened && "reveal" in opened ? input(opened, s.open!) : "";
   const split = q.key.kind === "dates" ? `<div class="qf-alt"><button class="linkbtn" data-act="qf-split"${off}>Give each item its own date</button></div>` : "";
-  return `${note}<div class="qf" role="group" aria-label="Quick answers">
+  return `<div class="qf" role="group" aria-label="Quick answers">
     <div class="qf-head small muted">${plural(live.length, "quick answer", "quick answers")} can decide ${plural(lines, "more line", "more lines")}</div>
     <div class="qf-q" data-qf-key="${esc(keyId(q.key))}">${esc(q.prompt)}</div>
     <div class="qf-chips">${chips}</div>
     ${reveal}${split}
     <div class="qf-sub small muted">${s.busy ? "Checking the rules…" : `Decides ${esc(decides)}. Or answer in chat, in one sentence.`}</div>
+    <button class="linkbtn" data-act="qf-skip-all"${off}>Skip the rest</button>
   </div>`;
 }
 
@@ -600,7 +589,7 @@ function proofFoot(p: PathContent, s: PathState, withProof = true): string {
 }
 
 const header = (p: PathContent) =>
-  `<div class="wh"><div><span class="wname">Funding path</span> <span class="muted small">as of ${esc(fmtDate(p.as_of))}</span></div><span class="tag">Decided by code, not GPT</span></div>`;
+  `<div class="wh"><div><span class="wname">Funding path</span> <span class="muted small">as of ${esc(fmtDate(p.as_of))}</span></div></div>`;
 const errBox = (s: PathState) => (s.error ? `<div class="err">${esc(s.error)}</div>` : "");
 
 // The compact card in the chat: one job (the answer), no quotes, drafts or answer boxes.
@@ -614,9 +603,8 @@ function inlineCard(s: PathState): string {
     .join("");
   return `<div class="path inline">
     ${header(p)}
-    ${firstStep(p)}
     ${totalAndBar(p)}
-    ${quickFill(s)}
+    ${assumedNote(s)}${quickFill(s)}
     ${errBox(s)}
     <div class="lines">${rows}${more > 0 ? `<button class="more" data-act="more">+${more} more</button>` : ""}</div>
     ${fullscreen ? "" : notes(p)}
@@ -631,7 +619,7 @@ function inlineCard(s: PathState): string {
 function listPane(s: PathState, selectedId: string | null): string {
   const p = s.plan;
   return `${header(p)}
-    ${firstStep(p)}
+    ${assumptions(s)}
     ${totalAndBar(p)}
     ${quickFill(s)}
     ${dateControl(p, s, true)}
@@ -656,6 +644,7 @@ function narrowDetail(s: PathState, l: PlanLine): string {
 }
 
 function renderPath(s: PathState): string {
+  if (liveQuestions(s).length) return `<div class="path gate">${header(s.plan)}${quickFill(s)}${errBox(s)}</div>`;
   const lay = layout();
   if (lay === "inline") return inlineCard(s);
   const cur = current(s);
@@ -869,7 +858,7 @@ function applyAnswer(s: PathState, costId: string) {
 
 // Taps look the question up again, so a stale chip can never apply its answer to a question that has moved on.
 function currentQuestion(s: PathState): Question | undefined {
-  return openQuestions(s).find((q) => !s.skipped.has(keyId(q.key)));
+  return liveQuestions(s)[0];
 }
 
 const assumedBy = (c: Choice, d: Draft): Record<string, string> =>
@@ -929,7 +918,9 @@ root.addEventListener("click", (e) => {
   else if (act === "copy") copyDraft(el.dataset.line!, el);
   else if (act === "qf-choice" && state.kind === "path") pickChoice(state, Number(el.dataset.i));
   else if (act === "qf-ok" && state.kind === "path") submitReveal(state, Number(el.dataset.i));
-  else if (act === "qf-unskip" && state.kind === "path") set({ ...state, skipped: new Set() });
+  else if (act === "qf-unskip" && state.kind === "path") set({ ...state, skipped: new Set(), qfOpen: true });
+  else if (act === "qf-skip-all" && state.kind === "path")
+    set({ ...state, skipped: new Set(openQuestions(state).map((q) => keyId(q.key))), qfOpen: false, open: null });
   else if (act === "qf-start" && state.kind === "path") {
     set({ ...state, qfOpen: true });
     root.querySelector<HTMLElement>(".qf .chip, [data-qf-input]")?.focus();
