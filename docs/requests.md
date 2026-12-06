@@ -105,7 +105,7 @@ Outside options show only passes, so `solo_excludes_pay` surfaces only through `
   - On the prize and stipend part: "Leave it as show and hide for now".
   - On Outside UMD: it "should go back into the widget and it should affect the total when toggled on/off", and "Outside UMD will start on for now, that is always an easy change".
   - On investors: "Lets add a third show and hide part for now for invesotrs with equity, since that could be useful for someone's QnA".
-  - Alex did not say whether the investors part starts shown or hidden. The data agent set it to hidden, its earlier recommendation, and Alex can change it.
+  - Alex did not say how the prizes and investors parts start. The data agent set prizes and stipends to shown, because golden prompt 5 starts from Pitch Dingman, and investors to hidden, its earlier recommendation. Alex can change either.
 
 **Why.** A prize pays only if you win, and a stipend pays you for your time, so neither should decide a cost verdict. Pitch Dingman, a prize, judges the demo's "Summer in SF" line today. An investor buys part of a company, so it pays for no cost line, but a student building a company should still know it exists. Money from outside UMD, such as Solo Grants, is real money a student can claim personally, so it comes back to the widget and to the total.
 
@@ -119,7 +119,7 @@ Outside options show only passes, so `solo_excludes_pay` surfaces only through `
 | Otherwise | UMD verdicts |
 
 1. **UMD verdicts.** A line's verdict and `total_covered` come only from encoded funds in this part. That is today's rule with prizes and stipends taken out.
-2. **Prizes and stipends.** Shown or hidden as a whole, and never counted. It lists each prize and stipend, judged or listed, with its amount, its next date as of `as_of` and any caveat. A judged entry with a grey caveat keeps the "Draft question" button, so golden prompt 5 still starts from Pitch Dingman.
+2. **Prizes and stipends.** Shown or hidden as a whole, shown when a plan opens, and never counted. It lists each prize and stipend, judged or listed, with its amount, its next date as of `as_of` and any caveat. A judged entry with a grey caveat keeps the "Draft question" button, so golden prompt 5 still starts from Pitch Dingman.
 3. **Investors.** Shown or hidden as a whole, hidden when a plan opens, and never counted. It lists each fund that takes equity, with its amount, its summary and the words "takes equity". All 6 are listed funds today, so none is judged.
 4. **Outside UMD.** On when a plan opens. Bring back the per-line outside pass from request 5 (39521e3 to 144d911, removed in 286ea2d), with its gates. The item must not be bought, and its amount must be at most the fund's `amount_max`. Outside money counts under these rules.
    - A line already covered by a UMD fund adds nothing.
