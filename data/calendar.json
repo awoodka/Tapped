@@ -131,6 +131,381 @@
     }
   },
   {
+    "id": "builder_awesome_dc_deadline_2026_12_06",
+    "fund_ids": [
+      "awesome_foundation_dc"
+    ],
+    "kind": "deadline",
+    "label": "Awesome Foundation DC monthly grant deadline",
+    "date": "2026-12-06",
+    "quote": {
+      "text": "Next grant deadline: Sunday, December 6, 2026",
+      "url": "https://www.awesomefoundation.org/en/chapters/dc",
+      "page_title": "Washington, DC - The Awesome Foundation",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "builder_awesome_dc_deadline_2027_01_17",
+    "fund_ids": [
+      "awesome_foundation_dc"
+    ],
+    "kind": "deadline",
+    "label": "Awesome Foundation DC monthly grant deadline",
+    "date": "2027-01-17",
+    "quote": {
+      "text": "(Fysa, upcoming future monthly grant deadline: January 17, 2027.)",
+      "url": "https://www.awesomefoundation.org/en/chapters/dc",
+      "page_title": "Washington, DC - The Awesome Foundation",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "builder_xperience_registration_closes_2027_02_28",
+    "fund_ids": [
+      "xfoundry_xperience"
+    ],
+    "kind": "window_closes",
+    "label": "Before You Share Xperience registration closes",
+    "date": "2027-02-28",
+    "quote": {
+      "text": "Before You Share Xperience Registration Oct 20, 2026 - Feb 28, 2027 submission deadline Mar 17, 2027",
+      "url": "https://www.xfoundry.org/xperience",
+      "page_title": "Xperience | xFoundry",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "builder_xperience_submission_deadline_2027_03_17",
+    "fund_ids": [
+      "xfoundry_xperience"
+    ],
+    "kind": "deadline",
+    "label": "Before You Share Xperience submissions due",
+    "date": "2027-03-17",
+    "quote": {
+      "text": "Before You Share Xperience Registration Oct 20, 2026 - Feb 28, 2027 submission deadline Mar 17, 2027",
+      "url": "https://www.xfoundry.org/xperience",
+      "page_title": "Xperience | xFoundry",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "builder_horizons_registration_closes_2027_03_01",
+    "fund_ids": [
+      "xfoundry_horizons_challenge"
+    ],
+    "kind": "window_closes",
+    "label": "Horizons Challenge II cohort B registration closes",
+    "date": "2027-03-01",
+    "quote": {
+      "text": "Registration Open 2027 cohort B Registration Dec 01, 2026 - Mar 01, 2027 Submission deadline Mar 21, 2027",
+      "url": "https://www.xfoundry.org/horizons-challenge",
+      "page_title": "Horizons Challenge | xFoundry",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "builder_horizons_submission_deadline_2027_03_21",
+    "fund_ids": [
+      "xfoundry_horizons_challenge"
+    ],
+    "kind": "deadline",
+    "label": "Horizons Challenge II cohort B submissions due",
+    "date": "2027-03-21",
+    "quote": {
+      "text": "Registration Open 2027 cohort B Registration Dec 01, 2026 - Mar 01, 2027 Submission deadline Mar 21, 2027",
+      "url": "https://www.xfoundry.org/horizons-challenge",
+      "page_title": "Horizons Challenge | xFoundry",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "cmns_summer_award_deadline_2027",
+    "fund_ids": [
+      "cmns_summer_award"
+    ],
+    "kind": "deadline",
+    "label": "CMNS summer award applications due at 5 PM Eastern (Summer 2027)",
+    "date": "2027-02-05",
+    "quote": {
+      "text": "A complete application must be submitted no later than 5 PM Eastern on Friday, February 5, 2027, using an electronic submission process.",
+      "url": "https://cmns.umd.edu/undergraduate/current-students/scholarships/undergraduate-summer-research-travel-and-educational",
+      "page_title": "Undergraduate Summer Research, Travel, and Educational Enrichment Award | College of Computer, Mathematical, and Natural Sciences | University of Maryland",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "honors_research_grant_spring_deadline_2027",
+    "fund_ids": [
+      "honors_research_grant"
+    ],
+    "kind": "deadline",
+    "label": "Honors Research Grant spring applications due",
+    "date": "2027-02-26",
+    "quote": {
+      "text": "Application Deadlines: October 1 (Fall) February 26 (Spring) Apply now Post expires at 11:59 pm on Friday, February 26, 2027.",
+      "url": "https://honors.umd.edu/2026/09/apply-for-an-honors-research-grant/",
+      "page_title": "Apply for an Honors Research Grant - University of Maryland Honors College",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "aspire_spring_deadline_2027",
+    "fund_ids": [
+      "aspire"
+    ],
+    "kind": "deadline",
+    "label": "ASPIRE Spring 2027 applications due at 4:00 p.m.",
+    "date": "2027-02-10",
+    "quote": {
+      "text": "Deadline 4:00 p.m. February 10, 2027 (Spring 2027)",
+      "url": "https://aspire.umd.edu/",
+      "page_title": "ASPIRE Program",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "arhu_travel_round1_deadline_2026",
+    "fund_ids": [
+      "arhu_grad_travel_award"
+    ],
+    "kind": "deadline",
+    "label": "ARHU graduate travel award Round I college deadline",
+    "date": "2026-10-16",
+    "quote": {
+      "text": "College deadline (for students and departments to submit materials online): Round I: Friday, October 16, 2026 Round II: Friday, December 4, 2026 Round III: Friday, April 16, 2027",
+      "url": "https://arhu.umd.edu/academics/graduate-studies/fellowships-grants-awards",
+      "page_title": "Graduate Fellowships, Grants & Awards | College of Arts and Humanities",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "arhu_travel_round2_deadline_2026",
+    "fund_ids": [
+      "arhu_grad_travel_award"
+    ],
+    "kind": "deadline",
+    "label": "ARHU graduate travel award Round II college deadline",
+    "date": "2026-12-04",
+    "quote": {
+      "text": "College deadline (for students and departments to submit materials online): Round I: Friday, October 16, 2026 Round II: Friday, December 4, 2026 Round III: Friday, April 16, 2027",
+      "url": "https://arhu.umd.edu/academics/graduate-studies/fellowships-grants-awards",
+      "page_title": "Graduate Fellowships, Grants & Awards | College of Arts and Humanities",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "arhu_travel_round3_deadline_2027",
+    "fund_ids": [
+      "arhu_grad_travel_award"
+    ],
+    "kind": "deadline",
+    "label": "ARHU graduate travel award Round III college deadline",
+    "date": "2027-04-16",
+    "quote": {
+      "text": "College deadline (for students and departments to submit materials online): Round I: Friday, October 16, 2026 Round II: Friday, December 4, 2026 Round III: Friday, April 16, 2027",
+      "url": "https://arhu.umd.edu/academics/graduate-studies/fellowships-grants-awards",
+      "page_title": "Graduate Fellowships, Grants & Awards | College of Arts and Humanities",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "fulbright_us_student_2027_28_closed",
+    "fund_ids": [
+      "fulbright_us_student"
+    ],
+    "kind": "deadline",
+    "label": "Fulbright US Student 2027-2028 national application closed",
+    "date": "2026-10-06",
+    "quote": {
+      "text": "2027–2028 Award Cycle Application: Closed October 6, 2026",
+      "url": "https://us.fulbrightonline.org/",
+      "page_title": "US Fulbright Program - Home Page",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "vital_signs_2026_27_deadline",
+    "fund_ids": [
+      "vital_signs_mini_grants"
+    ],
+    "kind": "deadline",
+    "label": "Vital Signs mini-grant proposals due, 11:59 PM ET",
+    "date": "2026-12-06",
+    "quote": {
+      "text": "The deadline to submit a project proposal for the 2026-2027 mini-grants is Sunday, December 6, 2026 at 11:59PM ET.",
+      "url": "https://theclarice.umd.edu/vital-signs-mini-grants/creative-arts-for-black-lives",
+      "page_title": "Vital Signs Mini-Grants: Creative Arts for Black Lives | The Clarice Smith Performing Arts Center",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "artsamp_fall2026_opens",
+    "fund_ids": [
+      "artsamp_student_grants"
+    ],
+    "kind": "window_opens",
+    "label": "ArtsAMP fall 2026 student grant applications opened",
+    "date": "2026-09-01",
+    "quote": {
+      "text": "Sept 1, 2026 Application opens",
+      "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants",
+      "page_title": "Fall 2026 Student ArtsAMP Grants | Arts for All",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "artsamp_fall2026_deadline",
+    "fund_ids": [
+      "artsamp_student_grants"
+    ],
+    "kind": "deadline",
+    "label": "ArtsAMP fall 2026 student grant applications closed, 11:59 PM. No spring 2027 dates are posted.",
+    "date": "2026-10-15",
+    "quote": {
+      "text": "Grant applications due: Thursday, October 15, 2026 at 11:59 p.m.",
+      "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants",
+      "page_title": "Fall 2026 Student ArtsAMP Grants | Arts for All",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "sadat_2027_opens",
+    "fund_ids": [
+      "sadat_arts_justice_peace"
+    ],
+    "kind": "window_opens",
+    "label": "2027 Sadat competition applications opened",
+    "date": "2026-09-03",
+    "quote": {
+      "text": "Sept 3, 2026 Application opens",
+      "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition",
+      "page_title": "2027 Sadat Arts for Justice and Peace Competition | Arts for All",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "sadat_2027_visual_intent_deadline",
+    "fund_ids": [
+      "sadat_arts_justice_peace"
+    ],
+    "kind": "deadline",
+    "label": "Sadat visual art only: Intent to Submit Artwork Form due",
+    "date": "2027-02-05",
+    "quote": {
+      "text": "Step 1: Students must submit the Intent to Submit Artwork Form by February 5, 2027",
+      "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition",
+      "page_title": "2027 Sadat Arts for Justice and Peace Competition | Arts for All",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "sadat_2027_deadline",
+    "fund_ids": [
+      "sadat_arts_justice_peace"
+    ],
+    "kind": "deadline",
+    "label": "2027 Sadat competition applications due",
+    "date": "2027-02-15",
+    "quote": {
+      "text": "Feb 15, 2027 Deadline to apply",
+      "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition",
+      "page_title": "2027 Sadat Arts for Justice and Peace Competition | Arts for All",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "gs_summer_research_nomination_deadline_2027",
+    "fund_ids": [
+      "gs_summer_research_fellowship"
+    ],
+    "kind": "deadline",
+    "label": "Summer Research Fellowship: PhD programs' nominations due at noon (ask your department for its earlier internal deadline)",
+    "date": "2027-03-03",
+    "quote": {
+      "text": "NOMINATION DEADLINE: Noon, Wednesday, March 3, 2027.",
+      "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/gs-summer-fellowships",
+      "page_title": "Summer Research Fellowship | The Graduate School",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "nsf_grfp_deadline_2026_life_sciences",
+    "fund_ids": [
+      "nsf_grfp"
+    ],
+    "kind": "deadline",
+    "label": "NSF GRFP 2026 applications closed at 8 p.m. ET for Life Sciences. No later round is posted.",
+    "date": "2026-10-19",
+    "quote": {
+      "text": "Application Deadline(s) (received by 8 p.m. Eastern Time): October 19, 2026 Life Sciences October 20, 2026 Computer and Information Science and Engineering; Materials Research; Psychology; Social Sciences October 22, 2026 Engineering October 23, 2026 Chemistry; Geosciences; Mathematical Sciences; Physics and Astronomy",
+      "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation",
+      "page_title": "NSF 26-526: NSF Graduate Research Fellowship Program (GRFP) | NSF - U.S. National Science Foundation",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "nsf_grfp_deadline_2026_cise_materials_psych_social",
+    "fund_ids": [
+      "nsf_grfp"
+    ],
+    "kind": "deadline",
+    "label": "NSF GRFP 2026 applications closed at 8 p.m. ET for Computer and Information Science and Engineering, Materials Research, Psychology and Social Sciences",
+    "date": "2026-10-20",
+    "quote": {
+      "text": "Application Deadline(s) (received by 8 p.m. Eastern Time): October 19, 2026 Life Sciences October 20, 2026 Computer and Information Science and Engineering; Materials Research; Psychology; Social Sciences October 22, 2026 Engineering October 23, 2026 Chemistry; Geosciences; Mathematical Sciences; Physics and Astronomy",
+      "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation",
+      "page_title": "NSF 26-526: NSF Graduate Research Fellowship Program (GRFP) | NSF - U.S. National Science Foundation",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "nsf_grfp_deadline_2026_engineering",
+    "fund_ids": [
+      "nsf_grfp"
+    ],
+    "kind": "deadline",
+    "label": "NSF GRFP 2026 applications closed at 8 p.m. ET for Engineering",
+    "date": "2026-10-22",
+    "quote": {
+      "text": "Application Deadline(s) (received by 8 p.m. Eastern Time): October 19, 2026 Life Sciences October 20, 2026 Computer and Information Science and Engineering; Materials Research; Psychology; Social Sciences October 22, 2026 Engineering October 23, 2026 Chemistry; Geosciences; Mathematical Sciences; Physics and Astronomy",
+      "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation",
+      "page_title": "NSF 26-526: NSF Graduate Research Fellowship Program (GRFP) | NSF - U.S. National Science Foundation",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "nsf_grfp_deadline_2026_chem_geo_math_physics",
+    "fund_ids": [
+      "nsf_grfp"
+    ],
+    "kind": "deadline",
+    "label": "NSF GRFP 2026 applications closed at 8 p.m. ET for Chemistry, Geosciences, Mathematical Sciences, and Physics and Astronomy",
+    "date": "2026-10-23",
+    "quote": {
+      "text": "Application Deadline(s) (received by 8 p.m. Eastern Time): October 19, 2026 Life Sciences October 20, 2026 Computer and Information Science and Engineering; Materials Research; Psychology; Social Sciences October 22, 2026 Engineering October 23, 2026 Chemistry; Geosciences; Mathematical Sciences; Physics and Astronomy",
+      "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation",
+      "page_title": "NSF 26-526: NSF Graduate Research Fellowship Program (GRFP) | NSF - U.S. National Science Foundation",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "doe_scgsr_deadline_2026_solicitation_2",
+    "fund_ids": [
+      "doe_scgsr"
+    ],
+    "kind": "deadline",
+    "label": "SCGSR 2026 Solicitation 2 applications closed at 5:00 p.m. ET. The next round is tentative, with no day posted.",
+    "date": "2026-11-04",
+    "quote": {
+      "text": "The online application system closes at 5:00 PM Eastern Time, so please plan accordingly. SCGSR Project Periods 2026 Solicitation 1 2026 Solicitation 2 2027 Solicitation 1*** On-line Application Opens February 11, 2026 August 12, 2026 February, 2027 Applications Due May 6, 2026 November 4, 2026 May, 2027",
+      "url": "https://science.osti.gov/wdts/scgsr/Key-Dates",
+      "page_title": "SCGSR Key Dates | U.S. DOE Office of Science (SC)",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
     "id": "sorc_spending_cutoff_2026_12_07",
     "fund_ids": [
       "sga_funding"

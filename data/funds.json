@@ -688,6 +688,911 @@
     "verified_on": "2026-12-05"
   },
   {
+    "id": "medici_project",
+    "name": "1517 Medici Project",
+    "office_id": "fund_1517",
+    "level": "external",
+    "kind": "grant",
+    "status": "listed",
+    "listed_reason": "Gives high school students, college students and dropouts at least $1,000 for a project, with no equity taken, but the project cannot be for school or a grade.",
+    "amount_min": 1000,
+    "takes_equity": false,
+    "summary": "A venture firm's no-strings grant of at least $1,000 to students and dropouts for a project they can't stop thinking about, applied for by email with a five-minute Loom video.",
+    "url": "https://1517fund.com/medici",
+    "strings_attached": [
+      {
+        "text": "The project cannot be for school, a grade or admission to other programs.",
+        "quote": {
+          "text": "1517 Medici Project works with high school, college students, and dropouts to launch projects to make humanity better. These projects should not be for school, a grade, admissions to other programs, etc.",
+          "url": "https://1517fund.com/medici",
+          "page_title": "1517 Fund | Medici Project - $1k Cash Grants",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "1517 cannot issue grants to teams based outside North America.",
+        "quote": {
+          "text": "1517 supports hackers and makers all over the world through community and mentorship but unfortunately due to international regulations and rules, we are unable to issue grants to teams based outside of North America.",
+          "url": "https://1517fund.com/medici",
+          "page_title": "1517 Fund | Medici Project - $1k Cash Grants",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ],
+    "verified_on": "2026-12-05"
+  },
+  {
+    "id": "inflection_grants",
+    "name": "Inflection Grants",
+    "office_id": "inflection_grants",
+    "level": "external",
+    "kind": "grant",
+    "status": "listed",
+    "listed_reason": "Pays $2,000 in cash to people under 25 for learning, research, building or art, and the program picks who gets it.",
+    "amount_min": 2000,
+    "amount_max": 2000,
+    "takes_equity": false,
+    "summary": "A $2,000 cash grant for people under 25 with an unusual idea, reviewed on a rolling basis.",
+    "url": "https://www.inflectiongrants.com/",
+    "strings_attached": [
+      {
+        "text": "The cash is meant for personal growth, such as learning, research, building and art.",
+        "quote": {
+          "text": "Use it to learn new skills, research, build things, make art, do science, push boundaries, and improve yourself.",
+          "url": "https://www.inflectiongrants.com/",
+          "page_title": "Inflection Grants",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ],
+    "verified_on": "2026-12-05"
+  },
+  {
+    "id": "awesome_foundation_dc",
+    "name": "Awesome Foundation Washington, DC chapter",
+    "office_id": "awesome_foundation_dc",
+    "level": "external",
+    "kind": "grant",
+    "status": "listed",
+    "listed_reason": "Gives $1,000 to individuals and small groups for a project that directly benefits Washington, DC, and prefers projects only a month or two from starting.",
+    "amount_min": 1000,
+    "amount_max": 1000,
+    "takes_equity": false,
+    "summary": "A volunteer giving circle that awards a $1,000 grant every month to a new, small DC project.",
+    "url": "https://www.awesomefoundation.org/en/chapters/dc",
+    "strings_attached": [
+      {
+        "text": "The project must directly benefit the city of Washington, DC.",
+        "quote": {
+          "text": "#2 - Does it directly benefit the city of Washington DC? (We put heavy weight on supporting our tiny city/state and the awesomeness within. Fyi, there are Awesome North Virginia and Baltimore chapters, so if your project is focused on those regions you might consider applying there.)",
+          "url": "https://www.awesomefoundation.org/en/chapters/dc",
+          "page_title": "Washington, DC - The Awesome Foundation",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "The chapter heavily prefers projects that are a month or two away.",
+        "quote": {
+          "text": "#4 - Is it immediately actionable? (Similar to the actual impact, we heavily prefer projects that are a month or two away, so that the money can create immediate awesome impact in the community. If your project is a year away, wait to apply for a better chance at getting the grant.)",
+          "url": "https://www.awesomefoundation.org/en/chapters/dc",
+          "page_title": "Washington, DC - The Awesome Foundation",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ],
+    "verified_on": "2026-12-05"
+  },
+  {
+    "id": "z_fellows",
+    "name": "Z Fellows",
+    "office_id": "z_fellows",
+    "level": "external",
+    "kind": "investment",
+    "status": "listed",
+    "listed_reason": "An optional $10,000 investment for technical builders that converts into company stock at your next priced round, so it takes equity.",
+    "amount_max": 10000,
+    "takes_equity": true,
+    "summary": "A one-week program that connects early technical builders of any age with founders of billion-dollar companies, with an optional $10,000 investment at a $1B valuation cap.",
+    "url": "https://www.zfellows.com/",
+    "strings_attached": [
+      {
+        "text": "The optional $10,000 is an investment at a $1B valuation cap that converts into stock at your next priced round.",
+        "quote": {
+          "text": "Do you take equity in my company? It's up to you. You can participate without money or we can give you a $10,000 investment at a $1B valuation cap. You can tell your friends your company is worth $1B ;). This $10,000 investment will convert into stock at your next priced round.",
+          "url": "https://www.zfellows.com/",
+          "page_title": "Z Fellows | Get Fast-Tracked into Silicon Valley",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ],
+    "verified_on": "2026-12-05"
+  },
+  {
+    "id": "xfoundry_xperience",
+    "name": "xFoundry Xperience",
+    "office_id": "xfoundry",
+    "level": "umd",
+    "kind": "investment",
+    "status": "listed",
+    "listed_reason": "A team competition for 3 to 6 students from at least three disciplines, where the winning team can be offered a SAFE investment, which is equity and not a grant.",
+    "takes_equity": true,
+    "summary": "A 12 to 18 month competition run by xFoundry, a University of Maryland program, in which student teams build an MVP for a chance at a SAFE investment that one xFoundry page sizes at up to $2M and another at up to $1M.",
+    "url": "https://www.xfoundry.org/xperience",
+    "strings_attached": [
+      {
+        "text": "The prize is a SAFE investment, which is equity.",
+        "quote": {
+          "text": "Up to $2M SAFE investment",
+          "url": "https://www.xfoundry.org/xperience",
+          "page_title": "Xperience | xFoundry",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "Investment is not guaranteed, because an investor panel decides.",
+        "quote": {
+          "text": "Teams that meet investment-readiness standards present to the Xponential investor panel. Xponential independently evaluates each opportunity and makes all investment decisions. Investment is not guaranteed.",
+          "url": "https://www.xfoundry.org/xcelerate",
+          "page_title": "Xcelerate | xFoundry",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "Teams spend 12 to 18 months building a minimum viable product.",
+        "quote": {
+          "text": "Multidisciplinary teams spend 12 to 18 months turning a validated need into an industry-backed, revenue-generating MVP.",
+          "url": "https://www.xfoundry.org/xperience",
+          "page_title": "Xperience | xFoundry",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ],
+    "verified_on": "2026-12-05"
+  },
+  {
+    "id": "xfoundry_horizons_challenge",
+    "name": "xFoundry Horizons Challenge",
+    "office_id": "xfoundry",
+    "level": "umd",
+    "kind": "prize",
+    "status": "listed",
+    "listed_reason": "A team competition for 2 to 5 college students in which the winning team shares one $2,040 cash prize.",
+    "amount_max": 2040,
+    "takes_equity": false,
+    "summary": "A one-semester nationwide student competition run by xFoundry in which teams define a problem from NASA focus areas, and the winning team receives a $2,040 cash prize.",
+    "url": "https://www.xfoundry.org/horizons-challenge",
+    "strings_attached": [
+      {
+        "text": "The prize is one sum split among the whole team.",
+        "quote": {
+          "text": "Does the $2,040 prize go to each individual team member or is it a single sum to be split among the entire team? The $2,040 prize is a single sum split amongst the entire team.",
+          "url": "https://www.xfoundry.org/horizons-challenge",
+          "page_title": "Horizons Challenge | xFoundry",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ],
+    "verified_on": "2026-12-05"
+  },
+  {
+    "id": "cmns_summer_award",
+    "name": "CMNS Alumni Network summer research, travel and enrichment award",
+    "office_id": "cmns",
+    "level": "umd",
+    "kind": "grant",
+    "status": "listed",
+    "listed_reason": "Pays CMNS majors $500 to $2,000 for summer research or travel, and one of the two recommenders must be a UMD faculty member.",
+    "amount_min": 500,
+    "amount_max": 2000,
+    "takes_equity": false,
+    "summary": "An award of $500 to $2,000 from the CMNS Alumni Association Network that helps undergraduates in a CMNS major pay for summer research, travel or other enrichment, but not regular summer school tuition.",
+    "url": "https://cmns.umd.edu/undergraduate/current-students/scholarships/undergraduate-summer-research-travel-and-educational",
+    "strings_attached": [
+      {
+        "text": "Cannot pay tuition for regular summer school courses.",
+        "quote": {
+          "text": "The award shall not be used to provide tuition support for regular summer school courses.",
+          "url": "https://cmns.umd.edu/undergraduate/current-students/scholarships/undergraduate-summer-research-travel-and-educational",
+          "page_title": "Undergraduate Summer Research, Travel, and Educational Enrichment Award | College of Computer, Mathematical, and Natural Sciences | University of Maryland",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "Recipients must present their results at an Alumni Association Network meeting or a similar event.",
+        "quote": {
+          "text": "Willing to present the results of their educational or research experience at an Alumni Association Network Meeting or similar event.",
+          "url": "https://cmns.umd.edu/undergraduate/current-students/scholarships/undergraduate-summer-research-travel-and-educational",
+          "page_title": "Undergraduate Summer Research, Travel, and Educational Enrichment Award | College of Computer, Mathematical, and Natural Sciences | University of Maryland",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "Seniors graduating in May or August 2027 are not funded.",
+        "quote": {
+          "text": "Returning/enrolled at UMD in Fall 2027; funds will not be awarded to seniors graduating in May or August 2027.",
+          "url": "https://cmns.umd.edu/undergraduate/current-students/scholarships/undergraduate-summer-research-travel-and-educational",
+          "page_title": "Undergraduate Summer Research, Travel, and Educational Enrichment Award | College of Computer, Mathematical, and Natural Sciences | University of Maryland",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ],
+    "verified_on": "2026-12-05"
+  },
+  {
+    "id": "honors_research_grant",
+    "name": "Honors Research Grant",
+    "office_id": "umd_honors",
+    "level": "umd",
+    "kind": "grant",
+    "status": "listed",
+    "listed_reason": "Pays Honors students up to $500 a semester for research, and the student must already be working on an individual Honors thesis.",
+    "amount_max": 500,
+    "takes_equity": false,
+    "summary": "A grant of up to $500 each semester for Honors College students to spend on research costs such as conference travel or equipment unique to their Honors thesis project.",
+    "url": "https://honors.umd.edu/current-students/grants-awards/",
+    "strings_attached": [
+      {
+        "text": "The student must be admitted to an Honors program and be working on an individual Honors thesis.",
+        "quote": {
+          "text": "To qualify, students must be admitted to a college or departmental Honors program. They must be actively engaged in a research project that leads to an individual Honors thesis.",
+          "url": "https://honors.umd.edu/current-students/grants-awards/",
+          "page_title": "Grants & Awards - University of Maryland Honors College",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "Recipients hand in their final thesis, have their name, thesis title and abstract posted on the Honors website, and can receive the award only once.",
+        "quote": {
+          "text": "Students who are awarded the Honors research grant agree to submit a final copy of their thesis to the Honors College, and to have their name, thesis title and abstract posted on the Honors website. A student may receive the award once.",
+          "url": "https://honors.umd.edu/current-students/grants-awards/",
+          "page_title": "Grants & Awards - University of Maryland Honors College",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ],
+    "verified_on": "2026-12-05"
+  },
+  {
+    "id": "aspire",
+    "name": "ASPIRE paid engineering research scholarship",
+    "office_id": "clark_aspire",
+    "level": "umd",
+    "kind": "stipend",
+    "status": "listed",
+    "listed_reason": "Pays Clark School engineering majors $1,200 a semester or $4,000 for a summer of mentored research, and the faculty or staff mentor must put in matching funds.",
+    "amount_min": 1200,
+    "amount_max": 4000,
+    "takes_equity": false,
+    "summary": "A scholarship of $1,200 a semester or $4,000 for a summer, credited to the student's university account, for Clark School undergraduates doing research with a Clark School faculty or staff mentor.",
+    "url": "https://aspire.umd.edu/",
+    "strings_attached": [
+      {
+        "text": "The student needs a Clark School faculty or staff mentor, who must provide matching funds.",
+        "quote": {
+          "text": "Mentors are required to provide matching funds, transferred to the Idea Factory, which pay part of the scholarship cost and increase the number of awards the program can make:",
+          "url": "https://aspire.umd.edu/",
+          "page_title": "ASPIRE Program",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "A student can receive at most two ASPIRE awards.",
+        "quote": {
+          "text": "Maximum of two ASPIRE awards per student",
+          "url": "https://aspire.umd.edu/",
+          "page_title": "ASPIRE Program",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "A summer award may reduce need-based financial aid.",
+        "quote": {
+          "text": "Summer awards may reduce need-based aid — contact the Office of Student Financial Aid before applying.",
+          "url": "https://aspire.umd.edu/",
+          "page_title": "ASPIRE Program",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ],
+    "verified_on": "2026-12-05"
+  },
+  {
+    "id": "arhu_grad_travel_award",
+    "name": "ARHU Graduate Student Travel Award",
+    "office_id": "arhu",
+    "level": "umd",
+    "kind": "grant",
+    "status": "listed",
+    "listed_reason": "Pays ARHU graduate students' conference fees and travel to present at a national or international conference, and the student's graduate program director must add a recommendation.",
+    "takes_equity": false,
+    "summary": "A College of Arts and Humanities award for graduate students presenting original scholarship or creative work at a competitive national or international conference, covering conference fees and travel.",
+    "url": "https://arhu.umd.edu/academics/graduate-studies/fellowships-grants-awards",
+    "strings_attached": [
+      {
+        "text": "The conference must have a competitive or peer-reviewed selection process.",
+        "quote": {
+          "text": "Conference or presentation must include a competitive or peer-reviewed selection process.",
+          "url": "https://arhu.umd.edu/academics/graduate-studies/fellowships-grants-awards",
+          "page_title": "Graduate Fellowships, Grants & Awards | College of Arts and Humanities",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "The student's director of graduate studies must add a required recommendation.",
+        "quote": {
+          "text": "Students should reach out to their DGS once their application has been submitted to request that the DGS add their required recommendation and comments.",
+          "url": "https://arhu.umd.edu/academics/graduate-studies/fellowships-grants-awards",
+          "page_title": "Graduate Fellowships, Grants & Awards | College of Arts and Humanities",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "Only travel from the start of the 2026-27 academic year through 10/15/2027 is eligible.",
+        "quote": {
+          "text": "Eligible travel dates start at the beginning of the 2026-27 academic year until 10/15/2027.",
+          "url": "https://arhu.umd.edu/academics/graduate-studies/fellowships-grants-awards",
+          "page_title": "Graduate Fellowships, Grants & Awards | College of Arts and Humanities",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ],
+    "verified_on": "2026-12-05"
+  },
+  {
+    "id": "goldwater_scholarship",
+    "name": "Goldwater Scholarship",
+    "office_id": "umd_nso",
+    "level": "federal",
+    "kind": "grant",
+    "status": "listed",
+    "listed_reason": "Pays up to $7,500 a year toward tuition, fees, books, and room and board for science, engineering or math sophomores and juniors, but UMD has to nominate you.",
+    "amount_max": 7500,
+    "takes_equity": false,
+    "summary": "A merit scholarship of up to $7,500 a year for US citizen or permanent resident sophomores and juniors in science, engineering or math who plan graduate study, applied for through UMD's National Scholarships Office.",
+    "url": "https://scholarships.umd.edu/goldwater-scholarship",
+    "strings_attached": [
+      {
+        "text": "Every candidate must be nominated by their college or university.",
+        "quote": {
+          "text": "IMPORTANT: All candidates for Goldwater Scholarships must be nominated by their college or university.",
+          "url": "https://scholarships.umd.edu/goldwater-scholarship",
+          "page_title": "Goldwater Scholarship | UMD National Scholarships Office",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "Money not used in one academic year does not carry over to the next.",
+        "quote": {
+          "text": "Scholarship monies not used during one academic year are not transferable to the succeeding academic year.",
+          "url": "https://scholarships.umd.edu/goldwater-scholarship",
+          "page_title": "Goldwater Scholarship | UMD National Scholarships Office",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ],
+    "verified_on": "2026-12-05"
+  },
+  {
+    "id": "fulbright_us_student",
+    "name": "Fulbright US Student Program",
+    "office_id": "umd_nso",
+    "level": "federal",
+    "kind": "grant",
+    "status": "listed",
+    "listed_reason": "Covers travel and living costs for a year of study or teaching abroad, and UMD applicants file by a campus deadline with three recommendation letters.",
+    "takes_equity": false,
+    "summary": "A grant for US citizen seniors, recent graduates and graduate students to study or teach abroad for about a year, covering round-trip travel, living costs and medical insurance, applied for through UMD's National Scholarships Office.",
+    "url": "https://scholarships.umd.edu/fulbright-us-student-program",
+    "strings_attached": [
+      {
+        "text": "UMD applicants submit through the campus process by a campus deadline, with three letters of recommendation.",
+        "quote": {
+          "text": "UMCP Campus Deadline: September 1 – All University of Maryland applicants (currently enrolled students and alumni) for the Fulbright competition should submit their complete applications on-line by this date. This includes the three letters of recommendation.",
+          "url": "https://scholarships.umd.edu/fulbright-us-student-program",
+          "page_title": "Fulbright US Student Program | UMD National Scholarships Office",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "The 2027-2028 national application is closed, and the 2028-2029 cycle is listed as launching in spring 2027.",
+        "quote": {
+          "text": "2027–2028 Award Cycle Application: Closed October 6, 2026 Semi-Finalist Notification: By end of January 2027 2028–2029 Award Cycle Application: Launching Spring 2027",
+          "url": "https://us.fulbrightonline.org/",
+          "page_title": "US Fulbright Program - Home Page",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ],
+    "verified_on": "2026-12-05"
+  },
+  {
+    "id": "vital_signs_mini_grants",
+    "name": "Vital Signs Mini-Grants: Creative Arts for Black Lives",
+    "office_id": "vital_signs",
+    "level": "umd",
+    "kind": "grant",
+    "status": "listed",
+    "listed_reason": "Pays UMD student artists $500 to $1,000 for projects that explore Black life and vitality, and only five are awarded.",
+    "amount_min": 500,
+    "amount_max": 1000,
+    "takes_equity": false,
+    "summary": "Five mini-grants of $500 to $1,000 for individual UMD student artists and student organizations whose creative projects explore Black life and vitality.",
+    "url": "https://theclarice.umd.edu/vital-signs-mini-grants/creative-arts-for-black-lives",
+    "strings_attached": [
+      {
+        "text": "The project must be in development during the 2026-2027 academic year.",
+        "quote": {
+          "text": "Projects must be in development during the 2026-2027 academic year and must be creative and artistic in nature.",
+          "url": "https://theclarice.umd.edu/vital-signs-mini-grants/creative-arts-for-black-lives",
+          "page_title": "Vital Signs Mini-Grants: Creative Arts for Black Lives | The Clarice Smith Performing Arts Center",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "Recipients handle the supplies, space, websites and marketing for presenting the project.",
+        "quote": {
+          "text": "Grant recipients are responsible for all logistics associated with the presentation of the project (purchase of any supplies or equipment, reserving space or venues, creating websites, marketing, etc.).",
+          "url": "https://theclarice.umd.edu/vital-signs-mini-grants/creative-arts-for-black-lives",
+          "page_title": "Vital Signs Mini-Grants: Creative Arts for Black Lives | The Clarice Smith Performing Arts Center",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ],
+    "verified_on": "2026-12-05"
+  },
+  {
+    "id": "aadhum_microgrants",
+    "name": "AADHum Microgrants",
+    "office_id": "aadhum",
+    "level": "umd",
+    "kind": "grant",
+    "status": "listed",
+    "listed_reason": "Pays $500 to a student who leads their own project about Black life and culture, and faculty-led projects can't be funded.",
+    "amount_min": 500,
+    "amount_max": 500,
+    "takes_equity": false,
+    "summary": "$500 microgrants for student-led creative and digital projects about Black life and culture, open to undergraduate and graduate students across the University System of Maryland and Morgan State.",
+    "url": "https://aadhum.umd.edu/programs/microgrants",
+    "strings_attached": [
+      {
+        "text": "The project must be student initiated and led, with no faculty as primary investigator, and the student keeps the intellectual property.",
+        "quote": {
+          "text": "No. All microgrants must be for student initiated and led projects, and any intellectual property resulting from the project must belong to the student. We are unfortunately unable to fund projects that have faculty as primary investigators.",
+          "url": "https://aadhum.umd.edu/programs/microgrants",
+          "page_title": "Microgrants | AADHum",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "Each award goes to a single student, so collaborators apply separately.",
+        "quote": {
+          "text": "Collaborative projects are welcome to apply, however each award is given to a single student. We recommend that each collaborator submit a separate application outlining their distinct work within the larger project.",
+          "url": "https://aadhum.umd.edu/programs/microgrants",
+          "page_title": "Microgrants | AADHum",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "Students are expected to reach a milestone they can showcase before they graduate.",
+        "quote": {
+          "text": "Projects do not have to be completed within the academic year, but it is expected that students will reach a milestone where they are ready to showcase their work before they graduate.",
+          "url": "https://aadhum.umd.edu/programs/microgrants",
+          "page_title": "Microgrants | AADHum",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ],
+    "verified_on": "2026-12-05"
+  },
+  {
+    "id": "artsamp_student_grants",
+    "name": "ArtsAMP student grants",
+    "office_id": "arts_for_all",
+    "level": "umd",
+    "kind": "grant",
+    "status": "listed",
+    "listed_reason": "Pays full-time College Park students up to $1,500 ($2,000 for graduate research) for projects that center the arts.",
+    "amount_max": 2000,
+    "takes_equity": false,
+    "summary": "Arts for All grants of up to $1,500 per project for full-time College Park undergraduates, graduate students and student organizations, and up to $2,000 for graduate student research, for projects that center the arts.",
+    "url": "https://arts.umd.edu/create/opportunities/artsamp-grants",
+    "strings_attached": [
+      {
+        "text": "Money sent straight to a student account may be taxable and can affect financial aid.",
+        "quote": {
+          "text": "Please note, funds received directly into a student account may be taxable and can affect financial aid.",
+          "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants",
+          "page_title": "Fall 2026 Student ArtsAMP Grants | Arts for All",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "The grant cannot pay the applicant's own stipend, course release or summer salary.",
+        "quote": {
+          "text": "Financial compensation directly to the applicant; i.e., the applicant cannot use the award to support their own stipend, a course release, or summer salary",
+          "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants",
+          "page_title": "Fall 2026 Student ArtsAMP Grants | Arts for All",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "Funds must be used within one year of disbursement.",
+        "quote": {
+          "text": "All funds must be used within one year of disbursement.",
+          "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants",
+          "page_title": "Fall 2026 Student ArtsAMP Grants | Arts for All",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "Grantees check in with Arts for All staff periodically during the grant period.",
+        "quote": {
+          "text": "During the grant period, grantees will be required to check-in with Arts for All staff periodically to report their progress and share updates.",
+          "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants",
+          "page_title": "Fall 2026 Student ArtsAMP Grants | Arts for All",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ],
+    "verified_on": "2026-12-05"
+  },
+  {
+    "id": "sadat_arts_justice_peace",
+    "name": "2027 Sadat Arts for Justice and Peace Competition",
+    "office_id": "arts_for_all",
+    "level": "umd",
+    "kind": "prize",
+    "status": "listed",
+    "listed_reason": "Cash prizes for UMD students' art on the 2027 theme, but each category is limited to certain majors, courses or clubs.",
+    "amount_min": 250,
+    "amount_max": 2500,
+    "takes_equity": false,
+    "summary": "An annual Arts for All and Anwar Sadat Chair competition where UMD students submit visual art, poetry, film or music on the 2027 theme, The American Dream, for cash prizes of $250 to $2,500.",
+    "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition",
+    "strings_attached": [
+      {
+        "text": "The first-place visual artwork is kept for the Sadat permanent collection.",
+        "quote": {
+          "text": "Artwork awarded First Place will be kept and added to the Sadat Art for Justice and Peace Permanent Collection.",
+          "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition",
+          "page_title": "2027 Sadat Arts for Justice and Peace Competition | Arts for All",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "Visual art entrants must deliver the physical artwork to the Herman Maril Gallery in late February 2027.",
+        "quote": {
+          "text": "Students must transport their artwork to the Herman Maril Gallery in late February 2027 at their scheduled drop-off time to fully complete their submission process.",
+          "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition",
+          "page_title": "2027 Sadat Arts for Justice and Peace Competition | Arts for All",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "The top finalists must attend the April 19, 2027 Winners Showcase.",
+        "quote": {
+          "text": "The top three finalists will be required to attend the Winners Showcase on April 19, 2027 from 5-8 PM at The Clarice Smith Performing Arts Center.",
+          "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition",
+          "page_title": "2027 Sadat Arts for Justice and Peace Competition | Arts for All",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ],
+    "verified_on": "2026-12-05"
+  },
+  {
+    "id": "gs_summer_research_fellowship",
+    "name": "Graduate School Summer Research Fellowship",
+    "office_id": "umd_grad_school",
+    "level": "umd",
+    "kind": "stipend",
+    "status": "listed",
+    "listed_reason": "Pays mid-career PhD students a $5,000 summer stipend, but only if your PhD program nominates you and shares the cost.",
+    "amount_max": 5000,
+    "takes_equity": false,
+    "summary": "A $5,000 summer stipend, shared $2,500 and $2,500 by the Graduate School and your program, for UMD doctoral students at mid-career who need a summer of focused research to reach a key benchmark in their program.",
+    "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/gs-summer-fellowships",
+    "strings_attached": [
+      {
+        "text": "Your PhD program nominates you, and each program can nominate only two students.",
+        "quote": {
+          "text": "Each University of Maryland Ph.D. program may nominate up to two (2) eligible students for the Summer Research Fellowship.",
+          "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/gs-summer-fellowships",
+          "page_title": "Summer Research Fellowship | The Graduate School",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "Your program pays half of the stipend.",
+        "quote": {
+          "text": "The Fellowship stipend of $5,000 is shared on a $2,500 / $2,500 basis by the Graduate School and the program making a nomination.",
+          "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/gs-summer-fellowships",
+          "page_title": "Summer Research Fellowship | The Graduate School",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "You must be relieved of your graduate assistantship for the summer.",
+        "quote": {
+          "text": "Students who receive the Summer Research Fellowship must be relieved of their graduate assistantship over the summer.",
+          "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/gs-summer-fellowships",
+          "page_title": "Summer Research Fellowship | The Graduate School",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "The fellowship pays no tuition remission.",
+        "quote": {
+          "text": "The Summer Research Fellowships carry no tuition remission",
+          "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/gs-summer-fellowships",
+          "page_title": "Summer Research Fellowship | The Graduate School",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ],
+    "verified_on": "2026-12-05"
+  },
+  {
+    "id": "goldhaber_travel_grant",
+    "name": "Goldhaber Travel Grant",
+    "office_id": "umd_grad_school",
+    "level": "umd",
+    "kind": "grant",
+    "status": "listed",
+    "listed_reason": "Matches up to $250, $400 or $600 for UMD graduate students presenting at a conference, but you must secure other matching funds first and paying yourself does not count.",
+    "amount_max": 600,
+    "takes_equity": false,
+    "summary": "A matching grant of up to $250, $400 or $600, depending on the conference location, for UMD graduate students who have been accepted to present their research at a professional conference.",
+    "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants",
+    "strings_attached": [
+      {
+        "text": "The amount is $250, $400 or $600 depending on where the conference is.",
+        "quote": {
+          "text": "The Goldhaber will provide a match of up to $250, $400, or $600 (depending on the location of the conference).",
+          "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants",
+          "page_title": "Graduate School Travel Grants | The Graduate School",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "You have to secure matching funds before you apply.",
+        "quote": {
+          "text": "Students must secure matching funds before applying.",
+          "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants",
+          "page_title": "Graduate School Travel Grants | The Graduate School",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "Paying the match yourself does not count.",
+        "quote": {
+          "text": "Self funding is not eligible to be a matching grant.",
+          "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants",
+          "page_title": "Graduate School Travel Grants | The Graduate School",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "The application cover sheet is signed by you, your advisor and your department.",
+        "quote": {
+          "text": "The Goldhaber Application Cover Sheet (signed by the student, the student’s advisor, and department)",
+          "url": "https://gradschool.umd.edu/sites/default/files/2025-09/GHB_guidelines%20and%20application_Updated%20Aug%202025_0.pdf",
+          "page_title": "Jacob K. Goldhaber Travel Award (guidelines and application PDF)",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "It is a reimbursement, so you apply before you travel and your unit pays you first.",
+        "quote": {
+          "text": "Students must submit applications before the travel dates. Students, please inform your department's business office about your travel grant application. The Goldhaber and the ICSSA are reimbursement awards.",
+          "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants",
+          "page_title": "Graduate School Travel Grants | The Graduate School",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "You can receive it once during your graduate education at UMD.",
+        "quote": {
+          "text": "Students may receive each award once during their graduate education at UMD.",
+          "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants",
+          "page_title": "Graduate School Travel Grants | The Graduate School",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ],
+    "verified_on": "2026-12-05"
+  },
+  {
+    "id": "icssa",
+    "name": "International Conference Student Support Award (ICSSA)",
+    "office_id": "umd_grad_school",
+    "level": "umd",
+    "kind": "grant",
+    "status": "listed",
+    "listed_reason": "Reimburses only the conference registration fee, up to $500, for UMD graduate students accepted to present at an international conference.",
+    "amount_max": 500,
+    "takes_equity": false,
+    "summary": "A reimbursement of the conference registration fee, with a $500 maximum, for UMD graduate students who have been accepted to present research at an international professional conference.",
+    "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants",
+    "strings_attached": [
+      {
+        "text": "It reimburses the registration fee up to $500.",
+        "quote": {
+          "text": "The ICSSA will reimburse the student for the cost of the conference registration. The award maximum is $500.",
+          "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants",
+          "page_title": "Graduate School Travel Grants | The Graduate School",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "It does not cover travel, lodging or student membership fees.",
+        "quote": {
+          "text": "The Award does not cover travel, lodging, or student membership fees.",
+          "url": "https://gradschool.umd.edu/sites/default/files/2025-09/ICSSA_guidelines%20and%20application_Updated%20Aug%202025.pdf",
+          "page_title": "International Conference Student Support Award (ICSSA) (guidelines and application PDF)",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "The conference must be held outside the US.",
+        "quote": {
+          "text": "To be eligible, a graduate student must be presenting a paper, poster, or other research or creative material at a major, international scholarly, scientific, or professional conference that is held outside of the US.",
+          "url": "https://gradschool.umd.edu/sites/default/files/2025-09/ICSSA_guidelines%20and%20application_Updated%20Aug%202025.pdf",
+          "page_title": "International Conference Student Support Award (ICSSA) (guidelines and application PDF)",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "It is a reimbursement, so you apply before you travel and your unit pays you first.",
+        "quote": {
+          "text": "Students must submit applications before the travel dates. Students, please inform your department's business office about your travel grant application. The Goldhaber and the ICSSA are reimbursement awards.",
+          "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants",
+          "page_title": "Graduate School Travel Grants | The Graduate School",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "You can receive it once during your graduate education at UMD.",
+        "quote": {
+          "text": "Students may receive each award once during their graduate education at UMD.",
+          "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants",
+          "page_title": "Graduate School Travel Grants | The Graduate School",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ],
+    "verified_on": "2026-12-05"
+  },
+  {
+    "id": "nsf_grfp",
+    "name": "NSF Graduate Research Fellowship Program (GRFP)",
+    "office_id": "nsf_grfp",
+    "level": "federal",
+    "kind": "stipend",
+    "status": "listed",
+    "listed_reason": "Pays seniors and first-year graduate students in research-based STEM degrees who are U.S. citizens, nationals or permanent residents, and the 2026 deadlines have passed.",
+    "takes_equity": false,
+    "summary": "Three years of support over a five-year period, with a $37,000 stipend and a $16,000 allowance paid to the school in place of tuition and fees each year, for first-year graduate students and seniors in research-based STEM degrees.",
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program",
+    "strings_attached": [
+      {
+        "text": "Three years of support over five years, with a $37,000 stipend and a $16,000 allowance to the school each year.",
+        "quote": {
+          "text": "Each Fellowship provides three years of support over a five-year Fellowship period. For each of the three years of support, NSF provides a $37,000 stipend and a $16,000 Cost of Education allowance provided to the institution of higher education (IHE) in lieu of all tuition and mandatory fees for each Fellow using the support in a Fellowship year.",
+          "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation",
+          "page_title": "NSF 26-526: NSF Graduate Research Fellowship Program (GRFP) | NSF - U.S. National Science Foundation",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "You apply on your own, but the money goes to your school, which pays the stipend to you.",
+        "quote": {
+          "text": "While the Fellowship is offered to the individual, the Fellowship funds are awarded to the IHE at which a Fellow is enrolled, and the IHE is responsible for disbursement of the stipend to the Fellow.",
+          "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation",
+          "page_title": "NSF 26-526: NSF Graduate Research Fellowship Program (GRFP) | NSF - U.S. National Science Foundation",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "You must be a U.S. citizen, national or permanent resident.",
+        "quote": {
+          "text": "Applicants must be U.S. citizens, nationals, or permanent residents (\"green card\" holders) by the application deadline, and if offered a fellowship, at the time of acceptance.",
+          "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation",
+          "page_title": "NSF 26-526: NSF Graduate Research Fellowship Program (GRFP) | NSF - U.S. National Science Foundation",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "Second-year graduate students cannot apply.",
+        "quote": {
+          "text": "Second-year graduate students are not eligible to apply.",
+          "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation",
+          "page_title": "NSF 26-526: NSF Graduate Research Fellowship Program (GRFP) | NSF - U.S. National Science Foundation",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "Only research-based master's and doctoral degrees with a thesis are supported.",
+        "quote": {
+          "text": "Only eligible research-based master's and doctoral degrees in STEM that include a thesis will be supported by GRFP.",
+          "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation",
+          "page_title": "NSF 26-526: NSF Graduate Research Fellowship Program (GRFP) | NSF - U.S. National Science Foundation",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ],
+    "verified_on": "2026-12-05"
+  },
+  {
+    "id": "doe_scgsr",
+    "name": "DOE Office of Science Graduate Student Research (SCGSR) Program",
+    "office_id": "doe_scgsr",
+    "level": "federal",
+    "kind": "stipend",
+    "status": "listed",
+    "listed_reason": "Pays PhD candidates a monthly stipend to do thesis research at a DOE lab, but you need your advisor's letter and a lab scientist partner, and the next round (May 2027) is only tentative.",
+    "takes_equity": false,
+    "summary": "Supplemental awards of 3 to 12 months for U.S. PhD candidates who are citizens or lawful permanent residents to do part of their thesis research at a DOE National Laboratory, with a living stipend of up to $3,600 a month and up to $3,000 for travel.",
+    "url": "https://science.osti.gov/wdts/scgsr",
+    "strings_attached": [
+      {
+        "text": "The primary thesis advisor must write a Letter of Support.",
+        "quote": {
+          "text": "The applicant’s primary graduate thesis advisor must provide a Letter of Support.",
+          "url": "https://science.osti.gov/wdts/scgsr/Eligibility",
+          "page_title": "SCGSR Eligibility | U.S. DOE Office of Science (SC)",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "You and your advisor must find a scientist at a DOE laboratory to collaborate with.",
+        "quote": {
+          "text": "The applicant and their primary graduate thesis advisor are responsible for identifying a collaborating research scientist at a DOE laboratory and jointly developing the research proposal as part of the SCGSR application process.",
+          "url": "https://science.osti.gov/wdts/scgsr/Eligibility",
+          "page_title": "SCGSR Eligibility | U.S. DOE Office of Science (SC)",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "You must already have passed PhD candidacy with a defined thesis project.",
+        "quote": {
+          "text": "At the time of application, applicants must have obtained the Ph.D. candidacy at their home institution, and must have established a defined graduate thesis project and graduate thesis advisor.",
+          "url": "https://science.osti.gov/wdts/scgsr/Eligibility",
+          "page_title": "SCGSR Eligibility | U.S. DOE Office of Science (SC)",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "You must be a U.S. citizen or lawful permanent resident.",
+        "quote": {
+          "text": "Applicants must be U.S. Citizens or Lawful Permanent Residents (LPR) at the time of application and be at least 18 years of age at the time of applying.",
+          "url": "https://science.osti.gov/wdts/scgsr/Eligibility",
+          "page_title": "SCGSR Eligibility | U.S. DOE Office of Science (SC)",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "The stipend is up to $3,600 a month while you are at the DOE laboratory.",
+        "quote": {
+          "text": "Awardees are eligible to receive a monthly stipend in the amount of up to $3,600 for general living expenses while at the host DOE laboratory/facility during the award period.",
+          "url": "https://science.osti.gov/wdts/scgsr/Benefits",
+          "page_title": "SCGSR Benefits | U.S. DOE Office of Science (SC)",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "Travel is reimbursed up to $3,000 per award, for transportation only.",
+        "quote": {
+          "text": "The reimbursement applies to transportation costs only (i.e. not other relocation costs) and is limited to a total travel benefit of up to $3,000 per award.",
+          "url": "https://science.osti.gov/wdts/scgsr/Benefits",
+          "page_title": "SCGSR Benefits | U.S. DOE Office of Science (SC)",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ],
+    "verified_on": "2026-12-05"
+  },
+  {
     "id": "sga_funding",
     "name": "SGA student group funding",
     "office_id": "sga_cofa",

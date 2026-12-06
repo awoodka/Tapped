@@ -164,6 +164,152 @@
     ]
   },
   {
+    "id": "fund_1517",
+    "name": "1517 Fund",
+    "email": "info@1517fund.com",
+    "url": "https://1517fund.com/medici",
+    "fund_ids": [
+      "medici_project"
+    ]
+  },
+  {
+    "id": "inflection_grants",
+    "name": "Inflection Grants",
+    "email": "grants@edgecity.live",
+    "url": "https://www.inflectiongrants.com/",
+    "fund_ids": [
+      "inflection_grants"
+    ]
+  },
+  {
+    "id": "awesome_foundation_dc",
+    "name": "Awesome Foundation Washington, DC chapter",
+    "url": "https://www.awesomefoundation.org/en/chapters/dc",
+    "fund_ids": [
+      "awesome_foundation_dc"
+    ]
+  },
+  {
+    "id": "z_fellows",
+    "name": "Z Fellows",
+    "url": "https://www.zfellows.com/",
+    "fund_ids": [
+      "z_fellows"
+    ]
+  },
+  {
+    "id": "xfoundry",
+    "name": "xFoundry",
+    "email": "info@xfoundry.org",
+    "url": "https://www.xfoundry.org/",
+    "fund_ids": [
+      "xfoundry_xperience",
+      "xfoundry_horizons_challenge"
+    ]
+  },
+  {
+    "id": "cmns",
+    "name": "College of Computer, Mathematical, and Natural Sciences (CMNS)",
+    "url": "https://cmns.umd.edu/",
+    "fund_ids": [
+      "cmns_summer_award"
+    ]
+  },
+  {
+    "id": "umd_honors",
+    "name": "University of Maryland Honors College",
+    "email": "honors@umd.edu",
+    "url": "https://honors.umd.edu/",
+    "fund_ids": [
+      "honors_research_grant"
+    ]
+  },
+  {
+    "id": "clark_aspire",
+    "name": "ASPIRE Program, A. James Clark School of Engineering",
+    "email": "jnaft@umd.edu",
+    "url": "https://aspire.umd.edu/",
+    "fund_ids": [
+      "aspire"
+    ]
+  },
+  {
+    "id": "arhu",
+    "name": "College of Arts and Humanities (ARHU)",
+    "email": "myuen@umd.edu",
+    "url": "https://arhu.umd.edu/",
+    "fund_ids": [
+      "arhu_grad_travel_award"
+    ]
+  },
+  {
+    "id": "umd_nso",
+    "name": "UMD National Scholarships Office",
+    "email": "scholarships@umd.edu",
+    "url": "https://scholarships.umd.edu/",
+    "fund_ids": [
+      "goldwater_scholarship",
+      "fulbright_us_student"
+    ]
+  },
+  {
+    "id": "vital_signs",
+    "name": "Vital Signs Mini-Grants, The Clarice Smith Performing Arts Center",
+    "email": "vitalsigns-theclarice@umd.edu",
+    "url": "https://theclarice.umd.edu/vital-signs-mini-grants/creative-arts-for-black-lives",
+    "fund_ids": [
+      "vital_signs_mini_grants"
+    ]
+  },
+  {
+    "id": "aadhum",
+    "name": "African American Digital & Experimental Humanities (AADHum)",
+    "email": "aadhum@umd.edu",
+    "url": "https://aadhum.umd.edu/",
+    "fund_ids": [
+      "aadhum_microgrants"
+    ]
+  },
+  {
+    "id": "arts_for_all",
+    "name": "Arts for All",
+    "email": "arts@umd.edu",
+    "url": "https://arts.umd.edu/",
+    "fund_ids": [
+      "artsamp_student_grants",
+      "sadat_arts_justice_peace"
+    ]
+  },
+  {
+    "id": "umd_grad_school",
+    "name": "UMD Graduate School",
+    "email": "gradschool@umd.edu",
+    "url": "https://gradschool.umd.edu/",
+    "fund_ids": [
+      "gs_summer_research_fellowship",
+      "goldhaber_travel_grant",
+      "icssa"
+    ]
+  },
+  {
+    "id": "nsf_grfp",
+    "name": "NSF Graduate Research Fellowship Program (GRFP), U.S. National Science Foundation",
+    "email": "grfp@nsf.gov",
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program",
+    "fund_ids": [
+      "nsf_grfp"
+    ]
+  },
+  {
+    "id": "doe_scgsr",
+    "name": "DOE Office of Science Graduate Student Research (SCGSR) Program",
+    "email": "sc.scgsr@doe.gov",
+    "url": "https://science.osti.gov/wdts/scgsr",
+    "fund_ids": [
+      "doe_scgsr"
+    ]
+  },
+  {
     "id": "sga_cofa",
     "name": "SGA Committee on Financial Affairs",
     "email": "SGAfinancecommittee@umd.edu",
