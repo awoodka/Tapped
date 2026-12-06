@@ -1,11 +1,11 @@
 {
-  "checked_on": "2026-12-05",
-  "pages": 42,
+  "checked_on": "2026-12-06",
+  "pages": 95,
   "totals": {
-    "checked": 124,
-    "matched": 118,
+    "checked": 337,
+    "matched": 337,
     "changed": 0,
-    "unreachable": 6
+    "unreachable": 0
   },
   "results": [
     {
@@ -44,115 +44,10 @@
       "status": "matched"
     },
     {
-      "where": "rule mg_lead_applicant_umd_student",
-      "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
+      "where": "rule efund_startups_only",
+      "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
       "verified_on": "2026-12-05",
-      "text": "Applications must have a single designated Lead Applicant. The Lead Applicant must be a full- or part-time degree-seeking student at the University of Maryland.",
-      "status": "matched"
-    },
-    {
-      "where": "rule mg_no_salaries",
-      "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
-      "verified_on": "2026-12-05",
-      "text": "Mini-Grants funds cannot be used for the following: students’ personal educational costs (such as tuition, textbooks, personal computers, or other supplies), business meals or entertainment, salaries/wages, or direct donations to another organization.",
-      "status": "matched"
-    },
-    {
-      "where": "rule mg_covers_common_expenses",
-      "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
-      "verified_on": "2026-12-05",
-      "text": "Common expenses of past grantees include: materials and supplies for events or service projects, marketing and outreach costs, venue rentals, guest speaker or facilitator fees, transportation, food and refreshments, printing, technology or equipment needed for program delivery, and incentives for research participants.",
-      "status": "matched"
-    },
-    {
-      "where": "rule mg_note_social_impact",
-      "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
-      "verified_on": "2026-12-05",
-      "text": "Proposals must focus on addressing a social or environmental cause with a clear action plan.",
-      "status": "matched"
-    },
-    {
-      "where": "rule mg_note_student_led",
-      "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
-      "verified_on": "2026-12-05",
-      "text": "Proposals must be student-led and student-run. Faculty, staff, and external partners are encouraged to serve strictly as advisors or mentors.",
-      "status": "matched"
-    },
-    {
-      "where": "rule mg_note_fall_only",
-      "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
-      "verified_on": "2026-12-05",
-      "text": "Mini-Grants are currently only offered in the fall semester.",
-      "status": "matched"
-    },
-    {
-      "where": "rule mg_note_fall_2026_closed",
-      "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
-      "verified_on": "2026-12-05",
-      "text": "August 24, 2026: Applications Open September 14, 2026: Applications Close",
-      "status": "matched"
-    },
-    {
-      "where": "rule mg_note_disbursement_in_place",
-      "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
-      "verified_on": "2026-12-05",
-      "text": "Applicants must have a disbursement option in place at the time of application or have started the process of creating one at the time of application.",
-      "status": "matched"
-    },
-    {
-      "where": "rule mg_note_equipment",
-      "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
-      "verified_on": "2026-12-05",
-      "text": "Mini-Grants funds cannot be used for the following: students’ personal educational costs (such as tuition, textbooks, personal computers, or other supplies), business meals or entertainment, salaries/wages, or direct donations to another organization. Common expenses of past grantees include: materials and supplies for events or service projects, marketing and outreach costs, venue rentals, guest speaker or facilitator fees, transportation, food and refreshments, printing, technology or equipment needed for program delivery, and incentives for research participants.",
-      "status": "matched"
-    },
-    {
-      "where": "rule mg_note_food",
-      "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
-      "verified_on": "2026-12-05",
-      "text": "Mini-Grants funds cannot be used for the following: students’ personal educational costs (such as tuition, textbooks, personal computers, or other supplies), business meals or entertainment, salaries/wages, or direct donations to another organization. Common expenses of past grantees include: materials and supplies for events or service projects, marketing and outreach costs, venue rentals, guest speaker or facilitator fees, transportation, food and refreshments, printing, technology or equipment needed for program delivery, and incentives for research participants.",
-      "status": "matched"
-    },
-    {
-      "where": "rule hatchery_requires_incorporation",
-      "url": "https://www.hatchery.umd.edu/faqs",
-      "verified_on": "2026-12-05",
-      "text": "Do we need to incorporate before applying? No. However, you will need to before you can receive funding.",
-      "status": "matched"
-    },
-    {
-      "where": "rule hatchery_no_salary",
-      "url": "https://www.hatchery.umd.edu/faqs",
-      "verified_on": "2026-12-05",
-      "text": "What can we spend the funding on? Business-related expenses (not personnel). Funding cannot be used for salary/payroll for yourself.",
-      "status": "matched"
-    },
-    {
-      "where": "rule hatchery_covers_business_costs",
-      "url": "https://www.hatchery.umd.edu/faqs",
-      "verified_on": "2026-12-05",
-      "text": "What can we spend the funding on? Business-related expenses (not personnel). Funding cannot be used for salary/payroll for yourself.",
-      "status": "matched"
-    },
-    {
-      "where": "rule hatchery_note_selected_teams",
-      "url": "https://www.hatchery.umd.edu/faqs",
-      "verified_on": "2026-12-05",
-      "text": "How can we get funding for our startup? New startups will be selected to join the Hatchery each fall semester.",
-      "status": "matched"
-    },
-    {
-      "where": "rule hatchery_note_team_size",
-      "url": "https://www.hatchery.umd.edu/apply",
-      "verified_on": "2026-12-05",
-      "text": "Each team must include at least two members and no more than four members.",
-      "status": "matched"
-    },
-    {
-      "where": "rule hatchery_note_member_eligibility",
-      "url": "https://www.hatchery.umd.edu/apply",
-      "verified_on": "2026-12-05",
-      "text": "At least one team member must be a current degree-seeking student at the University of Maryland. The other team members can be current students or students who graduated from UMD the spring before the team applies to the Hatchery.",
+      "text": "Through generous gifts from Carly Fiorina and Kevin Plank, the Dingman Center has the ability to provide ad-hoc seed funding for University of Maryland startups.",
       "status": "matched"
     },
     {
@@ -191,6 +86,20 @@
       "status": "matched"
     },
     {
+      "where": "rule sga_no_hazardous",
+      "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub",
+      "verified_on": "2026-12-05",
+      "text": "Additionally, SORC will not purchase any items that are considered hazardous or regulated materials. If there are any essential items required for your student organization that fall under the aforementioned category, please consult with the sponsoring department for further guidance and potential alternative solutions.",
+      "status": "matched"
+    },
+    {
+      "where": "rule sga_no_perishables",
+      "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub",
+      "verified_on": "2026-12-05",
+      "text": "Perishable items – including food that requires refrigeration",
+      "status": "matched"
+    },
+    {
       "where": "rule sga_lead_time_30",
       "url": "https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf",
       "verified_on": "2026-12-05",
@@ -226,6 +135,27 @@
       "status": "matched"
     },
     {
+      "where": "rule sga_note_computers",
+      "url": "https://stamp.umd.edu/get_involved/student_org_resource_center_sorc/finance_support/purchase_requests",
+      "verified_on": "2026-12-05",
+      "text": "Additionally, certain types of purchases are subject to additional restrictions and may require extra time to be processed by SORC Finance if they are approved: Computers and any device that stores data",
+      "status": "matched"
+    },
+    {
+      "where": "rule sga_note_purchase_request",
+      "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub",
+      "verified_on": "2026-12-05",
+      "text": "Purchase requests must be submitted no later than ten (10) business days prior to the date of need.",
+      "status": "matched"
+    },
+    {
+      "where": "rule sga_note_food_caps",
+      "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/mobilebasic",
+      "verified_on": "2026-12-05",
+      "text": "Food is not funded unless essential to the mission and program of the group $10 per UMD undergraduate student",
+      "status": "matched"
+    },
+    {
       "where": "rule sga_note_group_benefit",
       "url": "https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf",
       "verified_on": "2026-12-05",
@@ -233,38 +163,17 @@
       "status": "matched"
     },
     {
-      "where": "rule sga_note_food_caps",
-      "url": "https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf",
+      "where": "rule solo_covers_build_costs",
+      "url": "https://sologrants.com/",
       "verified_on": "2026-12-05",
-      "text": "Based on University per diem guidelines ○ Breakfast: $15 per anticipated UMD undergraduate attendance ○ Lunch: $18 per anticipated UMD undergraduate attendance ○ Dinner: $30 per anticipated UMD undergraduate attendance",
+      "text": "Whatever moves the build forward. Parts, compute, PCBs, materials, reagents, or the one tool that finally finishes the prototype.",
       "status": "matched"
     },
     {
-      "where": "rule tsa_covers_living_stipend",
-      "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+      "where": "rule solo_excludes_pay",
+      "url": "https://sologrants.com/guide/solo-grant",
       "verified_on": "2026-12-05",
-      "text": "Currently enrolled and matriculating student entrepreneurs are eligible to participate in our Terp Startup Accelerator, where they receive a stipend of up to $5,000 to work on their business for eight weeks over the summer.",
-      "status": "matched"
-    },
-    {
-      "where": "rule tsa_note_stipend_cap",
-      "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
-      "verified_on": "2026-12-05",
-      "text": "Currently enrolled and matriculating student entrepreneurs are eligible to participate in our Terp Startup Accelerator, where they receive a stipend of up to $5,000 to work on their business for eight weeks over the summer.",
-      "status": "matched"
-    },
-    {
-      "where": "rule tsa_note_apply_and_accepted",
-      "url": "https://innovate.umd.edu/resources/dingman",
-      "verified_on": "2026-12-05",
-      "text": "Student entrepreneurs who apply and are accepted into the Dingman-Lamone Center’s Terp Startup Accelerator program will receive access to coworking space in addition to a cash stipend of up to $5,000, access to workshops, mentors and more.",
-      "status": "matched"
-    },
-    {
-      "where": "rule tsa_note_summer_only",
-      "url": "https://innovate.umd.edu/resources/terpstartupaccelerator",
-      "verified_on": "2026-12-05",
-      "text": "Terp Startup Accelerator is a summer program that helps student entrepreneurs make progress on their startup for eight weeks in the summer in lieu of an internship.",
+      "text": "Not salaries, runway, pitch decks, a nicer logo, conference travel, or \"market research.\" Parts, not payroll.",
       "status": "matched"
     },
     {
@@ -296,24 +205,101 @@
       "status": "matched"
     },
     {
-      "where": "calendar dogood_minigrant_fall2026_opens",
-      "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
+      "where": "calendar meso_spring_a_opens_2027_01_27",
+      "url": "https://eng.umd.edu/meso",
       "verified_on": "2026-12-05",
-      "text": "August 24, 2026: Applications Open",
+      "text": "MESO Grant Cycles: 2026-2027 Academic Year Cycle Apps Open Apps Closed Date Grantees Are Notified Date Grantees Would Receive Funds Spend Grant Fall August 31 September 17 Week of October 5 Mid-October End of December Spring Cycle A January 27 February 16",
       "status": "matched"
     },
     {
-      "where": "calendar dogood_minigrant_fall2026_closes",
-      "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
+      "where": "calendar meso_spring_a_closes_2027_02_16",
+      "url": "https://eng.umd.edu/meso",
       "verified_on": "2026-12-05",
-      "text": "September 14, 2026: Applications Close",
+      "text": "MESO Grant Cycles: 2026-2027 Academic Year Cycle Apps Open Apps Closed Date Grantees Are Notified Date Grantees Would Receive Funds Spend Grant Fall August 31 September 17 Week of October 5 Mid-October End of December Spring Cycle A January 27 February 16",
       "status": "matched"
     },
     {
-      "where": "calendar hatchery_2026_cohort_selected",
-      "url": "https://www.hatchery.umd.edu/news/umd-cs-announces-hatchery-teams-for-2026-2027",
+      "where": "calendar meso_spring_b_opens_2027_03_19",
+      "url": "https://eng.umd.edu/meso",
       "verified_on": "2026-12-05",
-      "text": "UMD CS Announces Hatchery Teams for 2026-2027 Oct 9",
+      "text": "MESO Grant Cycles: 2026-2027 Academic Year Cycle Apps Open Apps Closed Date Grantees Are Notified Date Grantees Would Receive Funds Spend Grant Fall August 31 September 17 Week of October 5 Mid-October End of December Spring Cycle A January 27 February 16 Week of March 8 Mid-March May 28 Spring Cycle B (smaller cycle) March 19 April 2",
+      "status": "matched"
+    },
+    {
+      "where": "calendar meso_spring_b_closes_2027_04_02",
+      "url": "https://eng.umd.edu/meso",
+      "verified_on": "2026-12-05",
+      "text": "MESO Grant Cycles: 2026-2027 Academic Year Cycle Apps Open Apps Closed Date Grantees Are Notified Date Grantees Would Receive Funds Spend Grant Fall August 31 September 17 Week of October 5 Mid-October End of December Spring Cycle A January 27 February 16 Week of March 8 Mid-March May 28 Spring Cycle B (smaller cycle) March 19 April 2",
+      "status": "matched"
+    },
+    {
+      "where": "calendar dogood_challenge_opens_2027_01_11",
+      "url": "https://dogood.umd.edu/research-impact/projects/do-good-challenge",
+      "verified_on": "2026-12-05",
+      "text": "January 11, 2027: Applications Open",
+      "status": "matched"
+    },
+    {
+      "where": "calendar dogood_challenge_closes_2027_02_15",
+      "url": "https://dogood.umd.edu/research-impact/projects/do-good-challenge",
+      "verified_on": "2026-12-05",
+      "text": "February 15, 2027: Applications Close",
+      "status": "matched"
+    },
+    {
+      "where": "calendar venturewell_spring_opens_2026_11_09",
+      "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/",
+      "verified_on": "2026-12-05",
+      "text": "Spring 2027 Applications open: November 9, 2026",
+      "status": "matched"
+    },
+    {
+      "where": "calendar venturewell_spring_deadline_2027_01_25",
+      "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/",
+      "verified_on": "2026-12-05",
+      "text": "Deadline to apply: January 25, 2027",
+      "status": "matched"
+    },
+    {
+      "where": "calendar hulc_proposals_due_2027_03_04",
+      "url": "https://www.nasa.gov/directorates/esdmd/artemis-campaign-development-division/human-landing-system-program/nasa-opens-2027-human-lander-challenge-for-lunar-communications/",
+      "verified_on": "2026-12-05",
+      "text": "Proposal packages, including a five to seven-page proposal and a two-minute video, are due March 4, 2027.",
+      "status": "matched"
+    },
+    {
+      "where": "calendar sustainability_priority_2026_10_15",
+      "url": "https://sustainability.umd.edu/about/grants",
+      "verified_on": "2026-12-05",
+      "text": "There are two deadlines for applying to the Sustainability Fund each academic year: October 15th (priority deadline) and January 15th (final deadline).",
+      "status": "matched"
+    },
+    {
+      "where": "calendar sustainability_final_2027_01_15",
+      "url": "https://sustainability.umd.edu/about/grants",
+      "verified_on": "2026-12-05",
+      "text": "There are two deadlines for applying to the Sustainability Fund each academic year: October 15th (priority deadline) and January 15th (final deadline).",
+      "status": "matched"
+    },
+    {
+      "where": "calendar see_winter_opens_2026_11_09",
+      "url": "https://www.see.umd.edu/funding",
+      "verified_on": "2026-12-06",
+      "text": "Winter Cycle: For events hosted in February, March, April and May 2027, applications open on November 9th, 2026 and close on November 29th, 2026.",
+      "status": "matched"
+    },
+    {
+      "where": "calendar see_winter_closes_2026_11_29",
+      "url": "https://www.see.umd.edu/funding",
+      "verified_on": "2026-12-06",
+      "text": "Winter Cycle: For events hosted in February, March, April and May 2027, applications open on November 9th, 2026 and close on November 29th, 2026.",
+      "status": "matched"
+    },
+    {
+      "where": "calendar mips_deadline_2026_10_15",
+      "url": "https://mips.umd.edu/",
+      "verified_on": "2026-12-05",
+      "text": "Next proposal deadline October 15, 2026",
       "status": "matched"
     },
     {
@@ -331,6 +317,125 @@
       "status": "matched"
     },
     {
+      "where": "calendar builder_awesome_dc_deadline_2026_12_06",
+      "url": "https://www.awesomefoundation.org/en/chapters/dc",
+      "verified_on": "2026-12-05",
+      "text": "Next grant deadline: Sunday, December 6, 2026",
+      "status": "matched"
+    },
+    {
+      "where": "calendar builder_awesome_dc_deadline_2027_01_17",
+      "url": "https://www.awesomefoundation.org/en/chapters/dc",
+      "verified_on": "2026-12-05",
+      "text": "(Fysa, upcoming future monthly grant deadline: January 17, 2027.)",
+      "status": "matched"
+    },
+    {
+      "where": "calendar builder_xperience_registration_closes_2027_02_28",
+      "url": "https://www.xfoundry.org/xperience",
+      "verified_on": "2026-12-05",
+      "text": "Before You Share Xperience Registration Oct 20, 2026 - Feb 28, 2027 submission deadline Mar 17, 2027",
+      "status": "matched"
+    },
+    {
+      "where": "calendar builder_xperience_submission_deadline_2027_03_17",
+      "url": "https://www.xfoundry.org/xperience",
+      "verified_on": "2026-12-05",
+      "text": "Before You Share Xperience Registration Oct 20, 2026 - Feb 28, 2027 submission deadline Mar 17, 2027",
+      "status": "matched"
+    },
+    {
+      "where": "calendar builder_horizons_registration_closes_2027_03_01",
+      "url": "https://www.xfoundry.org/horizons-challenge",
+      "verified_on": "2026-12-05",
+      "text": "Registration Open 2027 cohort B Registration Dec 01, 2026 - Mar 01, 2027 Submission deadline Mar 21, 2027",
+      "status": "matched"
+    },
+    {
+      "where": "calendar builder_horizons_submission_deadline_2027_03_21",
+      "url": "https://www.xfoundry.org/horizons-challenge",
+      "verified_on": "2026-12-05",
+      "text": "Registration Open 2027 cohort B Registration Dec 01, 2026 - Mar 01, 2027 Submission deadline Mar 21, 2027",
+      "status": "matched"
+    },
+    {
+      "where": "calendar bsos_sri_deadline_2027_02_10",
+      "url": "https://bsos.umd.edu/diversity/summer-research-initiative",
+      "verified_on": "2026-12-05",
+      "text": "February 10, 2027: The University of Maryland Behavioral and Social Sciences (BSOS) Summer Research Initiative (SRI) supplemental application.",
+      "status": "matched"
+    },
+    {
+      "where": "calendar lsurf_opens_2027_03_08",
+      "url": "https://eng.umd.edu/cmse/student-programs/lsamp/research",
+      "verified_on": "2026-12-05",
+      "text": "Summer URP Application Opens: March 8th, 2027",
+      "status": "matched"
+    },
+    {
+      "where": "calendar lsurf_deadline_2027_04_17",
+      "url": "https://eng.umd.edu/cmse/student-programs/lsamp/research",
+      "verified_on": "2026-12-05",
+      "text": "Application Deadline: April 17th, 2027",
+      "status": "matched"
+    },
+    {
+      "where": "calendar cmns_summer_award_deadline_2027",
+      "url": "https://cmns.umd.edu/undergraduate/current-students/scholarships/undergraduate-summer-research-travel-and-educational",
+      "verified_on": "2026-12-05",
+      "text": "A complete application must be submitted no later than 5 PM Eastern on Friday, February 5, 2027, using an electronic submission process.",
+      "status": "matched"
+    },
+    {
+      "where": "calendar honors_research_grant_spring_deadline_2027",
+      "url": "https://honors.umd.edu/2026/09/apply-for-an-honors-research-grant/",
+      "verified_on": "2026-12-05",
+      "text": "Application Deadlines: October 1 (Fall) February 26 (Spring) Apply now Post expires at 11:59 pm on Friday, February 26, 2027.",
+      "status": "matched"
+    },
+    {
+      "where": "calendar aspire_spring_deadline_2027",
+      "url": "https://aspire.umd.edu/",
+      "verified_on": "2026-12-05",
+      "text": "Deadline 4:00 p.m. February 10, 2027 (Spring 2027)",
+      "status": "matched"
+    },
+    {
+      "where": "calendar arhu_travel_round3_deadline_2027",
+      "url": "https://arhu.umd.edu/academics/graduate-studies/fellowships-grants-awards",
+      "verified_on": "2026-12-05",
+      "text": "College deadline (for students and departments to submit materials online): Round I: Friday, October 16, 2026 Round II: Friday, December 4, 2026 Round III: Friday, April 16, 2027",
+      "status": "matched"
+    },
+    {
+      "where": "calendar vital_signs_2026_27_deadline",
+      "url": "https://theclarice.umd.edu/vital-signs-mini-grants/creative-arts-for-black-lives",
+      "verified_on": "2026-12-05",
+      "text": "The deadline to submit a project proposal for the 2026-2027 mini-grants is Sunday, December 6, 2026 at 11:59PM ET.",
+      "status": "matched"
+    },
+    {
+      "where": "calendar sadat_2027_visual_intent_deadline",
+      "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition",
+      "verified_on": "2026-12-05",
+      "text": "Step 1: Students must submit the Intent to Submit Artwork Form by February 5, 2027",
+      "status": "matched"
+    },
+    {
+      "where": "calendar sadat_2027_deadline",
+      "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition",
+      "verified_on": "2026-12-05",
+      "text": "Feb 15, 2027 Deadline to apply",
+      "status": "matched"
+    },
+    {
+      "where": "calendar gs_summer_research_nomination_deadline_2027",
+      "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/gs-summer-fellowships",
+      "verified_on": "2026-12-05",
+      "text": "NOMINATION DEADLINE: Noon, Wednesday, March 3, 2027.",
+      "status": "matched"
+    },
+    {
       "where": "calendar sorc_spending_cutoff_2026_12_07",
       "url": "https://stamp.umd.edu/get_involved/student_org_resource_center_sorc/sorc_finance",
       "verified_on": "2026-12-05",
@@ -342,48 +447,42 @@
       "url": "https://calendar.google.com/calendar/htmlembed?src=sgafinancecommittee%40umd.edu&ctz=America/New_York&mode=AGENDA&dates=20270201/20270301",
       "verified_on": "2026-12-05",
       "text": "Wed Feb 3, 2027 Spring 1: Funding application open",
-      "status": "unreachable",
-      "error": "HTTP 429 for https://calendar.google.com/calendar/htmlembed?src=sgafinancecommittee%40umd.edu&ctz=America/New_York&mode=AGENDA&dates=20270201/20270301"
+      "status": "matched"
     },
     {
       "where": "calendar sga_spring1_deadline_2027",
       "url": "https://calendar.google.com/calendar/htmlembed?src=sgafinancecommittee%40umd.edu&ctz=America/New_York&mode=AGENDA&dates=20270201/20270301",
       "verified_on": "2026-12-05",
       "text": "Wed Feb 10, 2027 Spring 1: Funding application open",
-      "status": "unreachable",
-      "error": "HTTP 429 for https://calendar.google.com/calendar/htmlembed?src=sgafinancecommittee%40umd.edu&ctz=America/New_York&mode=AGENDA&dates=20270201/20270301"
+      "status": "matched"
     },
     {
       "where": "calendar sga_march_opens_2027",
       "url": "https://calendar.google.com/calendar/htmlembed?src=sgafinancecommittee%40umd.edu&ctz=America/New_York&mode=AGENDA&dates=20270301/20270401",
       "verified_on": "2026-12-05",
       "text": "Wed Mar 3, 2027 Spring 3: Funding application open",
-      "status": "unreachable",
-      "error": "HTTP 429 for https://calendar.google.com/calendar/htmlembed?src=sgafinancecommittee%40umd.edu&ctz=America/New_York&mode=AGENDA&dates=20270301/20270401"
+      "status": "matched"
     },
     {
       "where": "calendar sga_march_deadline_2027",
       "url": "https://calendar.google.com/calendar/htmlembed?src=sgafinancecommittee%40umd.edu&ctz=America/New_York&mode=AGENDA&dates=20270301/20270401",
       "verified_on": "2026-12-05",
       "text": "Wed Mar 10, 2027 Spring 3: Funding application open",
-      "status": "unreachable",
-      "error": "HTTP 429 for https://calendar.google.com/calendar/htmlembed?src=sgafinancecommittee%40umd.edu&ctz=America/New_York&mode=AGENDA&dates=20270301/20270401"
+      "status": "matched"
     },
     {
       "where": "calendar sga_april_opens_2027",
       "url": "https://calendar.google.com/calendar/htmlembed?src=sgafinancecommittee%40umd.edu&ctz=America/New_York&mode=AGENDA&dates=20270401/20270501",
       "verified_on": "2026-12-05",
       "text": "Wed Apr 7, 2027 Spring 3 & Beginning FY28",
-      "status": "unreachable",
-      "error": "HTTP 429 for https://calendar.google.com/calendar/htmlembed?src=sgafinancecommittee%40umd.edu&ctz=America/New_York&mode=AGENDA&dates=20270401/20270501"
+      "status": "matched"
     },
     {
       "where": "calendar sga_april_deadline_2027",
       "url": "https://calendar.google.com/calendar/htmlembed?src=sgafinancecommittee%40umd.edu&ctz=America/New_York&mode=AGENDA&dates=20270401/20270501",
       "verified_on": "2026-12-05",
       "text": "Wed Apr 14, 2027 Spring 3 & Beginning FY28",
-      "status": "unreachable",
-      "error": "HTTP 429 for https://calendar.google.com/calendar/htmlembed?src=sgafinancecommittee%40umd.edu&ctz=America/New_York&mode=AGENDA&dates=20270401/20270501"
+      "status": "matched"
     },
     {
       "where": "discrepancy campus_winter_closure_end claim 1",
@@ -498,6 +597,48 @@
       "status": "matched"
     },
     {
+      "where": "discrepancy listed_sustainability_grant_boundary claim 1",
+      "url": "https://sustainability.umd.edu/sustainability-grants/umd-sustainability-mini-grant",
+      "verified_on": "2026-12-06",
+      "text": "Sustainability Mini Grants are intended to provide small grants ($2,000 or less) to encourage the development or maintenance of projects or programs that improve the sustainability of the UMD campus and/or enhance opportunities for students to learn about sustainability issues.",
+      "status": "matched"
+    },
+    {
+      "where": "discrepancy listed_sustainability_grant_boundary claim 2",
+      "url": "https://sustainability.umd.edu/about/grants",
+      "verified_on": "2026-12-06",
+      "text": "Minimum Request - The proposer requests no less than $2,000 and no more than the total amount available in the Sustainability Fund. Proposers seeking less than $2,000 can request a Sustainability Mini Grant from the Student Government Association’s Sustainability Committee.",
+      "status": "matched"
+    },
+    {
+      "where": "discrepancy listed_sustainability_grant_boundary claim 3",
+      "url": "https://innovate.umd.edu/resources/sustainability-fund",
+      "verified_on": "2026-12-06",
+      "text": "Sustainability Fund Grants (over $2,000) Sustainability Fund Mini-Grants (less than $2,000)",
+      "status": "matched"
+    },
+    {
+      "where": "discrepancy listed_sbir_phase1_ceiling claim 1",
+      "url": "https://www.sbir.gov/",
+      "verified_on": "2026-12-05",
+      "text": "Phase I. Proof of Concept 6-12 months $50,000 - $275,000",
+      "status": "matched"
+    },
+    {
+      "where": "discrepancy listed_sbir_phase1_ceiling claim 2",
+      "url": "https://www.sbir.gov/apply",
+      "verified_on": "2026-12-05",
+      "text": "Award Amounts: $50,000-$323,000",
+      "status": "matched"
+    },
+    {
+      "where": "discrepancy listed_sbir_phase1_ceiling claim 3",
+      "url": "https://www.sbir.gov/about",
+      "verified_on": "2026-12-05",
+      "text": "As of October 16, 2026, agencies may issue a Phase I award (including modifications) up to $335,937 and a Phase II award (including modifications) up to $2,239,578 without seeking SBA approval.",
+      "status": "matched"
+    },
+    {
       "where": "discrepancy listed_dorm_room_fund_check claim 1",
       "url": "https://innovate.umd.edu/students",
       "verified_on": "2026-12-05",
@@ -551,6 +692,97 @@
       "url": "https://innovate.umd.edu/resources/pitch-dingman",
       "verified_on": "2026-12-05",
       "text": "Ever growing, the Pitch Dingman Competition has more prizes available than ever before– a pool of over $170,000 in cash prizes, as well as AWS credits and more.",
+      "status": "matched"
+    },
+    {
+      "where": "discrepancy builder_xfoundry_safe_amount claim 1",
+      "url": "https://www.xfoundry.org/xperience",
+      "verified_on": "2026-12-05",
+      "text": "Up to $2M SAFE investment",
+      "status": "matched"
+    },
+    {
+      "where": "discrepancy builder_xfoundry_safe_amount claim 2",
+      "url": "https://www.xfoundry.org/partners/university-of-maryland",
+      "verified_on": "2026-12-05",
+      "text": "Build a digital product that helps people recover the sources and missing context behind digital content. Teams of 3–6 students from 3+ disciplines compete for up to a $1M proposed SAFE investment from Xponential Venture Fund.",
+      "status": "matched"
+    },
+    {
+      "where": "discrepancy builder_xfoundry_safe_amount claim 3",
+      "url": "https://www.xfoundry.org/xperience",
+      "verified_on": "2026-12-05",
+      "text": "Prize $250K SAFE investment opportunity",
+      "status": "matched"
+    },
+    {
+      "where": "discrepancy builder_xfoundry_safe_amount claim 4",
+      "url": "https://dbknews.com/2025/09/12/umd-defenx-school-shootings-ai-toold/",
+      "verified_on": "2026-12-05",
+      "text": "A team of 12 University of Maryland students won $250,000 Thursday after placing first in a competition to design artificial intelligence software that automatically reports school shootings to authorities.",
+      "status": "matched"
+    },
+    {
+      "where": "discrepancy college_aspire_spring_2027_deadline claim 1",
+      "url": "https://aspire.umd.edu/",
+      "verified_on": "2026-12-05",
+      "text": "Deadline 4:00 p.m. February 10, 2027 (Spring 2027)",
+      "status": "matched"
+    },
+    {
+      "where": "discrepancy college_aspire_spring_2027_deadline claim 2",
+      "url": "https://aspire.umd.edu/",
+      "verified_on": "2026-12-05",
+      "text": "Spring 2027 To be confirmed To be confirmed Last day of classes",
+      "status": "matched"
+    },
+    {
+      "where": "discrepancy sga_food_cap claim 1",
+      "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/mobilebasic",
+      "verified_on": "2026-12-05",
+      "text": "Food is not funded unless essential to the mission and program of the group $10 per UMD undergraduate student",
+      "status": "matched"
+    },
+    {
+      "where": "discrepancy sga_food_cap claim 2",
+      "url": "https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf",
+      "verified_on": "2026-12-05",
+      "text": "Based on University per diem guidelines ○ Breakfast: $15 per anticipated UMD undergraduate attendance ○ Lunch: $18 per anticipated UMD undergraduate attendance ○ Dinner: $30 per anticipated UMD undergraduate attendance",
+      "status": "matched"
+    },
+    {
+      "where": "discrepancy sga_sorc_computers claim 1",
+      "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub",
+      "verified_on": "2026-12-05",
+      "text": "Prohibited items include and are not limited to: Alcohol/Marijuana Tobacco products Gift cards Donations to charitable organizations Hazardous materials Regulated materials Computers",
+      "status": "matched"
+    },
+    {
+      "where": "discrepancy sga_sorc_computers claim 2",
+      "url": "https://stamp.umd.edu/get_involved/student_org_resource_center_sorc/finance_support/purchase_requests",
+      "verified_on": "2026-12-05",
+      "text": "Additionally, certain types of purchases are subject to additional restrictions and may require extra time to be processed by SORC Finance if they are approved: Computers and any device that stores data",
+      "status": "matched"
+    },
+    {
+      "where": "discrepancy sga_yearly_cap claim 1",
+      "url": "https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf",
+      "verified_on": "2026-12-05",
+      "text": "Groups are Capped at receiving $60,000 per academic year.",
+      "status": "matched"
+    },
+    {
+      "where": "discrepancy sga_yearly_cap claim 2",
+      "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/mobilebasic",
+      "verified_on": "2026-12-05",
+      "text": "Groups are Capped at receiving $60,000 per academic year.",
+      "status": "matched"
+    },
+    {
+      "where": "discrepancy sga_yearly_cap claim 3",
+      "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/mobilebasic",
+      "verified_on": "2026-12-05",
+      "text": "Total Funding for Year per Org To ensure funding does not run out prior to the end of the year, this cap needs to be in place $50,000.00",
       "status": "matched"
     },
     {
@@ -610,6 +842,286 @@
       "status": "matched"
     },
     {
+      "where": "evidence dingman_efund amount_min+amount_max",
+      "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+      "verified_on": "2026-12-05",
+      "text": "Grants range from $250-$1000.",
+      "status": "matched"
+    },
+    {
+      "where": "evidence dogood_minigrant amount_max",
+      "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
+      "verified_on": "2026-12-05",
+      "text": "Receive $500 to support your efforts to do good on or off campus!",
+      "status": "matched"
+    },
+    {
+      "where": "evidence hatchery amount_max",
+      "url": "https://www.hatchery.umd.edu/faqs",
+      "verified_on": "2026-12-05",
+      "text": "We offer grants up to $10,000 per team per year. We do not take equity for the grants and, as such, they are not an investment.",
+      "status": "matched"
+    },
+    {
+      "where": "evidence umd_sustainability_mini_grant amount_max",
+      "url": "https://sustainability.umd.edu/sustainability-grants/umd-sustainability-mini-grant",
+      "verified_on": "2026-12-06",
+      "text": "Sustainability Mini Grants are intended to provide small grants ($2,000 or less) to encourage the development or maintenance of projects or programs that improve the sustainability of the UMD campus and/or enhance opportunities for students to learn about sustainability issues.",
+      "status": "matched"
+    },
+    {
+      "where": "evidence see_collaborations_fund amount_max",
+      "url": "https://www.see.umd.edu/funding",
+      "verified_on": "2026-12-06",
+      "text": "You can apply for a maximum of $1000 or $2500.",
+      "status": "matched"
+    },
+    {
+      "where": "evidence meso_grants amount_min+amount_max",
+      "url": "https://eng.umd.edu/meso",
+      "verified_on": "2026-12-05",
+      "text": "Student orgs that are recognized by the Maryland Engineering Student Org (MESO) network are invited to apply for MESO grant funding! Grants ranging from $200-$10,000 are awarded towards org events, conferences, competitions, and materials.",
+      "status": "matched"
+    },
+    {
+      "where": "evidence dingman_center_angels amount_min+amount_max",
+      "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/dingman-center-angels",
+      "verified_on": "2026-12-05",
+      "text": "Typically, DCA invests between $100,000 and $250,000 in growth seed/early-stage companies and will often participate in syndicates with other local angel groups and VC’s for capital raises up to $2 million.",
+      "status": "matched"
+    },
+    {
+      "where": "evidence stewart_dugal_fellowships amount_max",
+      "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-center/initiatives-programs/stewart-dugal-fellowships",
+      "verified_on": "2026-12-05",
+      "text": "The Dingman-Lamone Center will offer assistance in identifying companies for internship opportunities, and provide up to a $5,000 stipend in place of a salary offered by the startup.",
+      "status": "matched"
+    },
+    {
+      "where": "evidence discovery_fund amount_max",
+      "url": "https://innovate.umd.edu/resources/discoveryfund",
+      "verified_on": "2026-12-05",
+      "text": "Initial investment: Up to $150,000; all-in including follow on investment(s) of up to $300,000",
+      "status": "matched"
+    },
+    {
+      "where": "evidence chesapeake_bay_seed_capital_fund amount_max",
+      "url": "https://cbscf.umd.edu/",
+      "verified_on": "2026-12-05",
+      "text": "Initial Investment Up to $150,000 all-in including follow-on investment(s) of up to $300,000",
+      "status": "matched"
+    },
+    {
+      "where": "evidence mtech_impact_seed_fund amount_min+amount_max",
+      "url": "https://ideafactory.umd.edu/learning/impact-seed-fund",
+      "verified_on": "2026-12-05",
+      "text": "The Impact Seed Fund offers grants, in $500 to $5,000 increments, to students in Idea Factory's programs who present business plans for new companies that benefit society.",
+      "status": "matched"
+    },
+    {
+      "where": "evidence mips amount_max",
+      "url": "https://mips.umd.edu/",
+      "verified_on": "2026-12-05",
+      "text": "MIPS contributes up to $100,000 per phase ($90,000 for start-ups); no cap on overall project size",
+      "status": "matched"
+    },
+    {
+      "where": "evidence dogood_challenge amount_max",
+      "url": "https://dogood.umd.edu/research-impact/projects/do-good-challenge",
+      "verified_on": "2026-12-05",
+      "text": "Each of the three finalist teams in each track compete for a $10,000 first place prize, a $5,000 second place award, and a $2,500 third place prize.",
+      "status": "matched"
+    },
+    {
+      "where": "evidence dogood_accelerator_fellows amount_min+amount_max",
+      "url": "https://dogood.umd.edu/research-impact/projects/accelerator-fellows",
+      "verified_on": "2026-12-05",
+      "text": "Fall Fellows are required to work 5-hours each week at the Do Good Accelerator and will receive a $2,000 stipend upon successful completion of their fellowship.",
+      "status": "matched"
+    },
+    {
+      "where": "evidence spire amount_min+amount_max",
+      "url": "https://our.umd.edu/spire",
+      "verified_on": "2026-12-05",
+      "text": "The program provides an award of $3,000.",
+      "status": "matched"
+    },
+    {
+      "where": "evidence venturewell_eteam amount_max",
+      "url": "https://venturewell.org/e-team-program/",
+      "verified_on": "2026-12-05",
+      "text": "Unlock up to $25,000 to launch your venture. Our grants are competitive, recognized nationally as a source of non-dilutive funding, and empower innovators to explore commercialization.",
+      "status": "matched"
+    },
+    {
+      "where": "evidence nasa_human_lander_challenge amount_max",
+      "url": "https://hulc.nianet.org/",
+      "verified_on": "2026-12-05",
+      "text": "Up to 12 teams will be selected to receive a $9,000 prize and advance to Phase 2, which includes a final design review at the HuLC Forum in Huntsville, Alabama in June 2027.",
+      "status": "matched"
+    },
+    {
+      "where": "evidence dorm_room_fund amount_min+amount_max",
+      "url": "https://www.dormroomfund.com/how",
+      "verified_on": "2026-12-05",
+      "text": "We invest for 3% of your company, less than half of what most accelerators and early-stage programs take. Check sizes range from $90K to $500K, and we are often the first money in.",
+      "status": "matched"
+    },
+    {
+      "where": "evidence pitch_dingman amount_min+amount_max",
+      "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition",
+      "verified_on": "2026-12-05",
+      "text": "Grand Prize: $25,000 2nd Place: $10,000 3rd Place: $5,000 Audience Choice: $1000 Tom's Industrious Entrepreneur Award: $1000 Semifinalist Prize: $500",
+      "status": "matched"
+    },
+    {
+      "where": "evidence medici_project amount_min",
+      "url": "https://1517fund.com/medici",
+      "verified_on": "2026-12-05",
+      "text": "As part of 1517 Medici Project, you and your collaborators will be granted a minimum $1K stipend to further your project.",
+      "status": "matched"
+    },
+    {
+      "where": "evidence inflection_grants amount_min+amount_max",
+      "url": "https://www.inflectiongrants.com/",
+      "verified_on": "2026-12-05",
+      "text": "If you’re under 25 and $2,000 or less can meaningfully change your life, we want to hear from you.",
+      "status": "matched"
+    },
+    {
+      "where": "evidence awesome_foundation_dc amount_min+amount_max",
+      "url": "https://www.awesomefoundation.org/en/chapters/dc",
+      "verified_on": "2026-12-05",
+      "text": "Have an idea to make DC more awesome? Watch this grant applicant guide, read our example grant guide, and apply for a $1,000 grant!",
+      "status": "matched"
+    },
+    {
+      "where": "evidence z_fellows amount_max",
+      "url": "https://www.zfellows.com/",
+      "verified_on": "2026-12-05",
+      "text": "Do you take equity in my company? It's up to you. You can participate without money or we can give you a $10,000 investment at a $1B valuation cap. You can tell your friends your company is worth $1B ;). This $10,000 investment will convert into stock at your next priced round.",
+      "status": "matched"
+    },
+    {
+      "where": "evidence xfoundry_horizons_challenge amount_max",
+      "url": "https://www.xfoundry.org/horizons-challenge",
+      "verified_on": "2026-12-05",
+      "text": "Does the $2,040 prize go to each individual team member or is it a single sum to be split among the entire team? The $2,040 prize is a single sum split amongst the entire team.",
+      "status": "matched"
+    },
+    {
+      "where": "evidence bsos_summer_research_initiative amount_min+amount_max",
+      "url": "https://bsos.umd.edu/diversity/summer-research-initiative",
+      "verified_on": "2026-12-05",
+      "text": "Students in the Summer Research Initiative (SRI) will receive a $4,000 stipend (before taxes) to support their participation in the program.",
+      "status": "matched"
+    },
+    {
+      "where": "evidence clark_lsurf_urp amount_min+amount_max",
+      "url": "https://eng.umd.edu/cmse/student-programs/lsamp/research",
+      "verified_on": "2026-12-05",
+      "text": "Summer: Students will be given a $6,000 (taxable) stipend for research.",
+      "status": "matched"
+    },
+    {
+      "where": "evidence cmns_summer_award amount_min+amount_max",
+      "url": "https://cmns.umd.edu/undergraduate/current-students/scholarships/undergraduate-summer-research-travel-and-educational",
+      "verified_on": "2026-12-05",
+      "text": "Award recipients will receive between $500 and $2,000 each.",
+      "status": "matched"
+    },
+    {
+      "where": "evidence honors_research_grant amount_max",
+      "url": "https://honors.umd.edu/current-students/grants-awards/",
+      "verified_on": "2026-12-05",
+      "text": "A limited number of grants of up to $500 are available to Honors students each semester.",
+      "status": "matched"
+    },
+    {
+      "where": "evidence aspire amount_min+amount_max",
+      "url": "https://aspire.umd.edu/",
+      "verified_on": "2026-12-05",
+      "text": "Award $1,200 per semester $4,000 per summer Credited to your university student account",
+      "status": "matched"
+    },
+    {
+      "where": "evidence goldwater_scholarship amount_max",
+      "url": "https://scholarships.umd.edu/goldwater-scholarship",
+      "verified_on": "2026-12-05",
+      "text": "Award Amount: Each scholarship covers eligible expenses for undergraduate tuition, fees, books, and room and board, up to a maximum of $7,500 annually.",
+      "status": "matched"
+    },
+    {
+      "where": "evidence vital_signs_mini_grants amount_min+amount_max",
+      "url": "https://theclarice.umd.edu/vital-signs-mini-grants/creative-arts-for-black-lives",
+      "verified_on": "2026-12-05",
+      "text": "Five (5) mini-grants of $500-$1,000 USD each will be awarded to individual UMD student artists and UMD student organizations who are creating artistic and creative projects that explore Black life and vitality.",
+      "status": "matched"
+    },
+    {
+      "where": "evidence aadhum_microgrants amount_min+amount_max",
+      "url": "https://aadhum.umd.edu/programs/microgrants",
+      "verified_on": "2026-12-05",
+      "text": "African American Digital and Experimental Humanities (AADHum) is excited to offer $500 microgrants to support student creativity at the intersections of Black study, art, and technology.",
+      "status": "matched"
+    },
+    {
+      "where": "evidence artsamp_student_grants amount_max",
+      "url": "https://arts.umd.edu/create/opportunities/artsamp-grants",
+      "verified_on": "2026-12-05",
+      "text": "Up to $2,000",
+      "status": "matched"
+    },
+    {
+      "where": "evidence sadat_arts_justice_peace amount_min",
+      "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition",
+      "verified_on": "2026-12-05",
+      "text": "Honorable Mention Prize of $250",
+      "status": "matched"
+    },
+    {
+      "where": "evidence sadat_arts_justice_peace amount_max",
+      "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition",
+      "verified_on": "2026-12-05",
+      "text": "1st Place Prize of $2,500",
+      "status": "matched"
+    },
+    {
+      "where": "evidence gs_summer_research_fellowship amount_max",
+      "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/gs-summer-fellowships",
+      "verified_on": "2026-12-05",
+      "text": "The Fellowship stipend of $5,000 is shared on a $2,500 / $2,500 basis by the Graduate School and the program making a nomination.",
+      "status": "matched"
+    },
+    {
+      "where": "evidence goldhaber_travel_grant amount_max",
+      "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants",
+      "verified_on": "2026-12-05",
+      "text": "The Goldhaber will provide a match of up to $250, $400, or $600 (depending on the location of the conference).",
+      "status": "matched"
+    },
+    {
+      "where": "evidence icssa amount_max",
+      "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants",
+      "verified_on": "2026-12-05",
+      "text": "The ICSSA will reimburse the student for the cost of the conference registration. The award maximum is $500.",
+      "status": "matched"
+    },
+    {
+      "where": "evidence solo_grants amount_min+amount_max",
+      "url": "https://sologrants.com/guide/solo-grant",
+      "verified_on": "2026-12-05",
+      "text": "We cut a belief check — $100 to $1,000 — for the parts, compute, and materials that turn a passion project into the first version that works.",
+      "status": "matched"
+    },
+    {
+      "where": "evidence terp_startup_accelerator amount_max",
+      "url": "https://innovate.umd.edu/students",
+      "verified_on": "2026-12-05",
+      "text": "Currently enrolled and matriculating student entrepreneurs are eligible to participate in the Dingman-Lamone Center's Terp Startup Accelerator, where student entrepreneurs can receive a stipend of up to $5,000 to work on their business for eight weeks over the summer. Additionally, student entrepreneurs who advance in our Pitch Dingman Competition may compete for a share of $150,000 in total funding. All funding is non-dilutive.",
+      "status": "matched"
+    },
+    {
       "where": "fund dingman_efund strings_attached 1",
       "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
       "verified_on": "2026-12-05",
@@ -634,39 +1146,46 @@
       "where": "fund dogood_minigrant strings_attached 1",
       "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
       "verified_on": "2026-12-05",
-      "text": "Mini-Grants funds cannot be used for the following: students’ personal educational costs (such as tuition, textbooks, personal computers, or other supplies), business meals or entertainment, salaries/wages, or direct donations to another organization.",
+      "text": "Common expenses of past grantees include: materials and supplies for events or service projects, marketing and outreach costs, venue rentals, guest speaker or facilitator fees, transportation, food and refreshments, printing, technology or equipment needed for program delivery, and incentives for research participants.",
       "status": "matched"
     },
     {
       "where": "fund dogood_minigrant strings_attached 2",
       "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
       "verified_on": "2026-12-05",
-      "text": "After implementing their proposal, awardees submit a report detailing their impact, accomplishments, outcomes, and lessons learned.",
+      "text": "Mini-Grants funds cannot be used for the following: students’ personal educational costs (such as tuition, textbooks, personal computers, or other supplies), business meals or entertainment, salaries/wages, or direct donations to another organization.",
       "status": "matched"
     },
     {
       "where": "fund dogood_minigrant strings_attached 3",
       "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
       "verified_on": "2026-12-05",
-      "text": "May 11, 2027: Grantee Final Impact Reports Due",
+      "text": "After implementing their proposal, awardees submit a report detailing their impact, accomplishments, outcomes, and lessons learned.",
       "status": "matched"
     },
     {
       "where": "fund dogood_minigrant strings_attached 4",
       "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
       "verified_on": "2026-12-05",
-      "text": "October 9, 2026: Mandatory In-Person Grantee Orientation",
+      "text": "May 11, 2027: Grantee Final Impact Reports Due",
       "status": "matched"
     },
     {
       "where": "fund dogood_minigrant strings_attached 5",
       "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
       "verified_on": "2026-12-05",
-      "text": "Award recipients authorize the Do Good Institute to edit and publish project information, team member details, and related media and impact content for promotional purposes.",
+      "text": "October 9, 2026: Mandatory In-Person Grantee Orientation",
       "status": "matched"
     },
     {
       "where": "fund dogood_minigrant strings_attached 6",
+      "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
+      "verified_on": "2026-12-05",
+      "text": "Award recipients authorize the Do Good Institute to edit and publish project information, team member details, and related media and impact content for promotional purposes.",
+      "status": "matched"
+    },
+    {
+      "where": "fund dogood_minigrant strings_attached 7",
       "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
       "verified_on": "2026-12-05",
       "text": "The Do Good Institute has authority to determine eligibility for all submissions.",
@@ -681,30 +1200,65 @@
     },
     {
       "where": "fund hatchery strings_attached 1",
-      "url": "https://www.hatchery.umd.edu/faqs",
-      "verified_on": "2026-12-05",
-      "text": "Our accelerator does not take equity from founding teams, but does require them to sign a pledge to “pay it forward” if/when their company has liquidity.",
+      "url": "https://www.hatchery.umd.edu/apply",
+      "verified_on": "2026-12-06",
+      "text": "Each team must include at least two members and no more than four members.",
       "status": "matched"
     },
     {
       "where": "fund hatchery strings_attached 2",
       "url": "https://www.hatchery.umd.edu/faqs",
       "verified_on": "2026-12-05",
-      "text": "We offer grants up to $10,000 per team per year. We do not take equity for the grants and, as such, they are not an investment.",
+      "text": "Our accelerator does not take equity from founding teams, but does require them to sign a pledge to “pay it forward” if/when their company has liquidity.",
       "status": "matched"
     },
     {
       "where": "fund hatchery strings_attached 3",
       "url": "https://www.hatchery.umd.edu/faqs",
       "verified_on": "2026-12-05",
-      "text": "Teams must engage in Hatchery programs and events, as well as actively share and learn with other founders in the program. Additionally, teams are required to meet bi-weekly with the mentors and attend other Hatchery events throughout the year.",
+      "text": "We offer grants up to $10,000 per team per year. We do not take equity for the grants and, as such, they are not an investment.",
       "status": "matched"
     },
     {
       "where": "fund hatchery strings_attached 4",
+      "url": "https://www.hatchery.umd.edu/faqs",
+      "verified_on": "2026-12-05",
+      "text": "Teams must engage in Hatchery programs and events, as well as actively share and learn with other founders in the program. Additionally, teams are required to meet bi-weekly with the mentors and attend other Hatchery events throughout the year.",
+      "status": "matched"
+    },
+    {
+      "where": "fund hatchery strings_attached 5",
       "url": "https://www.hatchery.umd.edu/news/umd-cs-announces-hatchery-teams-for-2026-2027",
       "verified_on": "2026-12-05",
       "text": "Each team is expected to present its progress at the program’s annual showcase at the end of the spring semester.",
+      "status": "matched"
+    },
+    {
+      "where": "fund meso_grants strings_attached 1",
+      "url": "https://eng.umd.edu/meso",
+      "verified_on": "2026-12-05",
+      "text": "Student Org Eligibility Recognized as a current MESO Member or STEM Affiliate Has a Worktag (internal UMD finance account): You will need this number to apply At least 1 of your org advisors is within Maryland Engineering",
+      "status": "matched"
+    },
+    {
+      "where": "fund meso_grants strings_attached 2",
+      "url": "https://eng.umd.edu/meso",
+      "verified_on": "2026-12-05",
+      "text": "*Orgs must spend their funds by the spend date; otherwise they will no longer have access to this money.",
+      "status": "matched"
+    },
+    {
+      "where": "fund mrc_robotics_team_sponsorship strings_attached 1",
+      "url": "https://robotics.umd.edu/opportunities/student-teams",
+      "verified_on": "2026-12-05",
+      "text": "How to Apply: Send a request to robotics@umd.edu with a statement describing the team, the robotics competition, and how MRC funds would be used.",
+      "status": "matched"
+    },
+    {
+      "where": "fund mrc_robotics_team_sponsorship strings_attached 2",
+      "url": "https://robotics.umd.edu/opportunities/student-teams",
+      "verified_on": "2026-12-05",
+      "text": "Recipients of MRC Conference Travel Awards and Robotics Team Sponsorships should acknowledge the Maryland Robotics Center where applicable in their presentation and/or competition materials.",
       "status": "matched"
     },
     {
@@ -722,10 +1276,24 @@
       "status": "matched"
     },
     {
-      "where": "fund usm_launch_fund strings_attached 1",
-      "url": "https://innovate.umd.edu/students",
-      "verified_on": "2026-12-05",
-      "text": "This capital is flexible and early, in the form of grants (non-dilutive) and investments (dilutive) ranging from less than $2,000 microgrants to grants and investments of generally up to $50,000.",
+      "where": "fund umd_sustainability_fund strings_attached 1",
+      "url": "https://sustainability.umd.edu/about/grants",
+      "verified_on": "2026-12-06",
+      "text": "Students who apply for funds can do so on behalf of a student organization or to fund their own projects, however, a student applicant must have a faculty or staff advisor for his/her project.",
+      "status": "matched"
+    },
+    {
+      "where": "fund umd_sustainability_fund strings_attached 2",
+      "url": "https://sustainability.umd.edu/about/grants",
+      "verified_on": "2026-12-06",
+      "text": "Campus Affiliation - Only UMD students, staff members, and/or faculty members can propose projects. Individual students or student organizations proposing a project must include the name and contact information for a faculty or staff sponsor/advisor who is committed to advising throughout the project implementation. All proposers must include the name and contact information for a business officer who will oversee the use of funds for the project.",
+      "status": "matched"
+    },
+    {
+      "where": "fund umd_sustainability_fund strings_attached 3",
+      "url": "https://sustainability.umd.edu/about/grants",
+      "verified_on": "2026-12-06",
+      "text": "Minimum Request - The proposer requests no less than $2,000 and no more than the total amount available in the Sustainability Fund. Proposers seeking less than $2,000 can request a Sustainability Mini Grant from the Student Government Association’s Sustainability Committee.",
       "status": "matched"
     },
     {
@@ -752,6 +1320,13 @@
     {
       "where": "fund dogood_challenge strings_attached 1",
       "url": "https://dogood.umd.edu/research-impact/projects/do-good-challenge",
+      "verified_on": "2026-12-06",
+      "text": "Primary Applicants must be currently enrolled as a full- or part-time, degree- or certificate-seeking student at the University of Maryland, College Park. Primary Applicants may be undergraduate or graduate students. Primary Applicants may be required to provide proof of enrollment, such as transcripts.",
+      "status": "matched"
+    },
+    {
+      "where": "fund dogood_challenge strings_attached 2",
+      "url": "https://dogood.umd.edu/research-impact/projects/do-good-challenge",
       "verified_on": "2026-12-05",
       "text": "Applicants will be required to provide appropriate documentation to receive prize award payments, which typically include W-9s, EINs, and/or KFS account numbers.",
       "status": "matched"
@@ -766,12 +1341,40 @@
     {
       "where": "fund spire strings_attached 1",
       "url": "https://our.umd.edu/spire",
+      "verified_on": "2026-12-06",
+      "text": "All UMD undergraduates, regardless of major, can apply.",
+      "status": "matched"
+    },
+    {
+      "where": "fund spire strings_attached 2",
+      "url": "https://our.umd.edu/spire",
+      "verified_on": "2026-12-06",
+      "text": "Students must have an existing relationship with a UMD-based research mentor who will agree to work with them over the summer. SPIRE is not for students seeking a research mentor.",
+      "status": "matched"
+    },
+    {
+      "where": "fund spire strings_attached 3",
+      "url": "https://our.umd.edu/spire",
+      "verified_on": "2026-12-06",
+      "text": "Your SPIRE mentor must be a faculty member (or an individual holding a position of comparable expertise/responsibility) from the University of Maryland.",
+      "status": "matched"
+    },
+    {
+      "where": "fund spire strings_attached 4",
+      "url": "https://our.umd.edu/spire",
+      "verified_on": "2026-12-06",
+      "text": "Be a currently enrolled undergraduate at the University of Maryland, College Park who will finish their undergraduate degree no earlier than December 2027. Have completed at least 12 or more course credits (not including AP or IB credits) at the University of Maryland, College Park by the application deadline.",
+      "status": "matched"
+    },
+    {
+      "where": "fund spire strings_attached 5",
+      "url": "https://our.umd.edu/spire",
       "verified_on": "2026-12-05",
       "text": "You may not receive summer funding from both SPIRE and another UMD program.",
       "status": "matched"
     },
     {
-      "where": "fund spire strings_attached 2",
+      "where": "fund spire strings_attached 6",
       "url": "https://our.umd.edu/spire",
       "verified_on": "2026-12-05",
       "text": "You may not receive SPIRE funding and a wage for your work on a single research project.",
@@ -799,6 +1402,258 @@
       "status": "matched"
     },
     {
+      "where": "fund umd_sustainability_mini_grant payout",
+      "url": "https://sustainability.umd.edu/sustainability-grants/umd-sustainability-mini-grant",
+      "verified_on": "2026-12-06",
+      "text": "The funds allocated for your project will be transferred to the USource account number you provide. You will have to work directly with the business manager responsible for the account to help pay for the items/services you wish to purchase with your funds.",
+      "status": "matched"
+    },
+    {
+      "where": "fund umd_sustainability_mini_grant strings_attached 1",
+      "url": "https://sustainability.umd.edu/sustainability-grants/umd-sustainability-mini-grant",
+      "verified_on": "2026-12-06",
+      "text": "Students, faculty, and staff are encouraged to apply. The SGA Sustainability Committee will review applications as they are received and applicants will receive a funding decision within 30 days of submitting a complete application.",
+      "status": "matched"
+    },
+    {
+      "where": "fund umd_sustainability_mini_grant strings_attached 2",
+      "url": "https://sustainability.umd.edu/sustainability-grants/umd-sustainability-mini-grant",
+      "verified_on": "2026-12-06",
+      "text": "A total of $10,000 is available each semester. Projects requesting more than $2,000 must apply through the University Sustainability Fund.",
+      "status": "matched"
+    },
+    {
+      "where": "fund umd_sustainability_mini_grant strings_attached 3",
+      "url": "https://sustainability.umd.edu/sustainability-grants/umd-sustainability-mini-grant",
+      "verified_on": "2026-12-06",
+      "text": "Allow one to two weeks after your proposal has been approved to receive funding.",
+      "status": "matched"
+    },
+    {
+      "where": "fund umd_sustainability_mini_grant strings_attached 4",
+      "url": "https://sustainability.umd.edu/sustainability-grants/umd-sustainability-mini-grant",
+      "verified_on": "2026-12-06",
+      "text": "The faculty/staff advisor that is helping with your project should be able to provide you with the contact information of their office or department's business manager.",
+      "status": "matched"
+    },
+    {
+      "where": "fund umd_sustainability_mini_grant strings_attached 5",
+      "url": "https://sustainability.umd.edu/sustainability-grants/umd-sustainability-mini-grant",
+      "verified_on": "2026-12-06",
+      "text": "Under the approved guidelines, all projects must submit a final project report at the conclusion of the project that includes: A budget detailing how you spent the funds A brief description of the project’s outcomes Photographs of your project in action and short testimonials from undergraduate students if applicable",
+      "status": "matched"
+    },
+    {
+      "where": "fund umd_sustainability_mini_grant strings_attached 6",
+      "url": "https://sustainability.umd.edu/sustainability-grants/umd-sustainability-mini-grant",
+      "verified_on": "2026-12-06",
+      "text": "The Mini-grant application typically opens September 1st and closes at the end of April, or, once the allocated budget for the year is spent.",
+      "status": "matched"
+    },
+    {
+      "where": "fund umd_sustainability_mini_grant strings_attached 7",
+      "url": "https://sustainability.umd.edu/sustainability-grants/umd-sustainability-mini-grant",
+      "verified_on": "2026-12-06",
+      "text": "The 2026-2027 application opening will be delayed until the conclusion of Fall 2026 SGA elections.",
+      "status": "matched"
+    },
+    {
+      "where": "fund launch_umd payout",
+      "url": "https://launch.umd.edu/about",
+      "verified_on": "2026-12-06",
+      "text": "All projects will keep any funds raised even if the goal isn’t achieved. Funds will only be deposited in University of Maryland College Park Foundation accounts. Launch UMD staff will work with project team leaders and, where appropriate, establish appropriate accounts and to make sure a proper University disbursement authority is in place.",
+      "status": "matched"
+    },
+    {
+      "where": "fund launch_umd strings_attached 1",
+      "url": "https://launch.umd.edu/about",
+      "verified_on": "2026-12-06",
+      "text": "Launch UMD is the crowdfunding platform of the University of Maryland that empowers students, faculty, staff, alumni, and campus organizations to raise funds for projects, programs, events, research, service initiatives, and other impactful opportunities.",
+      "status": "matched"
+    },
+    {
+      "where": "fund launch_umd strings_attached 2",
+      "url": "https://launch.umd.edu/about",
+      "verified_on": "2026-12-06",
+      "text": "Launch UMD is open to all students, faculty and staff at the University of Maryland, College Park who are raising money for University-based and affiliated initiatives and projects. Launch cannot be used to fund independent business or charity ventures, regardless of whether or not the people leading those ventures are members of the UMD community.",
+      "status": "matched"
+    },
+    {
+      "where": "fund launch_umd strings_attached 3",
+      "url": "https://launch.umd.edu/about",
+      "verified_on": "2026-12-06",
+      "text": "Anyone on campus can apply to Launch UMD, provided that they are either officially affiliated with an academic unit or recognized as a student group by Student Affairs. Launch welcomes applications from faculty, staff and student teams with at least six members.",
+      "status": "matched"
+    },
+    {
+      "where": "fund launch_umd strings_attached 4",
+      "url": "https://launch.umd.edu/about",
+      "verified_on": "2026-12-06",
+      "text": "Launch UMD recommends a fundraising goal of between $2,500 and $10,000. We will consider each project's goal on a case-by-case basis.",
+      "status": "matched"
+    },
+    {
+      "where": "fund launch_umd strings_attached 5",
+      "url": "https://launch.umd.edu/about",
+      "verified_on": "2026-12-06",
+      "text": "A Launch UMD panel, comprised of University Relations marketing and fundraising staff, will review UMD Launch applications and approve them based on project essentials: team commitment, project appeal and goal achievement potential.",
+      "status": "matched"
+    },
+    {
+      "where": "fund launch_umd strings_attached 6",
+      "url": "https://launch.umd.edu/about",
+      "verified_on": "2026-12-06",
+      "text": "Applications are currently being accepted for Spring, Summer and Fall. Please email your completed application to launchumd@umd.edu.",
+      "status": "matched"
+    },
+    {
+      "where": "fund see_collaborations_fund strings_attached 1",
+      "url": "https://www.see.umd.edu/funding",
+      "verified_on": "2026-12-06",
+      "text": "You must be SGA (Student Government Association) recognized You must be SORC (Student Organization Resource Center) recognized Your event is occurring on-campus Your event is open to the entire UMD community",
+      "status": "matched"
+    },
+    {
+      "where": "fund see_collaborations_fund strings_attached 2",
+      "url": "https://www.see.umd.edu/funding",
+      "verified_on": "2026-12-06",
+      "text": "Your funding must be in compliance with SGA + SORC Guidelines Your event is not fundraising or for a charitable cause You are not requesting funding for food, decorations, or prizes You have not signed any contracts for your event prior to applying for funding",
+      "status": "matched"
+    },
+    {
+      "where": "fund see_collaborations_fund strings_attached 3",
+      "url": "https://www.see.umd.edu/funding",
+      "verified_on": "2026-12-06",
+      "text": "The SEE Collaborations Fund is a pool of money specifically for helping student organizations on campus to fund their events. This does not include regular GBM meetings, and you must meet all the criteria listed below. You can apply for a maximum of $1000 or $2500. Funding is not guaranteed and is not distributed on a first-come basis.",
+      "status": "matched"
+    },
+    {
+      "where": "fund see_collaborations_fund strings_attached 4",
+      "url": "https://www.see.umd.edu/funding",
+      "verified_on": "2026-12-06",
+      "text": "Once your application is received, it’s reviewed by SEE’s Board of Directors and General Body. Results on if your application is received will come out 1-2 weeks after the application deadline for that cycle.",
+      "status": "matched"
+    },
+    {
+      "where": "fund gsg_event_funding strings_attached 1",
+      "url": "https://www.gsgumd.org/funding/process",
+      "verified_on": "2026-12-06",
+      "text": "The UMD Graduate Student Government allocates funding to graduate student groups throughout the year as a means to support specific events and programs.",
+      "status": "matched"
+    },
+    {
+      "where": "fund gsg_event_funding strings_attached 2",
+      "url": "https://www.gsgumd.org/funding/process",
+      "verified_on": "2026-12-06",
+      "text": "In order to serve the diverse graduate student population that pays a student fee, the GSG distributes money to graduate student organizations for hosting events. There are very few requirements for funding, aside from the most important one, which requires becoming a recognized student organization in the University's system.",
+      "status": "matched"
+    },
+    {
+      "where": "fund gsg_event_funding strings_attached 3",
+      "url": "https://www.gsgumd.org/funding/process",
+      "verified_on": "2026-12-06",
+      "text": "Requests for large amounts need to be submitted at least six weeks prior to the event. Smaller amounts may be applied for one month prior to the event.",
+      "status": "matched"
+    },
+    {
+      "where": "fund gsg_event_funding strings_attached 4",
+      "url": "https://www.gsgumd.org/funding/process",
+      "verified_on": "2026-12-06",
+      "text": "The application process is all handled online so that you don't have to walk forms over to our offices.",
+      "status": "matched"
+    },
+    {
+      "where": "fund gsg_event_funding strings_attached 5",
+      "url": "https://www.gsgumd.org/_files/ugd/af46ec_c8044202488f44e7a7e8e085747b5a01.pdf",
+      "verified_on": "2026-12-06",
+      "text": "Any officially registered graduate student organization (GSO) - Membership must be minimum 50% graduate students - Principal officers must be graduate students ☐ Any currently enrolled graduate student in a degree granting graduate program",
+      "status": "matched"
+    },
+    {
+      "where": "fund gsg_event_funding strings_attached 6",
+      "url": "https://www.gsgumd.org/_files/ugd/af46ec_c8044202488f44e7a7e8e085747b5a01.pdf",
+      "verified_on": "2026-12-06",
+      "text": "Funds cannot go to: Alcohol, drugs, or any illegal substance, salaries, decorations, philanthropy/gifts to charity, capital expenditures, clothing, dues, any kind of award/trophy/plaques",
+      "status": "matched"
+    },
+    {
+      "where": "fund gsg_event_funding strings_attached 7",
+      "url": "https://www.gsgumd.org/_files/ugd/af46ec_c8044202488f44e7a7e8e085747b5a01.pdf",
+      "verified_on": "2026-12-06",
+      "text": "Room Reservations, Food (for the graduate students attending), Printing, Audio/Visual rentals on campus, water/coffee",
+      "status": "matched"
+    },
+    {
+      "where": "fund bsos_experience_funds strings_attached 1",
+      "url": "https://bsos.umd.edu/undergraduate/bsos-undergraduate-experience-funds",
+      "verified_on": "2026-12-06",
+      "text": "If you are a BSOS undergraduate student with financial need that is preventing you from taking advantage of an internship or other experiential learning opportunity, apply for BSOS Undergraduate Experience Funds.",
+      "status": "matched"
+    },
+    {
+      "where": "fund bsos_experience_funds strings_attached 2",
+      "url": "https://bsos.umd.edu/undergraduate/bsos-undergraduate-experience-funds",
+      "verified_on": "2026-12-06",
+      "text": "Have completed at least one semester at the University of Maryland. Have at least one semester left as a student at the University of Maryland. Be enrolled in a BSOS major or an ENSP, NEUR, or SDSC major track housed within the BSOS College.",
+      "status": "matched"
+    },
+    {
+      "where": "fund bsos_experience_funds strings_attached 3",
+      "url": "https://bsos.umd.edu/undergraduate/bsos-undergraduate-experience-funds",
+      "verified_on": "2026-12-06",
+      "text": "Typical awards will fall within the $250-$500 range to offset expected costs, though some awards may be higher or lower. Awards for out-of-town travel for conferences are may be larger.",
+      "status": "matched"
+    },
+    {
+      "where": "fund bsos_experience_funds strings_attached 4",
+      "url": "https://bsos.umd.edu/undergraduate/bsos-undergraduate-experience-funds",
+      "verified_on": "2026-12-06",
+      "text": "Experience Funds are intended to help offset expenses related to such activities, including, but not limited to: travel/transportation expenses, professional attire, software/technology or material needs not provided by employer/University but essential to the experience; conference fees. Priority will be given to direct costs (transportation, material needs or conference fees/costs).",
+      "status": "matched"
+    },
+    {
+      "where": "fund bsos_experience_funds strings_attached 5",
+      "url": "https://bsos.umd.edu/undergraduate/bsos-undergraduate-experience-funds",
+      "verified_on": "2026-12-06",
+      "text": "Experiences and internships in the for-profit sector will normally not be funded, unless there are extenuating circumstances.",
+      "status": "matched"
+    },
+    {
+      "where": "fund bsos_experience_funds strings_attached 6",
+      "url": "https://bsos.umd.edu/undergraduate/bsos-undergraduate-experience-funds",
+      "verified_on": "2026-12-06",
+      "text": "These funds are generally not intended for on-campus research assistantships and research related activities, given that there are other sources of funding for undergraduate research.",
+      "status": "matched"
+    },
+    {
+      "where": "fund bsos_experience_funds strings_attached 7",
+      "url": "https://bsos.umd.edu/undergraduate/bsos-undergraduate-experience-funds",
+      "verified_on": "2026-12-06",
+      "text": "These funds are NOT designated for study abroad experiences (summer field work/school is okay).",
+      "status": "matched"
+    },
+    {
+      "where": "fund bsos_experience_funds strings_attached 8",
+      "url": "https://bsos.umd.edu/undergraduate/bsos-undergraduate-experience-funds",
+      "verified_on": "2026-12-06",
+      "text": "Students may apply for Student Experience Awards on a rolling basis, however, the majority of awards will be considered and awarded during the following periods: during the Fall semester, applications will be reviewed after September 15 and October 15. For Spring semester awards, applications will be reviewed after January 15 and February 15. For Summer experience applications, please submit your application by April 15 for consideration. Awards will be made as funding is available.",
+      "status": "matched"
+    },
+    {
+      "where": "fund bsos_experience_funds strings_attached 9",
+      "url": "https://bsos.umd.edu/undergraduate/bsos-undergraduate-experience-funds",
+      "verified_on": "2026-12-06",
+      "text": "Complete the learning experience for which you apply. If you choose not to complete the experience, you must notify the Selection Committee (bsos-scholarships@umd.edu) and the funds will be rescinded.",
+      "status": "matched"
+    },
+    {
+      "where": "fund bsos_experience_funds strings_attached 10",
+      "url": "https://bsos.umd.edu/undergraduate/bsos-undergraduate-experience-funds",
+      "verified_on": "2026-12-06",
+      "text": "All recipients will be asked to submit a Thank You note and a video, which will be shared with the donor(s) of the fund you are receiving.",
+      "status": "matched"
+    },
+    {
       "where": "fund pitch_dingman payout",
       "url": "https://drive.usercontent.google.com/download?id=1Y2DMvHv9aAfPwVinR_-3GPNNl6_pM-sG&export=download",
       "verified_on": "2026-12-05",
@@ -814,16 +1669,590 @@
     },
     {
       "where": "fund pitch_dingman strings_attached 2",
+      "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition",
+      "verified_on": "2026-12-06",
+      "text": "All current University of Maryland – College Park (UMD-CP) and UMD-CP at Shady Grove students are encouraged to apply. This includes all current undergraduate or graduate students, as well as students who graduated during the most recent winter semester.",
+      "status": "matched"
+    },
+    {
+      "where": "fund pitch_dingman strings_attached 3",
+      "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition",
+      "verified_on": "2026-12-06",
+      "text": "Applicant teams must be at least half Terp. This means the team must have at least 50% UMD-CP student founders who are also currently serving on the lead management team (e.g., CEO, CTO); or at least 50% of the venture equity must be held by current UMD-CP students. Ventures of any industry are welcome.",
+      "status": "matched"
+    },
+    {
+      "where": "fund pitch_dingman strings_attached 4",
       "url": "https://drive.usercontent.google.com/download?id=1Y2DMvHv9aAfPwVinR_-3GPNNl6_pM-sG&export=download",
       "verified_on": "2026-12-05",
       "text": "Each team will be required to provide appropriate documentation to receive award payments, which include W-9 and/or EIN forms. No prizes will be awarded without the required forms submitted. Teams that are awarded $5000 or more in prizes are required to register the business and invoice for the funds as the business.",
       "status": "matched"
     },
     {
-      "where": "fund pitch_dingman strings_attached 3",
+      "where": "fund pitch_dingman strings_attached 5",
       "url": "https://drive.usercontent.google.com/download?id=1Y2DMvHv9aAfPwVinR_-3GPNNl6_pM-sG&export=download",
       "verified_on": "2026-12-05",
       "text": "As such, it is expected that awardees will take the necessary actions to receive their awards within a month of the competition. If the necessary steps are not taken by the awardee within 6 months of the competition event or by the end of the fiscal year– whichever comes first–, then sadly the financial award can no longer be provided.",
+      "status": "matched"
+    },
+    {
+      "where": "fund medici_project strings_attached 1",
+      "url": "https://1517fund.com/medici",
+      "verified_on": "2026-12-05",
+      "text": "1517 Medici Project works with high school, college students, and dropouts to launch projects to make humanity better. These projects should not be for school, a grade, admissions to other programs, etc.",
+      "status": "matched"
+    },
+    {
+      "where": "fund medici_project strings_attached 2",
+      "url": "https://1517fund.com/medici",
+      "verified_on": "2026-12-05",
+      "text": "1517 supports hackers and makers all over the world through community and mentorship but unfortunately due to international regulations and rules, we are unable to issue grants to teams based outside of North America.",
+      "status": "matched"
+    },
+    {
+      "where": "fund inflection_grants strings_attached 1",
+      "url": "https://www.inflectiongrants.com/",
+      "verified_on": "2026-12-05",
+      "text": "Use it to learn new skills, research, build things, make art, do science, push boundaries, and improve yourself.",
+      "status": "matched"
+    },
+    {
+      "where": "fund awesome_foundation_dc strings_attached 1",
+      "url": "https://www.awesomefoundation.org/en/chapters/dc",
+      "verified_on": "2026-12-05",
+      "text": "#2 - Does it directly benefit the city of Washington DC? (We put heavy weight on supporting our tiny city/state and the awesomeness within. Fyi, there are Awesome North Virginia and Baltimore chapters, so if your project is focused on those regions you might consider applying there.)",
+      "status": "matched"
+    },
+    {
+      "where": "fund awesome_foundation_dc strings_attached 2",
+      "url": "https://www.awesomefoundation.org/en/chapters/dc",
+      "verified_on": "2026-12-05",
+      "text": "#4 - Is it immediately actionable? (Similar to the actual impact, we heavily prefer projects that are a month or two away, so that the money can create immediate awesome impact in the community. If your project is a year away, wait to apply for a better chance at getting the grant.)",
+      "status": "matched"
+    },
+    {
+      "where": "fund z_fellows strings_attached 1",
+      "url": "https://www.zfellows.com/",
+      "verified_on": "2026-12-05",
+      "text": "Do you take equity in my company? It's up to you. You can participate without money or we can give you a $10,000 investment at a $1B valuation cap. You can tell your friends your company is worth $1B ;). This $10,000 investment will convert into stock at your next priced round.",
+      "status": "matched"
+    },
+    {
+      "where": "fund xfoundry_xperience strings_attached 1",
+      "url": "https://www.xfoundry.org/xperience",
+      "verified_on": "2026-12-05",
+      "text": "Up to $2M SAFE investment",
+      "status": "matched"
+    },
+    {
+      "where": "fund xfoundry_xperience strings_attached 2",
+      "url": "https://www.xfoundry.org/xcelerate",
+      "verified_on": "2026-12-05",
+      "text": "Teams that meet investment-readiness standards present to the Xponential investor panel. Xponential independently evaluates each opportunity and makes all investment decisions. Investment is not guaranteed.",
+      "status": "matched"
+    },
+    {
+      "where": "fund xfoundry_xperience strings_attached 3",
+      "url": "https://www.xfoundry.org/xperience",
+      "verified_on": "2026-12-05",
+      "text": "Multidisciplinary teams spend 12 to 18 months turning a validated need into an industry-backed, revenue-generating MVP.",
+      "status": "matched"
+    },
+    {
+      "where": "fund xfoundry_horizons_challenge strings_attached 1",
+      "url": "https://www.xfoundry.org/horizons-challenge",
+      "verified_on": "2026-12-05",
+      "text": "Does the $2,040 prize go to each individual team member or is it a single sum to be split among the entire team? The $2,040 prize is a single sum split amongst the entire team.",
+      "status": "matched"
+    },
+    {
+      "where": "fund cmns_summer_award strings_attached 1",
+      "url": "https://cmns.umd.edu/undergraduate/current-students/scholarships/undergraduate-summer-research-travel-and-educational",
+      "verified_on": "2026-12-05",
+      "text": "The award shall not be used to provide tuition support for regular summer school courses.",
+      "status": "matched"
+    },
+    {
+      "where": "fund cmns_summer_award strings_attached 2",
+      "url": "https://cmns.umd.edu/undergraduate/current-students/scholarships/undergraduate-summer-research-travel-and-educational",
+      "verified_on": "2026-12-05",
+      "text": "Willing to present the results of their educational or research experience at an Alumni Association Network Meeting or similar event.",
+      "status": "matched"
+    },
+    {
+      "where": "fund cmns_summer_award strings_attached 3",
+      "url": "https://cmns.umd.edu/undergraduate/current-students/scholarships/undergraduate-summer-research-travel-and-educational",
+      "verified_on": "2026-12-05",
+      "text": "Returning/enrolled at UMD in Fall 2027; funds will not be awarded to seniors graduating in May or August 2027.",
+      "status": "matched"
+    },
+    {
+      "where": "fund honors_research_grant strings_attached 1",
+      "url": "https://honors.umd.edu/current-students/grants-awards/",
+      "verified_on": "2026-12-05",
+      "text": "To qualify, students must be admitted to a college or departmental Honors program. They must be actively engaged in a research project that leads to an individual Honors thesis.",
+      "status": "matched"
+    },
+    {
+      "where": "fund honors_research_grant strings_attached 2",
+      "url": "https://honors.umd.edu/current-students/grants-awards/",
+      "verified_on": "2026-12-05",
+      "text": "Students who are awarded the Honors research grant agree to submit a final copy of their thesis to the Honors College, and to have their name, thesis title and abstract posted on the Honors website. A student may receive the award once.",
+      "status": "matched"
+    },
+    {
+      "where": "fund aspire strings_attached 1",
+      "url": "https://aspire.umd.edu/",
+      "verified_on": "2026-12-06",
+      "text": "Are an undergraduate engineering major in the A. James Clark School of Engineering Have completed at least 14 credit hours Have a GPA of 3.0 or higher",
+      "status": "matched"
+    },
+    {
+      "where": "fund aspire strings_attached 2",
+      "url": "https://aspire.umd.edu/",
+      "verified_on": "2026-12-06",
+      "text": "(In terms where the budget allows, a lower GPA may be accepted. Apply anyway if you're close.)",
+      "status": "matched"
+    },
+    {
+      "where": "fund aspire strings_attached 3",
+      "url": "https://aspire.umd.edu/",
+      "verified_on": "2026-12-05",
+      "text": "Mentors are required to provide matching funds, transferred to the Idea Factory, which pay part of the scholarship cost and increase the number of awards the program can make:",
+      "status": "matched"
+    },
+    {
+      "where": "fund aspire strings_attached 4",
+      "url": "https://aspire.umd.edu/",
+      "verified_on": "2026-12-05",
+      "text": "Maximum of two ASPIRE awards per student",
+      "status": "matched"
+    },
+    {
+      "where": "fund aspire strings_attached 5",
+      "url": "https://aspire.umd.edu/",
+      "verified_on": "2026-12-05",
+      "text": "Summer awards may reduce need-based aid — contact the Office of Student Financial Aid before applying.",
+      "status": "matched"
+    },
+    {
+      "where": "fund bsos_summer_research_initiative strings_attached 1",
+      "url": "https://bsos.umd.edu/diversity/summer-research-initiative",
+      "verified_on": "2026-12-05",
+      "text": "The Summer Research Initiative (SRI) is open to all undergraduate students who are currently enrolled in colleges and universities in the United States and the United States territories.",
+      "status": "matched"
+    },
+    {
+      "where": "fund bsos_summer_research_initiative strings_attached 2",
+      "url": "https://bsos.umd.edu/diversity/summer-research-initiative",
+      "verified_on": "2026-12-05",
+      "text": "The program offers rising juniors and seniors the opportunity to develop research skills, learn about doctoral education, and strengthen their preparation for graduate school.",
+      "status": "matched"
+    },
+    {
+      "where": "fund bsos_summer_research_initiative strings_attached 3",
+      "url": "https://bsos.umd.edu/diversity/summer-research-initiative",
+      "verified_on": "2026-12-05",
+      "text": "February 10, 2027: The Big Ten Academic Alliance (BTAA) Summer Research Opportunities Program (SROP) application and transcript.",
+      "status": "matched"
+    },
+    {
+      "where": "fund bsos_summer_research_initiative strings_attached 4",
+      "url": "https://bsos.umd.edu/diversity/summer-research-initiative",
+      "verified_on": "2026-12-05",
+      "text": "The SRI will also cover housing, expenses related program activities, round trip travel to and from College Park.",
+      "status": "matched"
+    },
+    {
+      "where": "fund clark_lsurf_urp strings_attached 1",
+      "url": "https://eng.umd.edu/cmse/student-programs/lsamp/research",
+      "verified_on": "2026-12-05",
+      "text": "Consequently, eligibility is currently restricted to Engineering majors only.",
+      "status": "matched"
+    },
+    {
+      "where": "fund clark_lsurf_urp strings_attached 2",
+      "url": "https://eng.umd.edu/cmse/student-programs/lsamp/research",
+      "verified_on": "2026-12-05",
+      "text": "U.S. Citizen or U.S. Permanent Resident Minimum cumulative GPA of 2.8",
+      "status": "matched"
+    },
+    {
+      "where": "fund clark_lsurf_urp strings_attached 3",
+      "url": "https://eng.umd.edu/cmse/student-programs/lsamp/research",
+      "verified_on": "2026-12-05",
+      "text": "All applicants are expected to identify and secure a research position with a professor. The URP does not match students with research advisors.",
+      "status": "matched"
+    },
+    {
+      "where": "fund arhu_grad_travel_award strings_attached 1",
+      "url": "https://arhu.umd.edu/academics/graduate-studies/fellowships-grants-awards",
+      "verified_on": "2026-12-05",
+      "text": "Conference or presentation must include a competitive or peer-reviewed selection process.",
+      "status": "matched"
+    },
+    {
+      "where": "fund arhu_grad_travel_award strings_attached 2",
+      "url": "https://arhu.umd.edu/academics/graduate-studies/fellowships-grants-awards",
+      "verified_on": "2026-12-05",
+      "text": "Students should reach out to their DGS once their application has been submitted to request that the DGS add their required recommendation and comments.",
+      "status": "matched"
+    },
+    {
+      "where": "fund arhu_grad_travel_award strings_attached 3",
+      "url": "https://arhu.umd.edu/academics/graduate-studies/fellowships-grants-awards",
+      "verified_on": "2026-12-05",
+      "text": "Eligible travel dates start at the beginning of the 2026-27 academic year until 10/15/2027.",
+      "status": "matched"
+    },
+    {
+      "where": "fund goldwater_scholarship strings_attached 1",
+      "url": "https://scholarships.umd.edu/goldwater-scholarship",
+      "verified_on": "2026-12-05",
+      "text": "IMPORTANT: All candidates for Goldwater Scholarships must be nominated by their college or university.",
+      "status": "matched"
+    },
+    {
+      "where": "fund goldwater_scholarship strings_attached 2",
+      "url": "https://scholarships.umd.edu/goldwater-scholarship",
+      "verified_on": "2026-12-05",
+      "text": "Scholarship monies not used during one academic year are not transferable to the succeeding academic year.",
+      "status": "matched"
+    },
+    {
+      "where": "fund fulbright_us_student strings_attached 1",
+      "url": "https://scholarships.umd.edu/fulbright-us-student-program",
+      "verified_on": "2026-12-05",
+      "text": "UMCP Campus Deadline: September 1 – All University of Maryland applicants (currently enrolled students and alumni) for the Fulbright competition should submit their complete applications on-line by this date. This includes the three letters of recommendation.",
+      "status": "matched"
+    },
+    {
+      "where": "fund fulbright_us_student strings_attached 2",
+      "url": "https://us.fulbrightonline.org/",
+      "verified_on": "2026-12-05",
+      "text": "2027–2028 Award Cycle Application: Closed October 6, 2026 Semi-Finalist Notification: By end of January 2027 2028–2029 Award Cycle Application: Launching Spring 2027",
+      "status": "matched"
+    },
+    {
+      "where": "fund vital_signs_mini_grants strings_attached 1",
+      "url": "https://theclarice.umd.edu/vital-signs-mini-grants/creative-arts-for-black-lives",
+      "verified_on": "2026-12-05",
+      "text": "Projects must be in development during the 2026-2027 academic year and must be creative and artistic in nature.",
+      "status": "matched"
+    },
+    {
+      "where": "fund vital_signs_mini_grants strings_attached 2",
+      "url": "https://theclarice.umd.edu/vital-signs-mini-grants/creative-arts-for-black-lives",
+      "verified_on": "2026-12-05",
+      "text": "Grant recipients are responsible for all logistics associated with the presentation of the project (purchase of any supplies or equipment, reserving space or venues, creating websites, marketing, etc.).",
+      "status": "matched"
+    },
+    {
+      "where": "fund aadhum_microgrants strings_attached 1",
+      "url": "https://aadhum.umd.edu/programs/microgrants",
+      "verified_on": "2026-12-05",
+      "text": "No. All microgrants must be for student initiated and led projects, and any intellectual property resulting from the project must belong to the student. We are unfortunately unable to fund projects that have faculty as primary investigators.",
+      "status": "matched"
+    },
+    {
+      "where": "fund aadhum_microgrants strings_attached 2",
+      "url": "https://aadhum.umd.edu/programs/microgrants",
+      "verified_on": "2026-12-05",
+      "text": "Collaborative projects are welcome to apply, however each award is given to a single student. We recommend that each collaborator submit a separate application outlining their distinct work within the larger project.",
+      "status": "matched"
+    },
+    {
+      "where": "fund aadhum_microgrants strings_attached 3",
+      "url": "https://aadhum.umd.edu/programs/microgrants",
+      "verified_on": "2026-12-05",
+      "text": "Projects do not have to be completed within the academic year, but it is expected that students will reach a milestone where they are ready to showcase their work before they graduate.",
+      "status": "matched"
+    },
+    {
+      "where": "fund artsamp_student_grants strings_attached 1",
+      "url": "https://arts.umd.edu/create/opportunities/artsamp-grants",
+      "verified_on": "2026-12-06",
+      "text": "Arts for All offers different grant opportunities for undergraduates, graduate students and faculty. Find the ArtsAMP grant type that best fits your ideas. Collaborative Student MicroGrants Student Impact Grants Graduate Student Research Grants Collaborative Faculty Grants Impact Faculty Grants",
+      "status": "matched"
+    },
+    {
+      "where": "fund artsamp_student_grants strings_attached 2",
+      "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants",
+      "verified_on": "2026-12-06",
+      "text": "Available to undergraduates, graduate students, and student organizations Students may apply individually, as teams of 2 or more students, or on behalf of a student organization Up to $1,500 in funding per project 1 year project period (January 2027 - December 2027) Apply for a Collaborative Student Grant",
+      "status": "matched"
+    },
+    {
+      "where": "fund artsamp_student_grants strings_attached 3",
+      "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants",
+      "verified_on": "2026-12-06",
+      "text": "Available to undergraduate, graduate students and student organizations Individual students, teams of 2 or more students, or student organizations may apply Up to $1,500 in funding per project 1 year project period (January 2027 – December 2027) Apply for a Student Impact Grant",
+      "status": "matched"
+    },
+    {
+      "where": "fund artsamp_student_grants strings_attached 4",
+      "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants",
+      "verified_on": "2026-12-06",
+      "text": "Only available to full-time graduate students Individual graduate students OR teams of two graduate students may apply Up to $2,000 available per project 1 year project period (January 2027 - December 2027) Apply for a Graduate Student Research Grant",
+      "status": "matched"
+    },
+    {
+      "where": "fund artsamp_student_grants strings_attached 5",
+      "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants",
+      "verified_on": "2026-12-05",
+      "text": "Please note, funds received directly into a student account may be taxable and can affect financial aid.",
+      "status": "matched"
+    },
+    {
+      "where": "fund artsamp_student_grants strings_attached 6",
+      "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants",
+      "verified_on": "2026-12-05",
+      "text": "Financial compensation directly to the applicant; i.e., the applicant cannot use the award to support their own stipend, a course release, or summer salary",
+      "status": "matched"
+    },
+    {
+      "where": "fund artsamp_student_grants strings_attached 7",
+      "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants",
+      "verified_on": "2026-12-05",
+      "text": "All funds must be used within one year of disbursement.",
+      "status": "matched"
+    },
+    {
+      "where": "fund artsamp_student_grants strings_attached 8",
+      "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants",
+      "verified_on": "2026-12-05",
+      "text": "During the grant period, grantees will be required to check-in with Arts for All staff periodically to report their progress and share updates.",
+      "status": "matched"
+    },
+    {
+      "where": "fund sadat_arts_justice_peace strings_attached 1",
+      "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition",
+      "verified_on": "2026-12-05",
+      "text": "Be an undergraduate or graduate student that is a declared Studio Arts or Immersive Media Design major OR currently enrolled in a Department of Arts course.",
+      "status": "matched"
+    },
+    {
+      "where": "fund sadat_arts_justice_peace strings_attached 2",
+      "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition",
+      "verified_on": "2026-12-05",
+      "text": "Be a declared English major (undergraduate or graduate, including MFAs, MAs and PhDs), a declared Creative Writing minor, be currently enrolled in an English Department creative writing class or a current member of the Jiménez-Porter Writers’ House.",
+      "status": "matched"
+    },
+    {
+      "where": "fund sadat_arts_justice_peace strings_attached 3",
+      "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition",
+      "verified_on": "2026-12-05",
+      "text": "Be an undergraduate or graduate student who has affiliation with one of the academic programs or the recognized student clubs that focus on film and video production.",
+      "status": "matched"
+    },
+    {
+      "where": "fund sadat_arts_justice_peace strings_attached 4",
+      "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition",
+      "verified_on": "2026-12-05",
+      "text": "Be an undergraduate or graduate student currently enrolled in a degree program in the UMD School of Music",
+      "status": "matched"
+    },
+    {
+      "where": "fund sadat_arts_justice_peace strings_attached 5",
+      "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition",
+      "verified_on": "2026-12-05",
+      "text": "Artwork awarded First Place will be kept and added to the Sadat Art for Justice and Peace Permanent Collection.",
+      "status": "matched"
+    },
+    {
+      "where": "fund sadat_arts_justice_peace strings_attached 6",
+      "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition",
+      "verified_on": "2026-12-05",
+      "text": "Students must transport their artwork to the Herman Maril Gallery in late February 2027 at their scheduled drop-off time to fully complete their submission process.",
+      "status": "matched"
+    },
+    {
+      "where": "fund sadat_arts_justice_peace strings_attached 7",
+      "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition",
+      "verified_on": "2026-12-05",
+      "text": "The top three finalists will be required to attend the Winners Showcase on April 19, 2027 from 5-8 PM at The Clarice Smith Performing Arts Center.",
+      "status": "matched"
+    },
+    {
+      "where": "fund gs_summer_research_fellowship strings_attached 1",
+      "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/gs-summer-fellowships",
+      "verified_on": "2026-12-05",
+      "text": "Each University of Maryland Ph.D. program may nominate up to two (2) eligible students for the Summer Research Fellowship.",
+      "status": "matched"
+    },
+    {
+      "where": "fund gs_summer_research_fellowship strings_attached 2",
+      "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/gs-summer-fellowships",
+      "verified_on": "2026-12-05",
+      "text": "The Fellowship stipend of $5,000 is shared on a $2,500 / $2,500 basis by the Graduate School and the program making a nomination.",
+      "status": "matched"
+    },
+    {
+      "where": "fund gs_summer_research_fellowship strings_attached 3",
+      "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/gs-summer-fellowships",
+      "verified_on": "2026-12-05",
+      "text": "Students who receive the Summer Research Fellowship must be relieved of their graduate assistantship over the summer.",
+      "status": "matched"
+    },
+    {
+      "where": "fund gs_summer_research_fellowship strings_attached 4",
+      "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/gs-summer-fellowships",
+      "verified_on": "2026-12-05",
+      "text": "The Summer Research Fellowships carry no tuition remission",
+      "status": "matched"
+    },
+    {
+      "where": "fund goldhaber_travel_grant strings_attached 1",
+      "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants",
+      "verified_on": "2026-12-05",
+      "text": "The Goldhaber will provide a match of up to $250, $400, or $600 (depending on the location of the conference).",
+      "status": "matched"
+    },
+    {
+      "where": "fund goldhaber_travel_grant strings_attached 2",
+      "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants",
+      "verified_on": "2026-12-05",
+      "text": "Students must secure matching funds before applying.",
+      "status": "matched"
+    },
+    {
+      "where": "fund goldhaber_travel_grant strings_attached 3",
+      "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants",
+      "verified_on": "2026-12-05",
+      "text": "Self funding is not eligible to be a matching grant.",
+      "status": "matched"
+    },
+    {
+      "where": "fund goldhaber_travel_grant strings_attached 4",
+      "url": "https://gradschool.umd.edu/sites/default/files/2025-09/GHB_guidelines%20and%20application_Updated%20Aug%202025_0.pdf",
+      "verified_on": "2026-12-05",
+      "text": "The Goldhaber Application Cover Sheet (signed by the student, the student’s advisor, and department)",
+      "status": "matched"
+    },
+    {
+      "where": "fund goldhaber_travel_grant strings_attached 5",
+      "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants",
+      "verified_on": "2026-12-05",
+      "text": "Students must submit applications before the travel dates. Students, please inform your department's business office about your travel grant application. The Goldhaber and the ICSSA are reimbursement awards.",
+      "status": "matched"
+    },
+    {
+      "where": "fund goldhaber_travel_grant strings_attached 6",
+      "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants",
+      "verified_on": "2026-12-05",
+      "text": "Students may receive each award once during their graduate education at UMD.",
+      "status": "matched"
+    },
+    {
+      "where": "fund icssa strings_attached 1",
+      "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants",
+      "verified_on": "2026-12-05",
+      "text": "The ICSSA will reimburse the student for the cost of the conference registration. The award maximum is $500.",
+      "status": "matched"
+    },
+    {
+      "where": "fund icssa strings_attached 2",
+      "url": "https://gradschool.umd.edu/sites/default/files/2025-09/ICSSA_guidelines%20and%20application_Updated%20Aug%202025.pdf",
+      "verified_on": "2026-12-05",
+      "text": "The Award does not cover travel, lodging, or student membership fees.",
+      "status": "matched"
+    },
+    {
+      "where": "fund icssa strings_attached 3",
+      "url": "https://gradschool.umd.edu/sites/default/files/2025-09/ICSSA_guidelines%20and%20application_Updated%20Aug%202025.pdf",
+      "verified_on": "2026-12-05",
+      "text": "To be eligible, a graduate student must be presenting a paper, poster, or other research or creative material at a major, international scholarly, scientific, or professional conference that is held outside of the US.",
+      "status": "matched"
+    },
+    {
+      "where": "fund icssa strings_attached 4",
+      "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants",
+      "verified_on": "2026-12-05",
+      "text": "Students must submit applications before the travel dates. Students, please inform your department's business office about your travel grant application. The Goldhaber and the ICSSA are reimbursement awards.",
+      "status": "matched"
+    },
+    {
+      "where": "fund icssa strings_attached 5",
+      "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants",
+      "verified_on": "2026-12-05",
+      "text": "Students may receive each award once during their graduate education at UMD.",
+      "status": "matched"
+    },
+    {
+      "where": "fund nsf_grfp strings_attached 1",
+      "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation",
+      "verified_on": "2026-12-05",
+      "text": "Each Fellowship provides three years of support over a five-year Fellowship period. For each of the three years of support, NSF provides a $37,000 stipend and a $16,000 Cost of Education allowance provided to the institution of higher education (IHE) in lieu of all tuition and mandatory fees for each Fellow using the support in a Fellowship year.",
+      "status": "matched"
+    },
+    {
+      "where": "fund nsf_grfp strings_attached 2",
+      "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation",
+      "verified_on": "2026-12-05",
+      "text": "While the Fellowship is offered to the individual, the Fellowship funds are awarded to the IHE at which a Fellow is enrolled, and the IHE is responsible for disbursement of the stipend to the Fellow.",
+      "status": "matched"
+    },
+    {
+      "where": "fund nsf_grfp strings_attached 3",
+      "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation",
+      "verified_on": "2026-12-05",
+      "text": "Applicants must be U.S. citizens, nationals, or permanent residents (\"green card\" holders) by the application deadline, and if offered a fellowship, at the time of acceptance.",
+      "status": "matched"
+    },
+    {
+      "where": "fund nsf_grfp strings_attached 4",
+      "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation",
+      "verified_on": "2026-12-05",
+      "text": "Second-year graduate students are not eligible to apply.",
+      "status": "matched"
+    },
+    {
+      "where": "fund nsf_grfp strings_attached 5",
+      "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation",
+      "verified_on": "2026-12-05",
+      "text": "Only eligible research-based master's and doctoral degrees in STEM that include a thesis will be supported by GRFP.",
+      "status": "matched"
+    },
+    {
+      "where": "fund doe_scgsr strings_attached 1",
+      "url": "https://science.osti.gov/wdts/scgsr/Eligibility",
+      "verified_on": "2026-12-05",
+      "text": "The applicant’s primary graduate thesis advisor must provide a Letter of Support.",
+      "status": "matched"
+    },
+    {
+      "where": "fund doe_scgsr strings_attached 2",
+      "url": "https://science.osti.gov/wdts/scgsr/Eligibility",
+      "verified_on": "2026-12-05",
+      "text": "The applicant and their primary graduate thesis advisor are responsible for identifying a collaborating research scientist at a DOE laboratory and jointly developing the research proposal as part of the SCGSR application process.",
+      "status": "matched"
+    },
+    {
+      "where": "fund doe_scgsr strings_attached 3",
+      "url": "https://science.osti.gov/wdts/scgsr/Eligibility",
+      "verified_on": "2026-12-05",
+      "text": "At the time of application, applicants must have obtained the Ph.D. candidacy at their home institution, and must have established a defined graduate thesis project and graduate thesis advisor.",
+      "status": "matched"
+    },
+    {
+      "where": "fund doe_scgsr strings_attached 4",
+      "url": "https://science.osti.gov/wdts/scgsr/Eligibility",
+      "verified_on": "2026-12-05",
+      "text": "Applicants must be U.S. Citizens or Lawful Permanent Residents (LPR) at the time of application and be at least 18 years of age at the time of applying.",
+      "status": "matched"
+    },
+    {
+      "where": "fund doe_scgsr strings_attached 5",
+      "url": "https://science.osti.gov/wdts/scgsr/Benefits",
+      "verified_on": "2026-12-05",
+      "text": "Awardees are eligible to receive a monthly stipend in the amount of up to $3,600 for general living expenses while at the host DOE laboratory/facility during the award period.",
+      "status": "matched"
+    },
+    {
+      "where": "fund doe_scgsr strings_attached 6",
+      "url": "https://science.osti.gov/wdts/scgsr/Benefits",
+      "verified_on": "2026-12-05",
+      "text": "The reimbursement applies to transportation costs only (i.e. not other relocation costs) and is limited to a total travel benefit of up to $3,000 per award.",
       "status": "matched"
     },
     {
@@ -845,6 +2274,62 @@
       "url": "https://umdsgafinance.weebly.com/faqs.html",
       "verified_on": "2026-12-05",
       "text": "The primary beneficiaries must be University of Maryland, College Park undergraduate students. At least 51% of the primary beneficiaries must be undergraduate students.",
+      "status": "matched"
+    },
+    {
+      "where": "fund sorc_self_generated_revenue strings_attached 1",
+      "url": "https://stamp.umd.edu/get_involved/sorc_finance/selfgenerated_revenue",
+      "verified_on": "2026-12-05",
+      "text": "SGR is not subject to SGA restrictions or caps. Some examples of items that are prohibited by SGA but can be purchased with SGR are: Food Items that will be sold by the group Items that are considered giveaways and/or of personal benefit such as t-shirts for individual members, promotional items, etc. Lodging",
+      "status": "matched"
+    },
+    {
+      "where": "fund sorc_self_generated_revenue strings_attached 2",
+      "url": "https://stamp.umd.edu/get_involved/sorc_finance/selfgenerated_revenue",
+      "verified_on": "2026-12-05",
+      "text": "SGR is subject to State of Maryland and university restrictions. Prohibited items include (but are not limited to): Alcohol Tobacco products Gift cards Donations to charitable organizations",
+      "status": "matched"
+    },
+    {
+      "where": "fund sorc_self_generated_revenue strings_attached 3",
+      "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub",
+      "verified_on": "2026-12-05",
+      "text": "SGR is deposited into your WorkDay account, only if one already exists. A student organization would already have an account if they have received funding from SGA within the last 2 years.",
+      "status": "matched"
+    },
+    {
+      "where": "fund solo_grants payout",
+      "url": "https://sologrants.com/guide/solo-grant",
+      "verified_on": "2026-12-05",
+      "text": "on average, about ten days from application to funded; money wired the same week we say yes.",
+      "status": "matched"
+    },
+    {
+      "where": "fund solo_grants strings_attached 1",
+      "url": "https://sologrants.com/",
+      "verified_on": "2026-12-05",
+      "text": "We take no equity, have no ownership, and we don’t have any rights to invest in whatever you might build in the future. There’s no accelerator to join, no reporting, no board seat, no repayment.",
+      "status": "matched"
+    },
+    {
+      "where": "fund solo_grants strings_attached 2",
+      "url": "https://sologrants.com/",
+      "verified_on": "2026-12-05",
+      "text": "You tell us the number by sending a budget, a short list of what the money buys: parts, compute, PCBs, materials, whatever it is.",
+      "status": "matched"
+    },
+    {
+      "where": "fund solo_grants strings_attached 3",
+      "url": "https://sologrants.com/",
+      "verified_on": "2026-12-05",
+      "text": "We take real life into account: work status, dependents, what you have coming in.",
+      "status": "matched"
+    },
+    {
+      "where": "fund solo_grants strings_attached 4",
+      "url": "https://sologrants.com/",
+      "verified_on": "2026-12-05",
+      "text": "One person building a real thing. Hardware, software, research, a creative project, it doesn’t matter, and it doesn’t have to become a business.",
       "status": "matched"
     },
     {
