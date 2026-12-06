@@ -32,6 +32,6 @@
   {"shot": "phone-draft"},
   {"js": "document.querySelector('[data-act=back]').click()", "wait": 300},
   {"expect": "document.body.dataset.layout === 'narrow' && document.querySelectorAll('button.line').length === 4 && !document.querySelector('.detail')"},
-  {"expect": "!!document.querySelector('[data-act=edit]') && !!document.querySelector('.first')"},
+  {"expect": "!!document.querySelector('[data-act=edit]') && !!document.querySelector('.pane.left .assumed [data-act=edit]') && !document.querySelector('.first, .tag')"},
   {"shot": "phone-list"}
 ]
