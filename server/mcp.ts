@@ -10,7 +10,10 @@ import { askSources } from "./tools/sources.ts";
 import type { AlsoChecked, ConfirmContent, PathContent, Proof, WidgetMeta } from "./tool-types.ts";
 import { widgetHtml } from "./widget-html.ts";
 
-const WIDGET_URI = "ui://tapped/funding-path-v2.html";
+// ChatGPT keeps a widget's HTML by address, so a new widget needs a new address. The old
+// address keeps answering, with the new HTML, for any chat whose tool list still names it.
+const WIDGET_URI = "ui://tapped/funding-path-v3.html";
+const OLD_WIDGET_URIS = ["ui://tapped/funding-path-v2.html"];
 
 // Which tool ran and how it ended, never what the builder typed: no items, amounts, questions or team facts.
 const trace = (tool: string, outcome: string) => console.log(`${new Date().toISOString()} ${tool} ${outcome}`);
@@ -316,25 +319,27 @@ export function createMcpServer(ctx: ServerContext): McpServer {
     },
   );
 
-  registerAppResource(
-    server,
-    "Tapped funding path",
-    WIDGET_URI,
-    { mimeType: RESOURCE_MIME_TYPE, _meta: { ui: { prefersBorder: true } } },
-    async () => (trace("widget", "html served"), {
-      contents: [
-        {
-          uri: WIDGET_URI,
-          mimeType: RESOURCE_MIME_TYPE,
-          text: await widgetHtml("tapped"),
-          _meta: {
-            ui: { prefersBorder: true },
-            "openai/widgetDescription": "Shows the builder's costs to confirm, then their funding path. Reply in one or two sentences; the widget shows each line, its rule and its quote.",
+  for (const uri of [WIDGET_URI, ...OLD_WIDGET_URIS]) {
+    registerAppResource(
+      server,
+      uri === WIDGET_URI ? "Tapped funding path" : `Tapped funding path (${uri})`,
+      uri,
+      { mimeType: RESOURCE_MIME_TYPE, _meta: { ui: { prefersBorder: true } } },
+      async () => (trace("widget", `html served for ${uri}`), {
+        contents: [
+          {
+            uri,
+            mimeType: RESOURCE_MIME_TYPE,
+            text: await widgetHtml("tapped"),
+            _meta: {
+              ui: { prefersBorder: true },
+              "openai/widgetDescription": "Shows the builder's costs to confirm, then their funding path. Reply in one or two sentences; the widget shows each line, its rule and its quote.",
+            },
           },
-        },
-      ],
-    }),
-  );
+        ],
+      }),
+    );
+  }
 
   return server;
 }
