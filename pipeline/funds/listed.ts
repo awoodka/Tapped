@@ -41,6 +41,19 @@ const MINI_GRANT = page(
   "UMD Sustainability Mini-Grant | SustainableUMD",
   NOW,
 );
+const LAUNCH = page("https://launch.umd.edu/about", "University of Maryland | Give | About", NOW);
+const SEE = page("https://www.see.umd.edu/funding", "FUNDING | seeumd", NOW);
+const GSG = page("https://www.gsgumd.org/funding/process", "Apply for Funding | GSG Website", NOW);
+const GSG_CHECKLIST = page(
+  "https://www.gsgumd.org/_files/ugd/af46ec_c8044202488f44e7a7e8e085747b5a01.pdf",
+  "Microsoft Word - GSG EFR Checklist.docx",
+  NOW,
+);
+const BSOS_EXPERIENCE = page(
+  "https://bsos.umd.edu/undergraduate/bsos-undergraduate-experience-funds",
+  "BSOS Undergraduate Experience Funds | The College of Behavioral and Social Sciences",
+  NOW,
+);
 const E_TEAM_FAQ = page(
   "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/",
   "E-Team Program Frequently Asked Questions - VentureWell",
@@ -70,6 +83,10 @@ export default {
     { id: "meso", name: "Maryland Engineering Student Org (MESO) network, Clark School of Engineering", email: "meso@umd.edu", url: "https://eng.umd.edu/meso", fund_ids: ["meso_grants"] },
     { id: "mrc", name: "Maryland Robotics Center", email: "robotics@umd.edu", url: "https://robotics.umd.edu/", fund_ids: ["mrc_robotics_team_sponsorship"] },
     { id: "sga_sustainability", name: "SGA Sustainability Committee, Mini-Grant Coordinator", email: "sustainability-mini-grant@umd.edu", url: "https://sustainability.umd.edu/sustainability-grants/umd-sustainability-mini-grant", fund_ids: ["umd_sustainability_mini_grant"] },
+    { id: "launch_umd", name: "Launch UMD, University of Maryland crowdfunding", email: "launchumd@umd.edu", url: "https://launch.umd.edu/about", fund_ids: ["launch_umd"] },
+    { id: "see", name: "Student Entertainment Events (SEE)", email: "seecollabs@umd.edu", url: "https://www.see.umd.edu/funding", fund_ids: ["see_collaborations_fund"] },
+    { id: "gsg", name: "Graduate Student Government (GSG)", email: "gsg-office@umd.edu", url: "https://www.gsgumd.org/funding/process", fund_ids: ["gsg_event_funding"] },
+    { id: "bsos_scholarships", name: "BSOS Scholarships, College of Behavioral and Social Sciences", email: "bsos-scholarships@umd.edu", url: "https://bsos.umd.edu/undergraduate/bsos-undergraduate-experience-funds", fund_ids: ["bsos_experience_funds"] },
   ],
   funds: [
     {
@@ -460,6 +477,180 @@ export default {
       ],
       verified_on: NOW,
     },
+    {
+      id: "launch_umd",
+      name: "Launch UMD",
+      office_id: "launch_umd",
+      level: "umd",
+      kind: "club_funding",
+      status: "listed",
+      listed_reason: "A crowdfunding platform, not a grant. It pays out only what donors give, and a Launch UMD panel must approve the project.",
+      takes_equity: false,
+      summary: "UMD's crowdfunding platform, where student groups, faculty and staff raise donations for an approved project and keep what they raise.",
+      url: "https://launch.umd.edu/about",
+      payout: {
+        method: "Funds raised go only into University of Maryland College Park Foundation accounts, which Launch UMD staff help the project's team leaders set up",
+        prerequisites: ["A University of Maryland College Park Foundation account with a University disbursement authority in place"],
+        quote: LAUNCH("All projects will keep any funds raised even if the goal isn’t achieved. Funds will only be deposited in University of Maryland College Park Foundation accounts. Launch UMD staff will work with project team leaders and, where appropriate, establish appropriate accounts and to make sure a proper University disbursement authority is in place."),
+      },
+      strings_attached: [
+        {
+          text: "Launch UMD is the University of Maryland's crowdfunding platform for raising funds for projects, programs, events, research and service initiatives.",
+          quote: LAUNCH("Launch UMD is the crowdfunding platform of the University of Maryland that empowers students, faculty, staff, alumni, and campus organizations to raise funds for projects, programs, events, research, service initiatives, and other impactful opportunities."),
+        },
+        {
+          text: "Open to students, faculty and staff at UMD College Park raising money for University-based and affiliated projects. It cannot fund independent business or charity ventures, even ones led by UMD community members.",
+          quote: LAUNCH("Launch UMD is open to all students, faculty and staff at the University of Maryland, College Park who are raising money for University-based and affiliated initiatives and projects. Launch cannot be used to fund independent business or charity ventures, regardless of whether or not the people leading those ventures are members of the UMD community."),
+        },
+        {
+          text: "An applicant must be officially affiliated with an academic unit or recognized as a student group by Student Affairs. Launch welcomes faculty, staff and student teams with at least six members.",
+          quote: LAUNCH("Anyone on campus can apply to Launch UMD, provided that they are either officially affiliated with an academic unit or recognized as a student group by Student Affairs. Launch welcomes applications from faculty, staff and student teams with at least six members."),
+        },
+        {
+          text: "Launch UMD recommends a fundraising goal of $2,500 to $10,000 and considers each goal case by case.",
+          quote: LAUNCH("Launch UMD recommends a fundraising goal of between $2,500 and $10,000. We will consider each project's goal on a case-by-case basis."),
+        },
+        {
+          text: "A Launch UMD panel of University Relations marketing and fundraising staff approves projects on team commitment, project appeal and goal achievement potential.",
+          quote: LAUNCH("A Launch UMD panel, comprised of University Relations marketing and fundraising staff, will review UMD Launch applications and approve them based on project essentials: team commitment, project appeal and goal achievement potential."),
+        },
+        {
+          text: "Apply by emailing the completed application to launchumd@umd.edu. Applications are accepted for spring, summer and fall.",
+          quote: LAUNCH("Applications are currently being accepted for Spring, Summer and Fall. Please email your completed application to launchumd@umd.edu."),
+        },
+      ],
+      verified_on: NOW,
+    },
+    {
+      id: "see_collaborations_fund",
+      name: "SEE Collaborations Fund",
+      office_id: "see",
+      level: "umd",
+      kind: "club_funding",
+      status: "listed",
+      listed_reason: "Only for events by SGA- and SORC-recognized student organizations, and the winter cycle's applications closed November 29, 2026.",
+      amount_max: 2500,
+      takes_equity: false,
+      summary: "Student Entertainment Events funds on-campus events by SGA- and SORC-recognized student groups, up to $1,000 or $2,500, but not food, decorations or prizes.",
+      url: "https://www.see.umd.edu/funding",
+      strings_attached: [
+        {
+          text: "Only SGA-recognized and SORC-recognized student organizations can apply, for events held on campus and open to the whole UMD community.",
+          quote: SEE("You must be SGA (Student Government Association) recognized You must be SORC (Student Organization Resource Center) recognized Your event is occurring on-campus Your event is open to the entire UMD community"),
+        },
+        {
+          text: "The funding must follow SGA and SORC guidelines. The event cannot be fundraising or for a charitable cause, the request cannot be for food, decorations or prizes, and the group cannot have signed contracts for the event before applying.",
+          quote: SEE("Your funding must be in compliance with SGA + SORC Guidelines Your event is not fundraising or for a charitable cause You are not requesting funding for food, decorations, or prizes You have not signed any contracts for your event prior to applying for funding"),
+        },
+        {
+          text: "It is a pool for helping student organizations fund events. It does not cover regular general body meetings, and funding is not guaranteed or first-come.",
+          quote: SEE("The SEE Collaborations Fund is a pool of money specifically for helping student organizations on campus to fund their events. This does not include regular GBM meetings, and you must meet all the criteria listed below. You can apply for a maximum of $1000 or $2500. Funding is not guaranteed and is not distributed on a first-come basis."),
+        },
+        {
+          text: "SEE's Board of Directors and General Body review each application, and results come out 1 to 2 weeks after the cycle's deadline.",
+          quote: SEE("Once your application is received, it’s reviewed by SEE’s Board of Directors and General Body. Results on if your application is received will come out 1-2 weeks after the application deadline for that cycle."),
+        },
+      ],
+      verified_on: NOW,
+    },
+    {
+      id: "gsg_event_funding",
+      name: "Graduate Student Government event funding",
+      office_id: "gsg",
+      level: "umd",
+      kind: "club_funding",
+      status: "listed",
+      listed_reason: "Only for recognized graduate student organizations' events, and no amount is posted.",
+      takes_equity: false,
+      summary: "The Graduate Student Government funds events run by recognized graduate student groups. Request a month ahead, or six weeks ahead for large amounts.",
+      url: "https://www.gsgumd.org/funding/process",
+      strings_attached: [
+        {
+          text: "The GSG funds graduate student groups' events and programs throughout the year.",
+          quote: GSG("The UMD Graduate Student Government allocates funding to graduate student groups throughout the year as a means to support specific events and programs."),
+        },
+        {
+          text: "The group must be a recognized student organization in the University's system. There are very few other requirements.",
+          quote: GSG("In order to serve the diverse graduate student population that pays a student fee, the GSG distributes money to graduate student organizations for hosting events. There are very few requirements for funding, aside from the most important one, which requires becoming a recognized student organization in the University's system."),
+        },
+        {
+          text: "Requests for large amounts must be in at least six weeks before the event. Smaller amounts can be requested one month before.",
+          quote: GSG("Requests for large amounts need to be submitted at least six weeks prior to the event. Smaller amounts may be applied for one month prior to the event."),
+        },
+        {
+          text: "The request is made online.",
+          quote: GSG("The application process is all handled online so that you don't have to walk forms over to our offices."),
+        },
+        {
+          text: "The GSG's checklist says who may request funding: a registered graduate student organization with at least 50% graduate student members and graduate student principal officers, or any currently enrolled graduate student in a degree-granting program.",
+          quote: GSG_CHECKLIST("Any officially registered graduate student organization (GSO) - Membership must be minimum 50% graduate students - Principal officers must be graduate students ☐ Any currently enrolled graduate student in a degree granting graduate program"),
+        },
+        {
+          text: "The GSG's checklist bars funds for alcohol, drugs, salaries, decorations, gifts to charity, capital expenditures, clothing, dues and awards, trophies or plaques.",
+          quote: GSG_CHECKLIST("Funds cannot go to: Alcohol, drugs, or any illegal substance, salaries, decorations, philanthropy/gifts to charity, capital expenditures, clothing, dues, any kind of award/trophy/plaques"),
+        },
+        {
+          text: "The GSG's checklist gives these examples of what it can fund: room reservations, food for the graduate students attending, printing, on-campus audio/visual rentals, and water or coffee.",
+          quote: GSG_CHECKLIST("Room Reservations, Food (for the graduate students attending), Printing, Audio/Visual rentals on campus, water/coffee"),
+        },
+      ],
+      verified_on: NOW,
+    },
+    {
+      id: "bsos_experience_funds",
+      name: "BSOS Undergraduate Experience Funds",
+      office_id: "bsos_scholarships",
+      level: "umd",
+      kind: "grant",
+      status: "listed",
+      listed_reason: "Only for BSOS undergraduates with financial need who have finished a semester at UMD and have another ahead.",
+      takes_equity: false,
+      summary: "Awards of typically $250 to $500 for BSOS undergraduates with financial need, toward travel, attire or materials for an internship or other experience.",
+      url: "https://bsos.umd.edu/undergraduate/bsos-undergraduate-experience-funds",
+      strings_attached: [
+        {
+          text: "For BSOS undergraduates whose financial need is keeping them from an internship or other experiential learning opportunity.",
+          quote: BSOS_EXPERIENCE("If you are a BSOS undergraduate student with financial need that is preventing you from taking advantage of an internship or other experiential learning opportunity, apply for BSOS Undergraduate Experience Funds."),
+        },
+        {
+          text: "The student must have completed at least one semester at UMD, have at least one semester left, and be in a BSOS major or an ENSP, NEUR or SDSC major track housed in BSOS.",
+          quote: BSOS_EXPERIENCE("Have completed at least one semester at the University of Maryland. Have at least one semester left as a student at the University of Maryland. Be enrolled in a BSOS major or an ENSP, NEUR, or SDSC major track housed within the BSOS College."),
+        },
+        {
+          text: "Typical awards are $250 to $500, though some are higher or lower, and awards for out-of-town conference travel may be larger.",
+          quote: BSOS_EXPERIENCE("Typical awards will fall within the $250-$500 range to offset expected costs, though some awards may be higher or lower. Awards for out-of-town travel for conferences are may be larger."),
+        },
+        {
+          text: "It helps offset costs such as travel, professional attire, software or technology and conference fees, with priority for direct costs.",
+          quote: BSOS_EXPERIENCE("Experience Funds are intended to help offset expenses related to such activities, including, but not limited to: travel/transportation expenses, professional attire, software/technology or material needs not provided by employer/University but essential to the experience; conference fees. Priority will be given to direct costs (transportation, material needs or conference fees/costs)."),
+        },
+        {
+          text: "Experiences and internships in the for-profit sector will normally not be funded.",
+          quote: BSOS_EXPERIENCE("Experiences and internships in the for-profit sector will normally not be funded, unless there are extenuating circumstances."),
+        },
+        {
+          text: "The funds are generally not for on-campus research assistantships or other research.",
+          quote: BSOS_EXPERIENCE("These funds are generally not intended for on-campus research assistantships and research related activities, given that there are other sources of funding for undergraduate research."),
+        },
+        {
+          text: "The funds are not designated for study abroad, though summer field work or school is okay.",
+          quote: BSOS_EXPERIENCE("These funds are NOT designated for study abroad experiences (summer field work/school is okay)."),
+        },
+        {
+          text: "Students apply on a rolling basis, and most awards are decided after fall, spring and summer review dates. Awards are made as funding is available.",
+          quote: BSOS_EXPERIENCE("Students may apply for Student Experience Awards on a rolling basis, however, the majority of awards will be considered and awarded during the following periods: during the Fall semester, applications will be reviewed after September 15 and October 15. For Spring semester awards, applications will be reviewed after January 15 and February 15. For Summer experience applications, please submit your application by April 15 for consideration. Awards will be made as funding is available."),
+        },
+        {
+          text: "A recipient who does not complete the experience must tell the Selection Committee, and the funds are rescinded.",
+          quote: BSOS_EXPERIENCE("Complete the learning experience for which you apply. If you choose not to complete the experience, you must notify the Selection Committee (bsos-scholarships@umd.edu) and the funds will be rescinded."),
+        },
+        {
+          text: "Every recipient submits a thank-you note and a video for the fund's donors.",
+          quote: BSOS_EXPERIENCE("All recipients will be asked to submit a Thank You note and a video, which will be shared with the donor(s) of the fund you are receiving."),
+        },
+      ],
+      verified_on: NOW,
+    },
   ],
   calendar: [
     { id: "meso_spring_a_opens_2027_01_27", fund_ids: ["meso_grants"], kind: "window_opens", label: "MESO Grants spring cycle A opens", date: "2027-01-27", quote: MESO("MESO Grant Cycles: 2026-2027 Academic Year Cycle Apps Open Apps Closed Date Grantees Are Notified Date Grantees Would Receive Funds Spend Grant Fall August 31 September 17 Week of October 5 Mid-October End of December Spring Cycle A January 27 February 16") },
@@ -480,6 +671,8 @@ export default {
     },
     { id: "sustainability_priority_2026_10_15", fund_ids: ["umd_sustainability_fund"], kind: "deadline", label: "University Sustainability Fund priority deadline (October 15 each academic year)", date: "2026-10-15", quote: SUSTAINABILITY_GRANTS("There are two deadlines for applying to the Sustainability Fund each academic year: October 15th (priority deadline) and January 15th (final deadline).") },
     { id: "sustainability_final_2027_01_15", fund_ids: ["umd_sustainability_fund"], kind: "deadline", label: "University Sustainability Fund final deadline (January 15 each academic year)", date: "2027-01-15", quote: SUSTAINABILITY_GRANTS("There are two deadlines for applying to the Sustainability Fund each academic year: October 15th (priority deadline) and January 15th (final deadline).") },
+    { id: "see_winter_opens_2026_11_09", fund_ids: ["see_collaborations_fund"], kind: "window_opens", label: "SEE Collaborations Fund winter cycle applications open (events from February to May 2027)", date: "2026-11-09", quote: SEE("Winter Cycle: For events hosted in February, March, April and May 2027, applications open on November 9th, 2026 and close on November 29th, 2026.") },
+    { id: "see_winter_closes_2026_11_29", fund_ids: ["see_collaborations_fund"], kind: "deadline", label: "SEE Collaborations Fund winter cycle applications close (events from February to May 2027)", date: "2026-11-29", quote: SEE("Winter Cycle: For events hosted in February, March, April and May 2027, applications open on November 9th, 2026 and close on November 29th, 2026.") },
     { id: "mips_deadline_2026_10_15", fund_ids: ["mips"], kind: "deadline", label: "MIPS proposal deadline (the most recent posted)", date: "2026-10-15", quote: MIPS("Next proposal deadline October 15, 2026") },
   ],
   discrepancies: [
@@ -542,6 +735,7 @@ export default {
   ],
   evidence: [
     { fund_id: "umd_sustainability_mini_grant", fields: ["amount_max"], quote: MINI_GRANT("Sustainability Mini Grants are intended to provide small grants ($2,000 or less) to encourage the development or maintenance of projects or programs that improve the sustainability of the UMD campus and/or enhance opportunities for students to learn about sustainability issues.") },
+    { fund_id: "see_collaborations_fund", fields: ["amount_max"], quote: SEE("You can apply for a maximum of $1000 or $2500.") },
     { fund_id: "meso_grants", fields: ["amount_min", "amount_max"], quote: MESO("Student orgs that are recognized by the Maryland Engineering Student Org (MESO) network are invited to apply for MESO grant funding! Grants ranging from $200-$10,000 are awarded towards org events, conferences, competitions, and materials.") },
     {"fund_id":"dingman_center_angels","fields":["amount_min","amount_max"],"quote":{"text":"Typically, DCA invests between $100,000 and $250,000 in growth seed/early-stage companies and will often participate in syndicates with other local angel groups and VC’s for capital raises up to $2 million.","url":"https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/dingman-center-angels","page_title":"Dingman Center Angels","verified_on":"2026-12-05"}},
     {"fund_id":"stewart_dugal_fellowships","fields":["amount_max"],"quote":{"text":"The Dingman-Lamone Center will offer assistance in identifying companies for internship opportunities, and provide up to a $5,000 stipend in place of a salary offered by the startup.","url":"https://www.rhsmith.umd.edu/centers-initiatives/dingman-center/initiatives-programs/stewart-dugal-fellowships","page_title":"Kathryn Stewart and Dugal Impact Fellowships","verified_on":"2026-12-05"}},

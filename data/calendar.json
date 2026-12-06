@@ -221,6 +221,36 @@
     }
   },
   {
+    "id": "see_winter_opens_2026_11_09",
+    "fund_ids": [
+      "see_collaborations_fund"
+    ],
+    "kind": "window_opens",
+    "label": "SEE Collaborations Fund winter cycle applications open (events from February to May 2027)",
+    "date": "2026-11-09",
+    "quote": {
+      "text": "Winter Cycle: For events hosted in February, March, April and May 2027, applications open on November 9th, 2026 and close on November 29th, 2026.",
+      "url": "https://www.see.umd.edu/funding",
+      "page_title": "FUNDING | seeumd",
+      "verified_on": "2026-12-06"
+    }
+  },
+  {
+    "id": "see_winter_closes_2026_11_29",
+    "fund_ids": [
+      "see_collaborations_fund"
+    ],
+    "kind": "deadline",
+    "label": "SEE Collaborations Fund winter cycle applications close (events from February to May 2027)",
+    "date": "2026-11-29",
+    "quote": {
+      "text": "Winter Cycle: For events hosted in February, March, April and May 2027, applications open on November 9th, 2026 and close on November 29th, 2026.",
+      "url": "https://www.see.umd.edu/funding",
+      "page_title": "FUNDING | seeumd",
+      "verified_on": "2026-12-06"
+    }
+  },
+  {
     "id": "mips_deadline_2026_10_15",
     "fund_ids": [
       "mips"

@@ -149,6 +149,42 @@
     ]
   },
   {
+    "id": "launch_umd",
+    "name": "Launch UMD, University of Maryland crowdfunding",
+    "email": "launchumd@umd.edu",
+    "url": "https://launch.umd.edu/about",
+    "fund_ids": [
+      "launch_umd"
+    ]
+  },
+  {
+    "id": "see",
+    "name": "Student Entertainment Events (SEE)",
+    "email": "seecollabs@umd.edu",
+    "url": "https://www.see.umd.edu/funding",
+    "fund_ids": [
+      "see_collaborations_fund"
+    ]
+  },
+  {
+    "id": "gsg",
+    "name": "Graduate Student Government (GSG)",
+    "email": "gsg-office@umd.edu",
+    "url": "https://www.gsgumd.org/funding/process",
+    "fund_ids": [
+      "gsg_event_funding"
+    ]
+  },
+  {
+    "id": "bsos_scholarships",
+    "name": "BSOS Scholarships, College of Behavioral and Social Sciences",
+    "email": "bsos-scholarships@umd.edu",
+    "url": "https://bsos.umd.edu/undergraduate/bsos-undergraduate-experience-funds",
+    "fund_ids": [
+      "bsos_experience_funds"
+    ]
+  },
+  {
     "id": "fund_1517",
     "name": "1517 Fund",
     "email": "info@1517fund.com",
