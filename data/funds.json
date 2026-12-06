@@ -1506,7 +1506,6 @@
     "level": "umd",
     "kind": "club_funding",
     "status": "encoded",
-    "amount_max": 60000,
     "takes_equity": false,
     "summary": "Student Activities Fee money that SGA allocates to SGA-recognized student groups for their programs, paid to vendors by SORC Finance.",
     "url": "https://umdsgafinance.weebly.com/",

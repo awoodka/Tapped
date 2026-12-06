@@ -3,6 +3,7 @@ import { costLine, page, type Fragment } from "../lib/author.ts";
 const ON = "2026-12-05";
 const MANUAL = page("https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf", "Finance Manual Support Document", ON);
 const FAQ = page("https://umdsgafinance.weebly.com/faqs.html", "FAQs - UNIVERSITY OF MARYLAND SGA COMMITTEE ON FINANCIAL AFFAIRS", ON);
+const FUNDING_MANUAL = page("https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/mobilebasic", "Manual: SGA Funding Process", ON);
 const SORC = page("https://stamp.umd.edu/get_involved/student_org_resource_center_sorc/sorc_finance", "SORC Finance | Adele H. Stamp Student Union", ON);
 const calendar = (range: string) =>
   page(`https://calendar.google.com/calendar/htmlembed?src=sgafinancecommittee%40umd.edu&ctz=America/New_York&mode=AGENDA&dates=${range}`, "sgafinancecommittee@umd.edu", ON);
@@ -31,7 +32,6 @@ export default {
       level: "umd",
       kind: "club_funding",
       status: "encoded",
-      amount_max: 60000,
       takes_equity: false,
       summary: "Student Activities Fee money that SGA allocates to SGA-recognized student groups for their programs, paid to vendors by SORC Finance.",
       url: "https://umdsgafinance.weebly.com/",
@@ -167,6 +167,16 @@ export default {
   ],
   discrepancies: [
     {
+      id: "sga_yearly_cap",
+      topic: "How much one group can receive from SGA in a year",
+      fund_id: "sga_funding",
+      claims: [
+        { value: "$60,000 per academic year, per the Finance Manual Support Document", quote: MANUAL("Groups are Capped at receiving $60,000 per academic year.") },
+        { value: "$60,000 per academic year, per the text of the SGA Funding Process manual revised August 2026", quote: FUNDING_MANUAL("Groups are Capped at receiving $60,000 per academic year.") },
+        { value: "$50,000 per organization per year, per the cap table in the same August 2026 manual", quote: FUNDING_MANUAL("Total Funding for Year per Org To ensure funding does not run out prior to the end of the year, this cap needs to be in place $50,000.00") },
+      ],
+    },
+    {
       id: "sga_product_screenshots",
       topic: "Whether SGA accepts screenshots as product documentation",
       fund_id: "sga_funding",
@@ -222,8 +232,5 @@ export default {
     { id: "sga_benefit_note_fail", rule_id: "sga_note_group_benefit", as_of: AS_OF, cost: sensors("c1", { bought: true }), team: CLUB, expected: "fail" },
     { id: "sga_food_note_food", rule_id: "sga_note_food_caps", as_of: AS_OF, cost: costLine("c1", "Catering for demo night", { amount: 300, category: "food" }), team: CLUB, expected: "unknown" },
     { id: "sga_food_note_not_food", rule_id: "sga_note_food_caps", as_of: AS_OF, cost: sensors("c1"), team: CLUB, expected: "pass" },
-  ],
-  evidence: [
-    {"fund_id":"sga_funding","fields":["amount_max"],"quote":{"text":"Groups are Capped at receiving $60,000 per academic year.","url":"https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf","page_title":"Finance Manual Support Document","verified_on":"2026-12-05"}},
   ],
 } satisfies Fragment;

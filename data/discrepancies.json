@@ -387,6 +387,40 @@
     ]
   },
   {
+    "id": "sga_yearly_cap",
+    "topic": "How much one group can receive from SGA in a year",
+    "fund_id": "sga_funding",
+    "claims": [
+      {
+        "value": "$60,000 per academic year, per the Finance Manual Support Document",
+        "quote": {
+          "text": "Groups are Capped at receiving $60,000 per academic year.",
+          "url": "https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf",
+          "page_title": "Finance Manual Support Document",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "value": "$60,000 per academic year, per the text of the SGA Funding Process manual revised August 2026",
+        "quote": {
+          "text": "Groups are Capped at receiving $60,000 per academic year.",
+          "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/mobilebasic",
+          "page_title": "Manual: SGA Funding Process",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "value": "$50,000 per organization per year, per the cap table in the same August 2026 manual",
+        "quote": {
+          "text": "Total Funding for Year per Org To ensure funding does not run out prior to the end of the year, this cap needs to be in place $50,000.00",
+          "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/mobilebasic",
+          "page_title": "Manual: SGA Funding Process",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ]
+  },
+  {
     "id": "sga_product_screenshots",
     "topic": "Whether SGA accepts screenshots as product documentation",
     "fund_id": "sga_funding",

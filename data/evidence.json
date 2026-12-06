@@ -409,18 +409,6 @@
     }
   },
   {
-    "fund_id": "sga_funding",
-    "fields": [
-      "amount_max"
-    ],
-    "quote": {
-      "text": "Groups are Capped at receiving $60,000 per academic year.",
-      "url": "https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf",
-      "page_title": "Finance Manual Support Document",
-      "verified_on": "2026-12-05"
-    }
-  },
-  {
     "fund_id": "solo_grants",
     "fields": [
       "amount_min",
