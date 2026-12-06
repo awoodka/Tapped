@@ -16,6 +16,12 @@ const STUDENTS = page("https://innovate.umd.edu/students", "Students | Universit
 const SUSTAINABILITY = page("https://innovate.umd.edu/resources/sustainability-fund", "Sustainability Fund | University of Maryland Innovation Gateway", ON);
 const SBIR_APPLY = page("https://www.sbir.gov/apply", "Apply | SBIR", ON);
 const SBIR_ABOUT = page("https://www.sbir.gov/about", "About | SBIR", ON);
+const SBIR_HOME = page("https://www.sbir.gov/", "| SBIR", ON);
+const HULC_NEWS = page(
+  "https://www.nasa.gov/directorates/esdmd/artemis-campaign-development-division/human-landing-system-program/nasa-opens-2027-human-lander-challenge-for-lunar-communications/",
+  "NASA Opens 2027 Human Lander Challenge for Lunar Communications - NASA",
+  ON,
+);
 const DISCOVERY = page("https://innovate.umd.edu/resources/discoveryfund", "Discovery Fund | University of Maryland Innovation Gateway", ON);
 const CBSCF = page("https://cbscf.umd.edu/", "Chesapeake Bay Seed Capital Fund", ON);
 const MIPS = page("https://mips.umd.edu/", "Maryland Industrial Partnerships (MIPS): Home", ON);
@@ -185,7 +191,7 @@ export default {
       level: "umd",
       kind: "grant",
       status: "listed",
-      listed_reason: "Needs a company and a faculty member to file one proposal together.",
+      listed_reason: "Needs a company and a faculty member to file one proposal together, and the last posted deadline, October 15, 2026, has passed.",
       amount_max: 100000,
       takes_equity: false,
       summary: "Grants of up to $100,000 per phase, matched by a company, for university research projects that help the company develop a new product.",
@@ -222,7 +228,7 @@ export default {
       level: "umd",
       kind: "stipend",
       status: "listed",
-      listed_reason: "Pays a stipend for working 5 hours a week at the Do Good Accelerator.",
+      listed_reason: "Pays a stipend for working 5 hours a week at the Do Good Accelerator, and the fall 2026 cycle closed September 14 with no next cycle posted.",
       amount_min: 2000,
       amount_max: 2000,
       takes_equity: false,
@@ -332,12 +338,28 @@ export default {
       verified_on: ON,
     },
   ],
+  calendar: [
+    { id: "dogood_challenge_opens_2027_01_11", fund_ids: ["dogood_challenge"], kind: "window_opens", label: "Do Good Challenge applications open", date: "2027-01-11", quote: CHALLENGE("January 11, 2027: Applications Open") },
+    { id: "dogood_challenge_closes_2027_02_15", fund_ids: ["dogood_challenge"], kind: "deadline", label: "Do Good Challenge applications close", date: "2027-02-15", quote: CHALLENGE("February 15, 2027: Applications Close") },
+    { id: "venturewell_spring_opens_2026_11_09", fund_ids: ["venturewell_eteam"], kind: "window_opens", label: "VentureWell E-Team Spring 2027 applications open", date: "2026-11-09", quote: E_TEAM_FAQ("Spring 2027 Applications open: November 9, 2026") },
+    { id: "venturewell_spring_deadline_2027_01_25", fund_ids: ["venturewell_eteam"], kind: "deadline", label: "VentureWell E-Team Spring 2027 deadline to apply", date: "2027-01-25", quote: E_TEAM_FAQ("Deadline to apply: January 25, 2027") },
+    {
+      id: "hulc_proposals_due_2027_03_04",
+      fund_ids: ["nasa_human_lander_challenge"],
+      kind: "deadline",
+      label: "NASA Human Lander Challenge proposal packages due",
+      date: "2027-03-04",
+      quote: HULC_NEWS("Proposal packages, including a five to seven-page proposal and a two-minute video, are due March 4, 2027."),
+    },
+    { id: "mips_deadline_2026_10_15", fund_ids: ["mips"], kind: "deadline", label: "MIPS proposal deadline (the most recent posted)", date: "2026-10-15", quote: MIPS("Next proposal deadline October 15, 2026") },
+  ],
   discrepancies: [
     {
       id: "listed_sbir_phase1_ceiling",
       topic: "The largest SBIR or STTR Phase I award",
       fund_id: "sbir_sttr",
       claims: [
+        { value: "$50,000 to $275,000, per the SBIR home page", quote: SBIR_HOME("Phase I. Proof of Concept 6-12 months $50,000 - $275,000") },
         { value: "$50,000 to $323,000, per the SBIR Apply page", quote: SBIR_APPLY("Award Amounts: $50,000-$323,000") },
         {
           value: "Up to $335,937 without SBA approval as of October 16, 2026, per the SBIR About page",

@@ -109,7 +109,7 @@ export default {
       level: "umd",
       kind: "grant",
       status: "listed",
-      listed_reason: "Pays full-time College Park students up to $1,500 ($2,000 for graduate research) for projects that center the arts.",
+      listed_reason: "Pays full-time College Park students up to $1,500 ($2,000 for graduate research) for projects that center the arts, but the fall 2026 round has ended and spring 2027 dates are not posted.",
       amount_max: 2000,
       takes_equity: false,
       summary: "Arts for All grants of up to $1,500 per project for full-time College Park undergraduates, graduate students and student organizations, and up to $2,000 for graduate student research, for projects that center the arts.",

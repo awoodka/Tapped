@@ -56,6 +56,96 @@
     }
   },
   {
+    "id": "dogood_challenge_opens_2027_01_11",
+    "fund_ids": [
+      "dogood_challenge"
+    ],
+    "kind": "window_opens",
+    "label": "Do Good Challenge applications open",
+    "date": "2027-01-11",
+    "quote": {
+      "text": "January 11, 2027: Applications Open",
+      "url": "https://dogood.umd.edu/research-impact/projects/do-good-challenge",
+      "page_title": "Do Good Challenge | Do Good Institute",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "dogood_challenge_closes_2027_02_15",
+    "fund_ids": [
+      "dogood_challenge"
+    ],
+    "kind": "deadline",
+    "label": "Do Good Challenge applications close",
+    "date": "2027-02-15",
+    "quote": {
+      "text": "February 15, 2027: Applications Close",
+      "url": "https://dogood.umd.edu/research-impact/projects/do-good-challenge",
+      "page_title": "Do Good Challenge | Do Good Institute",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "venturewell_spring_opens_2026_11_09",
+    "fund_ids": [
+      "venturewell_eteam"
+    ],
+    "kind": "window_opens",
+    "label": "VentureWell E-Team Spring 2027 applications open",
+    "date": "2026-11-09",
+    "quote": {
+      "text": "Spring 2027 Applications open: November 9, 2026",
+      "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/",
+      "page_title": "E-Team Program Frequently Asked Questions - VentureWell",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "venturewell_spring_deadline_2027_01_25",
+    "fund_ids": [
+      "venturewell_eteam"
+    ],
+    "kind": "deadline",
+    "label": "VentureWell E-Team Spring 2027 deadline to apply",
+    "date": "2027-01-25",
+    "quote": {
+      "text": "Deadline to apply: January 25, 2027",
+      "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/",
+      "page_title": "E-Team Program Frequently Asked Questions - VentureWell",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "hulc_proposals_due_2027_03_04",
+    "fund_ids": [
+      "nasa_human_lander_challenge"
+    ],
+    "kind": "deadline",
+    "label": "NASA Human Lander Challenge proposal packages due",
+    "date": "2027-03-04",
+    "quote": {
+      "text": "Proposal packages, including a five to seven-page proposal and a two-minute video, are due March 4, 2027.",
+      "url": "https://www.nasa.gov/directorates/esdmd/artemis-campaign-development-division/human-landing-system-program/nasa-opens-2027-human-lander-challenge-for-lunar-communications/",
+      "page_title": "NASA Opens 2027 Human Lander Challenge for Lunar Communications - NASA",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "mips_deadline_2026_10_15",
+    "fund_ids": [
+      "mips"
+    ],
+    "kind": "deadline",
+    "label": "MIPS proposal deadline (the most recent posted)",
+    "date": "2026-10-15",
+    "quote": {
+      "text": "Next proposal deadline October 15, 2026",
+      "url": "https://mips.umd.edu/",
+      "page_title": "Maryland Industrial Partnerships (MIPS): Home",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
     "id": "pitch_spring_opens_2027",
     "fund_ids": [
       "pitch_dingman"

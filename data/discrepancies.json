@@ -197,6 +197,15 @@
     "fund_id": "sbir_sttr",
     "claims": [
       {
+        "value": "$50,000 to $275,000, per the SBIR home page",
+        "quote": {
+          "text": "Phase I. Proof of Concept 6-12 months $50,000 - $275,000",
+          "url": "https://www.sbir.gov/",
+          "page_title": "| SBIR",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
         "value": "$50,000 to $323,000, per the SBIR Apply page",
         "quote": {
           "text": "Award Amounts: $50,000-$323,000",
