@@ -443,10 +443,23 @@ function detail(l: PlanLine, s: PathState, owned: Primary["act"] | null = null):
     <div class="dmsg">${esc(l.message)}</div>
     <div class="fgrid">${facts.join("")}</div>
     ${quote}${claims}${open}
+    ${freeBlock(l)}
     ${who.length ? `<div class="who">${who.join("")}</div>` : ""}
     ${askBlock(l, s, owned)}
-    ${also ? `<details class="also"><summary>Also checked ${others.length} other funds</summary>${also}</details>` : ""}
+    ${also ? `<details class="also"><summary>Also checked ${plural(others.length, "other fund", "other funds")}</summary>${also}</details>` : ""}
   </div>`;
+}
+
+function freeBlock(l: PlanLine): string {
+  return l.free_on_campus.length
+    ? `<div class="free"><b>Free on campus</b>${l.free_on_campus
+        .map(
+          (o) => `<div class="freeopt"><strong>${esc(o.name)}</strong>${o.price === "free_allowance" ? ` <span class="small muted">free within an allowance</span>` : ""}
+          <div class="small">${esc(o.summary)}</div><blockquote>${esc(o.quote.text)}</blockquote>
+          <button class="linkbtn" data-act="open" data-url="${esc(o.url)}">${esc(hostOf(o.url))} · verified ${esc(shortDate(o.quote.verified_on))}</button></div>`,
+        )
+        .join("")}</div>`
+    : "";
 }
 
 function lineRow(l: PlanLine, s: PathState, on: boolean): string {
@@ -459,7 +472,9 @@ function lineRow(l: PlanLine, s: PathState, on: boolean): string {
     on ? ` aria-current="true"` : ""
   }${accordion ? ` aria-expanded="${s.expanded === l.cost_id}"` : ""}>
     <span class="ico ${l.verdict}">${glyph(l.verdict)}</span>
-    <span class="ltxt"><span class="sr">${VERDICT[l.verdict].label}. </span><span class="litem">${esc(l.item)}</span><span class="lsub">${esc(reason)}</span></span>
+    <span class="ltxt"><span class="sr">${VERDICT[l.verdict].label}. </span><span class="litem">${esc(l.item)}</span><span class="lsub">${esc(reason)}</span>${
+      l.free_on_campus[0] ? `<span class="lsub lfree">Free on campus: ${esc(l.free_on_campus[0].name)}</span>` : ""
+    }</span>
     <span class="amt">${money(l.amount)}</span>${CHEVRON}
   </button>`;
 }

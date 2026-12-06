@@ -2,7 +2,7 @@ import type { CostLine, Fund, Quote, Rule } from "../../schema/types.ts";
 import { holds, missingInputs, specOf, type CostInput } from "./conditions.ts";
 import { assertIsoDate } from "./dates.ts";
 import { conditionContext, judge } from "./judge.ts";
-import type { Dataset, Judgment, PlanInput, PlanLine, PlanNote, PlanOutput, QuoteRef, Team, Window } from "./types.ts";
+import type { Dataset, FreeOption, Judgment, PlanInput, PlanLine, PlanNote, PlanOutput, QuoteRef, Team, Window } from "./types.ts";
 import { nextWindow } from "./windows.ts";
 
 export const NO_WINDOW_MESSAGE = "No open window before you need it.";
@@ -81,7 +81,7 @@ function banningRule(ds: Dataset, fund_id: string, used: ReadonlySet<string>): R
 function rank(j: Judgment, fit: Fit): number {
   switch (j.reason) {
     case "rule":
-      return specOf(j.rule.condition).about === "cost" ? 1 : 6;
+      return specOf(j.rule.condition).about === "cost" ? 1 : 7.75;
     case "missing_input":
       return fit === "covers" ? 0 : fit === "maybe" ? 5 : 7.5;
     case "conflicting":
@@ -137,6 +137,7 @@ function lineFor(ds: Dataset, cost: CostLine, j: Judgment, deadline: Deadline): 
     discrepancy_ids:
       j.reason === "conflicting" ? ds.discrepancies.filter((d) => d.fund_id === fund.id).map((d) => d.id) : [],
     outside_umd: fund.level !== "umd",
+    free_on_campus: [],
   };
   switch (j.reason) {
     case "covered":
@@ -189,6 +190,7 @@ function unjudgedLine(cost: CostLine): PlanLine {
     office_id: null,
     discrepancy_ids: [],
     outside_umd: false,
+    free_on_campus: [],
   };
 }
 
@@ -258,7 +260,13 @@ export function plan(ds: Dataset, input: PlanInput): PlanOutput {
     for (const j of judgments[ci].slice(0, umdCount)) if (j && (pick === null || score(j) < score(pick))) pick = j;
     // When no answer could let any fund pay, the line asks nothing: no rule covers it.
     if (pick?.reason === "missing_input" && fitFor(ds, pick.fund_id, cost, team, as_of) === "never") pick = { verdict: "unknown", fund_id: pick.fund_id, reason: "no_rule" };
-    return pick ? lineFor(ds, cost, pick, null) : unjudgedLine(cost);
+    const line = pick ? lineFor(ds, cost, pick, null) : unjudgedLine(cost);
+    const note = pick?.reason === "no_rule" ? costNote(ds, pick.fund_id, cost, team, as_of) : undefined;
+    return {
+      ...line,
+      ...(note && { message: note.message, rule_ids: [note.id], quote: quoteRef(note.quote) }),
+      free_on_campus: freeFor(ds, cost),
+    };
   });
   const covered = (pick: (fi: number) => boolean) => sumUsd(costs.filter((_, ci) => assigned[ci] !== null && pick(assigned[ci]!.fi)));
 
@@ -277,6 +285,31 @@ export function plan(ds: Dataset, input: PlanInput): PlanOutput {
     },
     judgments: Object.fromEntries(costs.map((cost, ci) => [cost.id, judgments[ci].filter((j) => j !== null)])),
   };
+}
+
+// When no rule decides a line, what the fund says about this kind of cost is the most useful thing to show: SGA's "subject to SORC approval" on a Raspberry Pi.
+// The narrowest note wins, so a note about one category beats one about every physical item.
+function costNote(ds: Dataset, fund_id: string, cost: CostLine, team: Team, as_of: string): Rule | undefined {
+  const ctx = conditionContext(ds, ds.funds.find((f) => f.id === fund_id) ?? null, cost, team, as_of);
+  const breadth = (r: Rule) => (r.condition.type === "category_in" ? r.condition.categories.length : Infinity);
+  return ds.rules
+    .filter((r) => r.fund_id === fund_id && r.effect === "notes" && specOf(r.condition).about === "cost" && missingInputs(r.condition, ctx).length === 0 && holds(r.condition, ctx))
+    .sort((a, b) => breadth(a) - breadth(b))[0];
+}
+
+// Only a category that names one service matches a campus service by category alone. "equipment" covers aprons and
+// power supplies alike, and a free license replaces only the product it licenses.
+const SERVICE_CATEGORIES = new Set(["three_d_printing"]);
+const FREE_ORDER = { free: 0, free_allowance: 1 } as const;
+
+// Campus services that cost nothing, for a line no fund pays. A paid service, or one whose price no source states, is never offered as free.
+function freeFor(ds: Dataset, cost: CostLine): FreeOption[] {
+  const category = cost.category;
+  if (!category || !SERVICE_CATEGORIES.has(category)) return [];
+  return ds.resources
+    .flatMap((r) => (r.categories.includes(category) && (r.price === "free" || r.price === "free_allowance") ? [{ ...r, price: r.price }] : []))
+    .sort((a, b) => FREE_ORDER[a.price] - FREE_ORDER[b.price])
+    .map((r) => ({ id: r.id, name: r.name, price: r.price, summary: r.summary, url: r.url, quote: quoteRef(r.facts[0].quote) }));
 }
 
 const sumUsd = (costs: CostLine[]) => costs.reduce((sum, c) => sum + cents(c.amount), 0) / 100;

@@ -16,8 +16,9 @@ export class DataError extends Error {
 
 const RULE_CASES_FILE = "tests/rule_cases.json";
 const EVIDENCE_FILE = "evidence.json";
+const RESOURCES_FILE = "resources.json";
 
-const FILE: Record<Exclude<keyof Dataset, "evidence">, string> = {
+const FILE: Record<Exclude<keyof Dataset, "evidence" | "resources">, string> = {
   categories: "categories.json",
   team_facts: "team_facts.json",
   offices: "offices.json",
@@ -147,13 +148,14 @@ export function loadDataDir(dir: string): { dataset: Dataset; rule_cases: RuleCa
   const discrepancies = parseFile(dir, FILE.discrepancies, s.discrepancy, problems);
   // Older data dirs and the test fixtures have no evidence file; their amounts print without a source.
   const evidence = fs.existsSync(path.join(dir, EVIDENCE_FILE)) ? parseFile(dir, EVIDENCE_FILE, s.amountEvidence, problems) : [];
+  const resources = fs.existsSync(path.join(dir, RESOURCES_FILE)) ? parseFile(dir, RESOURCES_FILE, s.resource, problems) : [];
   const hasCases = fs.existsSync(path.join(dir, RULE_CASES_FILE));
   const rule_cases = hasCases ? parseFile(dir, RULE_CASES_FILE, s.ruleCase, problems) : null;
-  if (!categories || !team_facts || !offices || !funds || !rules || !calendar || !discrepancies || !evidence || problems.length > 0) {
+  if (!categories || !team_facts || !offices || !funds || !rules || !calendar || !discrepancies || !evidence || !resources || problems.length > 0) {
     throw new DataError(problems);
   }
 
-  const dataset: Dataset = { categories, team_facts, offices, funds, rules, calendar, discrepancies, evidence };
+  const dataset: Dataset = { categories, team_facts, offices, funds, rules, calendar, discrepancies, evidence, resources };
   const refProblems = crossCheck(dataset, rule_cases);
   if (refProblems.length > 0) throw new DataError(refProblems);
   return { dataset, rule_cases };

@@ -7,7 +7,10 @@ const dollars = (n: number) => `$${n.toLocaleString("en-US", { maximumFractionDi
 export function lineText(l: PlanLine): string {
   const source = [l.rule_ids.length ? `rule ${l.rule_ids.join(", ")}` : "", l.quote ? `verified ${l.quote.verified_on}` : ""].filter(Boolean).join(", ");
   const fund = l.fund_name ? ` (${l.fund_name}${l.outside_umd ? ", from outside UMD: the student applies personally" : ""})` : "";
-  return `[${l.cost_id}] ${l.item} (${dollars(l.amount)}): ${WORD[l.verdict]}${fund}. ${l.message}${source ? ` ${source}` : ""}`;
+  const free = l.free_on_campus.length
+    ? ` Free on campus instead: ${l.free_on_campus.map((o) => `${o.name}, ${o.price === "free" ? "free" : "free within an allowance"} ("${o.quote.text}" ${o.url})`).join("; ")}.`
+    : "";
+  return `[${l.cost_id}] ${l.item} (${dollars(l.amount)}): ${WORD[l.verdict]}${fund}. ${l.message}${source ? ` ${source}` : ""}${free}`;
 }
 
 // Prizes and stipends never decide a cost. Funds from outside UMD count only when the student turns them on.

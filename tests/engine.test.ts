@@ -5,7 +5,7 @@ import type { CostLine, Fund, Rule } from "../schema/types.ts";
 import { loadDataset } from "../server/data/load.ts";
 import { judge } from "../server/engine/judge.ts";
 import { plan } from "../server/engine/plan.ts";
-import type { Dataset, PlanInput, Team } from "../server/engine/types.ts";
+import type { Dataset, PlanInput, Resource, Team } from "../server/engine/types.ts";
 import { nextWindow } from "../server/engine/windows.ts";
 
 const ds = loadDataset(fileURLToPath(new URL("./fixtures", import.meta.url)));
@@ -53,6 +53,7 @@ test("a covered cost goes green on the fund with the soonest deadline, quoting i
       office_id: "office_alpha",
       discrepancy_ids: [],
       outside_umd: false,
+      free_on_campus: [],
     },
   ]);
   assert.deepEqual(result.do_this_first, { step: "Apply to Alpha Fund for Motor boards", date: "2026-12-15" });
@@ -245,6 +246,7 @@ test("not_combined_with bans a second fund across the whole plan", () => {
     office_id: "office_beta",
     discrepancy_ids: [],
     outside_umd: false,
+    free_on_campus: [],
   });
 });
 
@@ -460,6 +462,44 @@ test("a line one answer from a yes asks that question before another fund's quot
   assert.deepEqual([line.verdict, line.fund_id, line.missing], ["unknown", "fund_alpha", ["enrolled_umd"]]);
   const [answered] = run([cost({ vendor_country: "DE" })], AS_OF, { enrolled_umd: false }).result.lines;
   assert.deepEqual([answered.verdict, answered.fund_id], ["fail", "fund_beta"], "once answered no, the quoted stop shows");
+});
+
+test("a line no fund pays offers free campus services for its category, free before free-within-an-allowance, never a paid one", () => {
+  const resource = (id: string, price: Resource["price"], categories: string[]): Resource => ({
+    id,
+    name: id,
+    office: "Fixture office",
+    categories,
+    price,
+    summary: `${id} summary`,
+    facts: [{ text: `${id} fact`, quote: quote(`FIXTURE: ${id}.`) }],
+    url: `https://example.org/${id}`,
+  });
+  const data: Dataset = {
+    ...ds,
+    resources: [
+      resource("allowance", "free_allowance", ["three_d_printing"]),
+      resource("paid", "paid", ["three_d_printing"]),
+      resource("unstated", "not_stated", ["three_d_printing"]),
+      resource("free", "free", ["three_d_printing", "equipment", "software_subscription"]),
+    ],
+  };
+  const [unpaid, paid, software, broad] = run(
+    [
+      cost({ id: "a", category: "three_d_printing", vendor_country: "DE" }),
+      cost({ id: "b" }),
+      cost({ id: "c", category: "software_subscription" }),
+      cost({ id: "d", category: "equipment" }),
+    ],
+    AS_OF,
+    { enrolled_umd: false },
+    data,
+  ).result.lines;
+  assert.deepEqual(unpaid.free_on_campus.map((o) => [o.id, o.price]), [["free", "free"], ["allowance", "free_allowance"]]);
+  assert.equal(unpaid.free_on_campus[0].quote.text, "FIXTURE: free.");
+  assert.deepEqual(paid.free_on_campus, [], "a covered line needs no alternative");
+  assert.deepEqual(software.free_on_campus, [], "a free license is not matched by category alone");
+  assert.deepEqual(broad.free_on_campus, [], "equipment is too broad to match a service");
 });
 
 test("a prize or a stipend never decides a line, even with a rule that covers it", () => {

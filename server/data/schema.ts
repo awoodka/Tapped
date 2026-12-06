@@ -21,6 +21,18 @@ export const amountEvidence = z.strictObject({
   quote,
 });
 
+// data/resources.json: a campus service a student can use instead of buying, typed in pipeline/lib/author.ts. Not in schema/types.ts.
+export const resource = z.strictObject({
+  id: z.string().min(1),
+  name: z.string().min(1),
+  office: z.string(),
+  categories: z.array(z.string()),
+  price: z.enum(["free", "free_allowance", "paid", "not_stated"]),
+  summary: z.string(),
+  facts: z.array(z.strictObject({ text: z.string(), quote })).min(1),
+  url: z.url(),
+});
+
 export const category = z.strictObject({
   id: z.string().min(1),
   label: z.string().min(1),

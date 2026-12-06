@@ -19,6 +19,17 @@ export interface AmountEvidence {
   quote: Quote;
 }
 
+export interface Resource {
+  id: string;
+  name: string;
+  office: string;
+  categories: string[];
+  price: "free" | "free_allowance" | "paid" | "not_stated";
+  summary: string;
+  facts: { text: string; quote: Quote }[];
+  url: string;
+}
+
 export interface Dataset {
   categories: Category[];
   team_facts: TeamFact[];
@@ -28,6 +39,7 @@ export interface Dataset {
   calendar: CalendarEntry[];
   discrepancies: Discrepancy[];
   evidence: AmountEvidence[];
+  resources: Resource[];
 }
 
 export interface PlanInput {
@@ -76,6 +88,17 @@ export interface PlanLine {
   office_id: string | null;
   discrepancy_ids: string[];
   outside_umd: boolean;
+  free_on_campus: FreeOption[];
+}
+
+// A campus service that costs the student nothing, offered on a line no fund pays.
+export interface FreeOption {
+  id: string;
+  name: string;
+  price: "free" | "free_allowance";
+  summary: string;
+  url: string;
+  quote: QuoteRef;
 }
 
 export interface PlanNote {

@@ -306,6 +306,25 @@ test("a full record gives the quote behind every amount, and an amount Tapped do
   assert.ok(!sga.includes("Amount source"));
 });
 
+test("Alex's robot-arm cart: servos covered, 3D printing points to free campus printing, the Pi reads as subject to SORC approval", async () => {
+  const costs = [
+    { id: "c1", item: "4 servo motors and a driver board", amount: 45, category: "hardware_parts", vendor_country: "US", bought: false, needed_by: "2027-04-20" },
+    { id: "c2", item: "Arm parts 3D printed at a print shop", amount: 35, category: "three_d_printing", vendor_country: "US", bought: false, needed_by: "2027-04-20" },
+    { id: "c3", item: "Raspberry Pi 5 to run the camera and arm", amount: 80, category: "data_device", vendor_country: "US", bought: false, needed_by: "2027-04-20" },
+    { id: "c4", item: "OpenAI API credits", amount: 20, category: "software_subscription", vendor_country: "US", bought: false, needed_by: "2027-04-20" },
+  ];
+  const r = await call("plan_funding", { costs, team: { club_route: true, enrolled_umd: true, startup: false } });
+  const [servos, printing, pi, credits] = (r.structuredContent as unknown as PathContent).lines;
+  assert.deepEqual([servos.verdict, servos.fund_id], ["pass", "sga_funding"]);
+  assert.deepEqual([printing.verdict, printing.fund_id], ["fail", "sga_funding"]);
+  assert.equal(printing.free_on_campus[0]?.id, "jsg_makerspace");
+  assert.ok(printing.free_on_campus.every((o) => o.price === "free" || o.price === "free_allowance"));
+  assert.deepEqual([pi.verdict, pi.fund_id, pi.rule_ids], ["unknown", "sga_funding", ["sga_note_data_devices"]]);
+  assert.match(pi.message, /^Subject to SORC approval/);
+  assert.deepEqual([credits.verdict, credits.free_on_campus], ["fail", []]);
+  assert.match(r.content[0].text!, /Free on campus instead: John and Stella Graves Makerspace/);
+});
+
 test("a grey line never asks a question whose answer couldn't let its fund pay for that cost", async () => {
   const noTeam = JSON.parse(readFileSync(new URL("../docs/demo/cart-noteam.json", import.meta.url), "utf8"));
   const r = await call("plan_funding", { costs: noTeam.costs, team: {} });
