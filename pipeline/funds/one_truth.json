@@ -959,6 +959,64 @@
   ],
   "resources": [
     {
+      "id": "gemini_api_free_tier",
+      "name": "Gemini API free tier (Google AI Studio)",
+      "office": "Google, listed by UMD Division of IT",
+      "categories": [
+        "ai_api"
+      ],
+      "price": "free",
+      "summary": "A no-cost Gemini API key from Google AI Studio for learning and coding experiments, within Google's free-tier limits. It replaces paid API credits only if your code calls Gemini instead of another model.",
+      "facts": [
+        {
+          "text": "Google AI Studio has a no-cost tier for learning and coding experiments.",
+          "quote": {
+            "text": "Google AI Studio offers a no-cost tier for learning and coding experiments.",
+            "url": "https://ai-resources.umd.edu/coding-resources.html",
+            "page_title": "AI for Coding · UMD AI Resources",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "You create an API key and use Gemini within Google's current free-tier limits.",
+          "quote": {
+            "text": "Create an API key and test Gemini subject to the current free-tier limits.",
+            "url": "https://ai-resources.umd.edu/coding-resources.html",
+            "page_title": "AI for Coding · UMD AI Resources",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "Rate limits depend on the model, the project and the usage tier.",
+          "quote": {
+            "text": "Rate limits vary by model, project, and usage tier.",
+            "url": "https://ai-resources.umd.edu/coding-resources.html",
+            "page_title": "AI for Coding · UMD AI Resources",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "It is a Google offer, not a UMD service, and UMD has not approved it for university-owned data.",
+          "quote": {
+            "text": "Google Education offers, GitHub Education, and Kiro are third-party education offers, not UMD enterprise services. UMD has not classified or approved them for use with data owned by the university.",
+            "url": "https://ai-resources.umd.edu/coding-resources.html",
+            "page_title": "AI for Coding · UMD AI Resources",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "Limits and terms can change, so check Google's pages before you build on it.",
+          "quote": {
+            "text": "Program amounts, eligibility, model access, and limits can change. Follow the linked Google pages for current terms before designing a course or research workflow around an offer.",
+            "url": "https://ai-resources.umd.edu/coding-resources.html",
+            "page_title": "AI for Coding · UMD AI Resources",
+            "verified_on": "2026-12-06"
+          }
+        }
+      ],
+      "url": "https://ai-resources.umd.edu/coding-resources.html"
+    },
+    {
       "id": "jsg_makerspace",
       "name": "John and Stella Graves Makerspace (UMD Libraries)",
       "office": "UMD Libraries, STEM Library",

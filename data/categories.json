@@ -57,7 +57,7 @@
   {
     "id": "software_subscription",
     "label": "Software subscriptions",
-    "description": "Paid software licenses or SaaS seats, other than hosting.",
+    "description": "Paid software licenses or SaaS seats, other than hosting. Credits for calling an AI model from your code are ai_api; a chat plan such as ChatGPT Plus stays here.",
     "examples": [
       "Figma",
       "Adobe Creative Cloud",
@@ -68,13 +68,24 @@
   {
     "id": "hosting_cloud",
     "label": "Hosting and cloud services",
-    "description": "Servers, cloud compute, storage or website hosting that keeps the product running.",
+    "description": "Servers, cloud compute, storage or website hosting that keeps the product running. Credits for calling an AI model from your code are ai_api.",
     "examples": [
       "AWS",
       "Vercel",
       "Google Cloud",
       "Heroku",
       "website hosting"
+    ]
+  },
+  {
+    "id": "ai_api",
+    "label": "AI model API credits",
+    "description": "Prepaid credits or usage billing for calling an AI model from your own code, such as the OpenAI, Anthropic or Gemini API.",
+    "examples": [
+      "OpenAI API credits",
+      "GPT vision API calls",
+      "Anthropic API credits",
+      "Gemini API"
     ]
   },
   {
