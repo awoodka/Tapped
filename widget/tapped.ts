@@ -570,7 +570,10 @@ async function askOffice(costId: string) {
   } catch (error) {
     s.questions[costId] = { status: "error", message: error instanceof Error ? error.message : String(error) };
   }
-  if (state === s) render();
+  if (state === s) {
+    render();
+    root.querySelector(".draft")?.scrollIntoView({ block: "nearest" });
+  }
 }
 
 async function copyDraft(costId: string, button: HTMLElement) {

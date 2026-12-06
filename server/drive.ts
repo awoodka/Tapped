@@ -42,7 +42,7 @@ const page = (await widgetHtml("tapped"))
 const file = `${outDir}/drive-${fixture.split("/").pop()!.replace(/\.json$/, "")}.html`;
 writeFileSync(file, page);
 
-const port = 9333;
+const port = 9300 + Math.floor(Math.random() * 600);
 const chrome = spawn(CHROME, [
   "--headless=new", "--disable-gpu", "--hide-scrollbars", "--disable-web-security",
   `--user-data-dir=${outDir}/chrome-profile`, `--remote-debugging-port=${port}`, `--window-size=${width},${height}`, `file://${file}`,
