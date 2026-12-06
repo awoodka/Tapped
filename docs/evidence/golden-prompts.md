@@ -1,6 +1,6 @@
 # Golden prompts
 
-Run these in ChatGPT after reconnecting the Tapped app (the widget address is now `funding-path-v7.html`). Fill the empty columns from ChatGPT's tool-call panel. The server never logs what users type or the tool arguments. Its log keeps only the tool name and how it ended, so the arguments come from ChatGPT.
+Run these in ChatGPT after reconnecting the Tapped app (the widget address is now `funding-path-v11.html`). Fill the empty columns from ChatGPT's tool-call panel. The server never logs what users type or the tool arguments. Its log keeps only the tool name and how it ended, so the arguments come from ChatGPT.
 
 | # | Prompt | Expected | Tool called | Arguments | Widget shown | Reply is one or two sentences, no verdict of its own | Notes |
 |---|---|---|---|---|---|---|---|
