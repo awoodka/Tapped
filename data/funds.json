@@ -486,9 +486,27 @@
         }
       },
       {
-        "text": "A UMD Computer Science major on the team is not a hard requirement. The 2026-27 Simulace team lists UMD aerospace engineering and computer engineering students, and no CS major.",
+        "text": "A UMD Computer Science student on the team is not a hard requirement. The apply page asks for at least one current degree-seeking UMD student, and two of the five 2026-27 teams, Simulace and PulseFi, have no UMD Computer Science student.",
+        "quote": {
+          "text": "At least one team member must be a current degree-seeking student at the University of Maryland.",
+          "url": "https://www.hatchery.umd.edu/apply",
+          "page_title": "Community — Hatchery UMD",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "The 2026-27 Simulace team lists UMD aerospace engineering and computer engineering students, and no Computer Science student.",
         "quote": {
           "text": "The Simulace team includes UMD students Rowand Zara (B.S. ’29, aerospace engineering and applied mathematics) and Shreyan Pasham (B.S. ’29, computer engineering).",
+          "url": "https://www.hatchery.umd.edu/news/umd-cs-announces-hatchery-teams-for-2026-2027",
+          "page_title": "UMD CS Announces Hatchery Teams for 2026-2027 — Hatchery UMD",
+          "verified_on": "2026-12-06"
+        }
+      },
+      {
+        "text": "The 2026-27 PulseFi team lists a UMD computer engineering student and a UC Santa Cruz doctoral student, and no UMD Computer Science student.",
+        "quote": {
+          "text": "The PulseFi team includes UMD undergraduate Pranay Kocheta (B.S. ’30, computer engineering) and University of California, Santa Cruz doctoral student Nayan Bhatia (Ph.D. ’27, computer science and engineering).",
           "url": "https://www.hatchery.umd.edu/news/umd-cs-announces-hatchery-teams-for-2026-2027",
           "page_title": "UMD CS Announces Hatchery Teams for 2026-2027 — Hatchery UMD",
           "verified_on": "2026-12-06"
