@@ -4,6 +4,8 @@ const ON = "2026-12-05";
 const MANUAL = page("https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf", "Finance Manual Support Document", ON);
 const FAQ = page("https://umdsgafinance.weebly.com/faqs.html", "FAQs - UNIVERSITY OF MARYLAND SGA COMMITTEE ON FINANCIAL AFFAIRS", ON);
 const FUNDING_MANUAL = page("https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/mobilebasic", "Manual: SGA Funding Process", ON);
+const SORC_MANUAL = page("https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub", "SORC Finance Manual 2026-2027", ON);
+const SORC_PURCHASES = page("https://stamp.umd.edu/get_involved/student_org_resource_center_sorc/finance_support/purchase_requests", "Purchase Requests | Adele H. Stamp Student Union", ON);
 const SORC = page("https://stamp.umd.edu/get_involved/student_org_resource_center_sorc/sorc_finance", "SORC Finance | Adele H. Stamp Student Union", ON);
 const calendar = (range: string) =>
   page(`https://calendar.google.com/calendar/htmlembed?src=sgafinancecommittee%40umd.edu&ctz=America/New_York&mode=AGENDA&dates=${range}`, "sgafinancecommittee@umd.edu", ON);
@@ -87,6 +89,28 @@ export default {
       quote: MANUAL("Funding applications may only be submitted by an Executive Board Officer (President or Treasurer) of an SGA recognized student group."),
     },
     {
+      id: "sga_no_hazardous",
+      fund_id: "sga_funding",
+      effect: "excludes",
+      condition: { type: "category_in", categories: ["hazardous_material"] },
+      message: "SORC, which buys for SGA-funded groups, won't buy hazardous or regulated materials, such as lithium batteries, chemicals or fuel.",
+      fix: "Ask your sponsoring department. SORC names it as the route for essential hazardous items.",
+      confidence: "confirmed",
+      quote: SORC_MANUAL(
+        "Additionally, SORC will not purchase any items that are considered hazardous or regulated materials. If there are any essential items required for your student organization that fall under the aforementioned category, please consult with the sponsoring department for further guidance and potential alternative solutions.",
+      ),
+    },
+    {
+      id: "sga_no_perishables",
+      fund_id: "sga_funding",
+      effect: "excludes",
+      condition: { type: "category_in", categories: ["perishable_food"] },
+      message: "SORC won't buy perishable food, including anything that needs refrigeration.",
+      fix: "Swap in shelf-stable items, such as boxed or powdered milk.",
+      confidence: "confirmed",
+      quote: SORC_MANUAL("Perishable items – including food that requires refrigeration"),
+    },
+    {
       id: "sga_lead_time_30",
       fund_id: "sga_funding",
       effect: "requires",
@@ -128,12 +152,32 @@ export default {
       id: "sga_note_physical_item_cap",
       fund_id: "sga_funding",
       effect: "notes",
-      condition: { type: "category_in", categories: ["hardware_parts", "equipment"] },
+      condition: { type: "category_in", categories: ["hardware_parts", "equipment", "computer_device"] },
       message: "Physical items are capped at $80 per undergraduate member of the group on TerpLink.",
       confidence: "confirmed",
       quote: MANUAL(
         "Groups buying uncapped, non-single-use (decorations, cutlery), physical items shall be capped at $80 per undergraduate member (on Terplink by the first allocation period submission deadline of the semester)",
       ),
+    },
+    {
+      id: "sga_note_computers",
+      fund_id: "sga_funding",
+      effect: "notes",
+      condition: { type: "category_in", categories: ["computer_device"] },
+      message: "SORC's pages disagree on computers. Its 2026-27 manual lists them as prohibited, but its purchase page says devices that store data may be approved with extra time. Ask SORC Finance before you request one.",
+      confidence: "confirmed",
+      quote: SORC_PURCHASES(
+        "Additionally, certain types of purchases are subject to additional restrictions and may require extra time to be processed by SORC Finance if they are approved: Computers and any device that stores data",
+      ),
+    },
+    {
+      id: "sga_note_purchase_request",
+      fund_id: "sga_funding",
+      effect: "notes",
+      condition: { type: "category_in", categories: ["hardware_parts", "equipment", "computer_device"] },
+      message: "After SGA approves the money, submit a SORC purchase request at least 10 business days before you need the item.",
+      confidence: "confirmed",
+      quote: SORC_MANUAL("Purchase requests must be submitted no later than ten (10) business days prior to the date of need."),
     },
     {
       id: "sga_note_group_benefit",
@@ -166,6 +210,15 @@ export default {
     { id: "sga_april_deadline_2027", fund_ids: ["sga_funding"], kind: "deadline", label: "SGA April funding application: last open day", date: "2027-04-14", quote: APR("Wed Apr 14, 2027 Spring 3 & Beginning FY28") },
   ],
   discrepancies: [
+    {
+      id: "sga_sorc_computers",
+      topic: "Whether SORC Finance will buy computers for a student group",
+      fund_id: "sga_funding",
+      claims: [
+        { value: "Prohibited", quote: SORC_MANUAL("Prohibited items include and are not limited to: Alcohol/Marijuana Tobacco products Gift cards Donations to charitable organizations Hazardous materials Regulated materials Computers") },
+        { value: "Allowed with extra restrictions and time, if approved", quote: SORC_PURCHASES("Additionally, certain types of purchases are subject to additional restrictions and may require extra time to be processed by SORC Finance if they are approved: Computers and any device that stores data") },
+      ],
+    },
     {
       id: "sga_yearly_cap",
       topic: "How much one group can receive from SGA in a year",
@@ -228,6 +281,14 @@ export default {
 
     { id: "sga_cap_note_hardware", rule_id: "sga_note_physical_item_cap", as_of: AS_OF, cost: sensors("c1"), team: CLUB, expected: "pass" },
     { id: "sga_cap_note_marketing", rule_id: "sga_note_physical_item_cap", as_of: AS_OF, cost: costLine("c1", "Flyers", { amount: 40, category: "marketing" }), team: CLUB, expected: "unknown" },
+    { id: "sga_hazard_lipo", rule_id: "sga_no_hazardous", as_of: AS_OF, cost: costLine("c1", "4S LiPo battery and charger", { amount: 85, category: "hazardous_material" }), team: CLUB, expected: "fail" },
+    { id: "sga_hazard_not_hazard", rule_id: "sga_no_hazardous", as_of: AS_OF, cost: sensors("c1"), team: CLUB, expected: "pass" },
+    { id: "sga_perishable_milk", rule_id: "sga_no_perishables", as_of: AS_OF, cost: costLine("c1", "Whole milk, 2 gallons", { amount: 9, category: "perishable_food" }), team: CLUB, expected: "fail" },
+    { id: "sga_perishable_not_perishable", rule_id: "sga_no_perishables", as_of: AS_OF, cost: costLine("c1", "Catering for demo night", { amount: 300, category: "food" }), team: CLUB, expected: "unknown" },
+    { id: "sga_computer_note_headset", rule_id: "sga_note_computers", as_of: AS_OF, cost: costLine("c1", "VR headsets x3", { amount: 1497, category: "computer_device" }), team: CLUB, expected: "unknown" },
+    { id: "sga_computer_note_tools", rule_id: "sga_note_computers", as_of: AS_OF, cost: costLine("c1", "Soldering station", { amount: 120, category: "equipment" }), team: CLUB, expected: "pass" },
+    { id: "sga_purchase_note_parts", rule_id: "sga_note_purchase_request", as_of: AS_OF, cost: sensors("c1"), team: CLUB, expected: "pass" },
+    { id: "sga_purchase_note_food", rule_id: "sga_note_purchase_request", as_of: AS_OF, cost: costLine("c1", "Catering for demo night", { amount: 300, category: "food" }), team: CLUB, expected: "unknown" },
     { id: "sga_benefit_note_pass", rule_id: "sga_note_group_benefit", as_of: AS_OF, cost: sensors("c1"), team: CLUB, expected: "pass" },
     { id: "sga_benefit_note_fail", rule_id: "sga_note_group_benefit", as_of: AS_OF, cost: sensors("c1", { bought: true }), team: CLUB, expected: "fail" },
     { id: "sga_food_note_food", rule_id: "sga_note_food_caps", as_of: AS_OF, cost: costLine("c1", "Catering for demo night", { amount: 300, category: "food" }), team: CLUB, expected: "unknown" },

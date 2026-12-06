@@ -241,6 +241,18 @@ No dollar amount is recorded unless a page states it. Amounts are left out where
 | 2026-12-05 | [Students, UMD Innovation Gateway](https://innovate.umd.edu/students) | Quote: `Our standard investment is a $40,000 SAFE.` | Stale or wrong against Dorm Room Fund's own page: 3% of the company for $90K to $500K, no SAFE named. |
 | 2026-12-05 | https://www.dormroomfund.com/apply | Nothing. | BLOCKED: returns HTTP 404. The page's Apply button goes to an Airtable form. |
 
+### MESO Grants (`meso_grants`)
+
+| Read on | Page | What we took | Problems |
+| --- | --- | --- | --- |
+| 2026-12-05 | [MESO, Clark School of Engineering](https://eng.umd.edu/meso) | Amounts: `Grants ranging from $200-$10,000 are awarded towards org events, conferences, competitions, and materials.` Calendar: the 2026-2027 cycle table, spring cycle A (January 27 to February 16) and spring cycle B (March 19 to April 2). Strings attached: eligibility (MESO member or STEM affiliate, a worktag, an advisor in Maryland Engineering) and the spend-by date. Office email meso@umd.edu, from the same page. | "Requests beyond $10,000 will be assessed on a case by case basis", so $10,000 is the posted ceiling, not a hard cap. The fall cycle (August 31 to September 17) has passed and is not recorded. MESO recognition itself runs October 5 to November 19, with the next round in spring; not encoded. Reported by a teammate's ChatGPT test, which found MESO by web search when Tapped did not list it. |
+
+### Maryland Robotics Center Team Sponsorship (`mrc_robotics_team_sponsorship`)
+
+| Read on | Page | What we took | Problems |
+| --- | --- | --- | --- |
+| 2026-12-05 | [Student Teams, Maryland Robotics Center](https://robotics.umd.edu/opportunities/student-teams) | Summary from `The Maryland Robotics Center (MRC) provides sponsorship for University of Maryland robotics-related student teams participating in robotics competitions. MRC funding may be used to support travel, materials, and other competition-related expenses.` Strings attached: how to apply (email robotics@umd.edu) and the acknowledgement ask. | No amount and no deadline posted. Requests go by email, so no calendar entries. |
+
 Not listed, on purpose:
 
 - ASPIRE (https://aspire.umd.edu/) pays $1,200 a semester or $4,000 a summer to Clark School engineering majors doing faculty-mentored research. It is not named on the Innovation Gateway pages, so it is left out. Mtech's students page links it.
@@ -505,8 +517,13 @@ Not listed, on purpose:
 | 2026-12-05 | [SGA Finance Committee calendar, Mar 2027](https://calendar.google.com/calendar/htmlembed?src=sgafinancecommittee%40umd.edu&ctz=America/New_York&mode=AGENDA&dates=20270301/20270401) | Application open Mar 3 to Mar 10, 2027. | Labeled "Spring 3", and so is the April window. Probably Spring 2; we keep SGA's label. |
 | 2026-12-05 | [SGA Finance Committee calendar, Apr 2027](https://calendar.google.com/calendar/htmlembed?src=sgafinancecommittee%40umd.edu&ctz=America/New_York&mode=AGENDA&dates=20270401/20270501) | "Spring 3 & Beginning FY28" open Apr 7 to Apr 14, 2027. | |
 | 2026-12-05 | [SORC Finance](https://stamp.umd.edu/get_involved/student_org_resource_center_sorc/sorc_finance) | Dec 7 spending-request cutoff, contact sorcfinance@umd.edu. | Heading says "Fall 2026" but the closure dates say December 24, 2025 to January 1, 2026 and January 4-11, 2026. We kept the Dec 7 cutoff (no year given, read as 2026 from the heading) and left both closures out of the calendar. Logged in discrepancies. The Dec 14 "limited staffing" date has no matching calendar kind, so it is not encoded. |
+| 2026-12-05 | [SORC Finance Manual 2026-2027](https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub) (published Google Doc, linked from SORC Finance as "SORC Finance Access Manual") | Rule sga_no_hazardous: its two sentences on hazardous or regulated materials and the sponsoring department. Rule sga_no_perishables: `Perishable items – including food that requires refrigeration`. Rule sga_note_purchase_request: the 10-business-day purchase request sentence. Discrepancy sga_sorc_computers, claim 1: Computers on the prohibited list. | Its prohibited list also names Computers, Subscription services and Furniture, while the Purchase Requests page puts computers and subscriptions under "may require extra time ... if they are approved". Logged as discrepancy sga_sorc_computers. Subscriptions are already excluded by SGA's own rule 2M-ii, so only computers needed a decision. |
+| 2026-12-05 | [Purchase Requests, Stamp Student Union](https://stamp.umd.edu/get_involved/student_org_resource_center_sorc/finance_support/purchase_requests) (linked from SORC Finance as "Purchase Orders") | Rule sga_note_computers and discrepancy sga_sorc_computers, claim 2: computers and any device that stores data may be approved with extra time. Also confirms Hazardous materials and Regulated materials are prohibited. | Undated, so by AUTHORING's order the dated manual would win. Not applied: a conflicting rule makes every SGA line unknown, so computers get no SGA covers rule (unknown) plus a note naming both pages. Also says requests over $25,000 need 45 days' notice; not encoded, since SGA's own 60-day rule is stricter. |
 
 Not encoded, on purpose:
+
+- SORC's 10-business-day purchase request is a note, not a `requires` rule. `lead_time_days` counts calendar days, and SGA's own 30-day rule already fails any date that 10 business days would fail.
+- Hazardous items are classed by the `hazardous_material` category, whose examples name lithium and LiPo batteries. Lithium batteries are regulated hazardous materials for shipping, which is why they are there. That classing is our reading, not SORC's words.
 
 - Food is funded only when "essential to the mission statement and purpose of that group" (9A). Tapped has no team fact for that, so food stays unknown with a note on the caps.
 - `lead_time_days` counts from the fund's next deadline since request 1 was accepted on 2026-12-05, which matches SGA rule 1B. Before that it counted from `as_of`, which could give false greens.

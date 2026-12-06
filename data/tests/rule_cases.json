@@ -182,7 +182,9 @@
       "needed_by": "2027-04-15",
       "vendor": "Vercel"
     },
-    "team": {},
+    "team": {
+      "startup": true
+    },
     "expected": "pass"
   },
   {
@@ -198,7 +200,9 @@
       "bought": false,
       "needed_by": "2027-04-15"
     },
-    "team": {},
+    "team": {
+      "startup": true
+    },
     "expected": "pass"
   },
   {
@@ -214,7 +218,9 @@
       "bought": false,
       "needed_by": "2027-04-15"
     },
-    "team": {},
+    "team": {
+      "startup": true
+    },
     "expected": "pass"
   },
   {
@@ -230,7 +236,9 @@
       "bought": false,
       "needed_by": "2027-04-15"
     },
-    "team": {},
+    "team": {
+      "startup": true
+    },
     "expected": "unknown"
   },
   {
@@ -246,7 +254,9 @@
       "bought": false,
       "needed_by": "2027-04-15"
     },
-    "team": {},
+    "team": {
+      "startup": true
+    },
     "expected": "unknown"
   },
   {
@@ -258,6 +268,79 @@
       "item": "Something from a receipt",
       "amount": 188,
       "category": null,
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "startup": true
+    },
+    "expected": "unknown"
+  },
+  {
+    "id": "efund_laptop",
+    "rule_id": "efund_covers_listed_uses",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Laptop for the demo booth",
+      "amount": 900,
+      "category": "computer_device",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "startup": true
+    },
+    "expected": "pass"
+  },
+  {
+    "id": "efund_startup_yes",
+    "rule_id": "efund_startups_only",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Hosting, 6 months",
+      "amount": 360,
+      "category": "hosting_cloud",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "startup": true
+    },
+    "expected": "pass"
+  },
+  {
+    "id": "efund_startup_club",
+    "rule_id": "efund_startups_only",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Polycarbonate sheet, 12x12",
+      "amount": 30,
+      "category": "prototyping_fabrication",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "startup": false,
+      "club_route": true
+    },
+    "expected": "fail"
+  },
+  {
+    "id": "efund_startup_unanswered",
+    "rule_id": "efund_startups_only",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Hosting, 6 months",
+      "amount": 360,
+      "category": "hosting_cloud",
       "vendor_country": "US",
       "bought": false,
       "needed_by": "2027-04-15"
@@ -842,6 +925,150 @@
     "expected": "unknown"
   },
   {
+    "id": "sga_hazard_lipo",
+    "rule_id": "sga_no_hazardous",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "4S LiPo battery and charger",
+      "amount": 85,
+      "category": "hazardous_material",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "club_route": true
+    },
+    "expected": "fail"
+  },
+  {
+    "id": "sga_hazard_not_hazard",
+    "rule_id": "sga_no_hazardous",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Sensors and enclosure",
+      "amount": 188,
+      "category": "hardware_parts",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "club_route": true
+    },
+    "expected": "pass"
+  },
+  {
+    "id": "sga_perishable_milk",
+    "rule_id": "sga_no_perishables",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Whole milk, 2 gallons",
+      "amount": 9,
+      "category": "perishable_food",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "club_route": true
+    },
+    "expected": "fail"
+  },
+  {
+    "id": "sga_perishable_not_perishable",
+    "rule_id": "sga_no_perishables",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Catering for demo night",
+      "amount": 300,
+      "category": "food",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "club_route": true
+    },
+    "expected": "unknown"
+  },
+  {
+    "id": "sga_computer_note_headset",
+    "rule_id": "sga_note_computers",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "VR headsets x3",
+      "amount": 1497,
+      "category": "computer_device",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "club_route": true
+    },
+    "expected": "unknown"
+  },
+  {
+    "id": "sga_computer_note_tools",
+    "rule_id": "sga_note_computers",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Soldering station",
+      "amount": 120,
+      "category": "equipment",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "club_route": true
+    },
+    "expected": "pass"
+  },
+  {
+    "id": "sga_purchase_note_parts",
+    "rule_id": "sga_note_purchase_request",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Sensors and enclosure",
+      "amount": 188,
+      "category": "hardware_parts",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "club_route": true
+    },
+    "expected": "pass"
+  },
+  {
+    "id": "sga_purchase_note_food",
+    "rule_id": "sga_note_purchase_request",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Catering for demo night",
+      "amount": 300,
+      "category": "food",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "club_route": true
+    },
+    "expected": "unknown"
+  },
+  {
     "id": "sga_benefit_note_pass",
     "rule_id": "sga_note_group_benefit",
     "as_of": "2026-12-05",
@@ -922,6 +1149,22 @@
       "item": "Sensors and enclosure",
       "amount": 188,
       "category": "hardware_parts",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {},
+    "expected": "pass"
+  },
+  {
+    "id": "solo_lipo_battery",
+    "rule_id": "solo_covers_build_costs",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "4S LiPo battery",
+      "amount": 60,
+      "category": "hazardous_material",
       "vendor_country": "US",
       "bought": false,
       "needed_by": "2027-04-15"

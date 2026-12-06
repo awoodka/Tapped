@@ -1,0 +1,23 @@
+{
+  "note": "Stephen's three ChatGPT prompts (P1-P3) as carts, with every input filled in, so the verdict depends only on the rules. Prices are illustrative. 'before' is the category ChatGPT would pick from the old category examples; 'after' is the category under drop 14.",
+  "carts": [
+    { "id": "P1", "name": "Leatherbacks combat robotics, 3lb bot", "team": { "enrolled_umd": true, "club_route": true, "startup": false },
+      "costs": [
+        { "id": "c1", "item": "Brushless drive motors x2", "amount": 70, "before": "hardware_parts", "after": "hardware_parts" },
+        { "id": "c2", "item": "ESCs x2", "amount": 60, "before": "hardware_parts", "after": "hardware_parts" },
+        { "id": "c3", "item": "4S LiPo battery", "amount": 45, "before": "hardware_parts", "after": "hazardous_material" },
+        { "id": "c4", "item": "LiPo charger", "amount": 50, "before": "equipment", "after": "equipment" },
+        { "id": "c5", "item": "Polycarbonate sheet 12x12", "amount": 30, "before": "prototyping_fabrication", "after": "prototyping_fabrication" } ] },
+    { "id": "P2", "name": "Food Science Club hot cocoa lab, Dec 7", "needed_by": "2026-12-07", "team": { "enrolled_umd": true, "club_route": true, "startup": false },
+      "costs": [
+        { "id": "c1", "item": "Chocolate, 5 kinds", "amount": 40, "before": "food", "after": "food" },
+        { "id": "c2", "item": "Whole milk, 2 gallons", "amount": 9, "before": "food", "after": "perishable_food" },
+        { "id": "c3", "item": "Whipped cream", "amount": 6, "before": "food", "after": "perishable_food" },
+        { "id": "c4", "item": "Marshmallows", "amount": 6, "before": "food", "after": "food" },
+        { "id": "c5", "item": "30 sample cups and spoons", "amount": 12, "before": "event_costs", "after": "event_costs" } ] },
+    { "id": "P3", "name": "XR Labs demo day", "team": { "enrolled_umd": true, "club_route": true, "startup": false },
+      "costs": [
+        { "id": "c1", "item": "VR headsets x3", "amount": 1497, "before": "equipment", "after": "computer_device" },
+        { "id": "c2", "item": "Unity Pro seat, 1 year", "amount": 2310, "before": "software_subscription", "after": "software_subscription" } ] }
+  ]
+}

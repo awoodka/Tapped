@@ -133,6 +133,18 @@ No dollar amount is recorded unless a page states it. Amounts are left out where
 | 2026-12-05 | [Students, UMD Innovation Gateway](https://innovate.umd.edu/students) | Quote: `Our standard investment is a $40,000 SAFE.` | Stale or wrong against Dorm Room Fund's own page: 3% of the company for $90K to $500K, no SAFE named. |
 | 2026-12-05 | https://www.dormroomfund.com/apply | Nothing. | BLOCKED: returns HTTP 404. The page's Apply button goes to an Airtable form. |
 
+### MESO Grants (`meso_grants`)
+
+| Read on | Page | What we took | Problems |
+| --- | --- | --- | --- |
+| 2026-12-05 | [MESO, Clark School of Engineering](https://eng.umd.edu/meso) | Amounts: `Grants ranging from $200-$10,000 are awarded towards org events, conferences, competitions, and materials.` Calendar: the 2026-2027 cycle table, spring cycle A (January 27 to February 16) and spring cycle B (March 19 to April 2). Strings attached: eligibility (MESO member or STEM affiliate, a worktag, an advisor in Maryland Engineering) and the spend-by date. Office email meso@umd.edu, from the same page. | "Requests beyond $10,000 will be assessed on a case by case basis", so $10,000 is the posted ceiling, not a hard cap. The fall cycle (August 31 to September 17) has passed and is not recorded. MESO recognition itself runs October 5 to November 19, with the next round in spring; not encoded. Reported by a teammate's ChatGPT test, which found MESO by web search when Tapped did not list it. |
+
+### Maryland Robotics Center Team Sponsorship (`mrc_robotics_team_sponsorship`)
+
+| Read on | Page | What we took | Problems |
+| --- | --- | --- | --- |
+| 2026-12-05 | [Student Teams, Maryland Robotics Center](https://robotics.umd.edu/opportunities/student-teams) | Summary from `The Maryland Robotics Center (MRC) provides sponsorship for University of Maryland robotics-related student teams participating in robotics competitions. MRC funding may be used to support travel, materials, and other competition-related expenses.` Strings attached: how to apply (email robotics@umd.edu) and the acknowledgement ask. | No amount and no deadline posted. Requests go by email, so no calendar entries. |
+
 Not listed, on purpose:
 
 - ASPIRE (https://aspire.umd.edu/) pays $1,200 a semester or $4,000 a summer to Clark School engineering majors doing faculty-mentored research. It is not named on the Innovation Gateway pages, so it is left out. Mtech's students page links it.
