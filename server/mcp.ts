@@ -3,8 +3,8 @@ import { McpServer } from "@modelcontextprotocol/server";
 import { registerAppResource, registerAppTool, RESOURCE_MIME_TYPE } from "@modelcontextprotocol/ext-apps/server";
 import { z } from "zod";
 import type { CostLine } from "../schema/types.ts";
-import { checkLine, plan } from "./engine/plan.ts";
-import type { Dataset, Judgment, Team } from "./engine/types.ts";
+import { checkLine, plan, usd } from "./engine/plan.ts";
+import type { CheckLineResult, Dataset, Judgment, OutsideOption, Team } from "./engine/types.ts";
 import { draftOfficeQuestion } from "./tools/office.ts";
 import { askSources } from "./tools/sources.ts";
 import type { AlsoChecked, ConfirmContent, PathContent, Proof, WidgetMeta } from "./tool-types.ts";
@@ -146,15 +146,35 @@ function widgetMeta(ctx: ServerContext, costs: CostLine[], team: Team, also: Rec
   };
 }
 
+function amountRange({ amount_min: min, amount_max: max }: Pick<OutsideOption, "amount_min" | "amount_max">): string | null {
+  if (min !== null && max !== null) return `${min === max ? usd(min) : `${usd(min)} to ${usd(max)}`} per application`;
+  if (max !== null) return `up to ${usd(max)} per application`;
+  if (min !== null) return `from ${usd(min)} per application`;
+  return null;
+}
+
+const outsideList = (options: OutsideOption[]) =>
+  options.map((o) => `${o.fund_name}${amountRange(o) ? ` (${amountRange(o)})` : ""}`).join("; ");
+
+const OUTSIDE_TAIL = "from outside UMD, apply personally, not counted in the total";
+
 function pathText(p: PathContent): string {
-  const lines = p.lines.map(
-    (l) => `${l.item} ($${l.amount}): ${l.verdict}${l.fund_name ? ` (${l.fund_name})` : ""}. ${l.message}`,
-  );
+  const lines = p.lines.map((l) => {
+    const text = `${l.item} ($${l.amount}): ${l.verdict}${l.fund_name ? ` (${l.fund_name})` : ""}. ${l.message}`;
+    return l.outside.length ? `${text} Also ${OUTSIDE_TAIL}: ${outsideList(l.outside)}.` : text;
+  });
   return [
     `Funding path as of ${p.as_of}, decided by Tapped's rules. $${p.total_covered} of $${p.total} covered.`,
     ...lines,
     "Explain these verdicts only from the quoted rules. Do not change or add verdicts.",
   ].join("\n");
+}
+
+function checkLineText({ line, outside_umd }: CheckLineResult): string {
+  const label = outside_umd ? ` ${line.fund_name} is from outside UMD. You apply to it personally, and no total counts it.` : "";
+  const quote = line.quote ? ` Quote: "${line.quote.text}" (${line.quote.url})` : "";
+  const options = line.outside.length ? ` Also ${OUTSIDE_TAIL}: ${outsideList(line.outside)}.` : "";
+  return `${line.item}: ${line.verdict}.${label} ${line.message}${quote}${options}`;
 }
 
 export function createMcpServer(ctx: ServerContext): McpServer {
@@ -240,11 +260,11 @@ export function createMcpServer(ctx: ServerContext): McpServer {
       title: "Check one cost",
       description:
         "Use only for a quick question about one specific cost when the user has not shared a list of costs, such as 'Can the E-Fund pay for hosting?'. Never use it to build a plan or a total, and call it at most once per message. For two or more costs, call plan_funding so the builder confirms first. Explain only the returned verdict and its quote." +
-        ` Category ids: ${categoryList}. Team fact ids: ${factList}. Fund ids: ${ds.funds.filter((f) => f.status === "encoded").map((f) => f.id).join(", ")}.`,
+        ` Category ids: ${categoryList}. Team fact ids: ${factList}. UMD fund ids: ${ds.funds.filter((f) => f.status === "encoded" && f.level === "umd").map((f) => f.id).join(", ")}. Outside UMD fund ids, which a student applies to personally and no total counts: ${ds.funds.filter((f) => f.status === "encoded" && f.level !== "umd").map((f) => f.id).join(", ") || "none"}.`,
       inputSchema: z.object({
         cost: costSchema,
         team: teamSchema.optional(),
-        fund_id: z.string().optional().describe("Check against this fund only. Leave out to check every encoded fund."),
+        fund_id: z.string().optional().describe("Check against this fund only. Leave out to check every UMD fund and list the outside UMD options beside the verdict."),
         as_of: z.string().optional().describe("YYYY-MM-DD. Leave out to use today."),
       }),
       annotations: readOnly,
@@ -261,10 +281,11 @@ export function createMcpServer(ctx: ServerContext): McpServer {
       const structured = {
         as_of: asOf,
         line: out.line,
+        outside_umd: out.outside_umd,
         checked: out.judgments.map((j) => ({ fund_id: j.fund_id, fund_name: fundName.get(j.fund_id) ?? j.fund_id, verdict: j.verdict, message: judgmentMessage(ds, j) })),
       };
       return {
-        content: [{ type: "text", text: `${out.line.item}: ${out.line.verdict}. ${out.line.message}${out.line.quote ? ` Quote: "${out.line.quote.text}" (${out.line.quote.url})` : ""}` }],
+        content: [{ type: "text", text: checkLineText(out) }],
         structuredContent: structured,
       };
     },

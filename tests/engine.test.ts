@@ -52,6 +52,7 @@ test("a covered cost goes green on the fund with the soonest deadline, quoting i
       missing: [],
       office_id: "office_alpha",
       discrepancy_ids: [],
+      outside: [],
     },
   ]);
   assert.deepEqual(result.do_this_first, { step: "Apply to Alpha Fund for Motor boards", date: "2026-12-15" });
@@ -243,6 +244,7 @@ test("not_combined_with bans a second fund across the whole plan", () => {
     missing: [],
     office_id: "office_beta",
     discrepancy_ids: [],
+    outside: [],
   });
 });
 

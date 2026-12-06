@@ -22,7 +22,7 @@
     "id": "fund_beta",
     "name": "Beta Fund",
     "office_id": "office_beta",
-    "level": "external",
+    "level": "umd",
     "kind": "investment",
     "status": "encoded",
     "amount_max": 800,
