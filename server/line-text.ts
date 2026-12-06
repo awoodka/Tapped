@@ -14,13 +14,8 @@ export function lineText(l: PlanLine): string {
   return `[${l.cost_id}] ${l.item} (${dollars(l.amount)}): ${word}${fund}. ${l.message}${source ? ` ${source}` : ""}${free}`;
 }
 
-// What a student pays nothing for, though no fund pays it: a line a campus service does for free.
-export const freeTotal = (p: Pick<PlanResult, "lines">) => p.lines.filter((l) => l.verdict !== "pass" && l.free_on_campus.length).reduce((n, l) => n + l.amount, 0);
-
-export const freeText = (p: Pick<PlanResult, "lines">) => {
-  const n = freeTotal(p);
-  return n ? `Another ${dollars(n)} is free on campus.` : "";
-};
+export const freeText = (p: Pick<PlanResult, "free_covered">) =>
+  p.free_covered ? `${dollars(p.free_covered)} of the covered amount is free on campus: a campus service does it for free, so no fund needs to pay.` : "";
 
 // Prizes and stipends never decide a cost. Funds from outside UMD count only when the student turns them on.
 export const outsideText = (p: Pick<PlanResult, "include_outside" | "outside_covered">) =>

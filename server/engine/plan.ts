@@ -271,6 +271,7 @@ export function plan(ds: Dataset, input: PlanInput): PlanOutput {
     };
   });
   const covered = (pick: (fi: number) => boolean) => sumUsd(costs.filter((_, ci) => assigned[ci] !== null && pick(assigned[ci]!.fi)));
+  const free_covered = sumUsd(costs.filter((_, ci) => assigned[ci] === null && lines[ci].free_on_campus.length > 0));
 
   return {
     result: {
@@ -278,7 +279,8 @@ export function plan(ds: Dataset, input: PlanInput): PlanOutput {
       lines,
       do_this_first: doThisFirst(ds, costs, funds, assigned, lines),
       total: sumUsd(costs),
-      total_covered: covered(() => true),
+      total_covered: covered(() => true) + free_covered,
+      free_covered,
       include_outside,
       outside_covered: covered(outside),
       takes_equity: assigned.some((a) => a !== null && funds[a.fi].takes_equity),

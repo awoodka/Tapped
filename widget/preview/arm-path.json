@@ -125,7 +125,8 @@
    "date": null
   },
   "total": 180,
-  "total_covered": 0,
+  "total_covered": 35,
+  "free_covered": 35,
   "include_outside": false,
   "outside_covered": 0,
   "takes_equity": false,

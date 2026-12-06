@@ -114,7 +114,9 @@ export interface PlanResult {
   lines: PlanLine[];
   do_this_first: { step: string; date: string | null } | null;
   total: number;
+  // What the student won't pay: lines a fund pays, plus lines a campus service does for free.
   total_covered: number;
+  free_covered: number;
   include_outside: boolean;
   outside_covered: number;
   takes_equity: boolean;

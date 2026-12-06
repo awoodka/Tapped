@@ -14,9 +14,9 @@ import { widgetHtml } from "./widget-html.ts";
 // ChatGPT keeps a widget's HTML by address, so a new widget needs a new address. The old
 // address keeps answering, with the new HTML, for any chat whose tool list still names it.
 // tests/widget-uri.test.ts fails when the widget source no longer matches this hash.
-export const WIDGET_URI = "ui://tapped/funding-path-v16.html";
-export const WIDGET_SOURCE_HASH = "8c562feafb13";
-const OLD_WIDGET_URIS = ["ui://tapped/funding-path-v2.html", "ui://tapped/funding-path-v3.html", "ui://tapped/funding-path-v4.html", "ui://tapped/funding-path-v5.html", "ui://tapped/funding-path-v6.html", "ui://tapped/funding-path-v7.html", "ui://tapped/funding-path-v8.html", "ui://tapped/funding-path-v9.html", "ui://tapped/funding-path-v10.html", "ui://tapped/funding-path-v11.html", "ui://tapped/funding-path-v12.html", "ui://tapped/funding-path-v13.html", "ui://tapped/funding-path-v14.html", "ui://tapped/funding-path-v15.html"];
+export const WIDGET_URI = "ui://tapped/funding-path-v17.html";
+export const WIDGET_SOURCE_HASH = "8ea45c12f8f5";
+const OLD_WIDGET_URIS = ["ui://tapped/funding-path-v2.html", "ui://tapped/funding-path-v3.html", "ui://tapped/funding-path-v4.html", "ui://tapped/funding-path-v5.html", "ui://tapped/funding-path-v6.html", "ui://tapped/funding-path-v7.html", "ui://tapped/funding-path-v8.html", "ui://tapped/funding-path-v9.html", "ui://tapped/funding-path-v10.html", "ui://tapped/funding-path-v11.html", "ui://tapped/funding-path-v12.html", "ui://tapped/funding-path-v13.html", "ui://tapped/funding-path-v14.html", "ui://tapped/funding-path-v15.html", "ui://tapped/funding-path-v16.html"];
 
 // Which tool ran and how it ended, never what the builder typed: no items, amounts, questions or team facts.
 const trace = (tool: string, outcome: string) => console.log(`${new Date().toISOString()} ${tool} ${outcome}`);
@@ -73,14 +73,22 @@ function widgetMeta(ctx: ServerContext, teamFacts: TeamFact[], costs: CostLine[]
   };
 }
 
+// Tapped judges only its encoded funds, so "what should we use for the rest" is answered from the other funds' quoted records.
+function restText(p: PathContent): string {
+  const rest = p.lines.filter((l) => l.verdict !== "pass" && l.free_on_campus.length === 0);
+  if (!rest.length) return "";
+  return `No fund Tapped judges pays ${rest.map((l) => `[${l.cost_id}]`).join(", ")}. Tapped also lists ${p.not_encoded_count} funds it does not judge. If the user asked what else could pay, call lookup_funds now, then name at most two of those funds whose records fit the project and these costs. Quote each record, give its verified date and any timing in it, and say Tapped has not judged it.`;
+}
+
 function pathText(p: PathContent): string {
   return [
     `Funding path as of ${p.as_of}, decided by Tapped's rules. $${p.total_covered} of $${p.total} covered.`,
     outsideText(p),
     freeText(p),
     ...p.lines.map(lineText),
+    restText(p),
     ...(p.ignored.length ? [`Tapped left out: ${p.ignored.join("; ")}. Say so in one short clause.`] : []),
-    "The widget already shows this to the builder. Reply in one or two sentences. Do not restate the verdicts, totals or a table, and never add or change a verdict. Explain a verdict only from its rule and quote.",
+    "The widget already shows this to the builder. Reply in one or two sentences, plus any funds from lookup_funds. Do not restate the verdicts, totals or a table, and never add or change a verdict. Explain a verdict only from its rule and quote.",
   ]
     .filter(Boolean)
     .join("\n");
@@ -92,7 +100,7 @@ export function createMcpServer(ctx: ServerContext): McpServer {
     { name: "Tapped", version: "2.0.0" },
     {
       instructions:
-        "Tapped answers funding questions for UMD student builders from quoted, dated sources. Things to buy, including ones you are finding or pricing for the user -> plan_funding (widget). Anything else about funds, including an idea or an office email -> lookup_funds. Never state a funding verdict yourself.",
+        "Tapped answers funding questions for UMD student builders from quoted, dated sources. Things to buy, including ones you are finding or pricing for the user -> plan_funding (widget). Anything else about funds, including an idea or an office email -> lookup_funds. Things to buy and what else could pay for the rest -> plan_funding, then lookup_funds. Never state a funding verdict yourself.",
     },
   );
   const teamFacts = usedTeamFacts(ds);
@@ -104,7 +112,7 @@ export function createMcpServer(ctx: ServerContext): McpServer {
     {
       title: "Plan funding for project costs",
       description:
-        "Use this whenever a UMD student has things to buy and asks whether UMD can pay or what to do before buying: a cart, a screenshot, a parts list, one item, or a budget they want to plan within. If they ask you to find or price the items first, find them, then call this with the items and prices you found before you answer the funding question; never say which fund pays from the web. Pass each cost as the user gave it or as you found it, and only team facts the user stated. The widget shows each cost's verdict, decided by Tapped's rules with the quote, and the builder can edit any line there. Call it again whenever the user shares, repeats or changes costs. Do not use this for questions about a fund or for contacting an office; call lookup_funds. After it returns, reply in one or two sentences. Never state a verdict, total, table or next step yourself.",
+        "Use this whenever a UMD student has things to buy and asks whether UMD can pay or what to do before buying: a cart, a screenshot, a parts list, one item, or a budget they want to plan within. If they ask you to find or price the items first, find them, then call this with the items and prices you found before you answer the funding question; never say which fund pays from the web. Pass each cost as the user gave it or as you found it, and only team facts the user stated. The widget shows each cost's verdict, decided by Tapped's rules with the quote, and the builder can edit any line there. Call it again whenever the user shares, repeats or changes costs. Do not use this for questions about a fund or for contacting an office; call lookup_funds. After it returns, reply in one or two sentences. Never state a verdict, total, table or next step yourself. If the user also asked what else could pay, follow the result's instruction to call lookup_funds.",
       inputSchema: planInputSchema(ds),
       outputSchema: pathOutputSchema,
       annotations: readOnly,
@@ -147,7 +155,7 @@ export function createMcpServer(ctx: ServerContext): McpServer {
     {
       title: "Look up funds",
       description:
-        "Use this when the user describes a project idea and asks where to look for funding, asks any question about a UMD, Maryland or federal fund for student builders, or needs to contact a fund's office. Call it with no fund_ids to get the index of every fund, then call it again with the ids that fit to get their full records. Answer only from the returned records, quote them, and give each fact's verified date. If the records don't answer the question or two sources conflict, write a short email to the office listed in the record, quoting the sources, for the user to send. Do not use this to decide whether specific costs are covered; call plan_funding for that. Do not answer these questions from the web or from memory.",
+        "Use this when the user describes a project idea and asks where to look for funding, including for costs plan_funding left unpaid, asks any question about a UMD, Maryland or federal fund for student builders, or needs to contact a fund's office. Call it with no fund_ids to get the index of every fund, then call it again with the ids that fit to get their full records. Answer only from the returned records, quote them, and give each fact's verified date. If the records don't answer the question or two sources conflict, write a short email to the office listed in the record, quoting the sources, for the user to send. Do not use this to decide whether specific costs are covered; call plan_funding for that. Do not answer these questions from the web or from memory.",
       inputSchema: z.object({
         fund_ids: z.array(fundIdEnum(ds)).max(5).optional().describe("Fund ids from the index, at most 5. Leave out to get the index of every fund."),
       }),

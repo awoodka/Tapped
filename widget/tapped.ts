@@ -1,7 +1,7 @@
 import { App } from "@modelcontextprotocol/ext-apps";
 import type { CostLine, TeamFact, Verdict } from "../schema/types.ts";
 import type { PlanLine, Team } from "../server/engine/types.ts";
-import { freeTotal, freeText, lineText, outsideText } from "../server/line-text.ts";
+import { freeText, lineText, outsideText } from "../server/line-text.ts";
 import type { OfficeDraft, PathContent, WidgetMeta } from "../server/tool-types.ts";
 
 type Draft = { costs: CostLine[]; team: Team; as_of: string; include_outside: boolean };
@@ -491,13 +491,13 @@ function lineRow(l: PlanLine, s: PathState, on: boolean): string {
 function totalAndBar(p: PathContent): string {
   const sum = (k: Look) => p.lines.filter((l) => lookOf(l) === k).reduce((n, l) => n + l.amount, 0);
   const share = (n: number) => (p.total > 0 ? Math.min(100, (n / p.total) * 100).toFixed(2) : "0");
-  const free = freeTotal(p);
+  const free = p.free_covered;
   const [possible, red, grey] = [sum("possible"), sum("fail"), sum("unknown")];
   const outside = p.outside_covered > 0 ? `, ${money(p.outside_covered)} from outside UMD` : "";
-  const freeNote = free > 0 ? `, ${money(free)} free on campus` : "";
+  const freeNote = free > 0 ? `, ${money(free)} of it free on campus` : "";
   return `<div class="total"><strong>${money(p.total_covered)} of ${money(p.total)}</strong> covered so far${outside}${freeNote}${p.takes_equity ? "" : ", no equity"}</div>
-    <div class="cov" role="img" aria-label="${money(p.total_covered)} covered, ${money(free)} free on campus, ${money(possible)} possible, ${money(red)} not covered, ${money(grey)} unknown, of ${money(p.total)}"><i class="g" style="width:${share(
-      p.total_covered,
+    <div class="cov" role="img" aria-label="${money(p.total_covered - free)} paid by funds, ${money(free)} free on campus, ${money(possible)} possible, ${money(red)} not covered, ${money(grey)} unknown, of ${money(p.total)}"><i class="g" style="width:${share(
+      p.total_covered - free,
     )}%"></i><i class="f" style="width:${share(free)}%"></i><i class="o" style="width:${share(possible)}%"></i><i class="r" style="width:${share(red)}%"></i><i class="u" style="width:${share(grey)}%"></i></div>`;
 }
 

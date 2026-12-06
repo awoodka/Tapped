@@ -25,7 +25,8 @@
     "office_id": "sga_cofa",
     "discrepancy_ids": [],
     "outside_umd": false,
-    "free_on_campus": []
+    "free_on_campus": [],
+    "possible": false
    },
    {
     "cost_id": "c2",
@@ -58,7 +59,8 @@
     "office_id": "sga_cofa",
     "discrepancy_ids": [],
     "outside_umd": false,
-    "free_on_campus": []
+    "free_on_campus": [],
+    "possible": false
    },
    {
     "cost_id": "c3",
@@ -83,7 +85,8 @@
     "office_id": "dingman",
     "discrepancy_ids": [],
     "outside_umd": false,
-    "free_on_campus": []
+    "free_on_campus": [],
+    "possible": false
    },
    {
     "cost_id": "c4",
@@ -102,7 +105,8 @@
     "office_id": "dingman",
     "discrepancy_ids": [],
     "outside_umd": false,
-    "free_on_campus": []
+    "free_on_campus": [],
+    "possible": false
    }
   ],
   "do_this_first": {
@@ -111,6 +115,7 @@
   },
   "total": 3160,
   "total_covered": 548,
+  "free_covered": 0,
   "include_outside": false,
   "outside_covered": 0,
   "takes_equity": false,

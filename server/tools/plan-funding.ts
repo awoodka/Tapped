@@ -116,6 +116,7 @@ export const pathOutputSchema = z.looseObject({
   do_this_first: z.looseObject({ step: z.string(), date: z.string().nullable() }).nullable(),
   total: z.number(),
   total_covered: z.number(),
+  free_covered: z.number(),
   include_outside: z.boolean(),
   outside_covered: z.number(),
   takes_equity: z.boolean(),
