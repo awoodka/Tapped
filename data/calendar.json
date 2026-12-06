@@ -131,6 +131,36 @@
     }
   },
   {
+    "id": "sustainability_priority_2026_10_15",
+    "fund_ids": [
+      "umd_sustainability_fund"
+    ],
+    "kind": "deadline",
+    "label": "University Sustainability Fund priority deadline (October 15 each academic year)",
+    "date": "2026-10-15",
+    "quote": {
+      "text": "There are two deadlines for applying to the Sustainability Fund each academic year: October 15th (priority deadline) and January 15th (final deadline).",
+      "url": "https://sustainability.umd.edu/about/grants",
+      "page_title": "Sustainability Fund Grant | SustainableUMD",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "sustainability_final_2027_01_15",
+    "fund_ids": [
+      "umd_sustainability_fund"
+    ],
+    "kind": "deadline",
+    "label": "University Sustainability Fund final deadline (January 15 each academic year)",
+    "date": "2027-01-15",
+    "quote": {
+      "text": "There are two deadlines for applying to the Sustainability Fund each academic year: October 15th (priority deadline) and January 15th (final deadline).",
+      "url": "https://sustainability.umd.edu/about/grants",
+      "page_title": "Sustainability Fund Grant | SustainableUMD",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
     "id": "mips_deadline_2026_10_15",
     "fund_ids": [
       "mips"
