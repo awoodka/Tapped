@@ -10,6 +10,30 @@ export interface Evidence {
   quote: Quote;
 }
 
+// A campus service that can stand in for a cost, such as free 3D printing. data/resources.json
+export interface Resource {
+  id: string;
+  name: string;
+  office: string;
+  categories: string[];
+  price: "free" | "free_allowance" | "paid" | "not_stated";
+  summary: string;
+  facts: { text: string; quote: Quote }[];
+  url: string;
+}
+
+// How a disagreement between official sources was settled. Tapped states `truth` as a condition on the fund and drops the
+// discrepancy; the overruled claims stay in data/resolutions.json for audit only. Policy order: docs/evidence/one-truth-2026-12-06/scripts/RESOLVE.md.
+export type ResolutionPolicy = "referenced_document" | "governing_document" | "newer" | "own_office" | "specific" | "conservative" | "both_true";
+export interface Resolution {
+  discrepancy_id: string;
+  truth: string;
+  quote: Quote;
+  policy: ResolutionPolicy;
+  why: string;
+  overruled: { value: string; quote: Quote; why: string }[];
+}
+
 // Conditions for a fund defined in another fragment, appended to its strings_attached by the build.
 export interface FundExtras {
   fund_id: string;
@@ -26,6 +50,8 @@ export interface Fragment {
   cases?: RuleCase[];
   evidence?: Evidence[];
   recurring?: RecurringDate[];
+  resources?: Resource[];
+  resolutions?: Resolution[];
 }
 
 export const page =

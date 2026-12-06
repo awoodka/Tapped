@@ -191,3 +191,23 @@ With prizes out of verdicts, "Summer in SF" changes from Pitch Dingman's "UMD pa
 **What happened.** In the blind test in `docs/evidence/independent-questions-2026-12-06/`, three of Tapped's four wrong answers said an official page was silent on a fact it states, because Tapped's record lacked the fact.
 
 **Change.** Each `lookup_funds` record now says: "A fact missing here is one Tapped didn't record, not one the source leaves out: say Tapped's records don't include it and give the fund's URL. Never say the page or program is silent on it or doesn't allow it."
+
+## 13. Show free campus resources next to the cost they replace
+
+- **From:** data agent, 2026-12-06, at Alex's request in the data agent's chat
+- **Status:** open for the product agent. The data lands as `data/resources.json`; the product loader ignores it until this is built.
+
+**What happened.** Alex tested a club building a robot arm whose prompt includes "the arm's parts 3D printed at a print shop ($35)". Tapped can only say which fund pays. A student who knew campus would print the parts on campus for free or for a few dollars, and Alex wants Tapped to say so: "I need student resources to be included."
+
+**Data.** `data/resources.json`, an array of `Resource` (typed in `pipeline/lib/author.ts`, the way `evidence.json` is):
+- `id`, `name`, `office`, `url`
+- `categories`: the cost category ids the service can replace, such as `three_d_printing`
+- `price`: `free`, `free_allowance`, `paid` or `not_stated`; only `free` and `free_allowance` replace a cost outright
+- `summary`: one plain sentence a student reads, at most 200 characters
+- `facts`: plain statements, each with a quote, including the price and who can use it
+
+`pipeline/validate` checks the categories and quotes, and `pipeline/recheck` rechecks every resource quote.
+
+**Proposed change.** In `plan_funding`, when a cost line's category is in a resource's `categories`, add the resource to that line: its name, summary and URL, plus the fact that states the price. Leave the verdict alone, since a resource doesn't pay for anything. A sentence such as "Free on campus: ..." would tell ChatGPT to mention it. `lookup_funds` could also list resources by category, but the cost line is where a student needs it.
+
+**What it does not change.** Verdicts, totals or the fund index.

@@ -3,7 +3,7 @@ import { join } from "node:path";
 import { Ajv } from "ajv";
 import { createGenerator } from "ts-json-schema-generator";
 import type { CalendarEntry, Category, Discrepancy, Fund, Office, Quote, Rule, RuleCase, TeamFact } from "../schema/types.ts";
-import type { Evidence, EvidenceField } from "./lib/author.ts";
+import type { Evidence, EvidenceField, Resolution as SourceResolution, Resource } from "./lib/author.ts";
 import { mentionsAmount, mentionsDay } from "./lib/mentions.ts";
 import { DATA, ROOT } from "./lib/paths.ts";
 import { quoteStates, resolve, type RecurringDate, type Resolution } from "./lib/recurring.ts";
@@ -136,6 +136,22 @@ for (const e of calendar) {
     const day = e[k];
     if (isDate(day) && !mentionsDay(e.quote.text, day!)) fail(where, `quote does not state the ${k} ${day}`);
   }
+}
+
+const loadOptional = <T>(file: string): T[] => (existsSync(join(DATA, file)) ? JSON.parse(readFileSync(join(DATA, file), "utf8")) : []);
+const PRICES = new Set(["free", "free_allowance", "paid", "not_stated"]);
+for (const r of loadOptional<Resource>("resources.json")) {
+  const where = `resource ${r.id}`;
+  if (!PRICES.has(r.price)) fail(where, `price ${r.price} is not one of ${[...PRICES].join(", ")}`);
+  for (const c of r.categories) if (!categoryIds.has(c)) fail(where, `unknown category ${c}`);
+  if (!r.facts.length) fail(where, "needs at least one quoted fact");
+  r.facts.forEach((f, i) => checkQuote(`${where} fact ${i + 1}`, f.quote));
+}
+for (const r of loadOptional<SourceResolution & { topic: string }>("resolutions.json")) {
+  const where = `resolution ${r.discrepancy_id}`;
+  checkQuote(where, r.quote);
+  r.overruled.forEach((o, i) => checkQuote(`${where} overruled ${i + 1}`, o.quote));
+  if (!r.truth || /\.\.\.|…/.test(r.truth)) fail(where, "truth is missing or has an ellipsis");
 }
 
 for (const r of recurringById.values()) {
