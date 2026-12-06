@@ -77,9 +77,18 @@ test("lookup_funds with no ids returns one line per fund, under 8 KB, sorted by 
 test("the index marks which funds Tapped judges and which are listed only", async () => {
   const { lines } = await indexOf();
   const line = (id: string) => lines.find((l) => l.startsWith(`${id} | `))!;
-  assert.match(line("dingman_efund"), /^dingman_efund \| Dingman E-Fund \| UMD \| \$250 to \$1,000 \| judged by Tapped \| /);
+  assert.match(line("dingman_efund"), /^dingman_efund \| Dingman E-Fund \| UMD \| grant \| \$250 to \$1,000 \| judged by Tapped \| /);
   assert.match(line("hatchery"), / \| listed only \| /);
   assert.match(line("solo_grants"), / \| External \| .* \| rules on file, not judged \| /);
+});
+
+test("each index line names the fund's kind after its level, in words", async () => {
+  const { lines } = await indexOf();
+  for (const f of ds.funds) {
+    const kind = lines.find((l) => l.startsWith(`${f.id} | `))!.split(" | ")[3];
+    assert.equal(kind, f.kind.replace(/_/g, " "), f.id);
+  }
+  assert.ok(lines.some((l) => l.split(" | ")[3] === "club funding"));
 });
 
 test("the index still fits the limit when twenty more funds are added", async () => {
