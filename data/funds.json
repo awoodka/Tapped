@@ -286,21 +286,12 @@
         }
       },
       {
-        "text": "The Do Good Institute's contact page lists Catherine Curtis (ccurtis5@umd.edu) for Mini-Grants.",
+        "text": "Fill out the Do Good Institute's Mini-Grants interest form to be told when the next application cycle opens. Submitting it does not apply you for a Mini-Grant.",
         "quote": {
-          "text": "Mini-Grants ccurtis5@umd.edu [Catherine Curtis]",
-          "url": "https://dogood.umd.edu/contact-dgi",
-          "page_title": "Contact | Do Good Institute",
-          "verified_on": "2026-12-05"
-        }
-      },
-      {
-        "text": "The Mini-Grants page also names Juliana White (jwhite41@umd.edu) for support, alongside its Disbursement 101 Guide.",
-        "quote": {
-          "text": "We encourage you to reach out to Program Coordinator, Juliana White (jwhite41@umd.edu) to request support or consult the Disbursement 101 Guide.",
-          "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
-          "page_title": "Mini-Grants | Do Good Institute",
-          "verified_on": "2026-12-05"
+          "text": "Submitting this form does not apply you for a Mini-Grant. It simply lets us know that you’re interested so we can contact you when the next application cycle opens.",
+          "url": "https://forms.gle/rCs5RoiX4mA5kTy67",
+          "page_title": "https://forms.gle/rCs5RoiX4mA5kTy67",
+          "verified_on": "2026-12-06"
         }
       }
     ],
@@ -495,21 +486,12 @@
         }
       },
       {
-        "text": "At least one team member must be a UMD Computer Science student.",
+        "text": "A UMD Computer Science major on the team is not a hard requirement. The 2026-27 Simulace team lists UMD aerospace engineering and computer engineering students, and no CS major.",
         "quote": {
-          "text": "Do all of my team members have to be current UMD students? No. At least one team member must be a Computer Science student at the University of Maryland.",
-          "url": "https://www.hatchery.umd.edu/faqs",
-          "page_title": "Community — Hatchery UMD",
-          "verified_on": "2026-12-05"
-        }
-      },
-      {
-        "text": "At least one team member must be a current degree-seeking UMD student.",
-        "quote": {
-          "text": "At least one team member must be a current degree-seeking student at the University of Maryland.",
-          "url": "https://www.hatchery.umd.edu/apply",
-          "page_title": "Community — Hatchery UMD",
-          "verified_on": "2026-12-05"
+          "text": "The Simulace team includes UMD students Rowand Zara (B.S. ’29, aerospace engineering and applied mathematics) and Shreyan Pasham (B.S. ’29, computer engineering).",
+          "url": "https://www.hatchery.umd.edu/news/umd-cs-announces-hatchery-teams-for-2026-2027",
+          "page_title": "UMD CS Announces Hatchery Teams for 2026-2027 — Hatchery UMD",
+          "verified_on": "2026-12-06"
         }
       },
       {
@@ -2225,12 +2207,21 @@
         }
       },
       {
-        "text": "A total of $40,000 will be awarded at this year's Do Good Challenge, per the Do Good Institute, which runs it.",
+        "text": "Teams compete for a share of $40,000 at this year's Do Good Challenge.",
         "quote": {
           "text": "This year, a total of $40,000 will be awarded during the Do Good Challenge!",
           "url": "https://dogood.umd.edu/research-impact/projects/do-good-challenge",
           "page_title": "Do Good Challenge | Do Good Institute",
           "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "In each track, the three finalist teams compete for a $10,000 first place prize, a $5,000 second place prize and a $2,500 third place prize.",
+        "quote": {
+          "text": "Each of the three finalist teams in each track compete for a $10,000 first place prize, a $5,000 second place award, and a $2,500 third place prize.",
+          "url": "https://dogood.umd.edu/research-impact/projects/do-good-challenge",
+          "page_title": "Do Good Challenge | Do Good Institute",
+          "verified_on": "2026-12-06"
         }
       }
     ],

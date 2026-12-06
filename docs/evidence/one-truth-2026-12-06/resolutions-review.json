@@ -1,32 +1,106 @@
 {
-  "_about": "Data agent's review of resolutions/, 2026-12-06. A truth must say only what its one quote says; when it rests on two claims, the second becomes an 'also' condition with its own quote. stated_in marks a truth Tapped already states, so the build adds nothing.",
-  "campus_winter_closure_end": { "stated_in": "calendar campus_winter_closure_2026_27, which runs December 25, 2026 to January 1, 2027 on the winning quote" },
-  "sga_food_cap": { "stated_in": "rule sga_note_food_caps, which already gives the $10 cap from the August 2026 manual" },
-  "sga_sorc_computers": { "stated_in": "rule sga_no_computers (laptops, desktops, tablets) and rule sga_note_data_devices (single-board computers, phones, headsets: ask SORC)" },
-  "listed_dorm_room_fund_check": { "stated_in": "fund dorm_room_fund: amount_min 90000, amount_max 500000 and its 3% condition" },
-  "sweep_sbir_phase_one_limit": { "stated_in": "resolution listed_sbir_phase1_ceiling, the same question with the same truth" },
-  "sweep_sustainability_minimum": { "stated_in": "the umd_sustainability_fund condition in pipeline/funds/listed.ts, rewritten to $2,001 on the grants page's own quote" },
-  "sweep_sorc_inactive_account": { "stated_in": "the sorc_self_generated_revenue condition restated in docs/evidence/hidden-facts-2026-12-06/conflicts.json" },
-  "dogood_challenge_total": { "truth": "A total of $40,000 will be awarded at this year's Do Good Challenge, per the Do Good Institute, which runs it." },
+  "_about": "Data agent's wording of the resolutions, checked against Alex's rulings in alex-rulings.json. A truth must say only what its quote says; when it rests on two claims, the second becomes an 'also' condition with its own quote. stated_in marks a truth Tapped already states. policy owner_ruling marks an answer Alex wrote himself, with his words in ruling.",
+  "campus_winter_closure_end": {
+    "stated_in": "calendar campus_winter_closure_2026_27, which runs December 25, 2026 to January 1, 2027 on the winning quote"
+  },
+  "sga_food_cap": {
+    "stated_in": "rule sga_note_food_caps, which already gives the $10 cap from the August 2026 manual"
+  },
+  "sga_sorc_computers": {
+    "stated_in": "rule sga_no_computers (laptops, desktops, tablets) and rule sga_note_data_devices (single-board computers, phones, headsets: ask SORC)"
+  },
+  "listed_dorm_room_fund_check": {
+    "stated_in": "fund dorm_room_fund: amount_min 90000, amount_max 500000 and its 3% condition"
+  },
+  "sweep_sbir_phase_one_limit": {
+    "stated_in": "resolution listed_sbir_phase1_ceiling, the same question with the same truth"
+  },
+  "sweep_sustainability_minimum": {
+    "stated_in": "the umd_sustainability_fund condition in pipeline/funds/listed.ts, rewritten to $2,001 on the grants page's own quote"
+  },
+  "sweep_sorc_inactive_account": {
+    "stated_in": "the sorc_self_generated_revenue condition restated in docs/evidence/hidden-facts-2026-12-06/conflicts.json"
+  },
+  "dogood_challenge_total": {
+    "policy": "owner_ruling",
+    "ruling": "Its a share of 40,000\n10k to first, 5 to second, 2.5 to third",
+    "truth": "Teams compete for a share of $40,000 at this year's Do Good Challenge.",
+    "winner": {
+      "claim": 2
+    },
+    "also": [
+      {
+        "text": "In each track, the three finalist teams compete for a $10,000 first place prize, a $5,000 second place prize and a $2,500 third place prize.",
+        "quote": {
+          "text": "Each of the three finalist teams in each track compete for a $10,000 first place prize, a $5,000 second place award, and a $2,500 third place prize.",
+          "url": "https://dogood.umd.edu/research-impact/projects/do-good-challenge"
+        }
+      }
+    ],
+    "overruled_why": "Alex's ruling: a share of $40,000, with $10,000, $5,000 and $2,500 per place"
+  },
   "dogood_minigrant_contact": {
-    "truth": "The Do Good Institute's contact page lists Catherine Curtis (ccurtis5@umd.edu) for Mini-Grants.",
-    "also": [{ "text": "The Mini-Grants page also names Juliana White (jwhite41@umd.edu) for support, alongside its Disbursement 101 Guide.", "claim": 0 }]
+    "policy": "owner_ruling",
+    "ruling": "There is an online interest for to be submitted for the 500 dollar request:\nhttps://docs.google.com/forms/d/e/1FAIpQLSf5fF9xX_wTKaWcjY-0UKaxTvMb87GqXFDn_FhQjgIOqnVMmw/viewform",
+    "truth": "Fill out the Do Good Institute's Mini-Grants interest form to be told when the next application cycle opens. Submitting it does not apply you for a Mini-Grant.",
+    "winner": {
+      "quote": {
+        "text": "Submitting this form does not apply you for a Mini-Grant. It simply lets us know that you’re interested so we can contact you when the next application cycle opens.",
+        "url": "https://forms.gle/rCs5RoiX4mA5kTy67"
+      }
+    },
+    "overruled_why": "Alex's ruling: students start with the online interest form, not a named contact"
   },
   "sweep_sga_paying_members": {
     "truth": "Paying your own member for a service tied to the group's mission needs pre-approval from the SGA Legislature.",
-    "winner": { "claim": 0 },
-    "also": [{ "text": "SORC Finance can't pay a UMD student as a contracted vendor unless they run a registered business with a federal tax ID separate from their Social Security number.", "quote": { "text": "SORC Finance is unable to pay undergraduate students, graduate students, or professional staff in the University System of Maryland (USM) or employed by the State of Maryland as contracted vendors due to employment and tax implications. If an individual was enrolled as a student or employed by UMD or the State of Maryland at any time during the current fiscal tax year (January–December), they are not eligible to be contracted as a vendor until the start of the following calendar year. Exception: Individuals affiliated with UMD may be contracted if they operate a registered business with a Federal Tax ID Number (FEIN/TIN) that is different from their personal Social Security Number", "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub" } }]
+    "winner": {
+      "claim": 0
+    },
+    "also": [
+      {
+        "text": "SORC Finance can't pay a UMD student as a contracted vendor unless they run a registered business with a federal tax ID separate from their Social Security number.",
+        "quote": {
+          "text": "SORC Finance is unable to pay undergraduate students, graduate students, or professional staff in the University System of Maryland (USM) or employed by the State of Maryland as contracted vendors due to employment and tax implications. If an individual was enrolled as a student or employed by UMD or the State of Maryland at any time during the current fiscal tax year (January–December), they are not eligible to be contracted as a vendor until the start of the following calendar year. Exception: Individuals affiliated with UMD may be contracted if they operate a registered business with a Federal Tax ID Number (FEIN/TIN) that is different from their personal Social Security Number",
+          "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub"
+        }
+      }
+    ]
   },
   "sorc_winter_dates_year": {
     "truth": "SORC's end-of-semester notice is headed Fall 2026, so its December deadlines are for 2026.",
-    "also": [{ "text": "That notice's closure line still shows last winter's dates, December 24, 2025 through January 1, 2026.", "claim": 1 }]
+    "also": [
+      {
+        "text": "That notice's closure line still shows last winter's dates, December 24, 2025 through January 1, 2026.",
+        "claim": 1
+      }
+    ]
   },
   "tsa_eligibility_wording": {
     "truth": "Currently enrolled and matriculating UMD students can apply to the Terp Startup Accelerator.",
-    "also": [{ "text": "If you have not completed Dingman Jumpstart or New Venture Practicum, you must have done initial customer discovery.", "claim": 1 }]
+    "also": [
+      {
+        "text": "If you have not completed Dingman Jumpstart or New Venture Practicum, you must have done initial customer discovery.",
+        "claim": 1
+      }
+    ]
   },
   "hatchery_cs_requirement": {
-    "truth": "At least one team member must be a UMD Computer Science student.",
-    "also": [{ "text": "At least one team member must be a current degree-seeking UMD student.", "claim": 1 }]
+    "policy": "owner_ruling",
+    "ruling": "Last year had a winner with no cs, so this is not a hard rule",
+    "truth": "A UMD Computer Science major on the team is not a hard requirement. The 2026-27 Simulace team lists UMD aerospace engineering and computer engineering students, and no CS major.",
+    "winner": {
+      "quote": {
+        "text": "The Simulace team includes UMD students Rowand Zara (B.S. ’29, aerospace engineering and applied mathematics) and Shreyan Pasham (B.S. ’29, computer engineering).",
+        "url": "https://www.hatchery.umd.edu/news/umd-cs-announces-hatchery-teams-for-2026-2027"
+      }
+    },
+    "also": [
+      {
+        "text": "At least one team member must be a current degree-seeking UMD student.",
+        "claim": 1,
+        "stated_in": "the hatchery condition from its apply page: at least one member must be a current degree-seeking UMD student"
+      }
+    ],
+    "overruled_why": "Alex's ruling: a 2026-27 team has no CS major, so the FAQ's CS line is not a hard rule"
   }
 }

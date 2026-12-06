@@ -75,6 +75,16 @@
             "verified_on": "2026-12-05"
           },
           "why": "End year printed as 2026, before the start date. A typo; its December 25 to January 3 span otherwise matches ResLife."
+        },
+        {
+          "value": "Closed through Sunday, January 3, 2027",
+          "quote": {
+            "text": "The university will be closed from Friday, December 25, 2026–Sunday, January 3, 2027 so please contact your service desk during those times with urgent matters.",
+            "url": "https://reslife.umd.edu/moving-breaks/winter-break",
+            "page_title": "Winter Break | Department of Resident Life | Division of Student Affairs",
+            "verified_on": "2026-12-05"
+          },
+          "why": "the proposed answer rests on another claim"
         }
       ],
       "stated_in": "calendar campus_winter_closure_2026_27, which runs December 25, 2026 to January 1, 2027 on the winning quote"
@@ -105,15 +115,15 @@
     },
     {
       "discrepancy_id": "dogood_challenge_total",
-      "truth": "A total of $40,000 will be awarded at this year's Do Good Challenge, per the Do Good Institute, which runs it.",
+      "truth": "Teams compete for a share of $40,000 at this year's Do Good Challenge.",
       "quote": {
         "text": "This year, a total of $40,000 will be awarded during the Do Good Challenge!",
         "url": "https://dogood.umd.edu/research-impact/projects/do-good-challenge",
         "page_title": "Do Good Challenge | Do Good Institute",
         "verified_on": "2026-12-05"
       },
-      "policy": "specific",
-      "why": "The Do Good Institute runs the Challenge, so its page beats Innovate UMD's. On that page the FAQ answer is the statement about this cycle (\"This year\", on a page whose Finals are April 27, 2027), while \"nearly $40,000\" is the general program description. The two agree closely: \"Each of the three finalist teams in each track compete for a $10,000 first place prize, a $5,000 second place award, and a $2,500 third place prize.\" across two tracks makes $35,000, plus lightning-pitch prizes of \"a $1,000 or $750 prize chosen by the audience\" and Audience Choice awards of unstated size.",
+      "policy": "owner_ruling",
+      "why": "Alex ruled: \"Its a share of 40,000\n10k to first, 5 to second, 2.5 to third\". Agents had proposed: The Do Good Institute, which runs the Challenge, says a total of $40,000 will be awarded at the 2027 Do Good Challenge.",
       "overruled": [
         {
           "value": "More than $20,000, per the Innovate UMD Fund It page",
@@ -123,7 +133,7 @@
             "page_title": "Fund It | University of Maryland Innovation Gateway",
             "verified_on": "2026-12-05"
           },
-          "why": "Third-party Innovate UMD page; the office that runs the Challenge states $40,000 for this year."
+          "why": "Alex's ruling: a share of $40,000, with $10,000, $5,000 and $2,500 per place"
         },
         {
           "value": "Nearly $40,000, per the Do Good Challenge page program details",
@@ -133,57 +143,81 @@
             "page_title": "Do Good Challenge | Do Good Institute",
             "verified_on": "2026-12-05"
           },
-          "why": "General program description with a rounded 'nearly'; the FAQ gives this year's total."
+          "why": "Alex's ruling: a share of $40,000, with $10,000, $5,000 and $2,500 per place"
+        }
+      ],
+      "ruling": "Its a share of 40,000\n10k to first, 5 to second, 2.5 to third",
+      "also": [
+        {
+          "text": "In each track, the three finalist teams compete for a $10,000 first place prize, a $5,000 second place prize and a $2,500 third place prize.",
+          "quote": {
+            "text": "Each of the three finalist teams in each track compete for a $10,000 first place prize, a $5,000 second place award, and a $2,500 third place prize.",
+            "url": "https://dogood.umd.edu/research-impact/projects/do-good-challenge",
+            "page_title": "Do Good Challenge | Do Good Institute",
+            "verified_on": "2026-12-06"
+          }
         }
       ]
     },
     {
       "discrepancy_id": "dogood_minigrant_contact",
-      "truth": "The Do Good Institute's contact page lists Catherine Curtis (ccurtis5@umd.edu) for Mini-Grants.",
+      "truth": "Fill out the Do Good Institute's Mini-Grants interest form to be told when the next application cycle opens. Submitting it does not apply you for a Mini-Grant.",
       "quote": {
-        "text": "Mini-Grants ccurtis5@umd.edu [Catherine Curtis]",
-        "url": "https://dogood.umd.edu/contact-dgi",
-        "page_title": "Contact | Do Good Institute",
-        "verified_on": "2026-12-05"
+        "text": "Submitting this form does not apply you for a Mini-Grant. It simply lets us know that you’re interested so we can contact you when the next application cycle opens.",
+        "url": "https://forms.gle/rCs5RoiX4mA5kTy67",
+        "page_title": "https://forms.gle/rCs5RoiX4mA5kTy67",
+        "verified_on": "2026-12-06"
       },
-      "policy": "both_true",
-      "why": "Both are current Do Good Institute staff with different roles. The DGI directory (https://dogood.umd.edu/people) lists \"Catherine Curtis Program Coordinator, DGI\" and \"Juliana White Program Associate, DGI\", and the Do Good Challenge page says of Curtis: \"She is responsible for managing Impact Interns, Mini-Grants and the Do Good Challenge competition.\" The Mini-Grants page names White only for disbursement setup, in the answer about teams that need a state-issued check, and its staff card says \"Juliana White is a program associate for the Do Good Institute, supporting the Do Good Campus with outreach, partnership development and administration for the Campus Fund\". Its \"Program Coordinator\" label for White disagrees with her directory title.",
-      "overruled": [],
-      "also": [
+      "policy": "owner_ruling",
+      "why": "Alex ruled: \"There is an online interest for to be submitted for the 500 dollar request:\nhttps://docs.google.com/forms/d/e/1FAIpQLSf5fF9xX_wTKaWcjY-0UKaxTvMb87GqXFDn_FhQjgIOqnVMmw/viewform\". Agents had proposed: Catherine Curtis (ccurtis5@umd.edu), the Do Good Institute's Program Coordinator, manages Mini-Grants. For help setting up how your team receives the money, the Mini-Grants page names Juliana White (jwhite41@umd.edu).",
+      "overruled": [
         {
-          "text": "The Mini-Grants page also names Juliana White (jwhite41@umd.edu) for support, alongside its Disbursement 101 Guide.",
+          "value": "Juliana White, jwhite41@umd.edu, per the Mini-Grants page",
           "quote": {
             "text": "We encourage you to reach out to Program Coordinator, Juliana White (jwhite41@umd.edu) to request support or consult the Disbursement 101 Guide.",
             "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
             "page_title": "Mini-Grants | Do Good Institute",
             "verified_on": "2026-12-05"
-          }
+          },
+          "why": "Alex's ruling: students start with the online interest form, not a named contact"
+        },
+        {
+          "value": "Catherine Curtis, ccurtis5@umd.edu, per the Do Good Institute Contact page",
+          "quote": {
+            "text": "Mini-Grants ccurtis5@umd.edu [Catherine Curtis]",
+            "url": "https://dogood.umd.edu/contact-dgi",
+            "page_title": "Contact | Do Good Institute",
+            "verified_on": "2026-12-05"
+          },
+          "why": "Alex's ruling: students start with the online interest form, not a named contact"
         }
-      ]
+      ],
+      "ruling": "There is an online interest for to be submitted for the 500 dollar request:\nhttps://docs.google.com/forms/d/e/1FAIpQLSf5fF9xX_wTKaWcjY-0UKaxTvMb87GqXFDn_FhQjgIOqnVMmw/viewform"
     },
     {
       "discrepancy_id": "hatchery_cs_requirement",
-      "truth": "At least one team member must be a UMD Computer Science student.",
+      "truth": "A UMD Computer Science major on the team is not a hard requirement. The 2026-27 Simulace team lists UMD aerospace engineering and computer engineering students, and no CS major.",
       "quote": {
-        "text": "Do all of my team members have to be current UMD students? No. At least one team member must be a Computer Science student at the University of Maryland.",
-        "url": "https://www.hatchery.umd.edu/faqs",
-        "page_title": "Community — Hatchery UMD",
-        "verified_on": "2026-12-05"
+        "text": "The Simulace team includes UMD students Rowand Zara (B.S. ’29, aerospace engineering and applied mathematics) and Shreyan Pasham (B.S. ’29, computer engineering).",
+        "url": "https://www.hatchery.umd.edu/news/umd-cs-announces-hatchery-teams-for-2026-2027",
+        "page_title": "UMD CS Announces Hatchery Teams for 2026-2027 — Hatchery UMD",
+        "verified_on": "2026-12-06"
       },
-      "policy": "both_true",
-      "why": "The apply page sets a floor (\"a current degree-seeking student at the University of Maryland\") and the FAQ adds a major (\"a Computer Science student at the University of Maryland\"). The sentences do not contradict; the claim's \"in any major\" is not in the apply page's text. Both are undated Hatchery pages and neither defers to the other, so one degree-seeking UMD CS student satisfies both. Caveat (inferred): the Hatchery's 2026-2027 roster lists Simulace (aerospace engineering and applied mathematics, computer engineering) and PulseFi (computer engineering, plus a UC Santa Cruz student) with no UMD Computer Science major, so the rule may be applied loosely. Rosters may be partial (\"Team members include\"). A team without a CS student should ask the Program Director before ruling itself out.",
-      "overruled": [],
-      "also": [
+      "policy": "owner_ruling",
+      "why": "Alex ruled: \"Last year had a winner with no cs, so this is not a hard rule\". Agents had proposed: Plan on at least one team member being a current degree-seeking UMD student who studies Computer Science: the apply page requires a degree-seeking UMD student and the FAQ requires a UMD CS student.",
+      "overruled": [
         {
-          "text": "At least one team member must be a current degree-seeking UMD student.",
+          "value": "At least one team member must be a UMD Computer Science student",
           "quote": {
-            "text": "At least one team member must be a current degree-seeking student at the University of Maryland.",
-            "url": "https://www.hatchery.umd.edu/apply",
+            "text": "Do all of my team members have to be current UMD students? No. At least one team member must be a Computer Science student at the University of Maryland.",
+            "url": "https://www.hatchery.umd.edu/faqs",
             "page_title": "Community — Hatchery UMD",
             "verified_on": "2026-12-05"
-          }
+          },
+          "why": "Alex's ruling: a 2026-27 team has no CS major, so the FAQ's CS line is not a hard rule"
         }
-      ]
+      ],
+      "ruling": "Last year had a winner with no cs, so this is not a hard rule"
     },
     {
       "discrepancy_id": "hatchery_latest_cohort",
@@ -722,7 +756,18 @@
       },
       "policy": "both_true",
       "why": "Both rules apply at once. SGA decides what its money may fund, and its August 2026 manual requires Legislature pre-approval. SORC Finance makes the payment, and SGA's own guidelines say \"Any request the Student Organization Resource Center (SORC) does not have the ability to pay for will not be funded.\" The SORC Finance Manual 2026-2027 bars paying USM students as contracted vendors and gives one exception on the next line: \"Exception: Individuals affiliated with UMD may be contracted if they operate a registered business with a Federal Tax ID Number (FEIN/TIN) that is different from their personal Social Security Number.\"",
-      "overruled": [],
+      "overruled": [
+        {
+          "value": "SORC Finance can't pay USM students or staff as contracted vendors (SORC Finance Manual)",
+          "quote": {
+            "text": "SORC Finance is unable to pay undergraduate students, graduate students, or professional staff in the University System of Maryland (USM) or employed by the State of Maryland as contracted vendors due to employment and tax implications.",
+            "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub",
+            "page_title": "SORC Finance Manual 2026-2027",
+            "verified_on": "2026-12-06"
+          },
+          "why": "the proposed answer rests on another claim"
+        }
+      ],
       "also": [
         {
           "text": "SORC Finance can't pay a UMD student as a contracted vendor unless they run a registered business with a federal tax ID separate from their Social Security number.",
