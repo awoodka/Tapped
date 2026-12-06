@@ -13,9 +13,9 @@ import { widgetHtml } from "./widget-html.ts";
 // ChatGPT keeps a widget's HTML by address, so a new widget needs a new address. The old
 // address keeps answering, with the new HTML, for any chat whose tool list still names it.
 // tests/widget-uri.test.ts fails when the widget source no longer matches this hash.
-export const WIDGET_URI = "ui://tapped/funding-path-v5.html";
-export const WIDGET_SOURCE_HASH = "37546d356e3c";
-const OLD_WIDGET_URIS = ["ui://tapped/funding-path-v2.html", "ui://tapped/funding-path-v3.html", "ui://tapped/funding-path-v4.html"];
+export const WIDGET_URI = "ui://tapped/funding-path-v6.html";
+export const WIDGET_SOURCE_HASH = "d75c1ed42e01";
+const OLD_WIDGET_URIS = ["ui://tapped/funding-path-v2.html", "ui://tapped/funding-path-v3.html", "ui://tapped/funding-path-v4.html", "ui://tapped/funding-path-v5.html"];
 
 // Which tool ran and how it ended, never what the builder typed: no items, amounts, questions or team facts.
 const trace = (tool: string, outcome: string) => console.log(`${new Date().toISOString()} ${tool} ${outcome}`);

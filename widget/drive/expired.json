@@ -1,0 +1,6 @@
+[
+  {"js": "document.querySelector('[data-act=confirm]').click()", "wait": 1500},
+  {"expect": "document.body.innerText.includes('This card has expired')"},
+  {"expect": "!!document.querySelector('[data-act=confirm]')"},
+  {"expect": "document.body.dataset.layout !== 'wide' && !document.querySelector('.total')"}
+]

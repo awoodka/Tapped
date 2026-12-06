@@ -14,6 +14,7 @@ import { widgetHtml } from "./widget-html.ts";
 //   {"wait": ms}       pauses
 // Env: MCP_URL (default :3001), PREVIEW_WIDTH, PREVIEW_HEIGHT, TAPPED_THEME (dark|light),
 // TAPPED_DISPLAY (JSON, a partial of the widget's display record, e.g. {"canFullscreen":false}).
+// DRIVE_KEEP_TOKEN=1 keeps the fixture's own confirm key, which this server rejects, to test an expired card.
 const CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome";
 const [outDir, fixture, scriptFile] = process.argv.slice(2);
 const mcp = process.env.MCP_URL ?? "http://localhost:3001/mcp";
@@ -27,7 +28,7 @@ const fixtureFile = fixture.endsWith(".json") ? fixture : new URL(`../widget/pre
 const captured = JSON.parse(readFileSync(fixtureFile, "utf8"));
 // A confirm token is signed by the server process that issued it, so a fixture captured on another
 // run cannot confirm here. Ask this server for a fresh one for the same costs.
-if (captured.structuredContent.stage === "confirm") {
+if (captured.structuredContent.stage === "confirm" && !process.env.DRIVE_KEEP_TOKEN) {
   const { costs, team } = captured._meta;
   const fresh = await rpc("tools/call", { name: "plan_funding", arguments: { costs, team, as_of: captured.structuredContent.as_of } });
   captured._meta.confirm_token = fresh._meta.confirm_token;

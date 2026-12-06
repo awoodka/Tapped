@@ -538,6 +538,11 @@ async function runPlan(draft: Draft) {
       confirm_token: state.meta.confirm_token,
     });
     const next = fromResult(result, carry);
+    // The server sends Confirm back when it no longer accepts this card's key: it restarted, or the card is over 2 hours old.
+    if (next.kind === "confirm") {
+      set({ ...state, busy: false, error: "This card has expired, so Tapped can't check these costs. Send your costs again in a new message to get a fresh card." });
+      return;
+    }
     set(next);
     if (next.kind === "path") tellModel(next);
   } catch (error) {
