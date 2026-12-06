@@ -84,6 +84,7 @@ for (const id of rulingById.keys()) if (!ruledOn.has(id)) throw new Error(`alex-
 type FactEdit = { text: string } | `drop: ${string}`;
 interface ResourceReview { keep?: string; drop?: string; summary?: string; facts?: Record<string, FactEdit>; add?: ResourceFile["facts"] }
 const review = json<Record<string, ResourceReview>>(join(HERE, "resources-review.json"));
+const { locations } = json<{ locations: Record<string, NonNullable<Resource["location"]>> }>(join(HERE, "locations.json"));
 const resources: Resource[] = [];
 const droppedResources: string[] = [];
 for (const file of files("resources")) {
@@ -98,8 +99,9 @@ for (const file of files("resources")) {
     if (typeof edit === "string") continue;
     facts.push({ text: edit?.text ?? f.text, quote: await quote(f.quote.text, f.quote.url, `resource ${r.id}`) });
   }
-  resources.push({ id: r.id, name: r.name, office: r.office, categories: r.categories, price: r.price, summary: rv.summary ?? r.summary, facts, url: r.url });
+  resources.push({ id: r.id, name: r.name, office: r.office, categories: r.categories, price: r.price, summary: rv.summary ?? r.summary, facts, url: r.url, ...(locations[r.id] ? { location: locations[r.id] } : {}) });
 }
+for (const id of Object.keys(locations)) if (!resources.some((r) => r.id === id)) throw new Error(`locations.json places ${id}, which is not a kept resource`);
 for (const id of Object.keys(review)) if (id !== "_about" && !resources.some((r) => r.id === id) && !droppedResources.includes(id)) throw new Error(`resources-review.json names ${id}, which has no resource file`);
 
 writeFileSync(`${OUT}.json`, JSON.stringify({ resolutions, resources } satisfies Fragment, null, 2) + "\n");

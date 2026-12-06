@@ -151,6 +151,14 @@ for (const r of loadOptional<Resource>("resources.json")) {
   for (const c of r.categories) if (!categoryIds.has(c)) fail(where, `unknown category ${c}`);
   if (!r.facts.length) fail(where, "needs at least one quoted fact");
   r.facts.forEach((f, i) => checkQuote(`${where} fact ${i + 1}`, f.quote));
+  if (r.location) {
+    const { place, lat, lon, source_url } = r.location;
+    if (!(lat > 38.98 && lat < 39.0 && lon > -76.96 && lon < -76.93)) fail(where, `location ${lat},${lon} is off the College Park campus`);
+    if (!source_url.startsWith("https://www.openstreetmap.org/")) fail(where, "location source_url must be the OpenStreetMap page the coordinates came from");
+    const quoted = r.facts.map((f) => f.quote.text).join(" ");
+    const marks = place.match(/\d+/g) ?? place.match(/\b[A-Z][A-Za-z]{3,}\b/g) ?? [];
+    for (const m of marks) if (!quoted.includes(m)) fail(where, `location place "${place}": "${m}" is not in any of its quotes`);
+  }
 }
 for (const r of loadOptional<SourceResolution & { topic: string }>("resolutions.json")) {
   const where = `resolution ${r.discrepancy_id}`;

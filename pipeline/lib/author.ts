@@ -20,6 +20,8 @@ export interface Resource {
   summary: string;
   facts: { text: string; quote: Quote }[];
   url: string;
+  // A physical campus place: the building and room its facts quote, at the building's OpenStreetMap centroid.
+  location?: { place: string; lat: number; lon: number; source_url: string };
 }
 
 // How a disagreement between official sources was settled. Tapped states `truth` as a condition on the fund and drops the
