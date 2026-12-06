@@ -178,5 +178,14 @@
     "email": "sorcfinance@umd.edu",
     "url": "https://stamp.umd.edu/get_involved/student_org_resource_center_sorc/sorc_finance",
     "fund_ids": []
+  },
+  {
+    "id": "solo_founders",
+    "name": "Solo Grants, a Solo Founders program",
+    "email": "kai@solofounders.com",
+    "url": "https://sologrants.com/",
+    "fund_ids": [
+      "solo_grants"
+    ]
   }
 ]

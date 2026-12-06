@@ -367,6 +367,16 @@ Not encoded, on purpose:
 - Food is funded only when "essential to the mission statement and purpose of that group" (9A). Tapped has no team fact for that, so food stays unknown with a note on the caps.
 - `lead_time_days` counts from the fund's next deadline since request 1 was accepted on 2026-12-05, which matches SGA rule 1B. Before that it counted from `as_of`, which could give false greens.
 
+## Solo Grant (`solo_grants`)
+
+Solo Grants is run outside UMD by Solo Founders, so the fund has `level: "external"`. It is listed on main. The encoded version, with rules and test cases, waits on branch `solo-grants-encoded` for request 5, which keeps outside funds from taking a UMD fund's verdict.
+
+| Read on | Page | What we took | Problems |
+| --- | --- | --- | --- |
+| 2026-12-05 | [Solo Grant — $100–$1,000 \| Solo Grants Guide](https://sologrants.com/guide/solo-grant) | Amount $100 to $1,000: `We cut a belief check — $100 to $1,000 — for the parts, compute, and materials that turn a passion project into the first version that works.` Rolling, so no calendar entries: `DeadlineRolling` and `Process: rolling applications, 15-minute interview`. Payout: `on average, about ten days from application to funded; money wired the same week we say yes.` Exclusion: `Not salaries, runway, pitch decks, a nicer logo, conference travel, or "market research." Parts, not payroll.` Office email: `Inquiries: kai@solofounders.com`. | The page says "Last updated: January 28, 2025". The home page, read the same night, repeats the amount and terms. |
+| 2026-12-05 | [Solo Grants — Microgrants for solo builders](https://sologrants.com/) | Who it is for: `One person building a real thing. Hardware, software, research, a creative project, it doesn’t matter, and it doesn’t have to become a business.` Uses: `Whatever moves the build forward. Parts, compute, PCBs, materials, reagents, or the one tool that finally finishes the prototype.` Terms: `There’s no accelerator to join, no reporting, no board seat, no repayment.` Budget: `You tell us the number by sending a budget, a short list of what the money buys: parts, compute, PCBs, materials, whatever it is.` Need: `We take real life into account: work status, dependents, what you have coming in.` | "One person" is not encoded as a team-size rule, because the same page shows a funded build by "Four volleyball-obsessed engineering students". Neither page says whether it pays for parts already bought, so no `already_purchased` rule. "Conference travel" is excluded on the guide page, but the `travel` category is wider, so travel stays unjudged rather than red. |
+| 2026-12-05 | https://sologrants.com/faq | Nothing. | BLOCKED: HTTP 404. The FAQ is a section of the home page. |
+
 ## Terp Startup Accelerator (`terp_startup_accelerator`)
 
 | Read on | Page | What we took | Problems |

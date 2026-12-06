@@ -736,6 +736,69 @@
     "verified_on": "2026-12-05"
   },
   {
+    "id": "solo_grants",
+    "name": "Solo Grant",
+    "office_id": "solo_founders",
+    "level": "external",
+    "kind": "grant",
+    "status": "listed",
+    "listed_reason": "From outside UMD: one person applies with a budget and can get $100 to $1,000 for a build's parts, compute and materials, with no equity.",
+    "amount_min": 100,
+    "amount_max": 1000,
+    "takes_equity": false,
+    "summary": "A Solo Founders microgrant of $100 to $1,000 that one person applies for, to buy the parts, compute and materials for a build.",
+    "url": "https://sologrants.com/guide/solo-grant",
+    "payout": {
+      "method": "Wire transfer",
+      "prerequisites": [],
+      "quote": {
+        "text": "on average, about ten days from application to funded; money wired the same week we say yes.",
+        "url": "https://sologrants.com/guide/solo-grant",
+        "page_title": "Solo Grant — $100–$1,000 | Solo Grants Guide",
+        "verified_on": "2026-12-05"
+      }
+    },
+    "strings_attached": [
+      {
+        "text": "No equity, no repayment and no reporting.",
+        "quote": {
+          "text": "There’s no accelerator to join, no reporting, no board seat, no repayment.",
+          "url": "https://sologrants.com/",
+          "page_title": "Solo Grants — Microgrants for solo builders",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "You apply with a budget of what the money will buy.",
+        "quote": {
+          "text": "You tell us the number by sending a budget, a short list of what the money buys: parts, compute, PCBs, materials, whatever it is.",
+          "url": "https://sologrants.com/",
+          "page_title": "Solo Grants — Microgrants for solo builders",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "It weighs need: work status, dependents and income.",
+        "quote": {
+          "text": "We take real life into account: work status, dependents, what you have coming in.",
+          "url": "https://sologrants.com/",
+          "page_title": "Solo Grants — Microgrants for solo builders",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "For one person's build, whether hardware, software, research or a creative project.",
+        "quote": {
+          "text": "One person building a real thing. Hardware, software, research, a creative project, it doesn’t matter, and it doesn’t have to become a business.",
+          "url": "https://sologrants.com/",
+          "page_title": "Solo Grants — Microgrants for solo builders",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ],
+    "verified_on": "2026-12-05"
+  },
+  {
     "id": "terp_startup_accelerator",
     "name": "Terp Startup Accelerator",
     "office_id": "dingman",

@@ -51,3 +51,31 @@ kind: "window_opens" | "window_closes" | "deadline" | "cutoff" | "closure" | "ro
 **Proposed change.** Before step 2, run step 3 over the rules whose inputs are all present. If one of them fails the cost, the verdict is fail. Otherwise continue with step 2 as written. This is safe because a fail can't be undone by filling in more facts. An `excludes` rule that is true, or a `requires` rule that is false, stays that way whatever the missing inputs turn out to be. It can't produce a green.
 
 **Until then.** The engine follows the contract as written. The demo cart should give the bought item a `needed_by` date so the red line shows.
+
+## 5. Judge funds from outside UMD apart from UMD funds
+
+- **From:** data agent, 2026-12-05
+- **Status:** open. Alex asked for Solo Grants to be added and kept "distinct from other funding options". The data is ready on branch `solo-grants-encoded`.
+
+**What Alex asked for.** Solo Grants is a $100 to $1,000 microgrant that one person applies for, from outside UMD. Alex wants it in Tapped, kept apart from the UMD funds.
+
+**The gap.** `plan` gives each line to the first encoded fund that passes. A rolling fund passes wherever no dated fund does. Measured with the product's own `plan` on `docs/demo/cart.json`, with the encoded Solo Grants added:
+
+| Line | Main today | With encoded Solo Grants |
+| --- | --- | --- |
+| Motor driver boards x4, already bought, as of 2026-12-05 | fail, SGA | pass, Solo Grant |
+| Sensors and enclosure, as of 2027-02-15 | fail, SGA | pass, Solo Grant |
+| `total_covered`, as of 2026-12-05 | $548 | $760 |
+
+The first row also says something the page never says, that Solo Grants pays for parts already bought.
+
+**Proposed change.** No type change, because `Fund.level` already records who runs the money.
+
+1. A line's verdict, `total_covered`, `do_this_first` and the caps come only from encoded funds with `level: "umd"`, as today.
+2. Encoded funds with any other level are judged per line in a second pass. Each one that passes is added to the line as an outside option, for example `outside: [{ fund_id, fund_name, rule_id, quote, amount_min, amount_max }]`. An outside option never sets the line's verdict and is never counted in the totals.
+3. The widget shows outside options apart from the verdict, as money from outside UMD that a student applies for personally.
+4. Recommended: show outside options only on costs not yet bought. The Solo Grants application is "a budget, a short list of what the money buys", which looks forward. The page never states it as a rule, though, so the data has no `already_purchased` exclusion.
+
+**Reference engine.** `pipeline/lib/verdict.ts` judges one fund against one cost, and that doesn't change. `pipeline/validate` needs no change.
+
+**Until then.** Solo Grants is `listed` on main, so it is shown and never judged. Merging `solo-grants-encoded` before this engine change would turn the demo's red line green.
