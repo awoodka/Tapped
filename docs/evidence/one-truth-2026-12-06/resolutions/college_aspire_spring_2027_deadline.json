@@ -1,0 +1,16 @@
+{
+  "discrepancy_id": "college_aspire_spring_2027_deadline",
+  "truth": "ASPIRE Spring 2027 applications are due at 4:00 p.m. on February 10, 2027.",
+  "winner": {
+    "claim": 0
+  },
+  "policy": "conservative",
+  "why": "Both statements are on the same undated ASPIRE page, and neither defers to a rules document. The application forms, revised September 2026 and July 2026, give no deadline. The page names February 10 twice, in its header 'Spring 2027 applications are due 2/10' and on the submission card. Its deadlines table still says 'To be confirmed'. A stated deadline is the safer plan because the placeholder gives no date to plan on. The card's 'Fall 2026' label is a leftover, and its deadline line names Spring 2027.",
+  "overruled": [
+    {
+      "claim": 1,
+      "why": "a placeholder with no date; planning on it risks missing February 10"
+    }
+  ],
+  "data_changes": []
+}

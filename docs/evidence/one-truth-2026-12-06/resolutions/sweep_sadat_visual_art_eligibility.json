@@ -1,0 +1,16 @@
+{
+  "discrepancy_id": "sweep_sadat_visual_art_eligibility",
+  "truth": "For 2027 Sadat visual art you must be a declared Studio Art or Immersive Media Design major, or currently enrolled in a Department of Art course. A minor in those programs qualifies only while taking such a course.",
+  "winner": {
+    "claim": 0
+  },
+  "policy": "governing_document",
+  "why": "Both come from Arts for All for the 2027 cycle. The competition page is the call for entries and lists what visual art entrants 'must' be. The Intent to Submit form is the Step 1 sign-up that page links, and its checkbox list restates eligibility more loosely, adding minors and any studio art course in 2026-27. No other rules document exists, and the Step 2 form needs a UMD login. The page governs, and its rule is also the stricter one.",
+  "overruled": [
+    {
+      "claim": 1,
+      "why": "the sign-up form's checkbox list is looser than the call's 'must' list; a minor who relies on it could enter and be ruled ineligible"
+    }
+  ],
+  "data_changes": []
+}

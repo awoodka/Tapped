@@ -1,0 +1,16 @@
+{
+  "discrepancy_id": "sweep_fearless_founders_cohort_size",
+  "truth": "New Venture Practicum accepts about 25 students a class, per the Dingman-Lamone Center's Fall 2026 interest form.",
+  "winner": {
+    "claim": 1
+  },
+  "policy": "newer",
+  "why": "The interest form is dated for the latest cycle (Fall 2026) and says about 25; the practicum page is undated and says about 20. The registrar agrees with the form: Testudo's Fall 2026 BMGT468R section 0101 (Le-Marie Thompson) shows 25 total seats. The form's \"each semester\" is left out of the truth because Testudo lists the course only in fall (see sweep_fearless_founders_practicum_term).",
+  "overruled": [
+    {
+      "claim": 0,
+      "why": "undated, and lower than both the Fall 2026 form and Testudo's 25 seats"
+    }
+  ],
+  "data_changes": []
+}

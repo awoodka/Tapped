@@ -1,0 +1,16 @@
+{
+  "discrepancy_id": "sweep_pitch_dingman_plan_horizon",
+  "truth": "For 2026-27, the official Rules Overview asks your pitch's plan moving forward to say how you will use the prize money and your targets for the next six months.",
+  "winner": {
+    "claim": 0
+  },
+  "policy": "referenced_document",
+  "why": "The competition page lists \"milestones for the next three months\" but sends readers to \"the full Rules, Eligibility and Judging Rubrics\", and the Rules Overview PDC 2026-27 asks for \"targets for the next six months\". Both present it as a topic to consider, not a scored rule. The 2026-27 Pitch Components deck (go.umd.edu/pitchcomponents) asks only for \"milestones you will hit with this funding\", so it does not change the answer. A six-month plan also covers the first three months.",
+  "overruled": [
+    {
+      "claim": 1,
+      "why": "summary page that defers to the Rules Overview for full rules"
+    }
+  ],
+  "data_changes": []
+}

@@ -1,0 +1,16 @@
+{
+  "discrepancy_id": "hatchery_latest_cohort",
+  "truth": "The most recent Hatchery cohort is the five teams selected for the 2026-2027 academic year; the About page's Fall 2025 line is out of date.",
+  "winner": {
+    "claim": 1
+  },
+  "policy": "newer",
+  "why": "The announcement and the 2026-2027 roster page are dated for the current cycle; the About page is undated and says \"Application rounds for 2025-2026 is now closed\". Tapped's listed_reason (\"Closed until fall 2027; the 2026 cohort was announced Oct 9.\") already agrees, so nothing changes.",
+  "overruled": [
+    {
+      "claim": 0,
+      "why": "undated and a cycle behind"
+    }
+  ],
+  "data_changes": []
+}

@@ -24,7 +24,7 @@ export interface Resource {
 
 // How a disagreement between official sources was settled. Tapped states `truth` as a condition on the fund and drops the
 // discrepancy; the overruled claims stay in data/resolutions.json for audit only. Policy order: docs/evidence/one-truth-2026-12-06/scripts/RESOLVE.md.
-export type ResolutionPolicy = "referenced_document" | "governing_document" | "newer" | "own_office" | "specific" | "conservative" | "both_true";
+export type ResolutionPolicy = "referenced_document" | "governing_document" | "newer" | "own_office" | "specific" | "conservative" | "both_true" | "owner_ruling";
 export interface Resolution {
   discrepancy_id: string;
   truth: string;
@@ -32,6 +32,12 @@ export interface Resolution {
   policy: ResolutionPolicy;
   why: string;
   overruled: { value: string; quote: Quote; why: string }[];
+  // A second condition when the truth rests on two quotes (both claims hold at once).
+  also?: { text: string; quote: Quote }[];
+  // Alex's own words when he ruled differently from the proposal (policy owner_ruling).
+  ruling?: string;
+  // Where Tapped already states the truth (a rule, a field, a calendar entry), so the build adds no condition.
+  stated_in?: string;
 }
 
 // Conditions for a fund defined in another fragment, appended to its strings_attached by the build.

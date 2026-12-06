@@ -1,0 +1,33 @@
+{
+  "discrepancy_id": "sga_yearly_cap",
+  "truth": "For 2026-27, plan on SGA giving one group at most $50,000 in total for the year.",
+  "winner": {
+    "claim": 2
+  },
+  "policy": "conservative",
+  "why": "The Finance Manual Support Document (undated) loses to SGA's Manual for the Funding Process (\"Revised: August 2026\"), which SGA Finance's Funding Process page calls the source of \"all Discretionary Guidelines and funding caps the Committee utilizes\". That manual states both figures: $50,000.00 in its cap table and \"Groups are Capped at receiving $60,000 per academic year.\" in its Discretionary Guidelines. It calls the table \"a quick summary of applicable caps\" but titles it \"DG Master Document\", and no SGA page or current bylaw says which figure governs. Nothing separates them, so the smaller amount is the safer plan. Inference, not stated by any source: the $60,000 sentence matches the older support document word for word, \"Groups are Capped at receiving $60,000 per academic year. (2Z)\", while the $50,000 row sits in the new table beside new per-category yearly caps, which suggests $50,000 is the newer number.",
+  "overruled": [
+    {
+      "claim": 0,
+      "why": "Undated support document that predates the August 2026 manual."
+    },
+    {
+      "claim": 1,
+      "why": "The same manual also states $50,000 and does not say which governs. Planning on the larger cap risks a budget SGA cuts."
+    }
+  ],
+  "data_changes": [
+    {
+      "file": "data/funds.json",
+      "id": "sga_funding",
+      "field": "amount_max",
+      "old_value": null,
+      "new_value": 50000,
+      "quote": {
+        "text": "Total Funding for Year per Org To ensure funding does not run out prior to the end of the year, this cap needs to be in place $50,000.00",
+        "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/mobilebasic"
+      },
+      "note": "AUTHORING.md requires an evidence entry backing amount_max; use this quote."
+    }
+  ]
+}

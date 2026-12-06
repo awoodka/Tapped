@@ -171,7 +171,7 @@
         [
           "proposals",
           20,
-          "SGR can stay in your SORC account from year to year, up to three years. An account inactive for three years is closed."
+          "SGR can stay in your SORC account from year to year, up to three years. An account inactive for three years is closed, and any SGR left in it is transferred to the University."
         ]
       ],
       "claims": [
@@ -294,6 +294,13 @@
       "index": 18,
       "statement": "GSG's Budget and Finance Committee gives its decision within seven calendar days of the original submission (2018 bylaws).",
       "why": "the 5% threshold is not in this quote"
+    },
+    {
+      "set": "proposals",
+      "fund_id": "sorc_self_generated_revenue",
+      "index": 17,
+      "statement": "SGR can't buy hazardous or regulated materials, computers, subscription services, or perishable items, including food that needs refrigeration.",
+      "why": "one-truth resolution sga_sorc_computers: SORC's 2026-27 manual prohibits computers"
     }
   ]
 }

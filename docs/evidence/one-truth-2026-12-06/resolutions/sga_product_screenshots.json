@@ -1,0 +1,16 @@
+{
+  "discrepancy_id": "sga_product_screenshots",
+  "truth": "SGA does not accept screenshots as documentation. Save the webpage as a PDF and submit that instead.",
+  "winner": {
+    "claim": 1
+  },
+  "policy": "governing_document",
+  "why": "SGA's Manual for the Funding Process (\"Revised: August 2026\"), which governs SGA funding, says \"Screenshots are no longer accepted. Instead, you must submit a PDF of the webpage that includes: email info, webpage, document, invoice, quote, or estimate authored by the product provider and a direct URL to the product (when available).\" The FAQ says the same. The Finance Manual Support Document that allows uncropped screenshots is undated and predates the August 2026 manual, which now governs; the manual's own leftover line allowing screenshots is overridden by its \"no longer accepted\" line.",
+  "overruled": [
+    {
+      "claim": 0,
+      "why": "Undated support document superseded by the August 2026 manual, which says screenshots are no longer accepted."
+    }
+  ],
+  "data_changes": []
+}

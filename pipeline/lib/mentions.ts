@@ -7,7 +7,7 @@ const appears = (text: string, forms: string[]) =>
   forms.some((s) => new RegExp(`(?<![\\d,.])${escape(s)}(?![\\d]|[,.]\\d)`, "i").test(normalize(text)));
 
 export function mentionsAmount(text: string, n: number): boolean {
-  const forms = [n.toLocaleString("en-US"), String(n)];
+  const forms = [n.toLocaleString("en-US"), String(n), `${n.toLocaleString("en-US")}.00`];
   if (n >= 1000 && n % 1000 === 0) forms.push(`${n / 1000}K`);
   if (n >= 1_000_000 && n % 100_000 === 0) forms.push(`${n / 1_000_000}M`, `${n / 1_000_000} million`);
   return appears(text, forms);

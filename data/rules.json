@@ -80,6 +80,7 @@
       "categories": [
         "equipment",
         "computer_device",
+        "data_device",
         "hosting_cloud",
         "prototyping_fabrication",
         "three_d_printing",
@@ -111,24 +112,6 @@
       "text": "Through generous gifts from Carly Fiorina and Kevin Plank, the Dingman Center has the ability to provide ad-hoc seed funding for University of Maryland startups.",
       "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
       "page_title": "Dingman-Lamone Center Resources & Giving | Robert H. Smith School of Business",
-      "verified_on": "2026-12-05"
-    }
-  },
-  {
-    "id": "pitch_prize_pool_conflicting",
-    "fund_id": "pitch_dingman",
-    "effect": "covers",
-    "condition": {
-      "type": "team_fact",
-      "fact": "enrolled_umd",
-      "equals": true
-    },
-    "message": "UMD pages disagree on Pitch Dingman's total prize pool, from $30,000 to over $170,000. Prize money only comes if you win.",
-    "confidence": "conflicting",
-    "quote": {
-      "text": "Students compete for their share of a prize pool over $100,000 in cash prizes, as well as exclusive mentoring, software, and more.",
-      "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition",
-      "page_title": "Pitch Dingman Competition | Robert H. Smith School of Business",
       "verified_on": "2026-12-05"
     }
   },
@@ -331,15 +314,16 @@
     "condition": {
       "type": "category_in",
       "categories": [
-        "software_subscription"
+        "software_subscription",
+        "hosting_cloud"
       ]
     },
-    "message": "SGA does not fund online software or subscriptions that need an account managed by SORC.",
+    "message": "SGA does not fund online software or subscription services that need their own account managed by SORC. Cloud hosting and API credits are online services with their own account.",
     "confidence": "confirmed",
     "quote": {
-      "text": "Online software and subscription services that require a separate account and management by SORC are not funded. (2M-ii)",
-      "url": "https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf",
-      "page_title": "Finance Manual Support Document",
+      "text": "Online software and subscription services require a separate account and management by SORC are not funded.",
+      "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/mobilebasic",
+      "page_title": "Manual: SGA Funding Process",
       "verified_on": "2026-12-05"
     }
   },
@@ -372,7 +356,8 @@
       "categories": [
         "hardware_parts",
         "equipment",
-        "computer_device"
+        "computer_device",
+        "data_device"
       ]
     },
     "message": "Physical items are capped at $80 per undergraduate member of the group on TerpLink.",
@@ -385,16 +370,35 @@
     }
   },
   {
-    "id": "sga_note_computers",
+    "id": "sga_no_computers",
     "fund_id": "sga_funding",
-    "effect": "notes",
+    "effect": "excludes",
     "condition": {
       "type": "category_in",
       "categories": [
         "computer_device"
       ]
     },
-    "message": "SORC's pages disagree on computers. Its 2026-27 manual lists them as prohibited, but its purchase page says devices that store data may be approved with extra time. Ask SORC Finance before you request one.",
+    "message": "SORC Finance won't buy computers for a student group, with SGA money or SGR. Its 2026-27 manual lists them as prohibited and allows no exceptions.",
+    "confidence": "confirmed",
+    "quote": {
+      "text": "Certain types of purchases cannot be made with state funds, and SORC Finance cannot grant exceptions to purchase these items regardless of the funding source. Additionally, SORC will not purchase any items that are considered hazardous or regulated materials. If there are any essential items required for your student organization that fall under the aforementioned category, please consult with the sponsoring department for further guidance and potential alternative solutions. Prohibited items include and are not limited to: Alcohol/Marijuana Tobacco products Gift cards Donations to charitable organizations Hazardous materials Regulated materials Computers",
+      "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub",
+      "page_title": "SORC Finance Manual 2026-2027",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "sga_note_data_devices",
+    "fund_id": "sga_funding",
+    "effect": "notes",
+    "condition": {
+      "type": "category_in",
+      "categories": [
+        "data_device"
+      ]
+    },
+    "message": "Subject to SORC approval. SORC's 2026-27 manual bans computers with no exceptions, and its purchase page groups any device that stores data with computers. No source says whether a device like this counts, so ask SORC Finance before you request it.",
     "confidence": "confirmed",
     "quote": {
       "text": "Additionally, certain types of purchases are subject to additional restrictions and may require extra time to be processed by SORC Finance if they are approved: Computers and any device that stores data",
@@ -412,7 +416,8 @@
       "categories": [
         "hardware_parts",
         "equipment",
-        "computer_device"
+        "computer_device",
+        "data_device"
       ]
     },
     "message": "After SGA approves the money, submit a SORC purchase request at least 10 business days before you need the item.",

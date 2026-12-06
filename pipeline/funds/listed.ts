@@ -199,7 +199,7 @@ export default {
       status: "listed",
       listed_reason: "Funds campus sustainability projects that meet the Fund's criteria.",
       takes_equity: false,
-      summary: "Student-fee grants for UMD projects that promote sustainability, with grants over $2,000 and mini-grants under $2,000.",
+      summary: "Student-fee grants for UMD projects that promote sustainability, with grants over $2,000 and mini-grants of $2,000 or less.",
       url: "https://sustainability.umd.edu/sustainability-fund",
       strings_attached: [
         {
@@ -211,8 +211,8 @@ export default {
           quote: SUSTAINABILITY_GRANTS_NOW("Campus Affiliation - Only UMD students, staff members, and/or faculty members can propose projects. Individual students or student organizations proposing a project must include the name and contact information for a faculty or staff sponsor/advisor who is committed to advising throughout the project implementation. All proposers must include the name and contact information for a business officer who will oversee the use of funds for the project."),
         },
         {
-          text: "A request must be at least $2,000. Smaller requests go to the Sustainability Mini Grant from the SGA Sustainability Committee.",
-          quote: SUSTAINABILITY_GRANTS_NOW("Minimum Request - The proposer requests no less than $2,000 and no more than the total amount available in the Sustainability Fund. Proposers seeking less than $2,000 can request a Sustainability Mini Grant from the Student Government Association’s Sustainability Committee."),
+          text: "A request must be at least $2,001. Requests of $2,000 or less go to the Sustainability Mini-Grant.",
+          quote: SUSTAINABILITY_GRANTS_NOW("The minimum grant request is $2,001 for fund grants. If you would like to request less than that amount, apply for a Sustainability Mini-Grant."),
         },
       ],
       verified_on: ON,

@@ -1,0 +1,39 @@
+{
+  "discrepancy_id": "listed_sustainability_grant_boundary",
+  "truth": "Ask the Sustainability Mini-Grant for $2,000 or less. Requests of $2,001 or more go to the University Sustainability Fund.",
+  "winner": {
+    "quote": {
+      "text": "Maximum Request - The proposer requests no more than $2,000. Proposers seeking $2,001+ can submit an application to the Sustainability Fund.",
+      "url": "https://docs.google.com/document/d/1E2z03IsUgcIByBC9382CDTJfECMy4igJukQ-B0vqlPU/export?format=txt"
+    }
+  },
+  "policy": "governing_document",
+  "why": "The Mini-Grant Proposal Guidelines, the rules document the Mini-Grant page links, cap a Mini-Grant at $2,000 and send $2,001 and up to the Fund. The Fund side agrees. Its current grant proposal form says 'minimum grant = $2,001', and its grants page says 'The minimum grant request is $2,001 for fund grants.' SustainableUMD's grants hub also lists Mini-Grants as '$2,000 or less'. The $2,000 Fund minimum survives only in a criteria paragraph carried over from the Fund's 2024 form.",
+  "overruled": [
+    {
+      "claim": 0,
+      "why": "agrees, but it is the Mini-Grant page summary and names only the Mini-Grant side; the guidelines it links also set the $2,001 Fund floor"
+    },
+    {
+      "claim": 1,
+      "why": "criteria text carried over from the 2024 Fund form; the Fund's current form and page set the minimum at $2,001, so a $2,000 request belongs to the Mini-Grant"
+    },
+    {
+      "claim": 2,
+      "why": "third-party Innovation Gateway summary that leaves exactly $2,000 with no program; the Mini-Grant guidelines cover $2,000 itself"
+    }
+  ],
+  "data_changes": [
+    {
+      "file": "data/funds.json",
+      "id": "umd_sustainability_fund",
+      "field": "summary",
+      "old_value": "Student-fee grants for UMD projects that promote sustainability, with grants over $2,000 and mini-grants under $2,000.",
+      "new_value": "Student-fee grants for UMD projects that promote sustainability, with grants over $2,000 and mini-grants of $2,000 or less.",
+      "quote": {
+        "text": "Maximum Request - The proposer requests no more than $2,000. Proposers seeking $2,001+ can submit an application to the Sustainability Fund.",
+        "url": "https://docs.google.com/document/d/1E2z03IsUgcIByBC9382CDTJfECMy4igJukQ-B0vqlPU/export?format=txt"
+      }
+    }
+  ]
+}

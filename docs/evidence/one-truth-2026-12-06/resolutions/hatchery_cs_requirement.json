@@ -1,0 +1,35 @@
+{
+  "discrepancy_id": "hatchery_cs_requirement",
+  "truth": "Plan on at least one team member being a current degree-seeking UMD student who studies Computer Science: the apply page requires a degree-seeking UMD student and the FAQ requires a UMD CS student.",
+  "winner": {
+    "claim": 0
+  },
+  "policy": "both_true",
+  "why": "The apply page sets a floor (\"a current degree-seeking student at the University of Maryland\") and the FAQ adds a major (\"a Computer Science student at the University of Maryland\"). The sentences do not contradict; the claim's \"in any major\" is not in the apply page's text. Both are undated Hatchery pages and neither defers to the other, so one degree-seeking UMD CS student satisfies both. Caveat (inferred): the Hatchery's 2026-2027 roster lists Simulace (aerospace engineering and applied mathematics, computer engineering) and PulseFi (computer engineering, plus a UC Santa Cruz student) with no UMD Computer Science major, so the rule may be applied loosely. Rosters may be partial (\"Team members include\"). A team without a CS student should ask the Program Director before ruling itself out.",
+  "overruled": [],
+  "data_changes": [
+    {
+      "file": "data/funds.json",
+      "source": "pipeline/funds/sweep_2026_12_06.json (beside hatchery's degree-seeking string)",
+      "id": "hatchery",
+      "field": "strings_attached",
+      "action": "add",
+      "new_value": {
+        "text": "At least one team member must be a UMD Computer Science student.",
+        "quote": {
+          "text": "Do all of my team members have to be current UMD students? No. At least one team member must be a Computer Science student at the University of Maryland.",
+          "url": "https://www.hatchery.umd.edu/faqs",
+          "page_title": "Community — Hatchery UMD",
+          "verified_on": "2026-12-06"
+        }
+      },
+      "quote": {
+        "text": "Do all of my team members have to be current UMD students? No. At least one team member must be a Computer Science student at the University of Maryland.",
+        "url": "https://www.hatchery.umd.edu/faqs",
+        "page_title": "Community — Hatchery UMD",
+        "verified_on": "2026-12-06"
+      },
+      "why": "The record's only eligibility string says a current degree-seeking UMD student, which read alone implies any major."
+    }
+  ]
+}

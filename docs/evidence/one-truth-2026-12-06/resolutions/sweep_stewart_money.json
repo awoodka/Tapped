@@ -1,0 +1,16 @@
+{
+  "discrepancy_id": "sweep_stewart_money",
+  "truth": "The Stewart and Dugal fellowships pay a stipend of up to $5,000 in place of a salary from the startup. Plan on it as your summer pay, not as a match on top of startup pay.",
+  "winner": {
+    "claim": 1
+  },
+  "policy": "specific",
+  "why": "The fellowship's own page says the Center will \"provide up to a $5,000 stipend in place of a salary offered by the startup\" and \"Fellows will be awarded up to $5,000 as the summer internship salary\". The Initiatives page's \"matching funds\" sentence is a general line about the Center's \"fellowship programs\" under Work for a Startup. Tapped's record already says the stipend replaces the startup's salary (summary and listed_reason), so nothing changes.",
+  "overruled": [
+    {
+      "claim": 0,
+      "why": "general sentence about the Center's fellowship programs; the fellowship's own page says the stipend replaces the startup's salary"
+    }
+  ],
+  "data_changes": []
+}

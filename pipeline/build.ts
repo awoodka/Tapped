@@ -58,10 +58,10 @@ const resolutionLog = resolutions.map((r) => {
   if (!d) throw new Error(`resolution names unknown discrepancy ${r.discrepancy_id}`);
   if (resolvedIds.has(d.id)) throw new Error(`discrepancy ${d.id} is resolved twice`);
   resolvedIds.add(d.id);
-  if (d.fund_id) {
-    const fund = fundById.get(d.fund_id);
-    if (!fund) throw new Error(`discrepancy ${d.id} names unknown fund ${d.fund_id}`);
-    fund.strings_attached = [...(fund.strings_attached ?? []), { text: r.truth, quote: r.quote }];
+  if (!r.stated_in) {
+    const fund = d.fund_id ? fundById.get(d.fund_id) : undefined;
+    if (!fund) throw new Error(`resolution ${d.id}: no fund to state the truth on, and no stated_in`);
+    fund.strings_attached = [...(fund.strings_attached ?? []), { text: r.truth, quote: r.quote }, ...(r.also ?? [])];
   }
   return { ...r, topic: d.topic, fund_id: d.fund_id };
 });

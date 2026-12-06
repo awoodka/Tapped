@@ -1,0 +1,32 @@
+{
+  "discrepancy_id": "tsa_stipend_per_team_or_student",
+  "truth": "Plan on one Terp Startup Accelerator stipend of up to $5,000 per venture team, not per member: the Dingman Center's latest cohort announcement (2023) says each student venture team receives up to $5,000.",
+  "winner": {
+    "claim": 0
+  },
+  "policy": "specific",
+  "why": "Only the 2023 Smith news addresses team versus person: \"Each student venture team will also receive a stipend of up to $5,000\". The resources page (\"they receive a stipend of up to $5,000\"), the Innovation Gateway page (\"Students accepted ... receive a cash stipend up to $5,000\") and the 2024 Smith story (\"Participants got a cash stipend of up to $5,000\") read either way. The conservative test agrees, since per team is the smaller sum for any team of two or more. The program's own page still returns HTTP 403 (checked 2026-12-06), so no newer governing source exists.",
+  "overruled": [
+    {
+      "claim": 1,
+      "why": "general wording that does not say whether each member or each team is paid"
+    }
+  ],
+  "data_changes": [
+    {
+      "file": "data/funds.json",
+      "source": "pipeline/funds/terp_startup_accelerator.ts",
+      "id": "terp_startup_accelerator",
+      "field": "summary",
+      "action": "set",
+      "new_value": "An eight-week summer program from the Dingman-Lamone Center that pays each accepted UMD student venture team a stipend of up to $5,000 to work on its business.",
+      "quote": {
+        "text": "Each student venture team will also receive a stipend of up to $5,000 and a dedicated advisor to help them grow their businesses.",
+        "url": "https://www.rhsmith.umd.edu/news/dingman-center-announces-its-terp-startup-accelerator-2023-cohort",
+        "page_title": "The Dingman Center Announces Its Terp Startup Accelerator 2023 Cohort | Robert H. Smith School of Business",
+        "verified_on": "2026-12-06"
+      },
+      "why": "The current summary says it pays \"accepted UMD student entrepreneurs\" up to $5,000, which reads as per person."
+    }
+  ]
+}

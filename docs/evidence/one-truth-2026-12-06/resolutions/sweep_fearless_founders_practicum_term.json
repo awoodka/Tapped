@@ -1,0 +1,25 @@
+{
+  "discrepancy_id": "sweep_fearless_founders_practicum_term",
+  "truth": "New Venture Practicum (BMGT468R/ENES498R) runs in the fall: Testudo lists it for Fall 2026. Plan to take it in a fall semester.",
+  "winner": {
+    "quote": {
+      "text": "BMGT468R (Perm Req) Special Topics in Management and Organization; Fearless Founders: New Venture Practicum",
+      "url": "https://app.testudo.umd.edu/soc/202608/BMGT/BMGT468R",
+      "page_title": "Schedule of Classes",
+      "verified_on": "2026-12-06"
+    }
+  },
+  "policy": "governing_document",
+  "why": "Testudo, the registrar's Schedule of Classes, decides which term a course runs. Its Fall 2026 page (header \"Courses - Fall 2026\") lists BMGT468R \"Fearless Founders: New Venture Practicum\", section 0101, 25 seats, cross-listed with ENES498R, and Fall 2025 lists it too. The published Spring 2027 schedule lists 146 BMGT courses but no BMGT468R, ENES498R is absent from Spring 2027, and Spring 2026 had no BMGT468R. The practicum page agrees (\"a for-credit course offered in the fall semester\"), and the interest form is titled Fall 2026.",
+  "overruled": [
+    {
+      "claim": 0,
+      "why": "overview card that links to the practicum page; Testudo lists the course in Fall 2025 and Fall 2026, not Spring 2026 or Spring 2027"
+    },
+    {
+      "claim": 1,
+      "why": "not wrong, but it says when students are accepted, not when the course runs; Testudo settles that"
+    }
+  ],
+  "data_changes": []
+}

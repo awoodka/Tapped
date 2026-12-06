@@ -138,7 +138,7 @@ export default {
       listed_reason: "A team competition for 3 to 6 students from at least three disciplines, where the winning team can be offered a SAFE investment, which is equity and not a grant.",
       takes_equity: true,
       summary:
-        "A 12 to 18 month competition run by xFoundry, a University of Maryland program, in which student teams build an MVP for a chance at a SAFE investment that one xFoundry page sizes at up to $2M and another at up to $1M.",
+        "A 12 to 18 month competition run by xFoundry, a University of Maryland program, in which student teams build an MVP; in Before You Share Xperience one qualifying winning team can get a proposed, conditional SAFE investment of up to $1M.",
       url: "https://www.xfoundry.org/xperience",
       strings_attached: [
         {

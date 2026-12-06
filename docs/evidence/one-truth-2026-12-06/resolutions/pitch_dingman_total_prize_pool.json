@@ -1,0 +1,63 @@
+{
+  "discrepancy_id": "pitch_dingman_total_prize_pool",
+  "truth": "Pitch Dingman 2026-27 prizes are set per track: spring Quattrone Tech pays $25,000, $10,000 and $5,000 for 1st to 3rd, Main Street $15,000, $8,000 and $5,000. Both also give $1,000 Audience Choice and $500 Semifinalist prizes.",
+  "winner": {
+    "quote": {
+      "text": "2026-27 Competition Tracks Fall Track 1: Idea Track Open to all UMD students. This track is for students with business ideas or early ventures of any kind, especially ones that might change the world. It's about community and encouragement, so bring your dreams! There are no minimum requirements for entry; ideas or ventures can be pre-revenue and pre-MVP and barely more than something-you've-been-thinking-about. Submissions should be in the idea, early, or testing phases. Not sure if your venture is too developed to apply in Fall? You should apply for the spring tracks instead if any of these statements describe your venture: made more than $1500 in earned lifetime revenue; or, has made more than $1500 in investments, grants, and/or donations; or has more than 1 active pilot test (B2B); or is software/tech that has more than 30 users or testers. Best in Show: $5,000 Best in Customer Discovery: $3,000 Best in Problem-Solution Fit: $3,000 Best in Go-To-Market Strategy: $3,000 Best in Innovative Solution: $3,000 Best in Sustainability: $3,000 Best in Social Impact: $3,000 Terp Town Audience Choice: $1,000 Spring Track 2: The David and Robyn Quattrone Tech Track Open to all UMD students. This track is for students with scalable software, tech or tech-enabled ventures that already have some traction (this might mean any of the following: a pilot test or LOI, deployable MVP, 5+ real users, received investment and/or grants, involvement with research, etc.). There is no minimum revenue requirement. Grand Prize: $25,000 2nd Place: $10,000 3rd Place: $5,000 Audience Choice: $1000 Tom's Industrious Entrepreneur Award: $1000 Semifinalist Prize: $500 Track 3: Main Street Track Open to all UMD students. This track is for small businesses with revenue (minimum $ 1,000) and initial customers who are not necessarily focused on scale. Grand Prize: $15,000 2nd Place: $8,000 3rd Place: $5,000 Audience Choice: $1000 Semifinalist Prize: $500",
+      "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition",
+      "page_title": "Pitch Dingman Competition | Robert H. Smith School of Business",
+      "verified_on": "2026-12-06"
+    }
+  },
+  "policy": "specific",
+  "why": "The Rules Overview PDC 2026-27, which the competition page defers to (\"See the full Rules, Eligibility and Judging Rubrics\"), states no prize amounts and no total; it only says \"these rules and prizes are subject to change\". So no total is official, and all four totals are summary sentences. The competition page's 2026-27 track list states what each place wins, which is what a student can plan on. The Center's Initiatives page adds a fifth figure (\"four different tracks for over $100,000\") while 2026-27 lists three student tracks. One team can win more than one award: in the 2025 competition Saved took the $25,000 grand prize, Audience Choice and Tom's award. amount_min 500 and amount_max 25000 (per award) still agree with the list: the $500 Semifinalist Prize and the $25,000 Quattrone Tech grand prize.",
+  "overruled": [
+    {
+      "claim": 0,
+      "why": "undated line on the Center's resources page; the 2026-27 Quattrone Tech prizes alone add to $42,500"
+    },
+    {
+      "claim": 1,
+      "why": "a total the 2026-27 rules never state; the same page's per-track list says what each place wins"
+    },
+    {
+      "claim": 2,
+      "why": "undated Innovation Gateway summary, a third party; the rules state no total"
+    },
+    {
+      "claim": 3,
+      "why": "describes the 2026 finals, which had alumni tracks (Alumni Main Street, Alumni Tech) that the 2026-27 list does not"
+    }
+  ],
+  "data_changes": [
+    {
+      "file": "data/rules.json",
+      "source": "pipeline/funds/pitch_dingman.ts",
+      "id": "pitch_prize_pool_conflicting",
+      "field": "(whole rule)",
+      "action": "remove",
+      "new_value": null,
+      "quote": {
+        "text": "Grand Prize: $25,000 2nd Place: $10,000 3rd Place: $5,000 Audience Choice: $1000 Tom's Industrious Entrepreneur Award: $1000 Semifinalist Prize: $500",
+        "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition",
+        "page_title": "Pitch Dingman Competition | Robert H. Smith School of Business",
+        "verified_on": "2026-12-06"
+      },
+      "why": "The conflict is settled, so confidence \"conflicting\" and its message are wrong. Setting confidence to \"confirmed\" is worse: measured on the real engine, judge() then returns pass/covered for every enrolled student's cost, and the demo plan says \"Apply to Pitch Dingman Competition for Summer in SF\" with $2,400 counted as covered, a promise a competitive prize cannot make. The schema has no confidence that means \"only if you win\", so the rule goes. The per-track prizes already sit in the fund's strings_attached. After removal, measured: an enrolled student's Pitch Dingman judgment is unknown/no_rule and a non-enrolled one still fails on pitch_requires_current_student."
+    },
+    {
+      "file": "data/tests/rule_cases.json",
+      "source": "pipeline/funds/pitch_dingman.ts",
+      "id": [
+        "pitch_sf_travel",
+        "pitch_sf_stipend",
+        "pitch_pool_already_bought",
+        "pitch_pool_not_enrolled"
+      ],
+      "field": "(whole case)",
+      "action": "remove",
+      "new_value": null,
+      "why": "These four cases test pitch_prize_pool_conflicting, which is removed."
+    }
+  ]
+}

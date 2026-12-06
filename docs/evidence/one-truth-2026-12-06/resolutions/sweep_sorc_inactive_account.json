@@ -1,0 +1,28 @@
+{
+  "discrepancy_id": "sweep_sorc_inactive_account",
+  "truth": "SGR can stay in your SORC account for up to three years. If the account sits inactive for three years, SORC closes it and any SGR left is transferred to the University.",
+  "winner": {
+    "claim": 0
+  },
+  "policy": "governing_document",
+  "why": "The SORC Finance Manual 2026-2027 is the dated document that governs SORC accounts for this cycle and says the SGR \"will be transferred to the University\". The Self-Generated Revenue page is an undated summary that says SGR follows the processes \"as outlined in the training and SORC Finance Manual\". Either way the group loses the money.",
+  "overruled": [
+    {
+      "claim": 1,
+      "why": "Undated summary page; the 2026-27 manual names the University as the destination."
+    }
+  ],
+  "data_changes": [
+    {
+      "file": "data/funds.json",
+      "id": "sorc_self_generated_revenue",
+      "field": "strings_attached[].text",
+      "old_value": "SGR can stay in your SORC account from year to year, up to three years. An account inactive for three years is closed.",
+      "new_value": "SGR can stay in your SORC account from year to year, up to three years. An account inactive for three years is closed, and any SGR left in it is transferred to the University.",
+      "quote": {
+        "text": "SGR can remain in your organization’s SORC Finance account from year to year, up to three years. Accounts that remain inactive for three years will be closed and any SGR in the account at that time will be transferred to the University.",
+        "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub"
+      }
+    }
+  ]
+}

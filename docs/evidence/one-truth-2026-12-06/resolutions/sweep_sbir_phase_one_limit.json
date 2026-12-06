@@ -1,0 +1,16 @@
+{
+  "discrepancy_id": "sweep_sbir_phase_one_limit",
+  "truth": "As of October 16, 2026, the most a federal agency can award for an SBIR or STTR Phase I without SBA approval is $335,937, including modifications.",
+  "winner": {
+    "claim": 1
+  },
+  "policy": "governing_document",
+  "why": "Every claim is an SBA page on sbir.gov. The SBIR/STTR Policy Directive governs award size. Its section 7(i) says a Phase I award generally may not exceed $150,000, lets agencies go up to 50% higher, and says SBA posts yearly inflation adjustments on SBIR.gov that apply to solicitations issued on or after the adjustment. The About page figure, dated October 16, 2026, is that posted adjustment. The other figures are undated.",
+  "overruled": [
+    {
+      "claim": 0,
+      "why": "the Policy Directive's unadjusted base; the Directive lets agencies go 50% above it and adjusts it for inflation each year"
+    }
+  ],
+  "data_changes": []
+}

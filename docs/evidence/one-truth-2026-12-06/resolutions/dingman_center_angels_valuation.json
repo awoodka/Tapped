@@ -1,0 +1,22 @@
+{
+  "discrepancy_id": "dingman_center_angels_valuation",
+  "truth": "Dingman Center Angels expects a pre-money valuation or valuation cap under $15 million.",
+  "winner": {
+    "quote": {
+      "text": "Pre-money valuations and/or valuation caps are expected to be less than $15 M",
+      "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/dingman-center-angels"
+    }
+  },
+  "policy": "own_office",
+  "why": "The Dingman-Lamone Center runs Dingman Center Angels and gives under $15 M on its own page. Gust is a third-party platform where the group takes applications, and its profile shows no update date. The Center's page mentions a 'detailed Investment Criteria page' but neither links nor names one, so it does not defer to Gust. Web Archive copies show the Center keeps its figure current, at under $12.5 M in September 2022 and under $15 M in February 2026. The Gust profile already said under $5M in November 2019.",
+  "overruled": [
+    {
+      "quote": {
+        "text": "Pre-money valuation expectations are less than $5M",
+        "url": "https://gust.com/organizations/dingman-center-angels"
+      },
+      "why": "third-party profile unchanged since at least November 2019, http://web.archive.org/web/20191122043957/https://gust.com/organizations/dingman-center-angels"
+    }
+  ],
+  "data_changes": []
+}

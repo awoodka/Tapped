@@ -1,0 +1,16 @@
+{
+  "discrepancy_id": "hatchery_team_count",
+  "truth": "The Hatchery selected five student teams for 2026-2027, so the About page's maximum of four teams a year did not hold this cycle.",
+  "winner": {
+    "claim": 1
+  },
+  "policy": "newer",
+  "why": "The 2026-2027 announcement is dated for the current cycle and names five teams, and the Hatchery's 2026-2027 roster page lists the same five. The About page is undated and stale (it still calls Fall 2025 the most recent cohort). Tapped's record states no team count, so nothing changes.",
+  "overruled": [
+    {
+      "claim": 0,
+      "why": "undated About page; the current cycle took five teams"
+    }
+  ],
+  "data_changes": []
+}

@@ -1,0 +1,11 @@
+{
+  "discrepancy_id": "sorc_winter_dates_year",
+  "truth": "SORC's end-of-semester notice is for Fall 2026, so its December 7 cutoff and December 14 start of limited staffing are 2026 dates. Its closure line still shows last year's dates; UMD is closed December 25, 2026 through January 1, 2027.",
+  "winner": {
+    "claim": 0
+  },
+  "policy": "both_true",
+  "why": "Both claims are true of different lines on the same page. The heading \"Fall 2026 End-of-Semester Updates\" dates the notice, and its undated December 7 and December 14 lines fall on Mondays in 2026 (they were Sundays in 2025, when SORC Finance is closed), which fits 2026; that weekday check is an inference. The closure line carries last year's year stamps, \"December 24, 2025 through January 1, 2026\", and so does the form-maintenance line, \"January 4-11, 2026\". The 2026-27 closure is December 25, 2026 through January 1, 2027 per UMD Human Resources' holiday calendar and Extended Studies. No SORC source gives the 2027 form-maintenance window.",
+  "overruled": [],
+  "data_changes": []
+}

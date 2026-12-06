@@ -45,6 +45,10 @@ export default {
       },
       strings_attached: [
         {
+          text: "SGA's August 2026 manual replaced Miscellaneous Materials with Other Supplies and Materials, for general supplies that fit no other category.",
+          quote: FUNDING_MANUAL("Other Supplies and Materials: General supplies not fitting in other categories. Previously was Miscellaneous Materials and decorations."),
+        },
+        {
           text: "Physical items belong to the group and must be stored securely on campus, never at a private residence.",
           quote: FAQ("The organization must also demonstrate that the items will be stored securely on campus. A private residence is not an acceptable storage location."),
         },
@@ -173,10 +177,10 @@ export default {
       id: "sga_no_online_software",
       fund_id: "sga_funding",
       effect: "excludes",
-      condition: { type: "category_in", categories: ["software_subscription"] },
-      message: "SGA does not fund online software or subscriptions that need an account managed by SORC.",
+      condition: { type: "category_in", categories: ["software_subscription", "hosting_cloud"] },
+      message: "SGA does not fund online software or subscription services that need their own account managed by SORC. Cloud hosting and API credits are online services with their own account.",
       confidence: "confirmed",
-      quote: MANUAL("Online software and subscription services that require a separate account and management by SORC are not funded. (2M-ii)"),
+      quote: FUNDING_MANUAL("Online software and subscription services require a separate account and management by SORC are not funded."),
     },
     {
       id: "sga_covers_supplies",
@@ -191,7 +195,7 @@ export default {
       id: "sga_note_physical_item_cap",
       fund_id: "sga_funding",
       effect: "notes",
-      condition: { type: "category_in", categories: ["hardware_parts", "equipment", "computer_device"] },
+      condition: { type: "category_in", categories: ["hardware_parts", "equipment", "computer_device", "data_device"] },
       message: "Physical items are capped at $80 per undergraduate member of the group on TerpLink.",
       confidence: "confirmed",
       quote: MANUAL(
@@ -199,11 +203,22 @@ export default {
       ),
     },
     {
-      id: "sga_note_computers",
+      id: "sga_no_computers",
+      fund_id: "sga_funding",
+      effect: "excludes",
+      condition: { type: "category_in", categories: ["computer_device"] },
+      message: "SORC Finance won't buy computers for a student group, with SGA money or SGR. Its 2026-27 manual lists them as prohibited and allows no exceptions.",
+      confidence: "confirmed",
+      quote: SORC_MANUAL(
+        "Certain types of purchases cannot be made with state funds, and SORC Finance cannot grant exceptions to purchase these items regardless of the funding source. Additionally, SORC will not purchase any items that are considered hazardous or regulated materials. If there are any essential items required for your student organization that fall under the aforementioned category, please consult with the sponsoring department for further guidance and potential alternative solutions. Prohibited items include and are not limited to: Alcohol/Marijuana Tobacco products Gift cards Donations to charitable organizations Hazardous materials Regulated materials Computers",
+      ),
+    },
+    {
+      id: "sga_note_data_devices",
       fund_id: "sga_funding",
       effect: "notes",
-      condition: { type: "category_in", categories: ["computer_device"] },
-      message: "SORC's pages disagree on computers. Its 2026-27 manual lists them as prohibited, but its purchase page says devices that store data may be approved with extra time. Ask SORC Finance before you request one.",
+      condition: { type: "category_in", categories: ["data_device"] },
+      message: "Subject to SORC approval. SORC's 2026-27 manual bans computers with no exceptions, and its purchase page groups any device that stores data with computers. No source says whether a device like this counts, so ask SORC Finance before you request it.",
       confidence: "confirmed",
       quote: SORC_PURCHASES(
         "Additionally, certain types of purchases are subject to additional restrictions and may require extra time to be processed by SORC Finance if they are approved: Computers and any device that stores data",
@@ -213,7 +228,7 @@ export default {
       id: "sga_note_purchase_request",
       fund_id: "sga_funding",
       effect: "notes",
-      condition: { type: "category_in", categories: ["hardware_parts", "equipment", "computer_device"] },
+      condition: { type: "category_in", categories: ["hardware_parts", "equipment", "computer_device", "data_device"] },
       message: "After SGA approves the money, submit a SORC purchase request at least 10 business days before you need the item.",
       confidence: "confirmed",
       quote: SORC_MANUAL("Purchase requests must be submitted no later than ten (10) business days prior to the date of need."),
@@ -322,7 +337,6 @@ export default {
 
     { id: "sga_covers_electronics", rule_id: "sga_covers_supplies", as_of: AS_OF, cost: sensors("c1"), team: CLUB, expected: "pass" },
     { id: "sga_covers_tools", rule_id: "sga_covers_supplies", as_of: AS_OF, cost: costLine("c1", "Soldering station", { amount: 120, category: "equipment" }), team: CLUB, expected: "pass" },
-    { id: "sga_covers_not_hosting", rule_id: "sga_covers_supplies", as_of: AS_OF, cost: costLine("c1", "Hosting, 6 months", { amount: 360, category: "hosting_cloud" }), team: CLUB, expected: "unknown" },
     { id: "sga_covers_no_category", rule_id: "sga_covers_supplies", as_of: AS_OF, cost: sensors("c1", { category: null }), team: CLUB, expected: "unknown" },
 
     { id: "sga_cap_note_hardware", rule_id: "sga_note_physical_item_cap", as_of: AS_OF, cost: sensors("c1"), team: CLUB, expected: "pass" },
@@ -335,8 +349,13 @@ export default {
     { id: "sga_lodging_hotel", rule_id: "sga_no_lodging", as_of: AS_OF, cost: costLine("c1", "Hotel for the regional competition", { amount: 420, category: "lodging" }), team: CLUB, expected: "fail" },
     { id: "sga_lodging_not_lodging", rule_id: "sga_no_lodging", as_of: AS_OF, cost: sensors("c1"), team: CLUB, expected: "pass" },
     { id: "sga_perishable_not_perishable", rule_id: "sga_no_perishables", as_of: AS_OF, cost: costLine("c1", "Catering for demo night", { amount: 300, category: "food" }), team: CLUB, expected: "unknown" },
-    { id: "sga_computer_note_headset", rule_id: "sga_note_computers", as_of: AS_OF, cost: costLine("c1", "VR headsets x3", { amount: 1497, category: "computer_device" }), team: CLUB, expected: "unknown" },
-    { id: "sga_computer_note_tools", rule_id: "sga_note_computers", as_of: AS_OF, cost: costLine("c1", "Soldering station", { amount: 120, category: "equipment" }), team: CLUB, expected: "pass" },
+    { id: "sga_no_computers_laptop", rule_id: "sga_no_computers", as_of: AS_OF, cost: costLine("c1", "Laptop for the robot", { amount: 900, category: "computer_device" }), team: CLUB, expected: "fail" },
+    { id: "sga_no_computers_pi", rule_id: "sga_no_computers", as_of: AS_OF, cost: costLine("c1", "Raspberry Pi 5", { amount: 80, category: "data_device" }), team: CLUB, expected: "unknown" },
+    { id: "sga_data_device_note_pi", rule_id: "sga_note_data_devices", as_of: AS_OF, cost: costLine("c1", "Raspberry Pi 5", { amount: 80, category: "data_device" }), team: CLUB, expected: "unknown" },
+    { id: "sga_data_device_note_headset", rule_id: "sga_note_data_devices", as_of: AS_OF, cost: costLine("c1", "VR headsets x3", { amount: 1497, category: "data_device" }), team: CLUB, expected: "unknown" },
+    { id: "sga_covers_not_pi", rule_id: "sga_covers_supplies", as_of: AS_OF, cost: costLine("c1", "Raspberry Pi 5", { amount: 80, category: "data_device" }), team: CLUB, expected: "unknown" },
+    { id: "sga_cloud_excluded", rule_id: "sga_no_online_software", as_of: AS_OF, cost: costLine("c1", "OpenAI API credits, 4 months", { amount: 80, category: "hosting_cloud" }), team: CLUB, expected: "fail" },
+    { id: "sga_computer_note_tools", rule_id: "sga_no_computers", as_of: AS_OF, cost: costLine("c1", "Soldering station", { amount: 120, category: "equipment" }), team: CLUB, expected: "pass" },
     { id: "sga_purchase_note_parts", rule_id: "sga_note_purchase_request", as_of: AS_OF, cost: sensors("c1"), team: CLUB, expected: "pass" },
     { id: "sga_purchase_note_food", rule_id: "sga_note_purchase_request", as_of: AS_OF, cost: costLine("c1", "Catering for demo night", { amount: 300, category: "food" }), team: CLUB, expected: "unknown" },
     { id: "sga_benefit_note_pass", rule_id: "sga_note_group_benefit", as_of: AS_OF, cost: sensors("c1"), team: CLUB, expected: "pass" },

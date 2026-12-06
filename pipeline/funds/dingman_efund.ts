@@ -37,7 +37,7 @@ export default {
       id: "efund_covers_listed_uses",
       fund_id: "dingman_efund",
       effect: "covers",
-      condition: { type: "category_in", categories: ["equipment", "computer_device", "hosting_cloud", "prototyping_fabrication", "three_d_printing", "incorporation_legal"] },
+      condition: { type: "category_in", categories: ["equipment", "computer_device", "data_device", "hosting_cloud", "prototyping_fabrication", "three_d_printing", "incorporation_legal"] },
       message: "Dingman E-Fund names this use: equipment, website hosting, rapid prototyping or incorporation fees.",
       confidence: "confirmed",
       quote: RESOURCES(
@@ -69,6 +69,7 @@ export default {
     { id: "efund_startup_yes", rule_id: "efund_startups_only", as_of: AS_OF, cost: costLine("c1", "Hosting, 6 months", { amount: 360, category: "hosting_cloud" }), team: { startup: true }, expected: "pass" },
     { id: "efund_startup_club", rule_id: "efund_startups_only", as_of: AS_OF, cost: costLine("c1", "Polycarbonate sheet, 12x12", { amount: 30, category: "prototyping_fabrication" }), team: { startup: false, club_route: true }, expected: "fail" },
     { id: "efund_startup_unanswered", rule_id: "efund_startups_only", as_of: AS_OF, cost: costLine("c1", "Hosting, 6 months", { amount: 360, category: "hosting_cloud" }), team: {}, expected: "unknown" },
+    { id: "efund_raspberry_pi", rule_id: "efund_covers_listed_uses", as_of: AS_OF, cost: costLine("c1", "Raspberry Pi 5", { amount: 80, category: "data_device" }), team: { startup: true }, expected: "pass" },
   ],
   evidence: [
     {"fund_id":"dingman_efund","fields":["amount_min","amount_max"],"quote":{"text":"Grants range from $250-$1000.","url":"https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving","page_title":"Dingman-Lamone Center Resources & Giving | Robert H. Smith School of Business","verified_on":"2026-12-05"}},

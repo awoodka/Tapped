@@ -1,0 +1,23 @@
+{
+  "discrepancy_id": "listed_sustainability_fund_annual_amount",
+  "truth": "SustainableUMD, the Fund's own site, says about $680,000 is available in the University Sustainability Fund this fiscal year, as read in December 2026.",
+  "winner": {
+    "quote": {
+      "text": "Approximately $680,000 is available this fiscal year in the Sustainability Fund, so consider any ideas or initiatives you'd like to propose.",
+      "url": "https://sustainability.umd.edu/grants"
+    }
+  },
+  "policy": "own_office",
+  "why": "Both claims come from the UMD Innovation Gateway, a campus-wide directory, and neither is dated. No governing document states a yearly total. The Office of Sustainability runs the Fund through its Sustainability Fund Administrator, and its own grants hub gives about $680,000 for this fiscal year, repeated in the stat '$680k Available in grant funding this year'.",
+  "overruled": [
+    {
+      "claim": 0,
+      "why": "undated third-party summary, far below the office's current figure"
+    },
+    {
+      "claim": 1,
+      "why": "undated third-party figure; the same Innovation Gateway page still gives the Fund's old $2,000 minimum, a sign its copy lags SustainableUMD's (inferred)"
+    }
+  ],
+  "data_changes": []
+}

@@ -3,6 +3,7 @@ import { join } from "node:path";
 import type { Discrepancy, Quote } from "../../../../schema/types.ts";
 import type { Fragment, Resolution, ResolutionPolicy, Resource } from "../../../../pipeline/lib/author.ts";
 import { fetchPage } from "../../../../pipeline/lib/source.ts";
+const browserPages = new Set((JSON.parse(readFileSync(join(import.meta.dirname, "../../../../pipeline/browser_pages.json"), "utf8")) as { url: string }[]).map((p) => p.url));
 
 const HERE = join(import.meta.dirname, "..");
 const ROOT = join(HERE, "../../..");
@@ -37,16 +38,46 @@ async function quote(text: string, url: string, use: string): Promise<Quote> {
   return { text, url, page_title: titles.get(url)!, verified_on: READ_ON };
 }
 
+// The data agent's review of the resolution files: a truth reworded to say only what its quote says, a second quoted
+// condition when the truth rests on two claims, or where Tapped already states the truth.
+type QuoteRef = { claim: number } | { quote: { text: string; url: string } };
+interface ResolutionReview { truth?: string; winner?: QuoteRef; also?: ({ text: string; stated_in?: string } & QuoteRef)[]; stated_in?: string; policy?: "owner_ruling"; ruling?: string; overruled_why?: string }
+const resolutionReview = json<Record<string, ResolutionReview>>(join(HERE, "resolutions-review.json"));
+
+// Alex rules on every conflict (alex-rulings.json, copied from the conflicts page). A kept proposal must match the
+// proposal word for word; an answer he wrote needs the data agent's quoted wording, marked owner_ruling, in the review.
+interface Ruling { id: string; choice: "proposal" | "own" | `claim:${number}`; truth: string }
+const rulingsFile = json<{ rulings: Ruling[]; not_ruled: string[]; changes: { id: string; keep: boolean }[] }>(join(HERE, "alex-rulings.json"));
+const rulingById = new Map(rulingsFile.rulings.map((r) => [r.id, r]));
+const undone = rulingsFile.changes.filter((c) => !c.keep).map((c) => c.id);
+if (undone.length) throw new Error(`Alex undid ${undone.join(", ")}: reverse those in the fragments first, then mark them kept`);
+const ruledOn = new Set<string>();
+function checkRuling(id: string, proposed: string, rv: ResolutionReview) {
+  const ruling = rulingById.get(id);
+  if (!ruling) throw new Error(`${id} has no ruling from Alex`);
+  ruledOn.add(id);
+  if (ruling.choice === "proposal" && ruling.truth.trim() !== proposed) throw new Error(`${id}: Alex kept the proposal but its text differs from the proposal`);
+  if (ruling.choice !== "proposal" && (rv.policy !== "owner_ruling" || rv.ruling !== ruling.truth)) throw new Error(`${id}: Alex ruled ${ruling.choice}; the review needs policy owner_ruling and his words in ruling`);
+}
 const resolutions: Resolution[] = [];
 const skipped: string[] = [];
 for (const file of files("resolutions")) {
   const r = json<ResolutionFile>(join(HERE, "resolutions", file));
   const d = discrepancyById.get(r.discrepancy_id);
-  if (!d) { skipped.push(`${r.discrepancy_id} (no discrepancy with this id; applied by hand as a data change)`); continue; }
-  const winner = Number.isInteger(r.winner.claim) ? d.claims[r.winner.claim!].quote : await quote(r.winner.quote!.text, r.winner.quote!.url, `resolution ${d.id}`);
-  const overruled = r.overruled.filter((o) => Number.isInteger(o.claim)).map((o) => ({ value: d.claims[o.claim!].value, quote: d.claims[o.claim!].quote, why: o.why }));
-  resolutions.push({ discrepancy_id: d.id, truth: r.truth, quote: winner, policy: r.policy, why: r.why, overruled });
+  if (!d) { checkRuling(r.discrepancy_id, r.truth, resolutionReview[r.discrepancy_id] ?? {}); skipped.push(`${r.discrepancy_id} (no discrepancy with this id; Tapped already states the truth)`); continue; }
+  const rv = resolutionReview[d.id] ?? {};
+  checkRuling(d.id, rv.policy === "owner_ruling" ? "" : rv.truth ?? r.truth, rv);
+  const resolveRef = (ref: QuoteRef) => ("claim" in ref ? d.claims[ref.claim].quote : quote(ref.quote.text, ref.quote.url, `resolution ${d.id}`));
+  const winnerRef: QuoteRef = rv.winner ?? (Number.isInteger(r.winner.claim) ? { claim: r.winner.claim! } : { quote: r.winner.quote! });
+  const used = new Set([winnerRef, ...(rv.also ?? [])].flatMap((x) => ("claim" in x ? [x.claim] : [])));
+  const agentWhy = new Map(r.overruled.filter((o) => Number.isInteger(o.claim)).map((o) => [o.claim!, o.why]));
+  const overruled = d.claims.flatMap((c, i) => (used.has(i) ? [] : [{ value: c.value, quote: c.quote, why: rv.overruled_why ?? agentWhy.get(i) ?? "the proposed answer rests on another claim" }]));
+  const also = [];
+  for (const a of rv.also ?? []) if (!a.stated_in) also.push({ text: a.text, quote: await resolveRef(a) });
+  resolutions.push({ discrepancy_id: d.id, truth: rv.truth ?? r.truth, quote: await resolveRef(winnerRef), policy: rv.policy ?? r.policy, why: rv.policy === "owner_ruling" ? `Alex ruled: "${rv.ruling}". Agents had proposed: ${r.truth}` : r.why, overruled, ...(rv.ruling ? { ruling: rv.ruling } : {}), ...(also.length ? { also } : {}), ...(rv.stated_in ? { stated_in: rv.stated_in } : {}) });
 }
+for (const id of Object.keys(resolutionReview)) if (id !== "_about" && !ruledOn.has(id)) throw new Error(`resolutions-review.json names ${id}, which has no resolution`);
+for (const id of rulingById.keys()) if (!ruledOn.has(id)) throw new Error(`alex-rulings.json rules on ${id}, which has no resolution`);
 
 // The data agent reviews every resource file: resources-review.json drops a resource, rewrites its summary or a fact
 // whose text says more than its quote, drops a fact, or adds one. A resource the review doesn't mention is refused.
@@ -86,6 +117,6 @@ Conflicts between official sources settled into one answer, per Alex: "I need th
 
 | Date read | Page | What it gave | Notes |
 | --- | --- | --- | --- |
-${[...newPages.entries()].map(([url, use]) => `| ${READ_ON} | [${esc(titles.get(url)!)}](${url}) | ${esc(use)} | Read with \`pipeline/read\`. |`).join("\n")}
+${[...newPages.entries()].map(([url, use]) => `| ${READ_ON} | [${esc(titles.get(url)!)}](${url}) | ${esc(use)} | ${browserPages.has(url) ? "Read in Chrome; snapshot in docs/evidence/hidden-facts-2026-12-06/snapshots/." : "Read with \`pipeline/read\`."} |`).join("\n")}
 `);
 console.log(JSON.stringify({ resolutions: resolutions.length, resources: resources.length, dropped_resources: droppedResources, facts: resources.reduce((n, r) => n + r.facts.length, 0), new_pages: newPages.size, skipped }));

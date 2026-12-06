@@ -1,0 +1,44 @@
+{
+  "discrepancy_id": "sweep_sustainability_minimum",
+  "truth": "The smallest grant you can request from the University Sustainability Fund is $2,001, the minimum printed on its current grant proposal form.",
+  "winner": {
+    "quote": {
+      "text": "Total Requested Amount (minimum grant = $2,001):",
+      "url": "https://docs.google.com/document/d/1xPOQilNZZn7FlIgzECHsjdt0qFs-Zrak6vJy3fSm9yg/export?format=txt"
+    }
+  },
+  "policy": "governing_document",
+  "why": "Both claims are on the Fund's grants web page, a summary. The grant proposal form that page links as the application says 'minimum grant = $2,001' on its amount line. The form still repeats a criteria paragraph with $2,000, but the 2024 form had $2,000 on both lines, so the amount line is the part the office changed. The page's own header and intro and the Mini-Grant guidelines also put the floor at $2,001.",
+  "overruled": [
+    {
+      "claim": 0,
+      "why": "agrees on $2,001; it is the page's summary banner, and the proposal form it links governs"
+    },
+    {
+      "claim": 1,
+      "why": "criteria paragraph carried over from the 2024 form, whose amount line also said $2,000; the current amount line says $2,001"
+    }
+  ],
+  "data_changes": [
+    {
+      "file": "data/funds.json",
+      "id": "umd_sustainability_fund",
+      "field": "strings_attached[]",
+      "old_value": "A request must be at least $2,000. Smaller requests go to the Sustainability Mini Grant from the SGA Sustainability Committee.",
+      "note": "Replace the whole entry, text and quote. The old quote states the $2,000 minimum and no longer supports the text.",
+      "new_value": {
+        "text": "A request must be at least $2,001. Requests of $2,000 or less go to the Sustainability Mini-Grant.",
+        "quote": {
+          "text": "The minimum grant request is $2,001 for fund grants. If you would like to request less than that amount, apply for a Sustainability Mini-Grant.",
+          "url": "https://sustainability.umd.edu/about/grants",
+          "page_title": "Sustainability Fund Grant | SustainableUMD",
+          "verified_on": "2026-12-06"
+        }
+      },
+      "quote": {
+        "text": "The minimum grant request is $2,001 for fund grants. If you would like to request less than that amount, apply for a Sustainability Mini-Grant.",
+        "url": "https://sustainability.umd.edu/about/grants"
+      }
+    }
+  ]
+}
