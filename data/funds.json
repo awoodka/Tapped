@@ -61,6 +61,15 @@
     },
     "strings_attached": [
       {
+        "text": "Past grantees commonly spent it on event materials, marketing, venue rentals, speakers, transportation, food and refreshments, printing, equipment and research incentives.",
+        "quote": {
+          "text": "Common expenses of past grantees include: materials and supplies for events or service projects, marketing and outreach costs, venue rentals, guest speaker or facilitator fees, transportation, food and refreshments, printing, technology or equipment needed for program delivery, and incentives for research participants.",
+          "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
+          "page_title": "Mini-Grants | Do Good Institute",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
         "text": "Funds cannot pay students' personal educational costs (tuition, textbooks, personal computers or other supplies), business meals or entertainment, salaries or wages, or direct donations to another organization.",
         "quote": {
           "text": "Mini-Grants funds cannot be used for the following: students’ personal educational costs (such as tuition, textbooks, personal computers, or other supplies), business meals or entertainment, salaries/wages, or direct donations to another organization.",
@@ -1741,6 +1750,48 @@
           "text": "The primary beneficiaries must be University of Maryland, College Park undergraduate students. At least 51% of the primary beneficiaries must be undergraduate students.",
           "url": "https://umdsgafinance.weebly.com/faqs.html",
           "page_title": "FAQs - UNIVERSITY OF MARYLAND SGA COMMITTEE ON FINANCIAL AFFAIRS",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ],
+    "verified_on": "2026-12-05"
+  },
+  {
+    "id": "sorc_self_generated_revenue",
+    "name": "Self-Generated Revenue (SGR)",
+    "office_id": "sorc_finance",
+    "level": "umd",
+    "kind": "club_funding",
+    "status": "listed",
+    "listed_reason": "Your group's own money held by SORC Finance (fundraising, sales, or transfers from campus departments), not a grant, and it needs an existing SORC account.",
+    "takes_equity": false,
+    "summary": "A student group's own money held by SORC Finance. It can pay for things SGA won't, such as food, items for resale, member t-shirts and lodging.",
+    "url": "https://stamp.umd.edu/get_involved/sorc_finance/selfgenerated_revenue",
+    "strings_attached": [
+      {
+        "text": "Not bound by SGA's restrictions or caps. It can buy food, items the group will sell, giveaways such as member t-shirts, and lodging.",
+        "quote": {
+          "text": "SGR is not subject to SGA restrictions or caps. Some examples of items that are prohibited by SGA but can be purchased with SGR are: Food Items that will be sold by the group Items that are considered giveaways and/or of personal benefit such as t-shirts for individual members, promotional items, etc. Lodging",
+          "url": "https://stamp.umd.edu/get_involved/sorc_finance/selfgenerated_revenue",
+          "page_title": "Self-Generated Revenue | Adele H. Stamp Student Union",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "It still can't buy alcohol, tobacco, gift cards or donations to charities.",
+        "quote": {
+          "text": "SGR is subject to State of Maryland and university restrictions. Prohibited items include (but are not limited to): Alcohol Tobacco products Gift cards Donations to charitable organizations",
+          "url": "https://stamp.umd.edu/get_involved/sorc_finance/selfgenerated_revenue",
+          "page_title": "Self-Generated Revenue | Adele H. Stamp Student Union",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "SORC deposits SGR only into an existing account, which a group has if it got SGA funding in the last 2 years.",
+        "quote": {
+          "text": "SGR is deposited into your WorkDay account, only if one already exists. A student organization would already have an account if they have received funding from SGA within the last 2 years.",
+          "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub",
+          "page_title": "SORC Finance Manual 2026-2027",
           "verified_on": "2026-12-05"
         }
       }

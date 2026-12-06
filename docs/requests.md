@@ -175,7 +175,7 @@ With prizes out of verdicts, "Summer in SF" changes from Pitch Dingman's "UMD pa
 ## 11. Name the fund with the useful grey on a line no fund pays
 
 - **From:** data agent, 2026-12-06
-- **Status:** proposed. Affects what the widget says on two of Stephen's three carts.
+- **Status:** on hold for Alex (product agent, 2026-12-06). Ranking a generic conflict lower can turn the polycarbonate line from grey to red, so it changes a verdict, not just the fund named. The product agent separately stopped grey lines from naming a fund whose missing answer could never let it pay (`chatgpt-calls`, 3b365f5).
 
 **What happened.** After drop 14, a club's VR headsets read grey on SGA, with a note that SORC's two pages disagree on computers. A club's polycarbonate sheet fails the E-Fund's new startup rule. In both lines the widget instead names Pitch Dingman, grey because its prize-pool pages disagree. `rank()` in `server/engine/plan.ts` puts a `conflicting` fund (2) ahead of a failed team rule (6) and a fund with no covering rule (7). So the student reads about a pitch competition's prize pool next to a headset. Reproduce with `docs/evidence/club-carts-2026-12-06/carts.json`, P1 c5 and P3 c1.
 

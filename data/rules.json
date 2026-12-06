@@ -384,6 +384,25 @@
     }
   },
   {
+    "id": "sga_note_food_caps",
+    "fund_id": "sga_funding",
+    "effect": "notes",
+    "condition": {
+      "type": "category_in",
+      "categories": [
+        "food"
+      ]
+    },
+    "message": "SGA funds food only when it is essential to the group's mission and program, capped at $10 per UMD undergraduate. The group's own SGR money can pay otherwise.",
+    "confidence": "confirmed",
+    "quote": {
+      "text": "Food is not funded unless essential to the mission and program of the group $10 per UMD undergraduate student",
+      "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/mobilebasic",
+      "page_title": "Manual: SGA Funding Process",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
     "id": "sga_note_group_benefit",
     "fund_id": "sga_funding",
     "effect": "notes",
@@ -394,25 +413,6 @@
     "confidence": "confirmed",
     "quote": {
       "text": "Free items, giveaways, non-uniform wearing apparel, products/services that are only for the material benefit of individuals are not funded. (2E)",
-      "url": "https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf",
-      "page_title": "Finance Manual Support Document",
-      "verified_on": "2026-12-05"
-    }
-  },
-  {
-    "id": "sga_note_food_caps",
-    "fund_id": "sga_funding",
-    "effect": "notes",
-    "condition": {
-      "type": "category_in",
-      "categories": [
-        "food"
-      ]
-    },
-    "message": "Food is capped at $15 breakfast, $18 lunch and $30 dinner per expected UMD undergrad.",
-    "confidence": "confirmed",
-    "quote": {
-      "text": "Based on University per diem guidelines ○ Breakfast: $15 per anticipated UMD undergraduate attendance ○ Lunch: $18 per anticipated UMD undergraduate attendance ○ Dinner: $30 per anticipated UMD undergraduate attendance",
       "url": "https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf",
       "page_title": "Finance Manual Support Document",
       "verified_on": "2026-12-05"
