@@ -144,5 +144,8 @@
   },
   "terrapin_works_instructional_electronics_shop": {
     "keep": "each statement matches its quote"
+  },
+  "gemini_api_free_tier": {
+    "keep": "Data agent, 2026-12-06: each fact read against UMD's AI for Coding page; added for the robot-arm cart's API line at Alex's request."
   }
 }

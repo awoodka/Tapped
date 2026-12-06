@@ -315,7 +315,8 @@
       "type": "category_in",
       "categories": [
         "software_subscription",
-        "hosting_cloud"
+        "hosting_cloud",
+        "ai_api"
       ]
     },
     "message": "SGA does not fund online software or subscription services that need their own account managed by SORC. Cloud hosting and API credits are online services with their own account.",
