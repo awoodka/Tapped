@@ -3,7 +3,7 @@
   "team": { "enrolled_umd": true, "student_level": "undergraduate", "club_route": true, "incorporated": false, "international_student": false },
   "costs": [
     { "id": "c1", "item": "ESP32 boards and sensors", "amount": 64, "category": "hardware_parts", "vendor": "Amazon", "vendor_country": "US", "bought": true },
-    { "id": "c2", "item": "20 PCBs", "amount": 48, "category": "hardware_parts", "vendor": "JLCPCB", "vendor_country": "US", "bought": false },
+    { "id": "c2", "item": "20 PCBs", "amount": 48, "category": "hardware_parts", "vendor": "JLCPCB", "vendor_country": "CN", "bought": false },
     { "id": "c3", "item": "3D-printed cases", "amount": 60, "category": "hardware_parts", "vendor_country": "US", "bought": false },
     { "id": "c4", "item": "One year of app hosting", "amount": 84, "category": "hosting_cloud", "vendor_country": "US", "bought": false }
   ]

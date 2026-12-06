@@ -29,18 +29,22 @@
     "cost_id": "c2",
     "item": "20 PCBs",
     "amount": 48,
-    "verdict": "unknown",
+    "verdict": "fail",
     "fund_id": "sga_funding",
     "fund_name": "SGA student group funding",
-    "message": "Missing: Date you need it.",
-    "fix": null,
+    "message": "SGA only pays U.S.-based vendors.",
+    "fix": "Buy the same item from a US vendor.",
     "deadline": null,
     "prerequisites": [],
-    "rule_ids": [],
-    "quote": null,
-    "missing": [
-     "needed_by"
+    "rule_ids": [
+     "sga_us_vendors_only"
     ],
+    "quote": {
+     "text": "Only payments to U.S. based vendors will be funded. (2T)",
+     "url": "https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf",
+     "verified_on": "2026-12-05"
+    },
+    "missing": [],
     "office_id": "sga_cofa",
     "discrepancy_ids": []
    },
@@ -137,7 +141,7 @@
     "item": "20 PCBs",
     "amount": 48,
     "category": "hardware_parts",
-    "vendor_country": "US",
+    "vendor_country": "CN",
     "bought": false,
     "needed_by": null,
     "vendor": "JLCPCB"

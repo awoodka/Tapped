@@ -229,3 +229,21 @@ test("the widget gets only the team facts some rule reads", async () => {
   const r = await call("plan_funding", { costs: oneItem.costs, team: {} });
   assert.deepEqual(r._meta!.team_facts.map((f: { id: string }) => f.id).sort(), factsUsedByRules);
 });
+
+test("the Sprout cart's PCB line from a Chinese vendor fails SGA's U.S.-vendor rule, and the cart gives it no way around", async () => {
+  const pcb = sproutCart.costs.find((c: { item: string }) => c.item.includes("PCB"));
+  assert.equal(pcb.vendor_country, "CN");
+  const usRule = ds.rules.find((r) => r.fund_id === "sga_funding" && r.condition.type === "vendor_country_in")!;
+  const r = await call("plan_funding", { costs: sproutCart.costs, team: sproutCart.team });
+  const line = r.structuredContent!.lines.find((l: { item: string }) => l.item.includes("PCB"));
+  assert.equal(line.verdict, "fail");
+  assert.deepEqual(line.rule_ids, [usRule.id]);
+  assert.match(r.content[0].text!, new RegExp(`\\[${line.cost_id}\\] 20 PCBs \\(\\$48\\): not covered \\(.+\\)\\. ${usRule.message.replace(/[.]/g, "\\.")} rule ${usRule.id}, verified \\d{4}-\\d{2}-\\d{2}`));
+});
+
+test("the server tells the model what Tapped is for and which tool does what", async () => {
+  const instructions = (await connectInMemory(ctx)).getInstructions()!;
+  assert.match(instructions, /Costs to buy -> plan_funding/);
+  assert.match(instructions, /lookup_funds/);
+  assert.match(instructions, /Never state a funding verdict yourself/);
+});
