@@ -1,7 +1,6 @@
 [
   {"width": 720},
   {"js": "window.row = t => [...document.querySelectorAll('button.line')].find(r => r.innerText.includes(t))"},
-  {"js": "document.querySelector('[data-act=confirm]').click()", "wait": 1500},
   {"expect": "document.body.dataset.layout === 'inline'"},
   {"expect": "document.querySelectorAll('button.line').length === 4 && !document.querySelector('[data-act=all], .more')"},
   {"expect": "!!document.querySelector('[data-act=edit]') && document.querySelector('[data-act=edit]').offsetParent !== null"},

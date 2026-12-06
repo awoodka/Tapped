@@ -1,4 +1,3 @@
-import { createHmac, timingSafeEqual } from "node:crypto";
 import { McpServer } from "@modelcontextprotocol/server";
 import { registerAppResource, registerAppTool, RESOURCE_MIME_TYPE } from "@modelcontextprotocol/ext-apps/server";
 import { z } from "zod";
@@ -7,14 +6,15 @@ import { checkLine, plan, usd } from "./engine/plan.ts";
 import type { CheckLineResult, Dataset, Judgment, OutsideOption, Team } from "./engine/types.ts";
 import { draftOfficeQuestion } from "./tools/office.ts";
 import { askSources } from "./tools/sources.ts";
-import type { AlsoChecked, ConfirmContent, PathContent, Proof, WidgetMeta } from "./tool-types.ts";
+import { lineText } from "./line-text.ts";
+import type { AlsoChecked, PathContent, Proof, WidgetMeta } from "./tool-types.ts";
 import { widgetHtml } from "./widget-html.ts";
 
 // ChatGPT keeps a widget's HTML by address, so a new widget needs a new address. The old
 // address keeps answering, with the new HTML, for any chat whose tool list still names it.
 // tests/widget-uri.test.ts fails when the widget source no longer matches this hash.
 export const WIDGET_URI = "ui://tapped/funding-path-v6.html";
-export const WIDGET_SOURCE_HASH = "d75c1ed42e01";
+export const WIDGET_SOURCE_HASH = "0c639f5fd6dc";
 const OLD_WIDGET_URIS = ["ui://tapped/funding-path-v2.html", "ui://tapped/funding-path-v3.html", "ui://tapped/funding-path-v4.html", "ui://tapped/funding-path-v5.html"];
 
 // Which tool ran and how it ended, never what the builder typed: no items, amounts, questions or team facts.
@@ -25,26 +25,6 @@ export interface ServerContext {
   ds: Dataset;
   proof: Proof;
   today: () => string;
-  now: () => number;
-  confirmKey: Buffer;
-}
-
-// The confirm key travels only in result _meta, which reaches the widget and never the model,
-// so a funding path needs the builder's click in the widget. Nothing is stored: the key is signed.
-const KEY_TTL_MS = 2 * 60 * 60 * 1000;
-const sign = (ctx: ServerContext, issued: string) => createHmac("sha256", ctx.confirmKey).update(issued).digest("base64url");
-const issueKey = (ctx: ServerContext) => {
-  const issued = String(ctx.now());
-  return `${issued}.${sign(ctx, issued)}`;
-};
-
-function keyIsValid(ctx: ServerContext, key: string | undefined): boolean {
-  const [issued, mac] = (key ?? "").split(".");
-  if (!issued || !mac) return false;
-  const expected = Buffer.from(sign(ctx, issued));
-  const given = Buffer.from(mac);
-  const age = ctx.now() - Number(issued);
-  return given.length === expected.length && timingSafeEqual(given, expected) && age >= 0 && age <= KEY_TTL_MS;
 }
 
 const costSchema = z.object({
@@ -142,7 +122,6 @@ function widgetMeta(ctx: ServerContext, costs: CostLine[], team: Team, also: Rec
     discrepancies: Object.fromEntries(ds.discrepancies.map((d) => [d.id, { topic: d.topic, claims: d.claims }])),
     also_checked: also,
     proof: ctx.proof,
-    confirm_token: issueKey(ctx),
   };
 }
 
@@ -160,13 +139,13 @@ const OUTSIDE_TAIL = "from outside UMD, apply personally, not counted in the tot
 
 function pathText(p: PathContent): string {
   const lines = p.lines.map((l) => {
-    const text = `${l.item} ($${l.amount}): ${l.verdict}${l.fund_name ? ` (${l.fund_name})` : ""}. ${l.message}`;
+    const text = lineText(l);
     return l.outside.length ? `${text} Also ${OUTSIDE_TAIL}: ${outsideList(l.outside)}.` : text;
   });
   return [
     `Funding path as of ${p.as_of}, decided by Tapped's rules. $${p.total_covered} of $${p.total} covered.`,
     ...lines,
-    "Explain these verdicts only from the quoted rules. Do not change or add verdicts.",
+    "The widget already shows this to the builder. Reply in one or two sentences. Do not restate the verdicts, totals or a table, and never add or change a verdict. Explain a verdict only from its rule and quote.",
   ].join("\n");
 }
 
@@ -190,13 +169,12 @@ export function createMcpServer(ctx: ServerContext): McpServer {
     {
       title: "Plan funding for project costs",
       description:
-        "Use whenever a UMD student shares project costs, a cart screenshot or a budget and wants to know what can pay for them. Pass the costs and team facts as you read them. Tapped shows them to the builder to confirm, then its rules decide every verdict inside the widget. It never returns verdicts to you, so never state one yourself, and never use check_line to build a plan instead. Call it again every time the user shares, repeats or changes costs, even if Tapped already showed a path in this chat. Never write your own plan, table, total or list of next steps." +
+        "Use whenever a UMD student shares project costs, a cart screenshot or a budget and wants to know what can pay for them. Pass the costs and team facts as you read them. Tapped's rules decide every verdict and the widget shows each one to the builder with its quote. Never state a verdict yourself, and never use check_line to build a plan instead. Call it again every time the user shares, repeats or changes costs, even if Tapped already showed a path in this chat. Never write your own plan, table, total or list of next steps." +
         ` Category ids: ${categoryList}. Team fact ids: ${factList}.`,
       inputSchema: z.object({
         costs: z.array(costSchema).min(1).max(20),
         team: teamSchema,
         as_of: z.string().optional().describe("YYYY-MM-DD. Leave out to use today in America/New_York."),
-        confirm_token: z.string().optional().describe("Set only by the Tapped widget after the builder confirms. Never set it yourself."),
       }),
       annotations: readOnly,
       _meta: {
@@ -207,32 +185,12 @@ export function createMcpServer(ctx: ServerContext): McpServer {
         "openai/toolInvocation/invoked": "Funding path ready",
       },
     },
-    async ({ costs, team, as_of, confirm_token }) => {
+    async ({ costs, team, as_of }) => {
       const asOf = as_of && DATE.test(as_of) ? as_of : ctx.today();
       const cleanCosts = normalizeCosts(ds, costs);
       const cleanTeam = normalizeTeam(ds, team);
-      if (!keyIsValid(ctx, confirm_token)) {
-        trace("plan_funding", `confirm stage, ${cleanCosts.length} costs, ${confirm_token ? "key rejected" : "no key"}`);
-        const content: ConfirmContent = {
-          stage: "confirm",
-          as_of: asOf,
-          costs: cleanCosts,
-          team: cleanTeam,
-          missing_team_facts: ds.team_facts.filter((f) => cleanTeam[f.id] === undefined).map((f) => f.id),
-        };
-        return {
-          content: [
-            {
-              type: "text",
-              text: `Showing ${cleanCosts.length} cost lines in Tapped for the builder to check. Reply in one short sentence: ask them to fix anything you misread and press "Looks right, find the path". Do not list, total or tabulate the costs, and give no verdicts or funding advice.`,
-            },
-          ],
-          structuredContent: { ...content },
-          _meta: { ...widgetMeta(ctx, cleanCosts, cleanTeam, {}) },
-        };
-      }
       const out = plan(ds, { costs: cleanCosts, team: cleanTeam, as_of: asOf });
-      trace("plan_funding", `path stage, ${cleanCosts.length} costs`);
+      trace("plan_funding", `${cleanCosts.length} costs`);
       const fundName = new Map(ds.funds.map((f) => [f.id, f.name]));
       const also: Record<string, AlsoChecked[]> = {};
       for (const line of out.result.lines) {
@@ -245,7 +203,7 @@ export function createMcpServer(ctx: ServerContext): McpServer {
             message: judgmentMessage(ds, j),
           }));
       }
-      const content: PathContent = { stage: "path", ...out.result };
+      const content: PathContent = out.result;
       return {
         content: [{ type: "text", text: pathText(content) }],
         structuredContent: { ...content },
@@ -259,7 +217,7 @@ export function createMcpServer(ctx: ServerContext): McpServer {
     {
       title: "Check one cost",
       description:
-        "Use only for a quick question about one specific cost when the user has not shared a list of costs, such as 'Can the E-Fund pay for hosting?'. Never use it to build a plan or a total, and call it at most once per message. For two or more costs, call plan_funding so the builder confirms first. Explain only the returned verdict and its quote." +
+        "Use only for a quick question about one specific cost when the user has not shared a list of costs, such as 'Can the E-Fund pay for hosting?'. Never use it to build a plan or a total, and call it at most once per message. For two or more costs, call plan_funding. Explain only the returned verdict and its quote." +
         ` Category ids: ${categoryList}. Team fact ids: ${factList}. UMD fund ids: ${ds.funds.filter((f) => f.status === "encoded" && f.level === "umd").map((f) => f.id).join(", ")}. Outside UMD fund ids, which a student applies to personally and no total counts: ${ds.funds.filter((f) => f.status === "encoded" && f.level !== "umd").map((f) => f.id).join(", ") || "none"}.`,
       inputSchema: z.object({
         cost: costSchema,
@@ -356,7 +314,7 @@ export function createMcpServer(ctx: ServerContext): McpServer {
             text: await widgetHtml("tapped"),
             _meta: {
               ui: { prefersBorder: true },
-              "openai/widgetDescription": "Shows the builder's costs to confirm, then their funding path. Reply in one or two sentences; the widget shows each line, its rule and its quote.",
+              "openai/widgetDescription": "Shows the builder's funding path. Reply in one or two sentences; the widget shows each line, its rule and its quote.",
             },
           },
         ],

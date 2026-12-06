@@ -10,7 +10,7 @@ const fixtures = fileURLToPath(new URL("../widget/preview/", import.meta.url));
 mkdirSync(outDir, { recursive: true });
 
 const html = await widgetHtml("tapped");
-for (const name of names.length ? names : ["confirm", "path"]) {
+for (const name of names.length ? names : ["path"]) {
   for (const theme of ["light", "dark"]) {
     const result = readFileSync(`${fixtures}${name}.json`, "utf8");
     const page = html

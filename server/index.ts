@@ -1,4 +1,3 @@
-import { randomBytes } from "node:crypto";
 import { createServer as createHttpServer } from "node:http";
 import { fileURLToPath } from "node:url";
 import { NodeStreamableHTTPServerTransport } from "@modelcontextprotocol/node";
@@ -15,8 +14,6 @@ const ctx: ServerContext = {
   ds,
   proof: proofFor(ds, dataDir),
   today: () => nyDate.format(new Date()),
-  now: Date.now,
-  confirmKey: randomBytes(32),
 };
 console.log(
   `Loaded ${dataDir}: ${ds.funds.length} funds, ${ds.rules.length} rules. Rule tests ${ctx.proof.rule_cases_passing}/${ctx.proof.rule_cases} passing.`,

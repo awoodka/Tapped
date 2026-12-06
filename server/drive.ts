@@ -1,20 +1,18 @@
 import { spawn } from "node:child_process";
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { setTimeout as sleep } from "node:timers/promises";
-import { rpc } from "./probe.ts";
 import { widgetHtml } from "./widget-html.ts";
 
 // Drives the widget in headless Chrome against a live server: node drive.ts <outDir> <fixture> <script.json>
-// <fixture> is a name in widget/preview/ (confirm, sprout-confirm) or a path to a captured .json.
+// <fixture> is a name in widget/preview/ (path, sprout-path) or a path to a captured .json.
 // Scripts live in widget/drive/. The script is a list of steps:
 //   {"js": "..."}      runs in the page, and a thrown error fails the run
-//   {"expect": "js"}   fails the run when the expression is not true
+//   {"expect": "js"}   fails the run when the expression is still not true after 4 seconds
 //   {"width": n}       resizes the viewport (optional "height") and dispatches resize
 //   {"shot": "name"}   saves a screenshot, as tall as the card when inline and as the viewport when fullscreen
 //   {"wait": ms}       pauses
 // Env: MCP_URL (default :3001), PREVIEW_WIDTH, PREVIEW_HEIGHT, TAPPED_THEME (dark|light),
 // TAPPED_DISPLAY (JSON, a partial of the widget's display record, e.g. {"canFullscreen":false}).
-// DRIVE_KEEP_TOKEN=1 keeps the fixture's own confirm key, which this server rejects, to test an expired card.
 const CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome";
 const [outDir, fixture, scriptFile] = process.argv.slice(2);
 const mcp = process.env.MCP_URL ?? "http://localhost:3001/mcp";
@@ -25,15 +23,7 @@ const display = process.env.TAPPED_DISPLAY ?? "{}";
 mkdirSync(outDir, { recursive: true });
 
 const fixtureFile = fixture.endsWith(".json") ? fixture : new URL(`../widget/preview/${fixture}.json`, import.meta.url);
-const captured = JSON.parse(readFileSync(fixtureFile, "utf8"));
-// A confirm token is signed by the server process that issued it, so a fixture captured on another
-// run cannot confirm here. Ask this server for a fresh one for the same costs.
-if (captured.structuredContent.stage === "confirm" && !process.env.DRIVE_KEEP_TOKEN) {
-  const { costs, team } = captured._meta;
-  const fresh = await rpc("tools/call", { name: "plan_funding", arguments: { costs, team, as_of: captured.structuredContent.as_of } });
-  captured._meta.confirm_token = fresh._meta.confirm_token;
-}
-const result = JSON.stringify(captured);
+const result = JSON.stringify(JSON.parse(readFileSync(fixtureFile, "utf8")));
 const page = (await widgetHtml("tapped"))
   .replace('<html lang="en">', `<html lang="en" data-theme="${theme}">`)
   .replace(
@@ -93,7 +83,11 @@ try {
     }
     if (step.wait) await sleep(step.wait);
     if (step.expect) {
-      const ok = (await run(step.expect))?.result?.value;
+      let ok: unknown;
+      for (let tries = 0; tries < 40 && ok !== true; tries++) {
+        if (tries) await sleep(100);
+        ok = (await run(step.expect))?.result?.value;
+      }
       console.log(`${ok === true ? "PASS" : "FAIL"} ${step.expect}`);
       if (ok !== true) process.exitCode = 1;
     }

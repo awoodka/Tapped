@@ -1,5 +1,4 @@
 import assert from "node:assert/strict";
-import { randomBytes } from "node:crypto";
 import { test } from "node:test";
 import { fileURLToPath } from "node:url";
 import type { CalendarEntry, CostLine, Fund, Rule } from "../schema/types.ts";
@@ -595,16 +594,12 @@ test("plan_funding keeps outside funds out of also-checked and names them apart 
     ds: solo,
     proof: { rules: solo.rules.length, rule_cases: 0, rule_cases_passing: 0, funds_encoded: 3, funds_listed: 1 },
     today: () => AS_OF,
-    now: () => Date.parse("2026-12-05T17:00:00Z"),
-    confirmKey: randomBytes(32),
   };
   const client = await connectInMemory(ctx);
   type Result = { structuredContent?: Record<string, any>; _meta?: Record<string, any>; content: { type: string; text?: string }[] };
   const args = { costs: [cost()], team: TEAM, as_of: AS_OF };
-  const first = (await client.callTool({ name: "plan_funding", arguments: args })) as Result;
-  const path = (await client.callTool({ name: "plan_funding", arguments: { ...args, confirm_token: first._meta!.confirm_token } })) as Result;
+  const path = (await client.callTool({ name: "plan_funding", arguments: args })) as Result;
 
-  assert.equal(path.structuredContent!.stage, "path");
   assert.deepEqual(path.structuredContent!.lines[0].outside.map((o: { fund_id: string }) => o.fund_id), ["fund_solo"]);
   const also = path._meta!.also_checked.c1 as { fund_name: string }[];
   assert.deepEqual(also.map((a) => a.fund_name), ["Beta Fund"]);

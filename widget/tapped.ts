@@ -1,7 +1,8 @@
 import { App } from "@modelcontextprotocol/ext-apps";
 import type { CostLine, Verdict } from "../schema/types.ts";
 import type { OutsideOption, PlanLine, Team } from "../server/engine/types.ts";
-import type { ConfirmContent, OfficeDraft, PathContent, WidgetMeta } from "../server/tool-types.ts";
+import { lineText } from "../server/line-text.ts";
+import type { OfficeDraft, PathContent, WidgetMeta } from "../server/tool-types.ts";
 
 type Draft = { costs: CostLine[]; team: Team; as_of: string };
 type Question = { status: "loading" } | { status: "ready"; draft: OfficeDraft } | { status: "error"; message: string };
@@ -16,10 +17,9 @@ type PathState = {
   selected: string | null;
   expanded: string | null;
 };
-type State =
-  | { kind: "loading" }
-  | { kind: "confirm"; draft: Draft; meta: WidgetMeta; busy: boolean; error: string | null }
-  | PathState;
+// The edit view holds the path it came from, so Cancel and Re-check both land back where the builder was.
+type EditState = { kind: "edit"; draft: Draft; meta: WidgetMeta; busy: boolean; error: string | null; back: PathState | null };
+type State = { kind: "loading" } | EditState | PathState;
 type Carry = { draft: Draft; selected: string | null; expanded: string | null };
 
 // What the host lets this widget show. Written only from the host context, from the preview override,
@@ -86,7 +86,7 @@ function render() {
   const focused = (document.activeElement as HTMLElement | null)?.dataset?.fk;
   document.body.dataset.layout = state.kind === "path" ? layout() : "flow";
   if (state.kind === "loading") root.innerHTML = `<div class="muted">Loading your costs…</div>`;
-  else if (state.kind === "confirm") root.innerHTML = renderConfirm(state);
+  else if (state.kind === "edit") root.innerHTML = renderEdit(state);
   else root.innerHTML = renderPath(state);
   for (const pane of root.querySelectorAll<HTMLElement>("[data-pane]")) pane.scrollTop = scrolls.get(pane.dataset.pane!) ?? 0;
   if (focused) root.querySelector<HTMLElement>(`[data-fk="${CSS.escape(focused)}"]`)?.focus({ preventScroll: true });
@@ -98,21 +98,23 @@ function set(next: State) {
 }
 
 function fromResult(result: ToolResult, carry?: Carry): State {
-  const sc = result.structuredContent as (ConfirmContent | PathContent | undefined);
+  const sc = result.structuredContent as (Partial<PathContent> & { as_of: string }) | undefined;
   const meta = result._meta as WidgetMeta | undefined;
   if (result.isError || !sc || !meta) {
     const text = Array.isArray(result.content) ? result.content.map((c: { text?: string }) => c.text ?? "").join(" ") : "";
-    if (state.kind === "confirm" || state.kind === "path") return { ...state, busy: false, error: text || "Tapped could not read that result." };
+    if (state.kind !== "loading") return { ...state, busy: false, error: text || "Tapped could not read that result." };
     return { kind: "loading" };
   }
   const draft: Draft = { costs: structuredClone(meta.costs), team: { ...meta.team }, as_of: sc.as_of };
-  if (sc.stage === "confirm") return { kind: "confirm", draft, meta, busy: false, error: null };
-  const known = (id: string | null | undefined) => (id && sc.lines.some((l) => l.cost_id === id) ? id : null);
+  // A chat saved before the confirm stage was removed re-renders its old result here: show it as the edit view.
+  if (!sc.lines) return { kind: "edit", draft, meta, busy: false, error: null, back: null };
+  const plan = sc as PathContent;
+  const known = (id: string | null | undefined) => (id && plan.lines.some((l) => l.cost_id === id) ? id : null);
   return {
     kind: "path",
-    draft: carry ? { ...carry.draft, as_of: sc.as_of } : draft,
+    draft: carry ? { ...carry.draft, as_of: plan.as_of } : draft,
     meta,
-    plan: sc,
+    plan,
     busy: false,
     error: null,
     questions: {},
@@ -137,7 +139,7 @@ function fieldMissing(c: CostLine, field: string | undefined): boolean {
   }
 }
 
-function renderConfirm(s: Extract<State, { kind: "confirm" }>): string {
+function renderEdit(s: EditState): string {
   const cats = s.meta.categories;
   const rows = s.draft.costs
     .map((c, i) => {
@@ -184,12 +186,15 @@ function renderConfirm(s: Extract<State, { kind: "confirm" }>): string {
     })
     .join("");
   return `<div class="wh"><span class="wname">Tapped · Your costs</span><span class="tag">Read by GPT</span></div>
-    <div class="muted small">Fix anything GPT misread. Fields in red are blank, and a fund that needs one can't decide. Code decides only after you confirm.</div>
+    <div class="muted small">Fix anything GPT misread. Fields in red are blank, and a fund that needs one can't decide.</div>
     <div class="rows">${rows}</div>
     <button class="linkbtn" data-act="add-row">Add a cost</button>
     <div class="facts">${facts}</div>
     ${s.error ? `<div class="err">${esc(s.error)}</div>` : ""}
-    <button class="btn" data-act="confirm"${s.busy ? " disabled" : ""}>${s.busy ? "Checking the rules…" : "Looks right, find the path"}</button>`;
+    <div class="actions">
+      <button class="btn" data-act="recheck"${s.busy ? " disabled" : ""}>${s.busy ? "Checking the rules…" : "Re-check"}</button>
+      ${s.back ? `<button class="linkbtn" data-act="cancel-edit"${s.busy ? " disabled" : ""}>Cancel</button>` : ""}
+    </div>`;
 }
 
 const officeOf = (l: PlanLine, s: PathState) => (l.office_id ? s.meta.offices[l.office_id] : undefined);
@@ -392,11 +397,16 @@ function notes(p: PathContent): string {
     : "";
 }
 
-function proofFoot(p: PathContent, s: PathState): string {
+// The inline card in a host that opens fullscreen keeps its footer to the one link.
+function proofFoot(p: PathContent, s: PathState, withProof = true): string {
   const pr = s.meta.proof;
   return `<div class="foot small muted">
-      <div>${p.not_encoded_count} other funds are listed as not yet encoded and are not judged.</div>
-      <div>${pr.rules} rules, ${pr.rule_cases_passing} of ${pr.rule_cases} rule tests passing. ${pr.funds_encoded} funds encoded. Tapped sends nothing and stores nothing.</div>
+      ${
+        withProof
+          ? `<div>${p.not_encoded_count} other funds are listed as not yet encoded and are not judged.</div>
+      <div>${pr.rules} rules, ${pr.rule_cases_passing} of ${pr.rule_cases} rule tests passing. ${pr.funds_encoded} funds encoded. Tapped sends nothing and stores nothing.</div>`
+          : ""
+      }
       <div><button class="linkbtn" data-act="edit">Edit costs</button></div>
     </div>`;
 }
@@ -420,10 +430,11 @@ function inlineCard(s: PathState): string {
     ${totalAndBar(p)}
     ${errBox(s)}
     <div class="lines">${rows}${more > 0 ? `<button class="more" data-act="more">+${more} more</button>` : ""}</div>
-    ${fullscreen ? "" : `${notes(p)}${proofFoot(p, s)}`}
+    ${fullscreen ? "" : notes(p)}
     <div class="actions">${dateControl(p, s, false)}${
       fullscreen && p.lines.length ? `<button class="btn" data-act="all" data-fk="all">See all details</button>` : ""
     }</div>
+    ${proofFoot(p, s, !fullscreen)}
   </div>`;
 }
 
@@ -504,11 +515,11 @@ async function callTool(name: string, args: Record<string, unknown>): Promise<To
 
 function pathSummary(p: PathContent): string {
   const lines = p.lines.flatMap((l) => [
-    `- ${l.item} ($${l.amount}): ${l.verdict}${l.fund_name ? ` via ${l.fund_name}` : ""}. ${l.message}${l.rule_ids.length ? ` [rule ${l.rule_ids.join(", ")}]` : ""}`,
+    `- ${lineText(l)}`,
     ...outsideOf(l).map((o) => `  Outside UMD option, not counted: ${o.fund_name}`),
   ]);
   return [
-    `Tapped funding path as of ${p.as_of}, decided by Tapped's rules engine after the builder confirmed the costs in the widget. Explain only from this; do not change any verdict, and do not rewrite it as your own plan, table or totals. If the user sends costs again or changes any, call plan_funding again.`,
+    `Tapped funding path as of ${p.as_of}, decided by Tapped's rules. Explain only from this; do not change any verdict, and do not rewrite it as your own plan, table or totals. If the user sends costs again or changes any, call plan_funding again.`,
     `Covered ${p.total_covered} of ${p.total}.`,
     p.do_this_first ? `Do this first: ${p.do_this_first.step}${p.do_this_first.date ? ` by ${p.do_this_first.date}` : ""}.` : "",
     ...lines,
@@ -527,26 +538,17 @@ function tellModel(s: PathState) {
 }
 
 async function runPlan(draft: Draft) {
-  if (state.kind !== "confirm" && state.kind !== "path") return;
-  const carry: Carry = { draft, selected: state.kind === "path" ? state.selected : null, expanded: state.kind === "path" ? state.expanded : null };
+  if (state.kind === "loading") return;
+  const from = state.kind === "path" ? state : state.back;
+  const carry: Carry = { draft, selected: from?.selected ?? null, expanded: from?.expanded ?? null };
   set({ ...state, busy: true, error: null });
   try {
-    const result = await callTool("plan_funding", {
-      costs: draft.costs,
-      team: draft.team,
-      as_of: draft.as_of,
-      confirm_token: state.meta.confirm_token,
-    });
+    const result = await callTool("plan_funding", { costs: draft.costs, team: draft.team, as_of: draft.as_of });
     const next = fromResult(result, carry);
-    // The server sends Confirm back when it no longer accepts this card's key: it restarted, or the card is over 2 hours old.
-    if (next.kind === "confirm") {
-      set({ ...state, busy: false, error: "This card has expired, so Tapped can't check these costs. Send your costs again in a new message to get a fresh card." });
-      return;
-    }
     set(next);
     if (next.kind === "path") tellModel(next);
   } catch (error) {
-    if (state.kind === "confirm" || state.kind === "path") set({ ...state, busy: false, error: error instanceof Error ? error.message : String(error) });
+    if (state.kind === "edit" || state.kind === "path") set({ ...state, busy: false, error: error instanceof Error ? error.message : String(error) });
   }
 }
 
@@ -662,7 +664,8 @@ root.addEventListener("click", (e) => {
   const el = (e.target as HTMLElement).closest<HTMLElement>("[data-act]");
   if (!el) return;
   const act = el.dataset.act;
-  if (act === "confirm" && state.kind === "confirm") runPlan(state.draft);
+  if (act === "recheck" && state.kind === "edit") runPlan(state.draft);
+  else if (act === "cancel-edit" && state.kind === "edit" && state.back) set(state.back);
   else if (act === "month" && state.kind === "path") runPlan({ ...state.draft, as_of: addMonths(state.plan.as_of, Number(el.dataset.dir)) });
   else if (act === "select") openLine(el.dataset.id!, el.dataset.id!);
   else if (act === "all" && state.kind === "path") {
@@ -679,12 +682,13 @@ root.addEventListener("click", (e) => {
   else if (act === "answer" && state.kind === "path") applyAnswer(state, el.dataset.line!);
   else if (act === "copy") copyDraft(el.dataset.line!, el);
   else if (act === "open" && el.dataset.url) app.openLink({ url: el.dataset.url }).catch(() => window.open(el.dataset.url, "_blank"));
-  else if (act === "edit" && state.kind === "path") set({ kind: "confirm", draft: { ...state.draft, as_of: state.plan.as_of }, meta: state.meta, busy: false, error: null });
-  else if (act === "add-row" && state.kind === "confirm") {
+  else if (act === "edit" && state.kind === "path") {
+    set({ kind: "edit", draft: { ...structuredClone(state.draft), as_of: state.plan.as_of }, meta: state.meta, busy: false, error: null, back: state });
+  } else if (act === "add-row" && state.kind === "edit") {
     const n = state.draft.costs.length + 1;
     state.draft.costs.push({ id: `c${n}-${Date.now() % 100000}`, item: "", amount: 0, category: null, bought: null, vendor_country: null, needed_by: null });
     render();
-  } else if (act === "del-row" && state.kind === "confirm") {
+  } else if (act === "del-row" && state.kind === "edit") {
     state.draft.costs.splice(Number(el.dataset.i), 1);
     render();
   }
@@ -696,7 +700,7 @@ root.addEventListener("change", (e) => {
     runPlan({ ...state.draft, as_of: el.value });
     return;
   }
-  if (state.kind !== "confirm") return;
+  if (state.kind !== "edit") return;
   if (el.dataset.fact) {
     const id = el.dataset.fact;
     const raw = el.value;

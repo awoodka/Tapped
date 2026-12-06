@@ -1,17 +1,7 @@
 import type { CostLine, Quote, TeamFact, Verdict } from "../schema/types.ts";
 import type { PlanResult, QuoteRef, Team } from "./engine/types.ts";
 
-export interface ConfirmContent {
-  stage: "confirm";
-  as_of: string;
-  costs: CostLine[];
-  team: Team;
-  missing_team_facts: string[];
-}
-
-export interface PathContent extends PlanResult {
-  stage: "path";
-}
+export type PathContent = PlanResult;
 
 export interface Proof {
   rules: number;
@@ -38,7 +28,6 @@ export interface WidgetMeta {
   discrepancies: Record<string, { topic: string; claims: { value: string; quote: Quote }[] }>;
   also_checked: Record<string, AlsoChecked[]>;
   proof: Proof;
-  confirm_token: string;
 }
 
 export interface OfficeDraft {
