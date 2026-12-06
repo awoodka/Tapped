@@ -1,0 +1,39 @@
+{
+  "buildings": {
+    "kirwan": "Kirwan Hall, College Park",
+    "iribe": "Iribe Center, College Park",
+    "idea": "IDEA Factory, College Park",
+    "clark": "Clark Hall, College Park",
+    "patterson": "Patterson Building, College Park"
+  },
+  "resources": {
+    "jsg_makerspace": {
+      "place": "STEM Library, Kirwan Hall, first floor",
+      "building": "kirwan"
+    },
+    "singh_sandbox_makerspace": {
+      "place": "Brendan Iribe Center 1231",
+      "building": "iribe"
+    },
+    "terrapin_works_alex_garage": {
+      "place": "E.A. Fernandez IDEA Factory 1113",
+      "building": "idea"
+    },
+    "terrapin_works_basic_3d_printing": {
+      "place": "Clark Hall 2123",
+      "building": "clark"
+    },
+    "terrapin_works_instructional_electronics_shop": {
+      "place": "Clark Hall 1115",
+      "building": "clark"
+    },
+    "terrapin_works_instructional_fabrication_lab": {
+      "place": "Clark Hall 1119",
+      "building": "clark"
+    },
+    "terrapin_works_keystone_woodshop": {
+      "place": "J.M. Patterson Building 1210",
+      "building": "patterson"
+    }
+  }
+}

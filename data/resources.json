@@ -160,7 +160,13 @@
         }
       }
     ],
-    "url": "https://www.lib.umd.edu/visit/tech/makerspace"
+    "url": "https://www.lib.umd.edu/visit/tech/makerspace",
+    "location": {
+      "place": "STEM Library, Kirwan Hall, first floor",
+      "lat": 38.988588,
+      "lon": -76.939116,
+      "source_url": "https://www.openstreetmap.org/way/23546586"
+    }
   },
   {
     "id": "singh_sandbox_makerspace",
@@ -246,7 +252,13 @@
         }
       }
     ],
-    "url": "https://www.sandbox.umd.edu/"
+    "url": "https://www.sandbox.umd.edu/",
+    "location": {
+      "place": "Brendan Iribe Center 1231",
+      "lat": 38.989287,
+      "lon": -76.936622,
+      "source_url": "https://www.openstreetmap.org/way/684949095"
+    }
   },
   {
     "id": "terpware_autodesk",
@@ -457,7 +469,13 @@
         }
       }
     ],
-    "url": "https://terrapinworks.umd.edu/facilities/alex-garage"
+    "url": "https://terrapinworks.umd.edu/facilities/alex-garage",
+    "location": {
+      "place": "E.A. Fernandez IDEA Factory 1113",
+      "lat": 38.990329,
+      "lon": -76.938363,
+      "source_url": "https://www.openstreetmap.org/way/964454799"
+    }
   },
   {
     "id": "terrapin_works_basic_3d_printing",
@@ -560,7 +578,13 @@
         }
       }
     ],
-    "url": "https://terrapinworks.umd.edu/services/basic-3d-printing"
+    "url": "https://terrapinworks.umd.edu/services/basic-3d-printing",
+    "location": {
+      "place": "Clark Hall 2123",
+      "lat": 38.991901,
+      "lon": -76.93756,
+      "source_url": "https://www.openstreetmap.org/way/363185813"
+    }
   },
   {
     "id": "terrapin_works_instructional_electronics_shop",
@@ -627,7 +651,13 @@
         }
       }
     ],
-    "url": "https://terrapinworks.umd.edu/facilities/instructional-electronics-shop"
+    "url": "https://terrapinworks.umd.edu/facilities/instructional-electronics-shop",
+    "location": {
+      "place": "Clark Hall 1115",
+      "lat": 38.991901,
+      "lon": -76.93756,
+      "source_url": "https://www.openstreetmap.org/way/363185813"
+    }
   },
   {
     "id": "terrapin_works_instructional_fabrication_lab",
@@ -695,7 +725,13 @@
         }
       }
     ],
-    "url": "https://terrapinworks.umd.edu/facilities/instructional-fabrication-lab"
+    "url": "https://terrapinworks.umd.edu/facilities/instructional-fabrication-lab",
+    "location": {
+      "place": "Clark Hall 1119",
+      "lat": 38.991901,
+      "lon": -76.93756,
+      "source_url": "https://www.openstreetmap.org/way/363185813"
+    }
   },
   {
     "id": "terrapin_works_keystone_woodshop",
@@ -763,7 +799,13 @@
         }
       }
     ],
-    "url": "https://terrapinworks.umd.edu/facilities/keystone-woodshop"
+    "url": "https://terrapinworks.umd.edu/facilities/keystone-woodshop",
+    "location": {
+      "place": "J.M. Patterson Building 1210",
+      "lat": 38.990505,
+      "lon": -76.940295,
+      "source_url": "https://www.openstreetmap.org/way/23937504"
+    }
   },
   {
     "id": "terrapin_works_laser_cutting",
