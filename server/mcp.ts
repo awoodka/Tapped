@@ -11,6 +11,9 @@ import type { AlsoChecked, ConfirmContent, PathContent, Proof, WidgetMeta } from
 import { widgetHtml } from "./widget-html.ts";
 
 const WIDGET_URI = "ui://tapped/funding-path-v2.html";
+
+// Which tool ran and how it ended, never what the builder typed: no items, amounts, questions or team facts.
+const trace = (tool: string, outcome: string) => console.log(`${new Date().toISOString()} ${tool} ${outcome}`);
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
 
 export interface ServerContext {
@@ -184,6 +187,7 @@ export function createMcpServer(ctx: ServerContext): McpServer {
       const cleanCosts = normalizeCosts(ds, costs);
       const cleanTeam = normalizeTeam(ds, team);
       if (!keyIsValid(ctx, confirm_token)) {
+        trace("plan_funding", `confirm stage, ${cleanCosts.length} costs, ${confirm_token ? "key rejected" : "no key"}`);
         const content: ConfirmContent = {
           stage: "confirm",
           as_of: asOf,
@@ -203,6 +207,7 @@ export function createMcpServer(ctx: ServerContext): McpServer {
         };
       }
       const out = plan(ds, { costs: cleanCosts, team: cleanTeam, as_of: asOf });
+      trace("plan_funding", `path stage, ${cleanCosts.length} costs`);
       const fundName = new Map(ds.funds.map((f) => [f.id, f.name]));
       const also: Record<string, AlsoChecked[]> = {};
       for (const line of out.result.lines) {
@@ -246,6 +251,7 @@ export function createMcpServer(ctx: ServerContext): McpServer {
       }
       const [clean] = normalizeCosts(ds, [cost]);
       const out = checkLine(ds, { cost: clean, team: normalizeTeam(ds, team ?? {}), as_of: asOf, fund_id });
+      trace("check_line", fund_id ? "one fund" : "all funds");
       const fundName = new Map(ds.funds.map((f) => [f.id, f.name]));
       const structured = {
         as_of: asOf,
@@ -273,6 +279,7 @@ export function createMcpServer(ctx: ServerContext): McpServer {
     },
     async ({ question, fund_id }) => {
       const answer = askSources(ds, question, fund_id);
+      trace("ask_sources", `found ${answer.found}`);
       const text = answer.found
         ? answer.entries.map((e) => `${e.title}: ${e.text}${e.quotes[0] ? ` Quote: "${e.quotes[0].text}" (${e.quotes[0].url})` : ""}`).join("\n")
         : "Not in Tapped's data. Offer to draft a question to the office with ask_office.";
@@ -298,6 +305,7 @@ export function createMcpServer(ctx: ServerContext): McpServer {
     async (input) => {
       try {
         const draft = draftOfficeQuestion(ds, input);
+        trace("ask_office", "drafted");
         return {
           content: [{ type: "text", text: `To: ${draft.to ?? `${draft.office_name} (no email on file)`}\nSubject: ${draft.subject}\n\n${draft.body}` }],
           structuredContent: { ...draft },
@@ -313,7 +321,7 @@ export function createMcpServer(ctx: ServerContext): McpServer {
     "Tapped funding path",
     WIDGET_URI,
     { mimeType: RESOURCE_MIME_TYPE, _meta: { ui: { prefersBorder: true } } },
-    async () => ({
+    async () => (trace("widget", "html served"), {
       contents: [
         {
           uri: WIDGET_URI,
