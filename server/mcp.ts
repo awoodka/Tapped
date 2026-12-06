@@ -1,11 +1,12 @@
 import { McpServer } from "@modelcontextprotocol/server";
 import { registerAppResource, registerAppTool, RESOURCE_MIME_TYPE } from "@modelcontextprotocol/ext-apps/server";
 import { z } from "zod";
-import type { CostLine } from "../schema/types.ts";
+import type { CostLine, TeamFact } from "../schema/types.ts";
 import { plan } from "./engine/plan.ts";
 import type { Dataset, Judgment, Team } from "./engine/types.ts";
 import { draftOfficeQuestion } from "./tools/office.ts";
 import { fundIdEnum, lookupFunds, lookupOutputSchema } from "./tools/lookup.ts";
+import { normalizeCosts, normalizeTeam, pathOutputSchema, planInputSchema, usedTeamFacts } from "./tools/plan-funding.ts";
 import { lineText } from "./line-text.ts";
 import type { AlsoChecked, PathContent, Proof, WidgetMeta } from "./tool-types.ts";
 import { widgetHtml } from "./widget-html.ts";
@@ -19,64 +20,11 @@ const OLD_WIDGET_URIS = ["ui://tapped/funding-path-v2.html", "ui://tapped/fundin
 
 // Which tool ran and how it ended, never what the builder typed: no items, amounts, questions or team facts.
 const trace = (tool: string, outcome: string) => console.log(`${new Date().toISOString()} ${tool} ${outcome}`);
-const DATE = /^\d{4}-\d{2}-\d{2}$/;
 
 export interface ServerContext {
   ds: Dataset;
   proof: Proof;
   today: () => string;
-}
-
-const costSchema = z.object({
-  id: z.string().optional().describe("Short id such as c1. Any unique string."),
-  item: z.string().describe("What it is, as the cart or user says it, e.g. 'Motor driver boards x4'."),
-  amount: z.number().nonnegative().describe("Total cost in USD."),
-  category: z.string().nullable().optional().describe("One category id from the list in this tool's description, or null if unsure."),
-  vendor: z.string().optional(),
-  vendor_country: z.string().nullable().optional().describe("ISO alpha-2 country of the seller, such as US. Fill it when the user names it or the seller is well known, such as Digi-Key or Adafruit (US). null if unsure."),
-  bought: z.boolean().nullable().optional().describe("true if already paid for, false if not yet, null if unknown."),
-  bought_on: z.string().optional().describe("YYYY-MM-DD, only if already bought."),
-  needed_by: z.string().nullable().optional().describe("YYYY-MM-DD the builder needs it by, or null if unknown."),
-});
-
-const teamSchema = z
-  .record(z.string(), z.union([z.boolean(), z.string(), z.number()]))
-  .describe("Team facts keyed by fact id, from the list in this tool's description. Include only facts the user stated in this conversation. Never assume incorporated, international_student or visa_type: leave them out and the builder answers them in the widget.");
-
-type RawCost = z.infer<typeof costSchema>;
-
-function normalizeCosts(ds: Dataset, raw: RawCost[]): CostLine[] {
-  const categories = new Set(ds.categories.map((c) => c.id));
-  const seen = new Set<string>();
-  return raw.map((c, i) => {
-    let id = (c.id ?? "").trim() || `c${i + 1}`;
-    while (seen.has(id)) id = `${id}_${i + 1}`;
-    seen.add(id);
-    const country = c.vendor_country?.trim().toUpperCase();
-    const line: CostLine = {
-      id,
-      item: c.item.trim(),
-      amount: Math.round(c.amount * 100) / 100,
-      category: c.category && categories.has(c.category) ? c.category : null,
-      vendor_country: country && /^[A-Z]{2}$/.test(country) ? country : null,
-      bought: c.bought ?? null,
-      needed_by: c.needed_by && DATE.test(c.needed_by) ? c.needed_by : null,
-    };
-    if (c.vendor?.trim()) line.vendor = c.vendor.trim();
-    if (c.bought_on && DATE.test(c.bought_on)) line.bought_on = c.bought_on;
-    return line;
-  });
-}
-
-function normalizeTeam(ds: Dataset, raw: Team): Team {
-  const team: Team = {};
-  for (const fact of ds.team_facts) {
-    const v = raw[fact.id];
-    if (fact.type === "boolean" && typeof v === "boolean") team[fact.id] = v;
-    else if (fact.type === "number" && typeof v === "number") team[fact.id] = v;
-    else if (fact.type === "enum" && typeof v === "string" && (fact.options ?? []).includes(v)) team[fact.id] = v;
-  }
-  return team;
 }
 
 const ALSO_LABEL: Record<Judgment["reason"], string> = {
@@ -110,13 +58,13 @@ function judgmentMessage(ds: Dataset, j: Judgment): string {
   }
 }
 
-function widgetMeta(ctx: ServerContext, costs: CostLine[], team: Team, also: Record<string, AlsoChecked[]>): WidgetMeta {
+function widgetMeta(ctx: ServerContext, teamFacts: TeamFact[], costs: CostLine[], team: Team, also: Record<string, AlsoChecked[]>): WidgetMeta {
   const { ds } = ctx;
   return {
     costs,
     team,
     categories: ds.categories.map((c) => ({ id: c.id, label: c.label })),
-    team_facts: ds.team_facts,
+    team_facts: teamFacts,
     funds: Object.fromEntries(ds.funds.map((f) => [f.id, { name: f.name, url: f.url, office_id: f.office_id }])),
     offices: Object.fromEntries(ds.offices.map((o) => [o.id, { name: o.name, email: o.email ?? null }])),
     discrepancies: Object.fromEntries(ds.discrepancies.map((d) => [d.id, { topic: d.topic, claims: d.claims }])),
@@ -129,6 +77,7 @@ function pathText(p: PathContent): string {
   return [
     `Funding path as of ${p.as_of}, decided by Tapped's rules. $${p.total_covered} of $${p.total} covered.`,
     ...p.lines.map(lineText),
+    ...(p.ignored.length ? [`Tapped left out: ${p.ignored.join("; ")}. Say so in one short clause.`] : []),
     "The widget already shows this to the builder. Reply in one or two sentences. Do not restate the verdicts, totals or a table, and never add or change a verdict. Explain a verdict only from its rule and quote.",
   ].join("\n");
 }
@@ -136,8 +85,7 @@ function pathText(p: PathContent): string {
 export function createMcpServer(ctx: ServerContext): McpServer {
   const { ds } = ctx;
   const server = new McpServer({ name: "Tapped", version: "1.0.0" });
-  const categoryList = ds.categories.map((c) => `${c.id} (${c.examples.slice(0, 3).join(", ")})`).join("; ");
-  const factList = ds.team_facts.map((f) => `${f.id}: ${f.type}${f.options ? ` ${f.options.join("|")}` : ""}`).join("; ");
+  const teamFacts = usedTeamFacts(ds);
   const readOnly = { readOnlyHint: true, destructiveHint: false, openWorldHint: false };
 
   registerAppTool(
@@ -146,13 +94,9 @@ export function createMcpServer(ctx: ServerContext): McpServer {
     {
       title: "Plan funding for project costs",
       description:
-        "Use whenever a UMD student shares project costs, a cart screenshot or a budget and wants to know what can pay for them. Pass the costs and team facts as you read them. Tapped's rules decide every verdict and the widget shows each one to the builder with its quote. Never state a verdict yourself. Call it again every time the user shares, repeats or changes costs, even if Tapped already showed a path in this chat. Never write your own plan, table, total or list of next steps." +
-        ` Category ids: ${categoryList}. Team fact ids: ${factList}.`,
-      inputSchema: z.object({
-        costs: z.array(costSchema).min(1).max(20),
-        team: teamSchema,
-        as_of: z.string().optional().describe("YYYY-MM-DD. Leave out to use today in America/New_York."),
-      }),
+        "Use this when a UMD student shares things they need to buy: a cart, a screenshot, a parts list, one item, or a budget they want to plan within. Pass each cost as the user gave it, and only team facts the user stated. The widget shows each cost's verdict, decided by Tapped's rules with the quote, and the builder can edit any line there. Call it again whenever the user shares, repeats or changes costs. Do not use this for questions about a fund or for contacting an office; call lookup_funds. After it returns, reply in one or two sentences. Never state a verdict, total, table or next step yourself.",
+      inputSchema: planInputSchema(ds),
+      outputSchema: pathOutputSchema,
       annotations: readOnly,
       _meta: {
         ui: { resourceUri: WIDGET_URI },
@@ -163,11 +107,10 @@ export function createMcpServer(ctx: ServerContext): McpServer {
       },
     },
     async ({ costs, team, as_of }) => {
-      const asOf = as_of && DATE.test(as_of) ? as_of : ctx.today();
-      const cleanCosts = normalizeCosts(ds, costs);
-      const cleanTeam = normalizeTeam(ds, team);
-      const out = plan(ds, { costs: cleanCosts, team: cleanTeam, as_of: asOf });
-      trace("plan_funding", `${cleanCosts.length} costs`);
+      const cleanCosts = normalizeCosts(costs);
+      const cleanTeam = normalizeTeam(teamFacts, team);
+      const out = plan(ds, { costs: cleanCosts.value, team: cleanTeam.value, as_of: as_of ?? ctx.today() });
+      trace("plan_funding", `${cleanCosts.value.length} costs`);
       const fundName = new Map(ds.funds.map((f) => [f.id, f.name]));
       const also: Record<string, AlsoChecked[]> = {};
       for (const line of out.result.lines) {
@@ -180,11 +123,11 @@ export function createMcpServer(ctx: ServerContext): McpServer {
             message: judgmentMessage(ds, j),
           }));
       }
-      const content: PathContent = out.result;
+      const content: PathContent = { ...out.result, ignored: [...cleanCosts.ignored, ...cleanTeam.ignored] };
       return {
         content: [{ type: "text", text: pathText(content) }],
         structuredContent: { ...content },
-        _meta: { ...widgetMeta(ctx, cleanCosts, cleanTeam, also) },
+        _meta: { ...widgetMeta(ctx, teamFacts, cleanCosts.value, cleanTeam.value, also) },
       };
     },
   );

@@ -150,6 +150,14 @@
      "verified_on": "2026-12-05"
     }
    }
+  ],
+  "ignored": [
+   "team.student_level: no funding rule uses this fact",
+   "team.full_time: no funding rule uses this fact",
+   "team.incorporated: no funding rule uses this fact",
+   "team.team_size: no funding rule uses this fact",
+   "team.has_faculty_advisor: no funding rule uses this fact",
+   "team.hinman_ceos: no funding rule uses this fact"
   ]
  },
  "_meta": {
@@ -197,7 +205,6 @@
   ],
   "team": {
    "enrolled_umd": true,
-   "incorporated": false,
    "club_route": true,
    "international_student": true,
    "visa_type": "F-1"
@@ -266,12 +273,6 @@
     "type": "boolean",
     "label": "Enrolled at UMD College Park",
     "question": "Are you currently enrolled at UMD College Park?"
-   },
-   {
-    "id": "incorporated",
-    "type": "boolean",
-    "label": "Company is incorporated",
-    "question": "Has your team formed a company (LLC or corporation) yet?"
    },
    {
     "id": "club_route",

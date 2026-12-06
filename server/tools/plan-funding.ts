@@ -1,0 +1,119 @@
+import { z } from "zod";
+import type { CostLine, TeamFact } from "../../schema/types.ts";
+import type { Dataset, Team } from "../engine/types.ts";
+
+const date = () => z.string().regex(/^\d{4}-\d{2}-\d{2}$/, "Use YYYY-MM-DD.");
+
+// The team facts some rule reads. A fact no rule reads cannot change a verdict, so neither GPT nor the widget asks for it.
+export function usedTeamFacts(ds: Dataset): TeamFact[] {
+  const used = new Set(ds.rules.flatMap((r) => (r.condition.type === "team_fact" ? [r.condition.fact] : [])));
+  return ds.team_facts.filter((f) => used.has(f.id));
+}
+
+function factField(f: TeamFact) {
+  const type = f.type === "boolean" ? z.boolean() : f.type === "number" ? z.number() : z.enum((f.options ?? []) as [string, ...string[]]);
+  return type.nullish().describe(f.question);
+}
+
+// Unknown keys are accepted here so normalizeTeam can name each one it drops, instead of failing the whole call.
+const teamSchemaFor = (facts: TeamFact[]) =>
+  z
+    .looseObject(Object.fromEntries(facts.map((f) => [f.id, factField(f)])))
+    .optional()
+    .describe("Team facts the user stated in this conversation. Leave out anything you would be guessing; the builder answers the rest in the widget.");
+
+export function planInputSchema(ds: Dataset) {
+  const categories = z.enum(ds.categories.map((c) => c.id) as [string, ...string[]]);
+  const categoryHelp = ds.categories.map((c) => `${c.id} (${c.examples.slice(0, 3).join(", ")})`).join("; ");
+  const cost = z.object({
+    id: z.string().optional().describe("Short id such as c1. Any unique string."),
+    item: z.string().describe("What it is, as the cart or user says it, e.g. 'Motor driver boards x4'."),
+    amount: z.number().nonnegative().describe("Total cost in USD."),
+    category: categories.nullish().describe(`Best-fit category, or null if unsure. ${categoryHelp}.`),
+    vendor: z.string().nullish(),
+    vendor_country: z
+      .string()
+      .nullish()
+      .describe("ISO alpha-2 country of the seller, only if the user or the cart states it. Otherwise null; the builder fixes it in the widget."),
+    bought: z.boolean().nullish().describe("true if already paid for, false if not yet, null if unknown."),
+    bought_on: date().nullish().describe("YYYY-MM-DD, only if already bought."),
+    needed_by: date().nullish().describe("YYYY-MM-DD the builder needs it by, or null if unknown."),
+  });
+  return z.object({
+    costs: z.array(cost).min(1).max(20),
+    team: teamSchemaFor(usedTeamFacts(ds)),
+    as_of: date().optional().describe("Set only by the widget's date control. Leave out."),
+  });
+}
+
+export type PlanInputArgs = z.infer<ReturnType<typeof planInputSchema>>;
+
+// What the normalizers drop is named here, so the builder and GPT never lose a value without being told.
+export interface Normalized<T> {
+  value: T;
+  ignored: string[];
+}
+
+export function normalizeCosts(raw: PlanInputArgs["costs"]): Normalized<CostLine[]> {
+  const ignored: string[] = [];
+  const seen = new Set<string>();
+  const value = raw.map((c, i): CostLine => {
+    let id = (c.id ?? "").trim() || `c${i + 1}`;
+    while (seen.has(id)) id = `${id}_${i + 1}`;
+    seen.add(id);
+    const country = c.vendor_country?.trim().toUpperCase();
+    const validCountry = country !== undefined && /^[A-Z]{2}$/.test(country);
+    if (c.vendor_country?.trim() && !validCountry) ignored.push(`${id} vendor_country "${c.vendor_country.trim()}": not a two-letter country code`);
+    const line: CostLine = {
+      id,
+      item: c.item.trim(),
+      amount: Math.round(c.amount * 100) / 100,
+      category: c.category ?? null,
+      vendor_country: validCountry ? country : null,
+      bought: c.bought ?? null,
+      needed_by: c.needed_by ?? null,
+    };
+    if (c.vendor?.trim()) line.vendor = c.vendor.trim();
+    if (c.bought_on) line.bought_on = c.bought_on;
+    return line;
+  });
+  return { value, ignored };
+}
+
+export function normalizeTeam(facts: TeamFact[], raw: PlanInputArgs["team"]): Normalized<Team> {
+  const known = new Set(facts.map((f) => f.id));
+  const given = raw ?? {};
+  const value: Team = {};
+  for (const f of facts) {
+    const v = given[f.id];
+    if (v !== undefined && v !== null) value[f.id] = v as boolean | string | number;
+  }
+  const ignored = Object.keys(given)
+    .filter((k) => !known.has(k))
+    .map((k) => `team.${k}: no funding rule uses this fact`);
+  return { value, ignored };
+}
+
+const anyObject = z.looseObject({});
+
+// Loose on purpose: the SDK checks structuredContent against this on every call, so a field added to a line must not fail the tool.
+export const pathOutputSchema = z.looseObject({
+  as_of: z.string(),
+  lines: z.array(
+    z.looseObject({
+      cost_id: z.string(),
+      item: z.string(),
+      amount: z.number(),
+      verdict: z.enum(["pass", "fail", "unknown"]),
+      fund_name: z.string().nullable(),
+      message: z.string(),
+    }),
+  ),
+  do_this_first: z.looseObject({ step: z.string(), date: z.string().nullable() }).nullable(),
+  total: z.number(),
+  total_covered: z.number(),
+  takes_equity: z.boolean(),
+  not_encoded_count: z.number(),
+  notes: z.array(anyObject),
+  ignored: z.array(z.string()),
+});

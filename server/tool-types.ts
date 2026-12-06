@@ -1,7 +1,10 @@
 import type { CostLine, Quote, TeamFact, Verdict } from "../schema/types.ts";
 import type { PlanResult, QuoteRef, Team } from "./engine/types.ts";
 
-export type PathContent = PlanResult;
+// `ignored` names each input Tapped dropped, so nothing GPT sent disappears silently.
+export interface PathContent extends PlanResult {
+  ignored: string[];
+}
 
 export interface Proof {
   rules: number;

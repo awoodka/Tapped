@@ -155,3 +155,77 @@ test("lookup_funds returns every fund's record without an error, and declares it
   assert.equal((tool.outputSchema as any).type, "object");
   assert.ok((tool.outputSchema as any).properties.mode);
 });
+
+const sproutCart = JSON.parse(readFileSync(new URL("../docs/demo/sprout.json", import.meta.url), "utf8"));
+const factsUsedByRules = [...new Set(ds.rules.flatMap((r) => (r.condition.type === "team_fact" ? [r.condition.fact] : [])))].sort();
+const oneItem = { costs: [{ item: "Domain name", amount: 40, category: "domain", vendor_country: "US", bought: false }], team: {} };
+
+const carts: [string, Record<string, unknown>][] = [
+  ["the demo cart", { costs: demoCart.costs, team: demoCart.team }],
+  ["the Sprout cart", { costs: sproutCart.costs, team: sproutCart.team }],
+  ["one item", oneItem],
+  ["an empty team", { costs: demoCart.costs, team: {} }],
+  ["no team at all", { costs: demoCart.costs }],
+  ["an unknown team key", { costs: oneItem.costs, team: { enrolled_umd: true, team_size: 3 } }],
+  ["null for an unknown fact, vendor and date", { costs: [{ item: "Hosting", amount: 84, category: "hosting_cloud", vendor: null, vendor_country: null, bought: null, needed_by: null }], team: { visa_type: null } }],
+  ["twenty costs", { costs: Array.from({ length: 20 }, (_, i) => ({ item: `Part ${i}`, amount: 10 + i, category: null })), team: {} }],
+];
+
+for (const [name, args] of carts) {
+  test(`plan_funding comes back with no error for ${name}, and its structuredContent passes the output schema`, async () => {
+    const r = await call("plan_funding", args);
+    assert.notEqual(r.isError, true, r.content[0].text);
+    const lines = r.structuredContent!.lines as { cost_id: string }[];
+    assert.equal(lines.length, (args.costs as unknown[]).length);
+    assert.equal(new Set(lines.map((l) => l.cost_id)).size, lines.length);
+    assert.ok(Array.isArray(r.structuredContent!.ignored));
+    assert.ok(r.content[0].text!.startsWith("Funding path as of 2026-12-05"));
+  });
+}
+
+test("the team schema holds exactly the facts some rule reads, computed from the rules", async () => {
+  const tool = (await listTools()).find((t) => t.name === "plan_funding")!;
+  const team = (tool.inputSchema as any).properties.team;
+  const props = (team.anyOf ? team.anyOf.find((x: any) => x.type === "object") : team).properties;
+  assert.deepEqual(Object.keys(props).sort(), factsUsedByRules);
+  assert.ok(factsUsedByRules.length > 0);
+  for (const id of factsUsedByRules) assert.equal(props[id].description, ds.team_facts.find((f) => f.id === id)!.question);
+  const visa = props.visa_type.anyOf?.find((x: any) => x.enum) ?? props.visa_type;
+  assert.deepEqual(visa.enum, ds.team_facts.find((f) => f.id === "visa_type")!.options);
+  assert.equal((tool.outputSchema as any).type, "object");
+  assert.ok((tool.outputSchema as any).properties.ignored);
+});
+
+test("an unknown team key is dropped, named in ignored and in the text, and changes no verdict", async () => {
+  const plain = await call("plan_funding", { costs: oneItem.costs, team: { enrolled_umd: true } });
+  const extra = await call("plan_funding", { costs: oneItem.costs, team: { enrolled_umd: true, team_size: 3, favorite_color: "teal" } });
+  assert.notEqual(extra.isError, true);
+  assert.deepEqual(extra.structuredContent!.ignored, ["team.team_size: no funding rule uses this fact", "team.favorite_color: no funding rule uses this fact"]);
+  assert.match(extra.content[0].text!, /Tapped left out: team\.team_size: .*; team\.favorite_color: /);
+  assert.deepEqual(extra.structuredContent!.lines, plain.structuredContent!.lines);
+  assert.deepEqual(extra._meta!.team, { enrolled_umd: true });
+  assert.deepEqual(plain.structuredContent!.ignored, []);
+  assert.doesNotMatch(plain.content[0].text!, /left out/);
+});
+
+test("a vendor country that is not two letters is dropped and named, so the line asks the builder", async () => {
+  const r = await call("plan_funding", { costs: [{ id: "c1", item: "20 PCBs", amount: 48, category: "hardware_parts", vendor_country: "China", bought: false }], team: {} });
+  assert.deepEqual(r.structuredContent!.ignored, ['c1 vendor_country "China": not a two-letter country code']);
+  assert.equal(r._meta!.costs[0].vendor_country, null);
+  assert.deepEqual(r.structuredContent!.lines[0].missing.includes("vendor_country"), true);
+  assert.equal((await call("plan_funding", { costs: [{ item: "x", amount: 1, vendor_country: "cn" }] }))._meta!.costs[0].vendor_country, "CN");
+});
+
+test("plan_funding refuses a category that is not in the list, a malformed date and more than 20 costs", async () => {
+  const bad = async (cost: Record<string, unknown>) => (await call("plan_funding", { costs: [{ item: "x", amount: 1, ...cost }] })).isError;
+  assert.equal(await bad({ category: "snacks" }), true);
+  assert.equal(await bad({ needed_by: "March 5" }), true);
+  assert.equal(await bad({ category: "food", needed_by: "2027-03-05" }), undefined);
+  assert.equal((await call("plan_funding", { costs: oneItem.costs, as_of: "12/05/2026" })).isError, true);
+  assert.equal((await call("plan_funding", { costs: Array.from({ length: 21 }, () => ({ item: "x", amount: 1 })) })).isError, true);
+});
+
+test("the widget gets only the team facts some rule reads", async () => {
+  const r = await call("plan_funding", { costs: oneItem.costs, team: {} });
+  assert.deepEqual(r._meta!.team_facts.map((f: { id: string }) => f.id).sort(), factsUsedByRules);
+});
