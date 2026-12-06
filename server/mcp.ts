@@ -88,7 +88,7 @@ export function createMcpServer(ctx: ServerContext): McpServer {
     { name: "Tapped", version: "2.0.0" },
     {
       instructions:
-        "Tapped answers funding questions for UMD student builders from quoted, dated sources. Costs to buy -> plan_funding (widget). Anything else about funds, including an idea or an office email -> lookup_funds. Never state a funding verdict yourself.",
+        "Tapped answers funding questions for UMD student builders from quoted, dated sources. Things to buy, including ones you are finding or pricing for the user -> plan_funding (widget). Anything else about funds, including an idea or an office email -> lookup_funds. Never state a funding verdict yourself.",
     },
   );
   const teamFacts = usedTeamFacts(ds);
@@ -100,7 +100,7 @@ export function createMcpServer(ctx: ServerContext): McpServer {
     {
       title: "Plan funding for project costs",
       description:
-        "Use this when a UMD student shares things they need to buy: a cart, a screenshot, a parts list, one item, or a budget they want to plan within. Pass each cost as the user gave it, and only team facts the user stated. The widget shows each cost's verdict, decided by Tapped's rules with the quote, and the builder can edit any line there. Call it again whenever the user shares, repeats or changes costs. Do not use this for questions about a fund or for contacting an office; call lookup_funds. After it returns, reply in one or two sentences. Never state a verdict, total, table or next step yourself.",
+        "Use this whenever a UMD student has things to buy and asks whether UMD can pay or what to do before buying: a cart, a screenshot, a parts list, one item, or a budget they want to plan within. If they ask you to find or price the items first, find them, then call this with the items and prices you found before you answer the funding question; never say which fund pays from the web. Pass each cost as the user gave it or as you found it, and only team facts the user stated. The widget shows each cost's verdict, decided by Tapped's rules with the quote, and the builder can edit any line there. Call it again whenever the user shares, repeats or changes costs. Do not use this for questions about a fund or for contacting an office; call lookup_funds. After it returns, reply in one or two sentences. Never state a verdict, total, table or next step yourself.",
       inputSchema: planInputSchema(ds),
       outputSchema: pathOutputSchema,
       annotations: readOnly,

@@ -28,7 +28,7 @@ export function planInputSchema(ds: Dataset) {
   const cost = z.object({
     id: z.string().optional().describe("Short id such as c1. Any unique string."),
     item: z.string().describe("What it is, as the cart or user says it, e.g. 'Motor driver boards x4'."),
-    amount: z.number().nonnegative().describe("Total cost in USD."),
+    amount: z.number().nonnegative().describe("Total the student or club commits to, in USD. For a subscription or license, use the whole term they would pay for, such as a year at the yearly price, and name the term in item, e.g. 'Unity Pro seat, 1 year'."),
     category: categories.nullish().describe(`Best-fit category, or null if unsure. ${categoryHelp}.`),
     vendor: z.string().nullish(),
     vendor_country: z

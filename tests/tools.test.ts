@@ -258,7 +258,7 @@ test("the Sprout cart's PCB line from a Chinese vendor fails SGA's U.S.-vendor r
 
 test("the server tells the model what Tapped is for and which tool does what", async () => {
   const instructions = (await connectInMemory(ctx)).getInstructions()!;
-  assert.match(instructions, /Costs to buy -> plan_funding/);
+  assert.match(instructions, /Things to buy, including ones you are finding or pricing for the user -> plan_funding/);
   assert.match(instructions, /lookup_funds/);
   assert.match(instructions, /Never state a funding verdict yourself/);
 });
