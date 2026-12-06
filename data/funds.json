@@ -2325,9 +2325,9 @@
     "level": "umd",
     "kind": "club_funding",
     "status": "listed",
-    "listed_reason": "Your group's own money held by SORC Finance (fundraising, sales, or transfers from campus departments), not a grant, and it needs an existing SORC account.",
+    "listed_reason": "Money a campus department (not SGA) gave your group, held by SORC Finance. It is not a grant you apply for, and it needs an existing SORC account.",
     "takes_equity": false,
-    "summary": "A student group's own money held by SORC Finance. It can pay for things SGA won't, such as food, items for resale, member t-shirts and lodging.",
+    "summary": "Money a campus department (not SGA) gave a student group, held by SORC Finance. It can pay for things SGA won't, such as food, items for resale, member t-shirts and lodging.",
     "url": "https://stamp.umd.edu/get_involved/sorc_finance/selfgenerated_revenue",
     "strings_attached": [
       {
