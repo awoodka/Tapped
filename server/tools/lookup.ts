@@ -138,7 +138,7 @@ export function lookupFunds(ds: Dataset, ids: readonly string[] | undefined): { 
   const text = [
     `Records for ${records.length} fund${records.length === 1 ? "" : "s"}, from Tapped's dated, quoted sources. Quote them and give each fact's verified date. A fact missing here is one Tapped didn't record, not one the source leaves out: say Tapped's records don't include it and give the fund's URL. Never say the page or program is silent on it or doesn't allow it.`,
     ...records.map(recordText),
-    ...(global_rules.length ? [`RULES THAT APPLY TO EVERY FUND:\n${global_rules.map(ruleText).join("\n")}`] : []),
+    ...(global_rules.length ? [`TAX AND VISA NOTES FOR ANY FUND. Mention one only if the user's situation matches it, such as a prize paid to the student or an F-1 student working on their own startup:\n${global_rules.map(ruleText).join("\n")}`] : []),
   ].join("\n\n");
   return { text, data: { mode: "records", records, global_rules } };
 }

@@ -124,7 +124,7 @@ test("lookup_funds with an id gives the full record: rules with quotes, calendar
   }
   assert.match(text, /Calendar:\n(- .+\n.+\n)*- .+ \(deadline\): 2027-02-10\./);
   assert.match(text, /Office: .+\. Email: .+\. https:\/\//);
-  assert.match(text, /RULES THAT APPLY TO EVERY FUND:/);
+  assert.match(text, /TAX AND VISA NOTES FOR ANY FUND\. Mention one only if the user's situation matches it/);
   const sc = r.structuredContent!;
   assert.equal(sc.mode, "records");
   assert.equal(sc.records[0].fund.id, "sga_funding");
