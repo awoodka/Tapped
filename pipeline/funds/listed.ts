@@ -1,6 +1,7 @@
 import { page, type Fragment } from "../lib/author.ts";
 
 const ON = "2026-12-05";
+const NOW = "2026-12-06";
 
 const ANGELS = page(
   "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/dingman-center-angels",
@@ -14,6 +15,7 @@ const FELLOWSHIPS = page(
 );
 const STUDENTS = page("https://innovate.umd.edu/students", "Students | University of Maryland Innovation Gateway", ON);
 const SUSTAINABILITY = page("https://innovate.umd.edu/resources/sustainability-fund", "Sustainability Fund | University of Maryland Innovation Gateway", ON);
+const SUSTAINABILITY_NOW = page("https://innovate.umd.edu/resources/sustainability-fund", "Sustainability Fund | University of Maryland Innovation Gateway", NOW);
 const SBIR_APPLY = page("https://www.sbir.gov/apply", "Apply | SBIR", ON);
 const SBIR_ABOUT = page("https://www.sbir.gov/about", "About | SBIR", ON);
 const SUSTAINABILITY_GRANTS = page("https://sustainability.umd.edu/about/grants", "Sustainability Fund Grant | SustainableUMD", ON);
@@ -31,6 +33,14 @@ const MIPS = page("https://mips.umd.edu/", "Maryland Industrial Partnerships (MI
 const CHALLENGE = page("https://dogood.umd.edu/research-impact/projects/do-good-challenge", "Do Good Challenge | Do Good Institute", ON);
 const ACCELERATOR = page("https://dogood.umd.edu/research-impact/projects/accelerator-fellows", "Accelerator Fellows | Do Good Institute", ON);
 const SPIRE = page("https://our.umd.edu/spire", "SPIRE - STUDENT PROP INNOV&RESEARCH EXP", ON);
+const CHALLENGE_NOW = page("https://dogood.umd.edu/research-impact/projects/do-good-challenge", "Do Good Challenge | Do Good Institute", NOW);
+const SUSTAINABILITY_GRANTS_NOW = page("https://sustainability.umd.edu/about/grants", "Sustainability Fund Grant | SustainableUMD", NOW);
+const SPIRE_NOW = page("https://our.umd.edu/spire", "SPIRE - STUDENT PROP INNOV&RESEARCH EXP", NOW);
+const MINI_GRANT = page(
+  "https://sustainability.umd.edu/sustainability-grants/umd-sustainability-mini-grant",
+  "UMD Sustainability Mini-Grant | SustainableUMD",
+  NOW,
+);
 const E_TEAM_FAQ = page(
   "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/",
   "E-Team Program Frequently Asked Questions - VentureWell",
@@ -59,6 +69,7 @@ export default {
     { id: "dorm_room_fund", name: "Dorm Room Fund", url: "https://www.dormroomfund.com/", fund_ids: ["dorm_room_fund"] },
     { id: "meso", name: "Maryland Engineering Student Org (MESO) network, Clark School of Engineering", email: "meso@umd.edu", url: "https://eng.umd.edu/meso", fund_ids: ["meso_grants"] },
     { id: "mrc", name: "Maryland Robotics Center", email: "robotics@umd.edu", url: "https://robotics.umd.edu/", fund_ids: ["mrc_robotics_team_sponsorship"] },
+    { id: "sga_sustainability", name: "SGA Sustainability Committee, Mini-Grant Coordinator", email: "sustainability-mini-grant@umd.edu", url: "https://sustainability.umd.edu/sustainability-grants/umd-sustainability-mini-grant", fund_ids: ["umd_sustainability_mini_grant"] },
   ],
   funds: [
     {
@@ -174,6 +185,20 @@ export default {
       takes_equity: false,
       summary: "Student-fee grants for UMD projects that promote sustainability, with grants over $2,000 and mini-grants under $2,000.",
       url: "https://sustainability.umd.edu/sustainability-fund",
+      strings_attached: [
+        {
+          text: "A student applicant must have a faculty or staff advisor for the project, whether the student applies for a student organization or for their own project.",
+          quote: SUSTAINABILITY_GRANTS_NOW("Students who apply for funds can do so on behalf of a student organization or to fund their own projects, however, a student applicant must have a faculty or staff advisor for his/her project."),
+        },
+        {
+          text: "A student or student organization must name a faculty or staff sponsor or advisor who will advise through the whole project, and a business officer who will oversee the funds.",
+          quote: SUSTAINABILITY_GRANTS_NOW("Campus Affiliation - Only UMD students, staff members, and/or faculty members can propose projects. Individual students or student organizations proposing a project must include the name and contact information for a faculty or staff sponsor/advisor who is committed to advising throughout the project implementation. All proposers must include the name and contact information for a business officer who will oversee the use of funds for the project."),
+        },
+        {
+          text: "A request must be at least $2,000. Smaller requests go to the Sustainability Mini Grant from the SGA Sustainability Committee.",
+          quote: SUSTAINABILITY_GRANTS_NOW("Minimum Request - The proposer requests no less than $2,000 and no more than the total amount available in the Sustainability Fund. Proposers seeking less than $2,000 can request a Sustainability Mini Grant from the Student Government Association’s Sustainability Committee."),
+        },
+      ],
       verified_on: ON,
     },
     {
@@ -256,6 +281,10 @@ export default {
       url: "https://dogood.umd.edu/research-impact/projects/do-good-challenge",
       strings_attached: [
         {
+          text: "Graduate students can apply. The primary applicant may be an undergraduate or graduate student, full- or part-time and degree- or certificate-seeking at UMD College Park, and may have to show proof of enrollment.",
+          quote: CHALLENGE_NOW("Primary Applicants must be currently enrolled as a full- or part-time, degree- or certificate-seeking student at the University of Maryland, College Park. Primary Applicants may be undergraduate or graduate students. Primary Applicants may be required to provide proof of enrollment, such as transcripts."),
+        },
+        {
           text: "Winners must submit tax and account paperwork before a prize is paid.",
           quote: CHALLENGE("Applicants will be required to provide appropriate documentation to receive prize award payments, which typically include W-9s, EINs, and/or KFS account numbers."),
         },
@@ -297,6 +326,10 @@ export default {
       summary: "A $3,000 award for UMD undergraduates to run a self-designed, faculty-mentored research project over eight weeks of summer 2027.",
       url: "https://our.umd.edu/spire",
       strings_attached: [
+        { text: "Open to all UMD undergraduates, regardless of major.", quote: SPIRE_NOW("All UMD undergraduates, regardless of major, can apply.") },
+        { text: "The student must already have a UMD research mentor who agrees to work with them over the summer. SPIRE does not match students with mentors.", quote: SPIRE_NOW("Students must have an existing relationship with a UMD-based research mentor who will agree to work with them over the summer. SPIRE is not for students seeking a research mentor.") },
+        { text: "The mentor must be a UMD faculty member, or someone at UMD in a position of comparable expertise or responsibility.", quote: SPIRE_NOW("Your SPIRE mentor must be a faculty member (or an individual holding a position of comparable expertise/responsibility) from the University of Maryland.") },
+        { text: "The student must be a current College Park undergraduate who finishes no earlier than December 2027 and has completed at least 12 course credits at UMD by the application deadline, not counting AP or IB credits.", quote: SPIRE_NOW("Be a currently enrolled undergraduate at the University of Maryland, College Park who will finish their undergraduate degree no earlier than December 2027. Have completed at least 12 or more course credits (not including AP or IB credits) at the University of Maryland, College Park by the application deadline.") },
         { text: "Cannot be combined with summer funding from another UMD program.", quote: SPIRE("You may not receive summer funding from both SPIRE and another UMD program.") },
         { text: "Cannot be combined with a wage for the same research project.", quote: SPIRE("You may not receive SPIRE funding and a wage for your work on a single research project.") },
       ],
@@ -378,6 +411,55 @@ export default {
       ],
       verified_on: ON,
     },
+    {
+      id: "umd_sustainability_mini_grant",
+      name: "UMD Sustainability Mini-Grant",
+      office_id: "sga_sustainability",
+      level: "umd",
+      kind: "grant",
+      status: "listed",
+      listed_reason: "Funds campus sustainability projects of $2,000 or less, and the 2026-27 application opening is delayed until after the Fall 2026 SGA elections.",
+      amount_max: 2000,
+      takes_equity: false,
+      summary: "Grants of $2,000 or less from the SGA Sustainability Committee for projects that make UMD's campus more sustainable or teach students about it.",
+      url: "https://sustainability.umd.edu/sustainability-grants/umd-sustainability-mini-grant",
+      payout: {
+        method: "Transferred to a USource account of a UMD office or department. The student works with that account's business manager to pay for purchases",
+        prerequisites: ["A USource account number to receive the transfer"],
+        quote: MINI_GRANT("The funds allocated for your project will be transferred to the USource account number you provide. You will have to work directly with the business manager responsible for the account to help pay for the items/services you wish to purchase with your funds."),
+      },
+      strings_attached: [
+        {
+          text: "Students, faculty and staff can apply. The SGA Sustainability Committee reviews applications as they arrive and decides within 30 days of a complete application.",
+          quote: MINI_GRANT("Students, faculty, and staff are encouraged to apply. The SGA Sustainability Committee will review applications as they are received and applicants will receive a funding decision within 30 days of submitting a complete application."),
+        },
+        {
+          text: "$10,000 is available each semester. A request of more than $2,000 must go to the University Sustainability Fund instead.",
+          quote: MINI_GRANT("A total of $10,000 is available each semester. Projects requesting more than $2,000 must apply through the University Sustainability Fund."),
+        },
+        {
+          text: "Money arrives one to two weeks after the proposal is approved.",
+          quote: MINI_GRANT("Allow one to two weeks after your proposal has been approved to receive funding."),
+        },
+        {
+          text: "The project's faculty or staff advisor should be able to give the student the contact for their office's or department's business manager.",
+          quote: MINI_GRANT("The faculty/staff advisor that is helping with your project should be able to provide you with the contact information of their office or department's business manager."),
+        },
+        {
+          text: "Every project submits a final report with a budget of how the money was spent, a short description of outcomes, and photographs and short testimonials from undergraduates if applicable.",
+          quote: MINI_GRANT("Under the approved guidelines, all projects must submit a final project report at the conclusion of the project that includes: A budget detailing how you spent the funds A brief description of the project’s outcomes Photographs of your project in action and short testimonials from undergraduate students if applicable"),
+        },
+        {
+          text: "Applications typically open September 1 and close at the end of April, or when the year's budget is spent.",
+          quote: MINI_GRANT("The Mini-grant application typically opens September 1st and closes at the end of April, or, once the allocated budget for the year is spent."),
+        },
+        {
+          text: "The 2026-27 application opening is delayed until Fall 2026 SGA elections are over.",
+          quote: MINI_GRANT("The 2026-2027 application opening will be delayed until the conclusion of Fall 2026 SGA elections."),
+        },
+      ],
+      verified_on: NOW,
+    },
   ],
   calendar: [
     { id: "meso_spring_a_opens_2027_01_27", fund_ids: ["meso_grants"], kind: "window_opens", label: "MESO Grants spring cycle A opens", date: "2027-01-27", quote: MESO("MESO Grant Cycles: 2026-2027 Academic Year Cycle Apps Open Apps Closed Date Grantees Are Notified Date Grantees Would Receive Funds Spend Grant Fall August 31 September 17 Week of October 5 Mid-October End of December Spring Cycle A January 27 February 16") },
@@ -401,6 +483,16 @@ export default {
     { id: "mips_deadline_2026_10_15", fund_ids: ["mips"], kind: "deadline", label: "MIPS proposal deadline (the most recent posted)", date: "2026-10-15", quote: MIPS("Next proposal deadline October 15, 2026") },
   ],
   discrepancies: [
+    {
+      id: "listed_sustainability_grant_boundary",
+      topic: "Where the University Sustainability Fund ends and the Sustainability Mini-Grant begins",
+      fund_id: "umd_sustainability_mini_grant",
+      claims: [
+        { value: "Mini-Grants are $2,000 or less, per the Sustainability Mini-Grant page", quote: MINI_GRANT("Sustainability Mini Grants are intended to provide small grants ($2,000 or less) to encourage the development or maintenance of projects or programs that improve the sustainability of the UMD campus and/or enhance opportunities for students to learn about sustainability issues.") },
+        { value: "The Fund takes requests of no less than $2,000, per the Sustainability Fund grant page", quote: SUSTAINABILITY_GRANTS_NOW("Minimum Request - The proposer requests no less than $2,000 and no more than the total amount available in the Sustainability Fund. Proposers seeking less than $2,000 can request a Sustainability Mini Grant from the Student Government Association’s Sustainability Committee.") },
+        { value: "Fund grants are over $2,000 and Mini-Grants are less than $2,000, per the UMD Innovation Gateway", quote: SUSTAINABILITY_NOW("Sustainability Fund Grants (over $2,000) Sustainability Fund Mini-Grants (less than $2,000)") },
+      ],
+    },
     {
       id: "listed_sbir_phase1_ceiling",
       topic: "The largest SBIR or STTR Phase I award",
@@ -449,6 +541,7 @@ export default {
     },
   ],
   evidence: [
+    { fund_id: "umd_sustainability_mini_grant", fields: ["amount_max"], quote: MINI_GRANT("Sustainability Mini Grants are intended to provide small grants ($2,000 or less) to encourage the development or maintenance of projects or programs that improve the sustainability of the UMD campus and/or enhance opportunities for students to learn about sustainability issues.") },
     { fund_id: "meso_grants", fields: ["amount_min", "amount_max"], quote: MESO("Student orgs that are recognized by the Maryland Engineering Student Org (MESO) network are invited to apply for MESO grant funding! Grants ranging from $200-$10,000 are awarded towards org events, conferences, competitions, and materials.") },
     {"fund_id":"dingman_center_angels","fields":["amount_min","amount_max"],"quote":{"text":"Typically, DCA invests between $100,000 and $250,000 in growth seed/early-stage companies and will often participate in syndicates with other local angel groups and VC’s for capital raises up to $2 million.","url":"https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/dingman-center-angels","page_title":"Dingman Center Angels","verified_on":"2026-12-05"}},
     {"fund_id":"stewart_dugal_fellowships","fields":["amount_max"],"quote":{"text":"The Dingman-Lamone Center will offer assistance in identifying companies for internship opportunities, and provide up to a $5,000 stipend in place of a salary offered by the startup.","url":"https://www.rhsmith.umd.edu/centers-initiatives/dingman-center/initiatives-programs/stewart-dugal-fellowships","page_title":"Kathryn Stewart and Dugal Impact Fellowships","verified_on":"2026-12-05"}},

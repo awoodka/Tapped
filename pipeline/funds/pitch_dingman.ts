@@ -1,10 +1,16 @@
 import { costLine, page, type Fragment } from "../lib/author.ts";
 
 const ON = "2026-12-05";
+const NOW = "2026-12-06";
 const PITCH = page(
   "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition",
   "Pitch Dingman Competition | Robert H. Smith School of Business",
   ON,
+);
+const PITCH_NOW = page(
+  "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition",
+  "Pitch Dingman Competition | Robert H. Smith School of Business",
+  NOW,
 );
 const RULES = page("https://drive.usercontent.google.com/download?id=1Y2DMvHv9aAfPwVinR_-3GPNNl6_pM-sG&export=download", "Rules Overview PDC 2026-27", ON);
 const RESOURCES = page(
@@ -52,6 +58,14 @@ export default {
       },
       strings_attached: [
         { text: "No equity. UMD describes Pitch Dingman funding as non-dilutive.", quote: POOL_150K },
+        {
+          text: "Open to all current UMD College Park and Shady Grove students, undergraduate or graduate. Students who graduated in the most recent winter semester also qualify.",
+          quote: PITCH_NOW("All current University of Maryland – College Park (UMD-CP) and UMD-CP at Shady Grove students are encouraged to apply. This includes all current undergraduate or graduate students, as well as students who graduated during the most recent winter semester."),
+        },
+        {
+          text: "The team must be at least half Terp: at least 50% of the founders are current UMD College Park students who sit on the lead management team, or current UMD College Park students hold at least 50% of the equity.",
+          quote: PITCH_NOW("Applicant teams must be at least half Terp. This means the team must have at least 50% UMD-CP student founders who are also currently serving on the lead management team (e.g., CEO, CTO); or at least 50% of the venture equity must be held by current UMD-CP students. Ventures of any industry are welcome."),
+        },
         {
           text: "No prize is paid without W-9 and/or EIN forms. Awards of $5,000 or more go to a registered business that invoices for them.",
           quote: RULES(

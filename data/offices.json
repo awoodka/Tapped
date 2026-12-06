@@ -140,6 +140,15 @@
     ]
   },
   {
+    "id": "sga_sustainability",
+    "name": "SGA Sustainability Committee, Mini-Grant Coordinator",
+    "email": "sustainability-mini-grant@umd.edu",
+    "url": "https://sustainability.umd.edu/sustainability-grants/umd-sustainability-mini-grant",
+    "fund_ids": [
+      "umd_sustainability_mini_grant"
+    ]
+  },
+  {
     "id": "fund_1517",
     "name": "1517 Fund",
     "email": "info@1517fund.com",

@@ -153,6 +153,15 @@
     },
     "strings_attached": [
       {
+        "text": "A team has two to four members, so a solo founder cannot apply.",
+        "quote": {
+          "text": "Each team must include at least two members and no more than four members.",
+          "url": "https://www.hatchery.umd.edu/apply",
+          "page_title": "Community — Hatchery UMD",
+          "verified_on": "2026-12-06"
+        }
+      },
+      {
         "text": "No equity, but the team signs a pledge to pay it forward if or when the company has liquidity.",
         "quote": {
           "text": "Our accelerator does not take equity from founding teams, but does require them to sign a pledge to “pay it forward” if/when their company has liquidity.",
@@ -347,6 +356,35 @@
     "takes_equity": false,
     "summary": "Student-fee grants for UMD projects that promote sustainability, with grants over $2,000 and mini-grants under $2,000.",
     "url": "https://sustainability.umd.edu/sustainability-fund",
+    "strings_attached": [
+      {
+        "text": "A student applicant must have a faculty or staff advisor for the project, whether the student applies for a student organization or for their own project.",
+        "quote": {
+          "text": "Students who apply for funds can do so on behalf of a student organization or to fund their own projects, however, a student applicant must have a faculty or staff advisor for his/her project.",
+          "url": "https://sustainability.umd.edu/about/grants",
+          "page_title": "Sustainability Fund Grant | SustainableUMD",
+          "verified_on": "2026-12-06"
+        }
+      },
+      {
+        "text": "A student or student organization must name a faculty or staff sponsor or advisor who will advise through the whole project, and a business officer who will oversee the funds.",
+        "quote": {
+          "text": "Campus Affiliation - Only UMD students, staff members, and/or faculty members can propose projects. Individual students or student organizations proposing a project must include the name and contact information for a faculty or staff sponsor/advisor who is committed to advising throughout the project implementation. All proposers must include the name and contact information for a business officer who will oversee the use of funds for the project.",
+          "url": "https://sustainability.umd.edu/about/grants",
+          "page_title": "Sustainability Fund Grant | SustainableUMD",
+          "verified_on": "2026-12-06"
+        }
+      },
+      {
+        "text": "A request must be at least $2,000. Smaller requests go to the Sustainability Mini Grant from the SGA Sustainability Committee.",
+        "quote": {
+          "text": "Minimum Request - The proposer requests no less than $2,000 and no more than the total amount available in the Sustainability Fund. Proposers seeking less than $2,000 can request a Sustainability Mini Grant from the Student Government Association’s Sustainability Committee.",
+          "url": "https://sustainability.umd.edu/about/grants",
+          "page_title": "Sustainability Fund Grant | SustainableUMD",
+          "verified_on": "2026-12-06"
+        }
+      }
+    ],
     "verified_on": "2026-12-05"
   },
   {
@@ -453,6 +491,15 @@
     "url": "https://dogood.umd.edu/research-impact/projects/do-good-challenge",
     "strings_attached": [
       {
+        "text": "Graduate students can apply. The primary applicant may be an undergraduate or graduate student, full- or part-time and degree- or certificate-seeking at UMD College Park, and may have to show proof of enrollment.",
+        "quote": {
+          "text": "Primary Applicants must be currently enrolled as a full- or part-time, degree- or certificate-seeking student at the University of Maryland, College Park. Primary Applicants may be undergraduate or graduate students. Primary Applicants may be required to provide proof of enrollment, such as transcripts.",
+          "url": "https://dogood.umd.edu/research-impact/projects/do-good-challenge",
+          "page_title": "Do Good Challenge | Do Good Institute",
+          "verified_on": "2026-12-06"
+        }
+      },
+      {
         "text": "Winners must submit tax and account paperwork before a prize is paid.",
         "quote": {
           "text": "Applicants will be required to provide appropriate documentation to receive prize award payments, which typically include W-9s, EINs, and/or KFS account numbers.",
@@ -504,6 +551,42 @@
     "summary": "A $3,000 award for UMD undergraduates to run a self-designed, faculty-mentored research project over eight weeks of summer 2027.",
     "url": "https://our.umd.edu/spire",
     "strings_attached": [
+      {
+        "text": "Open to all UMD undergraduates, regardless of major.",
+        "quote": {
+          "text": "All UMD undergraduates, regardless of major, can apply.",
+          "url": "https://our.umd.edu/spire",
+          "page_title": "SPIRE - STUDENT PROP INNOV&RESEARCH EXP",
+          "verified_on": "2026-12-06"
+        }
+      },
+      {
+        "text": "The student must already have a UMD research mentor who agrees to work with them over the summer. SPIRE does not match students with mentors.",
+        "quote": {
+          "text": "Students must have an existing relationship with a UMD-based research mentor who will agree to work with them over the summer. SPIRE is not for students seeking a research mentor.",
+          "url": "https://our.umd.edu/spire",
+          "page_title": "SPIRE - STUDENT PROP INNOV&RESEARCH EXP",
+          "verified_on": "2026-12-06"
+        }
+      },
+      {
+        "text": "The mentor must be a UMD faculty member, or someone at UMD in a position of comparable expertise or responsibility.",
+        "quote": {
+          "text": "Your SPIRE mentor must be a faculty member (or an individual holding a position of comparable expertise/responsibility) from the University of Maryland.",
+          "url": "https://our.umd.edu/spire",
+          "page_title": "SPIRE - STUDENT PROP INNOV&RESEARCH EXP",
+          "verified_on": "2026-12-06"
+        }
+      },
+      {
+        "text": "The student must be a current College Park undergraduate who finishes no earlier than December 2027 and has completed at least 12 course credits at UMD by the application deadline, not counting AP or IB credits.",
+        "quote": {
+          "text": "Be a currently enrolled undergraduate at the University of Maryland, College Park who will finish their undergraduate degree no earlier than December 2027. Have completed at least 12 or more course credits (not including AP or IB credits) at the University of Maryland, College Park by the application deadline.",
+          "url": "https://our.umd.edu/spire",
+          "page_title": "SPIRE - STUDENT PROP INNOV&RESEARCH EXP",
+          "verified_on": "2026-12-06"
+        }
+      },
       {
         "text": "Cannot be combined with summer funding from another UMD program.",
         "quote": {
@@ -615,6 +698,97 @@
     "verified_on": "2026-12-05"
   },
   {
+    "id": "umd_sustainability_mini_grant",
+    "name": "UMD Sustainability Mini-Grant",
+    "office_id": "sga_sustainability",
+    "level": "umd",
+    "kind": "grant",
+    "status": "listed",
+    "listed_reason": "Funds campus sustainability projects of $2,000 or less, and the 2026-27 application opening is delayed until after the Fall 2026 SGA elections.",
+    "amount_max": 2000,
+    "takes_equity": false,
+    "summary": "Grants of $2,000 or less from the SGA Sustainability Committee for projects that make UMD's campus more sustainable or teach students about it.",
+    "url": "https://sustainability.umd.edu/sustainability-grants/umd-sustainability-mini-grant",
+    "payout": {
+      "method": "Transferred to a USource account of a UMD office or department. The student works with that account's business manager to pay for purchases",
+      "prerequisites": [
+        "A USource account number to receive the transfer"
+      ],
+      "quote": {
+        "text": "The funds allocated for your project will be transferred to the USource account number you provide. You will have to work directly with the business manager responsible for the account to help pay for the items/services you wish to purchase with your funds.",
+        "url": "https://sustainability.umd.edu/sustainability-grants/umd-sustainability-mini-grant",
+        "page_title": "UMD Sustainability Mini-Grant | SustainableUMD",
+        "verified_on": "2026-12-06"
+      }
+    },
+    "strings_attached": [
+      {
+        "text": "Students, faculty and staff can apply. The SGA Sustainability Committee reviews applications as they arrive and decides within 30 days of a complete application.",
+        "quote": {
+          "text": "Students, faculty, and staff are encouraged to apply. The SGA Sustainability Committee will review applications as they are received and applicants will receive a funding decision within 30 days of submitting a complete application.",
+          "url": "https://sustainability.umd.edu/sustainability-grants/umd-sustainability-mini-grant",
+          "page_title": "UMD Sustainability Mini-Grant | SustainableUMD",
+          "verified_on": "2026-12-06"
+        }
+      },
+      {
+        "text": "$10,000 is available each semester. A request of more than $2,000 must go to the University Sustainability Fund instead.",
+        "quote": {
+          "text": "A total of $10,000 is available each semester. Projects requesting more than $2,000 must apply through the University Sustainability Fund.",
+          "url": "https://sustainability.umd.edu/sustainability-grants/umd-sustainability-mini-grant",
+          "page_title": "UMD Sustainability Mini-Grant | SustainableUMD",
+          "verified_on": "2026-12-06"
+        }
+      },
+      {
+        "text": "Money arrives one to two weeks after the proposal is approved.",
+        "quote": {
+          "text": "Allow one to two weeks after your proposal has been approved to receive funding.",
+          "url": "https://sustainability.umd.edu/sustainability-grants/umd-sustainability-mini-grant",
+          "page_title": "UMD Sustainability Mini-Grant | SustainableUMD",
+          "verified_on": "2026-12-06"
+        }
+      },
+      {
+        "text": "The project's faculty or staff advisor should be able to give the student the contact for their office's or department's business manager.",
+        "quote": {
+          "text": "The faculty/staff advisor that is helping with your project should be able to provide you with the contact information of their office or department's business manager.",
+          "url": "https://sustainability.umd.edu/sustainability-grants/umd-sustainability-mini-grant",
+          "page_title": "UMD Sustainability Mini-Grant | SustainableUMD",
+          "verified_on": "2026-12-06"
+        }
+      },
+      {
+        "text": "Every project submits a final report with a budget of how the money was spent, a short description of outcomes, and photographs and short testimonials from undergraduates if applicable.",
+        "quote": {
+          "text": "Under the approved guidelines, all projects must submit a final project report at the conclusion of the project that includes: A budget detailing how you spent the funds A brief description of the project’s outcomes Photographs of your project in action and short testimonials from undergraduate students if applicable",
+          "url": "https://sustainability.umd.edu/sustainability-grants/umd-sustainability-mini-grant",
+          "page_title": "UMD Sustainability Mini-Grant | SustainableUMD",
+          "verified_on": "2026-12-06"
+        }
+      },
+      {
+        "text": "Applications typically open September 1 and close at the end of April, or when the year's budget is spent.",
+        "quote": {
+          "text": "The Mini-grant application typically opens September 1st and closes at the end of April, or, once the allocated budget for the year is spent.",
+          "url": "https://sustainability.umd.edu/sustainability-grants/umd-sustainability-mini-grant",
+          "page_title": "UMD Sustainability Mini-Grant | SustainableUMD",
+          "verified_on": "2026-12-06"
+        }
+      },
+      {
+        "text": "The 2026-27 application opening is delayed until Fall 2026 SGA elections are over.",
+        "quote": {
+          "text": "The 2026-2027 application opening will be delayed until the conclusion of Fall 2026 SGA elections.",
+          "url": "https://sustainability.umd.edu/sustainability-grants/umd-sustainability-mini-grant",
+          "page_title": "UMD Sustainability Mini-Grant | SustainableUMD",
+          "verified_on": "2026-12-06"
+        }
+      }
+    ],
+    "verified_on": "2026-12-06"
+  },
+  {
     "id": "pitch_dingman",
     "name": "Pitch Dingman Competition",
     "office_id": "dingman",
@@ -648,6 +822,24 @@
           "url": "https://innovate.umd.edu/students",
           "page_title": "Students | University of Maryland Innovation Gateway",
           "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "Open to all current UMD College Park and Shady Grove students, undergraduate or graduate. Students who graduated in the most recent winter semester also qualify.",
+        "quote": {
+          "text": "All current University of Maryland – College Park (UMD-CP) and UMD-CP at Shady Grove students are encouraged to apply. This includes all current undergraduate or graduate students, as well as students who graduated during the most recent winter semester.",
+          "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition",
+          "page_title": "Pitch Dingman Competition | Robert H. Smith School of Business",
+          "verified_on": "2026-12-06"
+        }
+      },
+      {
+        "text": "The team must be at least half Terp: at least 50% of the founders are current UMD College Park students who sit on the lead management team, or current UMD College Park students hold at least 50% of the equity.",
+        "quote": {
+          "text": "Applicant teams must be at least half Terp. This means the team must have at least 50% UMD-CP student founders who are also currently serving on the lead management team (e.g., CEO, CTO); or at least 50% of the venture equity must be held by current UMD-CP students. Ventures of any industry are welcome.",
+          "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition",
+          "page_title": "Pitch Dingman Competition | Robert H. Smith School of Business",
+          "verified_on": "2026-12-06"
         }
       },
       {
@@ -950,6 +1142,24 @@
     "summary": "A scholarship of $1,200 a semester or $4,000 for a summer, credited to the student's university account, for Clark School undergraduates doing research with a Clark School faculty or staff mentor.",
     "url": "https://aspire.umd.edu/",
     "strings_attached": [
+      {
+        "text": "Open to Clark School undergraduate engineering majors who have completed at least 14 credit hours and have a GPA of 3.0 or higher.",
+        "quote": {
+          "text": "Are an undergraduate engineering major in the A. James Clark School of Engineering Have completed at least 14 credit hours Have a GPA of 3.0 or higher",
+          "url": "https://aspire.umd.edu/",
+          "page_title": "ASPIRE Program",
+          "verified_on": "2026-12-06"
+        }
+      },
+      {
+        "text": "A GPA under 3.0 may still be accepted in terms where the budget allows.",
+        "quote": {
+          "text": "(In terms where the budget allows, a lower GPA may be accepted. Apply anyway if you're close.)",
+          "url": "https://aspire.umd.edu/",
+          "page_title": "ASPIRE Program",
+          "verified_on": "2026-12-06"
+        }
+      },
       {
         "text": "The student needs a Clark School faculty or staff mentor, who must provide matching funds.",
         "quote": {
@@ -1278,6 +1488,42 @@
     "summary": "Arts for All grants of up to $1,500 per project for full-time College Park undergraduates, graduate students and student organizations, and up to $2,000 for graduate student research, for projects that center the arts.",
     "url": "https://arts.umd.edu/create/opportunities/artsamp-grants",
     "strings_attached": [
+      {
+        "text": "ArtsAMP has three student grant types, Collaborative Student MicroGrants, Student Impact Grants and Graduate Student Research Grants, and two faculty types.",
+        "quote": {
+          "text": "Arts for All offers different grant opportunities for undergraduates, graduate students and faculty. Find the ArtsAMP grant type that best fits your ideas. Collaborative Student MicroGrants Student Impact Grants Graduate Student Research Grants Collaborative Faculty Grants Impact Faculty Grants",
+          "url": "https://arts.umd.edu/create/opportunities/artsamp-grants",
+          "page_title": "ArtsAMP Grants | Arts for All",
+          "verified_on": "2026-12-06"
+        }
+      },
+      {
+        "text": "Collaborative Student Grants (listed as Collaborative Student MicroGrants on the main ArtsAMP page) pay up to $1,500 per project and are open to undergraduates, graduate students and student organizations.",
+        "quote": {
+          "text": "Available to undergraduates, graduate students, and student organizations Students may apply individually, as teams of 2 or more students, or on behalf of a student organization Up to $1,500 in funding per project 1 year project period (January 2027 - December 2027) Apply for a Collaborative Student Grant",
+          "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants",
+          "page_title": "Fall 2026 Student ArtsAMP Grants | Arts for All",
+          "verified_on": "2026-12-06"
+        }
+      },
+      {
+        "text": "Student Impact Grants pay up to $1,500 per project and are open to undergraduates, graduate students and student organizations.",
+        "quote": {
+          "text": "Available to undergraduate, graduate students and student organizations Individual students, teams of 2 or more students, or student organizations may apply Up to $1,500 in funding per project 1 year project period (January 2027 – December 2027) Apply for a Student Impact Grant",
+          "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants",
+          "page_title": "Fall 2026 Student ArtsAMP Grants | Arts for All",
+          "verified_on": "2026-12-06"
+        }
+      },
+      {
+        "text": "Graduate Student Research Grants pay up to $2,000 per project and are only for full-time graduate students, alone or in a team of two.",
+        "quote": {
+          "text": "Only available to full-time graduate students Individual graduate students OR teams of two graduate students may apply Up to $2,000 available per project 1 year project period (January 2027 - December 2027) Apply for a Graduate Student Research Grant",
+          "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants",
+          "page_title": "Fall 2026 Student ArtsAMP Grants | Arts for All",
+          "verified_on": "2026-12-06"
+        }
+      },
       {
         "text": "Money sent straight to a student account may be taxable and can affect financial aid.",
         "quote": {

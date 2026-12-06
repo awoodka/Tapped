@@ -1,6 +1,7 @@
 import { page, type Fragment } from "../lib/author.ts";
 
 const ON = "2026-12-05";
+const NOW = "2026-12-06";
 
 const VITAL = page(
   "https://theclarice.umd.edu/vital-signs-mini-grants/creative-arts-for-black-lives",
@@ -9,6 +10,8 @@ const VITAL = page(
 );
 const AADHUM = page("https://aadhum.umd.edu/programs/microgrants", "Microgrants | AADHum", ON);
 const ARTSAMP_FALL = page("https://arts.umd.edu/fall-2026-student-artsamp-grants", "Fall 2026 Student ArtsAMP Grants | Arts for All", ON);
+const ARTSAMP_NOW = page("https://arts.umd.edu/create/opportunities/artsamp-grants", "ArtsAMP Grants | Arts for All", NOW);
+const ARTSAMP_FALL_NOW = page("https://arts.umd.edu/fall-2026-student-artsamp-grants", "Fall 2026 Student ArtsAMP Grants | Arts for All", NOW);
 const SADAT = page(
   "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition",
   "2027 Sadat Arts for Justice and Peace Competition | Arts for All",
@@ -115,6 +118,22 @@ export default {
       summary: "Arts for All grants of up to $1,500 per project for full-time College Park undergraduates, graduate students and student organizations, and up to $2,000 for graduate student research, for projects that center the arts.",
       url: "https://arts.umd.edu/create/opportunities/artsamp-grants",
       strings_attached: [
+        {
+          text: "ArtsAMP has three student grant types, Collaborative Student MicroGrants, Student Impact Grants and Graduate Student Research Grants, and two faculty types.",
+          quote: ARTSAMP_NOW("Arts for All offers different grant opportunities for undergraduates, graduate students and faculty. Find the ArtsAMP grant type that best fits your ideas. Collaborative Student MicroGrants Student Impact Grants Graduate Student Research Grants Collaborative Faculty Grants Impact Faculty Grants"),
+        },
+        {
+          text: "Collaborative Student Grants (listed as Collaborative Student MicroGrants on the main ArtsAMP page) pay up to $1,500 per project and are open to undergraduates, graduate students and student organizations.",
+          quote: ARTSAMP_FALL_NOW("Available to undergraduates, graduate students, and student organizations Students may apply individually, as teams of 2 or more students, or on behalf of a student organization Up to $1,500 in funding per project 1 year project period (January 2027 - December 2027) Apply for a Collaborative Student Grant"),
+        },
+        {
+          text: "Student Impact Grants pay up to $1,500 per project and are open to undergraduates, graduate students and student organizations.",
+          quote: ARTSAMP_FALL_NOW("Available to undergraduate, graduate students and student organizations Individual students, teams of 2 or more students, or student organizations may apply Up to $1,500 in funding per project 1 year project period (January 2027 – December 2027) Apply for a Student Impact Grant"),
+        },
+        {
+          text: "Graduate Student Research Grants pay up to $2,000 per project and are only for full-time graduate students, alone or in a team of two.",
+          quote: ARTSAMP_FALL_NOW("Only available to full-time graduate students Individual graduate students OR teams of two graduate students may apply Up to $2,000 available per project 1 year project period (January 2027 - December 2027) Apply for a Graduate Student Research Grant"),
+        },
         {
           text: "Money sent straight to a student account may be taxable and can affect financial aid.",
           quote: ARTSAMP_FALL("Please note, funds received directly into a student account may be taxable and can affect financial aid."),

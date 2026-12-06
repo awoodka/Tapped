@@ -192,6 +192,40 @@
     ]
   },
   {
+    "id": "listed_sustainability_grant_boundary",
+    "topic": "Where the University Sustainability Fund ends and the Sustainability Mini-Grant begins",
+    "fund_id": "umd_sustainability_mini_grant",
+    "claims": [
+      {
+        "value": "Mini-Grants are $2,000 or less, per the Sustainability Mini-Grant page",
+        "quote": {
+          "text": "Sustainability Mini Grants are intended to provide small grants ($2,000 or less) to encourage the development or maintenance of projects or programs that improve the sustainability of the UMD campus and/or enhance opportunities for students to learn about sustainability issues.",
+          "url": "https://sustainability.umd.edu/sustainability-grants/umd-sustainability-mini-grant",
+          "page_title": "UMD Sustainability Mini-Grant | SustainableUMD",
+          "verified_on": "2026-12-06"
+        }
+      },
+      {
+        "value": "The Fund takes requests of no less than $2,000, per the Sustainability Fund grant page",
+        "quote": {
+          "text": "Minimum Request - The proposer requests no less than $2,000 and no more than the total amount available in the Sustainability Fund. Proposers seeking less than $2,000 can request a Sustainability Mini Grant from the Student Government Association’s Sustainability Committee.",
+          "url": "https://sustainability.umd.edu/about/grants",
+          "page_title": "Sustainability Fund Grant | SustainableUMD",
+          "verified_on": "2026-12-06"
+        }
+      },
+      {
+        "value": "Fund grants are over $2,000 and Mini-Grants are less than $2,000, per the UMD Innovation Gateway",
+        "quote": {
+          "text": "Sustainability Fund Grants (over $2,000) Sustainability Fund Mini-Grants (less than $2,000)",
+          "url": "https://innovate.umd.edu/resources/sustainability-fund",
+          "page_title": "Sustainability Fund | University of Maryland Innovation Gateway",
+          "verified_on": "2026-12-06"
+        }
+      }
+    ]
+  },
+  {
     "id": "listed_sbir_phase1_ceiling",
     "topic": "The largest SBIR or STTR Phase I award",
     "fund_id": "sbir_sttr",

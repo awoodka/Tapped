@@ -1,8 +1,10 @@
 import { page, type Fragment } from "../lib/author.ts";
 
 const ON = "2026-12-05";
+const NOW = "2026-12-06";
 const FAQ = page("https://www.hatchery.umd.edu/faqs", "Community — Hatchery UMD", ON);
 const APPLY = page("https://www.hatchery.umd.edu/apply", "Community — Hatchery UMD", ON);
+const APPLY_NOW = page("https://www.hatchery.umd.edu/apply", "Community — Hatchery UMD", NOW);
 const ABOUT = page("https://www.hatchery.umd.edu/about-hatchery", "About — Hatchery UMD", ON);
 const NEWS_2026 = page("https://www.hatchery.umd.edu/news/umd-cs-announces-hatchery-teams-for-2026-2027", "UMD CS Announces Hatchery Teams for 2026-2027 — Hatchery UMD", ON);
 
@@ -32,6 +34,10 @@ export default {
         quote: INCORPORATE,
       },
       strings_attached: [
+        {
+          text: "A team has two to four members, so a solo founder cannot apply.",
+          quote: APPLY_NOW("Each team must include at least two members and no more than four members."),
+        },
         {
           text: "No equity, but the team signs a pledge to pay it forward if or when the company has liquidity.",
           quote: FAQ("Our accelerator does not take equity from founding teams, but does require them to sign a pledge to “pay it forward” if/when their company has liquidity."),

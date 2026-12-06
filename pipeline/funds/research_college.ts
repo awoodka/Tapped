@@ -1,6 +1,7 @@
 import { page, type Fragment } from "../lib/author.ts";
 
 const ON = "2026-12-05";
+const NOW = "2026-12-06";
 
 const CMNS = page(
   "https://cmns.umd.edu/undergraduate/current-students/scholarships/undergraduate-summer-research-travel-and-educational",
@@ -14,6 +15,7 @@ const HONORS_POST = page(
   ON,
 );
 const ASPIRE = page("https://aspire.umd.edu/", "ASPIRE Program", ON);
+const ASPIRE_NOW = page("https://aspire.umd.edu/", "ASPIRE Program", NOW);
 const ARHU = page(
   "https://arhu.umd.edu/academics/graduate-studies/fellowships-grants-awards",
   "Graduate Fellowships, Grants & Awards | College of Arts and Humanities",
@@ -112,6 +114,14 @@ export default {
       summary: "A scholarship of $1,200 a semester or $4,000 for a summer, credited to the student's university account, for Clark School undergraduates doing research with a Clark School faculty or staff mentor.",
       url: "https://aspire.umd.edu/",
       strings_attached: [
+        {
+          text: "Open to Clark School undergraduate engineering majors who have completed at least 14 credit hours and have a GPA of 3.0 or higher.",
+          quote: ASPIRE_NOW("Are an undergraduate engineering major in the A. James Clark School of Engineering Have completed at least 14 credit hours Have a GPA of 3.0 or higher"),
+        },
+        {
+          text: "A GPA under 3.0 may still be accepted in terms where the budget allows.",
+          quote: ASPIRE_NOW("(In terms where the budget allows, a lower GPA may be accepted. Apply anyway if you're close.)"),
+        },
         {
           text: "The student needs a Clark School faculty or staff mentor, who must provide matching funds.",
           quote: ASPIRE(

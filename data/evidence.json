@@ -37,6 +37,18 @@
     }
   },
   {
+    "fund_id": "umd_sustainability_mini_grant",
+    "fields": [
+      "amount_max"
+    ],
+    "quote": {
+      "text": "Sustainability Mini Grants are intended to provide small grants ($2,000 or less) to encourage the development or maintenance of projects or programs that improve the sustainability of the UMD campus and/or enhance opportunities for students to learn about sustainability issues.",
+      "url": "https://sustainability.umd.edu/sustainability-grants/umd-sustainability-mini-grant",
+      "page_title": "UMD Sustainability Mini-Grant | SustainableUMD",
+      "verified_on": "2026-12-06"
+    }
+  },
+  {
     "fund_id": "meso_grants",
     "fields": [
       "amount_min",
