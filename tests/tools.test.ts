@@ -137,7 +137,7 @@ test("a fund with disagreeing sources returns the discrepancy with every claim a
   const r = await call("lookup_funds", { fund_ids: ["pitch_dingman"] });
   const d = ds.discrepancies.find((x) => x.id === "pitch_dingman_total_prize_pool")!;
   const text = r.content[0].text!;
-  assert.match(text, new RegExp(`Sources disagree on ${d.topic}:`));
+  assert.ok(text.includes(`Sources disagree: ${d.topic}\n`));
   for (const claim of d.claims) {
     assert.ok(text.includes(claim.value), claim.value);
     assert.ok(text.includes(claim.quote.text), claim.quote.text);
@@ -261,4 +261,14 @@ test("the server tells the model what Tapped is for and which tool does what", a
   assert.match(instructions, /Costs to buy -> plan_funding/);
   assert.match(instructions, /lookup_funds/);
   assert.match(instructions, /Never state a funding verdict yourself/);
+});
+
+test("an office email keeps every disagreement's topic exactly as written, names and acronyms included", async () => {
+  const withOffice = ds.discrepancies.filter((d) => d.fund_id && ds.funds.find((f) => f.id === d.fund_id)?.office_id);
+  assert.ok(withOffice.length >= 10);
+  for (const d of withOffice) {
+    const r = await call("ask_office", { fund_id: d.fund_id, topic: "A cost", discrepancy_id: d.id });
+    const body = (r.structuredContent as { body: string }).body;
+    assert.ok(body.includes(`disagree about this:\n${d.topic}\n- "`), `${d.id}: ${body.split("\n").find((l) => l.includes("disagree"))}`);
+  }
 });
