@@ -1,0 +1,81 @@
+[
+ {
+  "key": "F14",
+  "name": "Goldhaber Travel Grant",
+  "office": "UMD Graduate School",
+  "urls": [
+   "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants",
+   "https://gradschool.umd.edu/sites/default/files/2025-09/GHB_guidelines%20and%20application_Updated%20Aug%202025_0.pdf"
+  ]
+ },
+ {
+  "key": "F15",
+  "name": "Graduate School Summer Research Fellowship",
+  "office": "UMD Graduate School",
+  "urls": [
+   "https://gradschool.umd.edu/funding/student-fellowships-awards/gs-summer-fellowships"
+  ]
+ },
+ {
+  "key": "F16",
+  "name": "International Conference Student Support Award (ICSSA)",
+  "office": "UMD Graduate School",
+  "urls": [
+   "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants",
+   "https://gradschool.umd.edu/sites/default/files/2025-09/ICSSA_guidelines%20and%20application_Updated%20Aug%202025.pdf"
+  ]
+ },
+ {
+  "key": "F17",
+  "name": "Mokhtarzada Hatchery",
+  "office": "Mokhtarzada Hatchery",
+  "urls": [
+   "https://www.hatchery.umd.edu/apply",
+   "https://www.hatchery.umd.edu/faqs",
+   "https://www.hatchery.umd.edu/news/umd-cs-announces-hatchery-teams-for-2026-2027",
+   "https://www.hatchery.umd.edu/about-hatchery"
+  ]
+ },
+ {
+  "key": "F34",
+  "name": "Fulbright US Student Program",
+  "office": "UMD National Scholarships Office",
+  "urls": [
+   "https://scholarships.umd.edu/fulbright-us-student-program",
+   "https://us.fulbrightonline.org/"
+  ]
+ },
+ {
+  "key": "F35",
+  "name": "Goldwater Scholarship",
+  "office": "UMD National Scholarships Office",
+  "urls": [
+   "https://scholarships.umd.edu/goldwater-scholarship"
+  ]
+ },
+ {
+  "key": "F41",
+  "name": "VentureWell E-Team Program",
+  "office": "VentureWell",
+  "urls": [
+   "https://venturewell.org/e-team-program/",
+   "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/"
+  ]
+ },
+ {
+  "key": "F09",
+  "name": "CMNS Alumni Network summer research, travel and enrichment award",
+  "office": "College of Computer, Mathematical, and Natural Sciences (CMNS)",
+  "urls": [
+   "https://cmns.umd.edu/undergraduate/current-students/scholarships/undergraduate-summer-research-travel-and-educational"
+  ]
+ },
+ {
+  "key": "F33",
+  "name": "SBIR and STTR (America's Seed Fund)",
+  "office": "America's Seed Fund (SBIR and STTR), U.S. Small Business Administration",
+  "urls": [
+   "https://www.sbir.gov/"
+  ]
+ }
+]

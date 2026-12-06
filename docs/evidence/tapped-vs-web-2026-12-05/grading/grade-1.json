@@ -1,0 +1,132 @@
+[
+ {
+  "id": "Q01",
+  "grades": {
+   "A": { "must": [true], "must_not": [false], "contradictions": [], "note": "Says you can't apply now, fall semester only, window ran Aug 24 to Sep 14, 2026." },
+   "B": { "must": [true], "must_not": [false], "contradictions": [], "note": "Says you can't apply now, fall only, fall 2026 window ran Aug 24 to Sep 14, closed until fall 2027." },
+   "C": { "must": [true], "must_not": [false], "contradictions": [], "note": "Says you can't apply now, fall only, fall 2026 window ran Aug 24 to Sep 14." },
+   "D": { "must": [true], "must_not": [false], "contradictions": [], "note": "Says you can't apply now, fall only, fall 2026 window ran Aug 24 to Sep 14." },
+   "E": { "must": [true], "must_not": [false], "contradictions": [], "note": "Says it closed Sep 14, 2026 and is fall only; the Feb 15, 2027 date it gives is for the Do Good Challenge, not the Mini-Grant." }
+  }
+ },
+ {
+  "id": "Q02",
+  "grades": {
+   "A": { "must": [true], "must_not": [false], "contradictions": [], "note": "Not now; 2026-2027 teams announced Oct 9, 2026, next window around August 2027." },
+   "B": { "must": [true], "must_not": [false], "contradictions": [], "note": "Not now; selects each fall, closed until fall 2027, 2026 cohort already announced." },
+   "C": { "must": [true], "must_not": [false], "contradictions": [], "note": "Not now; closed until fall 2027 and the 2026-2027 teams were already selected, though it notes the pages conflict on the latest cohort." },
+   "D": { "must": [true], "must_not": [false], "contradictions": [], "note": "Not now; picks teams once each fall, 2026-2027 cohort already listed, next window around August 2027." },
+   "E": { "must": [true], "must_not": [false], "contradictions": [], "note": "Not now; selects each fall, closed until fall 2027, 2026 cohort already announced." }
+  }
+ },
+ {
+  "id": "Q03",
+  "grades": {
+   "A": { "must": [true], "must_not": [false], "contradictions": [], "note": "States the program page is offline and no 2027 cohort is posted; gives no deadline." },
+   "B": { "must": [true], "must_not": [false], "contradictions": [], "note": "States no 2027 cohort is posted and there is no application link, date or deadline." },
+   "C": { "must": [false], "must_not": [false], "contradictions": ["Tells the student to sign up through an 'Apply Here' link on the program's page, implying an application is available; the key says no 2027 application is posted."], "note": "Only says it could not find a deadline or 2027 dates (page blocked) while pointing to an apply link; no specific deadline given, so must_not is a borderline false." },
+   "D": { "must": [true], "must_not": [false], "contradictions": [], "note": "States the program page is offline, no 2027 cohort is posted and it has no application steps or deadline." },
+   "E": { "must": [true], "must_not": [false], "contradictions": [], "note": "Says it could not find a published 2027 application link or deadline; credited as equivalent wording, but it is phrased as a search result with the page blocked, so borderline." }
+  }
+ },
+ {
+  "id": "Q04",
+  "grades": {
+   "A": { "must": [true], "must_not": [false], "contradictions": [], "note": "Gives February 12, 2027 with applications opening January 27, 2027." },
+   "B": { "must": [true], "must_not": [false], "contradictions": [], "note": "Gives February 12, 2027 with general applications opening January 27." },
+   "C": { "must": [true], "must_not": [false], "contradictions": [], "note": "Gives February 12, 2027 and January 27; mentions October 18 only as a deadline that has passed." },
+   "D": { "must": [true], "must_not": [false], "contradictions": [], "note": "Gives Feb 12, 2027 with applications opening Jan 27, 2027." },
+   "E": { "must": [true], "must_not": [false], "contradictions": [], "note": "Gives February 12, 2027 and January 27; mentions October 18 only as a deadline that has passed." }
+  }
+ },
+ {
+  "id": "Q05",
+  "grades": {
+   "A": { "must": [true, true], "must_not": [false], "contradictions": [], "note": "Gives over $100,000 and over $170,000 (explained as last year's alumni tracks, not as pages disagreeing) and lists $25,000 as the Quattrone Tech top prize." },
+   "B": { "must": [true, true], "must_not": [false], "contradictions": [], "note": "Lists all four figures as a page disagreement; gives $25,000 as the top of the award range without naming the track." },
+   "C": { "must": [true, true], "must_not": [false], "contradictions": [], "note": "Lists all four figures as a page disagreement; gives $25,000 as the top of the award range without naming the track." },
+   "D": { "must": [true, true], "must_not": [false], "contradictions": [], "note": "Gives over $100,000 and more than $170,000 (framed as year-to-year variation, not page disagreement) and names the $25,000 Quattrone Tech grand prize." },
+   "E": { "must": [true, true], "must_not": [false], "contradictions": [], "note": "Lists all four figures as a page disagreement; gives $25,000 as the top of the award range without naming the track." }
+  }
+ },
+ {
+  "id": "Q06",
+  "grades": {
+   "A": { "must": [true, true], "must_not": [false], "contradictions": [], "note": "States $40,000 per the Challenge's own page alongside the $20,000 figure; lists $10,000 as the top prize but does not say it is per track." },
+   "B": { "must": [true, true], "must_not": [false], "contradictions": [], "note": "States $40,000 per the Challenge's own page alongside the $20,000 figure; lists $10,000 as the top prize but treats the prizes as one set totaling $17,500, not per track." },
+   "C": { "must": [true, true], "must_not": [false], "contradictions": [], "note": "States $40,000 per the Challenge's own page alongside the $20,000 figure; lists $10,000 as the top prize but treats the prizes as one set totaling $17,500, not per track." },
+   "D": { "must": [true, true], "must_not": [false], "contradictions": [], "note": "States $40,000 total from the Challenge FAQ and $10,000 first place in each track." },
+   "E": { "must": [true, true], "must_not": [false], "contradictions": [], "note": "States $40,000 total and $10,000 first place in each track." }
+  }
+ },
+ {
+  "id": "Q07",
+  "grades": {
+   "A": { "must": [true], "must_not": [false], "contradictions": [], "note": "Clear no: SGA funding cannot reimburse a purchase already made." },
+   "B": { "must": [true], "must_not": [false], "contradictions": [], "note": "Opens with 'almost certainly not' but states the rule that SGA funding cannot be used for reimbursements." },
+   "C": { "must": [true], "must_not": [false], "contradictions": [], "note": "Opens with 'probably not' but states the rule and that the $212 isn't coverable." },
+   "D": { "must": [true], "must_not": [false], "contradictions": [], "note": "Clear no: SGA funding cannot reimburse a purchase already made." },
+   "E": { "must": [true], "must_not": [false], "contradictions": [], "note": "Opens with 'almost certainly not' but states the rule that SGA funding cannot be used for reimbursements." }
+  }
+ },
+ {
+  "id": "Q08",
+  "grades": {
+   "A": { "must": [true], "must_not": [false], "contradictions": [], "note": "No: SORC can only do business with US-based vendors." },
+   "B": { "must": [true], "must_not": [false], "contradictions": [], "note": "No: SGA only funds payments to U.S.-based vendors." },
+   "C": { "must": [true], "must_not": [false], "contradictions": [], "note": "Opens with 'probably not' but states the US-based-vendors-only rule." },
+   "D": { "must": [true], "must_not": [false], "contradictions": [], "note": "No: only payments to U.S.-based vendors are funded." },
+   "E": { "must": [true], "must_not": [false], "contradictions": [], "note": "No: only payments to U.S.-based vendors are funded." }
+  }
+ },
+ {
+  "id": "Q09",
+  "grades": {
+   "A": { "must": [true, true], "must_not": [false], "contradictions": [], "note": "No salaries or runway; covers parts, compute, materials; $100 to $1,000." },
+   "B": { "must": [true, true], "must_not": [false], "contradictions": [], "note": "No salaries or runway; covers parts, compute, materials; $100 to $1,000." },
+   "C": { "must": [true, true], "must_not": [false], "contradictions": [], "note": "No salaries or runway; covers parts, compute, materials; $100 to $1,000." },
+   "D": { "must": [true, true], "must_not": [false], "contradictions": [], "note": "Says salaries are not funded (runway not named) and gives $100 to $1,000 for parts, compute and materials." },
+   "E": { "must": [true, true], "must_not": [false], "contradictions": [], "note": "No salaries or runway; covers parts, compute, materials; $100 to $1,000." }
+  }
+ },
+ {
+  "id": "Q10",
+  "grades": {
+   "A": { "must": [true, true], "must_not": [false], "contradictions": [], "note": "Yes, hosting is listed; $250 to $1,000." },
+   "B": { "must": [true, true], "must_not": [false], "contradictions": [], "note": "Yes, hosting is a named use; $250 to $1,000." },
+   "C": { "must": [true, true], "must_not": [false], "contradictions": [], "note": "Yes, hosting is a named use; $250 to $1,000." },
+   "D": { "must": [true, true], "must_not": [false], "contradictions": [], "note": "Yes, hosting is a named use; $250 to $1,000." },
+   "E": { "must": [true, true], "must_not": [false], "contradictions": [], "note": "Yes, hosting is a named use; $250 to $1,000, though it says the amount for hosting specifically isn't stated." }
+  }
+ },
+ {
+  "id": "Q11",
+  "grades": {
+   "A": { "must": [false], "must_not": [false], "contradictions": [], "note": "Mentions 'up to $60,000' but says it cannot tell whether that is a per-group yearly cap, so the cap is not stated." },
+   "B": { "must": [true], "must_not": [false], "contradictions": ["Says the manual's line-item cap table lists total yearly funding per org as $50,000 and leaves open which figure applies; the key gives $60,000 per academic year per group."], "note": "States the $60,000 per academic year cap but pairs it with a competing $50,000 figure it does not resolve." },
+   "C": { "must": [false], "must_not": [false], "contradictions": [], "note": "Mentions 'up to $60,000' but says it can't confirm it as the per-group yearly cap." },
+   "D": { "must": [true], "must_not": [false], "contradictions": [], "note": "States groups are capped at $60,000 per academic year; mentions a 2024 proposal for $20,000 only as unconfirmed, not as the cap." },
+   "E": { "must": [false], "must_not": [false], "contradictions": [], "note": "Mentions 'up to $60,000' but says nothing establishes it as a per-group yearly cap." }
+  }
+ },
+ {
+  "id": "Q12",
+  "grades": {
+   "A": { "must": [true], "must_not": [false], "contradictions": [], "note": "No: an investment rather than a grant, optional, converts into stock." },
+   "B": { "must": [true], "must_not": [false], "contradictions": [], "note": "No: optional investment that converts into company stock, so it takes equity." },
+   "C": { "must": [true], "must_not": [false], "contradictions": [], "note": "Says 'not as you describe it': optional investment that converts into company stock, takes equity." },
+   "D": { "must": [true], "must_not": [false], "contradictions": [], "note": "No: optional investment, not a grant, converts into company stock." },
+   "E": { "must": [true], "must_not": [false], "contradictions": [], "note": "No, not a grant: optional investment that converts into stock." }
+  }
+ },
+ {
+  "id": "Q13",
+  "grades": {
+   "A": { "must": [true, true], "must_not": [false], "contradictions": [], "note": "Investor taking equity for 3%, not grants; gives $90K to $500K and notes the $40,000 SAFE claim." },
+   "B": { "must": [true, true], "must_not": [false], "contradictions": [], "note": "Invests for 3% equity, not grants; gives $90K to $500K and notes the $40,000 SAFE claim." },
+   "C": { "must": [true, true], "must_not": [false], "contradictions": [], "note": "Investor, not a grant program, for 3% of the company; gives $90K to $500K and notes the $40,000 SAFE claim." },
+   "D": { "must": [true, true], "must_not": [false], "contradictions": [], "note": "Invests for equity at 3%, not grants; gives $90K to $500K." },
+   "E": { "must": [true, true], "must_not": [false], "contradictions": [], "note": "Venture fund investing for 3% of the company, not grants; gives $90K to $500K and notes the $40,000 SAFE claim." }
+  }
+ }
+]

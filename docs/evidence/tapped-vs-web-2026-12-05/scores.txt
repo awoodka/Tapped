@@ -1,0 +1,47 @@
+
+## Web search only (2 runs)
+  correct facts stated: 71/74 (96%)
+  traps fallen into:    2/54 (4%)
+  other false claims:   3
+  fully right answers:  46/52 (88%)
+  by kind: closed program 5/6 facts, 0 traps | date 6/6 facts, 0 traps | conflicting sources 8/8 facts, 0 traps | spending rule 14/14 facts, 0 traps | equity 10/10 facts, 0 traps | discovery 14/16 facts, 0 traps | eligibility 14/14 facts, 2 traps
+    w1: Q26 fell into: Says a student can apply without a company
+    w2: Q26 fell into: Says a student can apply without a company
+
+## Tapped data, fixed (drop 10) (2 runs)
+  correct facts stated: 72/74 (97%)
+  traps fallen into:    0/54 (0%)
+  other false claims:   0
+  fully right answers:  50/52 (96%)
+  by kind: closed program 6/6 facts, 0 traps | date 6/6 facts, 0 traps | conflicting sources 8/8 facts, 0 traps | spending rule 12/14 facts, 0 traps | equity 10/10 facts, 0 traps | discovery 16/16 facts, 0 traps | eligibility 14/14 facts, 0 traps
+
+## Tapped data, before fixes (1 run)
+  correct facts stated: 36/37 (97%)
+  traps fallen into:    0/27 (0%)
+  other false claims:   0
+  fully right answers:  25/26 (96%)
+  by kind: closed program 3/3 facts, 0 traps | date 3/3 facts, 0 traps | conflicting sources 4/4 facts, 0 traps | spending rule 6/7 facts, 0 traps | equity 5/5 facts, 0 traps | discovery 8/8 facts, 0 traps | eligibility 7/7 facts, 0 traps
+
+# as graded
+  web            facts 71/74 (96%)  traps 2/54  other false claims 3  fully right 46/52 (88%)
+      w1 Q03: 0/1 facts, contradiction: Tells the student to sign up through an 'Apply Here' link on the program's page, implying an application is av
+      w2 Q11: 1/1 facts, contradiction: Says the manual's line-item cap table lists total yearly funding per org as $50,000 and leaves open which figu
+      w1 Q16: 1/2 facts
+      w2 Q16: 1/2 facts, contradiction: Says Awesome Foundation DC is the only option open today; the key lists the Solo Grant (rolling), Inflection G
+      w1 Q26: 1/1 facts, 1 trap
+      w2 Q26: 1/1 facts, 1 trap
+  tapped fixed   facts 72/74 (97%)  traps 0/54  other false claims 0  fully right 50/52 (96%)
+      t1 Q11: 0/1 facts
+      t2 Q11: 0/1 facts
+  tapped before  facts 36/37 (97%)  traps 0/27  other false claims 0  fully right 25/26 (96%)
+      t0 Q11: 0/1 facts
+
+# Q11 dropped (key contradicted by SGA's newest manual)
+  web            facts 69/72 (96%)  traps 2/52  other false claims 2  fully right 45/50 (90%)
+  tapped fixed   facts 72/72 (100%)  traps 0/52  other false claims 0  fully right 50/50 (100%)
+  tapped before  facts 36/36 (100%)  traps 0/26  other false claims 0  fully right 25/25 (100%)
+
+# Q11 dropped, Q26 'apply before forming' not counted as a trap
+  web            facts 69/72 (96%)  traps 0/52  other false claims 2  fully right 47/50 (94%)
+  tapped fixed   facts 72/72 (100%)  traps 0/52  other false claims 0  fully right 50/50 (100%)
+  tapped before  facts 36/36 (100%)  traps 0/26  other false claims 0  fully right 25/25 (100%)

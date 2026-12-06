@@ -1,0 +1,325 @@
+[
+  {
+    "key": "F27",
+    "pages": [
+      { "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/dingman-center-angels", "title": "Dingman Center Angels", "ok": true, "note": "Read twice. Meeting schedule lists dates with no year (September 13, October 18, November 15, January 17, February 14, March 13, April 17, May 15). Reader's calculation, not on the page: those weekdays match the Sept 2023 to May 2024 calendar, so the schedule looks stale. The page also says meetings are on 'the second Wednesday of each month', but October 18, November 15, January 17, April 17 and May 15 can never be a second Wednesday (reader's calculation). Page says nothing about a pause or end." },
+      { "url": "https://innovate.umd.edu/resources/dingman-center-angels", "title": "Dingman Center Angels | University of Maryland Innovation Gateway", "ok": true, "note": "Found by search. Footer '© 2026 University of Maryland'. States a different valuation cap than the Smith page." }
+    ],
+    "open_now": { "value": "rolling", "quote": "Applications are accepted on a rolling basis.", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/dingman-center-angels" },
+    "next_deadline": { "value": "not stated", "quote": "not stated", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/dingman-center-angels" },
+    "amount": { "min": 100000, "max": 250000, "per": "per company, typical DCA investment (also states $100K to $1M in series A preferred or convertible note, $1M+ with a lead investor and term sheet, and syndicates for raises up to $2 million)", "quote": "Typically, DCA invests between $100,000 and $250,000 in growth seed/early-stage companies", "url": "https://innovate.umd.edu/resources/dingman-center-angels" },
+    "who_can_apply": [
+      { "value": "needs a company located in the mid-Atlantic region (preference Maryland, D.C., Virginia or Delaware); not a funding source for an individual without a company", "quote": "the company should be located in the mid-Atlantic region", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/dingman-center-angels" },
+      { "value": "company needs a fully developed product or service", "quote": "Have a fully-developed product or service offering.", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/dingman-center-angels" },
+      { "value": "company needs a current sales pipeline and revenue stream", "quote": "Have a current sales pipeline & revenue stream.", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/dingman-center-angels" },
+      { "value": "application package: one-page executive summary and investor pitch, submitted through Gust", "quote": "A complete application must be submitted, which includes an executive summary (one-page length) and investor pitch.", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/dingman-center-angels" },
+      { "value": "to join as an investor member (not to receive funding): accredited investors only", "quote": "You must be an accredited investor: an individual investor as defined in rule 501(a) of Regulation D or an institutional investor.", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/dingman-center-angels" }
+    ],
+    "takes_equity": { "value": "yes", "terms": "Angel investment in series A preferred stock or a convertible note. Valuation caps stated differently on two official pages (see conflicts). Members make individual decisions.", "quote": "$100K to $1M in series A preferred stock or convertible note", "url": "https://innovate.umd.edu/resources/dingman-center-angels" },
+    "pays_for": [
+      { "value": "not stated (angel investment in growth seed/early-stage companies; no list of allowed uses)", "quote": "not stated", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/dingman-center-angels" }
+    ],
+    "excludes": [
+      { "value": "companies outside the mid-Atlantic region are not preferred (only region stated as a requirement)", "quote": "the company should be located in the mid-Atlantic region", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/dingman-center-angels" },
+      { "value": "DCA will not sign an NDA", "quote": "Dingman Center Angels does not sign non-disclosure agreements (NDAs).", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/dingman-center-angels" }
+    ],
+    "conflicts": [
+      {
+        "topic": "expected pre-money valuation / valuation cap",
+        "a": { "value": "less than $15 M", "quote": "Pre-money valuations and/or valuation caps are expected to be less than $15 M.", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/dingman-center-angels" },
+        "b": { "value": "less than $12.5 M", "quote": "Pre-money valuations and/or valuation caps are expected to be less than $12.5 M", "url": "https://innovate.umd.edu/resources/dingman-center-angels" }
+      }
+    ]
+  },
+  {
+    "key": "F28",
+    "pages": [
+      { "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving", "title": "Dingman-Lamone Center Resources & Giving", "ok": true, "note": "Read three times for quote checks. E-Fund section links to an application form and requirements page; the requirements page was not among the URLs given and was not read. No dates, no open/closed status." },
+      { "url": "https://innovate.umd.edu/fund-it", "title": "Fund It | University of Maryland Innovation Gateway", "ok": true, "note": "Found by search. Repeats the E-Fund text. No dates or status." },
+      { "url": "https://innovate.umd.edu/students", "title": "Students | University of Maryland Innovation Gateway", "ok": true, "note": "Found by search. Lists 'Dingman-Lamone Center E-Funding (Less Than $1,000)' with grants of $250-$1000. Whole page read (first 100000 characters, then the rest). No dates or status." }
+    ],
+    "open_now": { "value": "not stated", "quote": "If you are interested in receiving funding, read the requirements and fill out an application form.", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving" },
+    "next_deadline": { "value": "not stated", "quote": "not stated", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving" },
+    "amount": { "min": 250, "max": 1000, "per": "per grant (ad-hoc seed grant)", "quote": "Grants range from $250-$1000.", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving" },
+    "who_can_apply": [
+      { "value": "University of Maryland startups (no further eligibility on this page; detailed requirements sit behind a link that was not read)", "quote": "the Dingman Center has the ability to provide ad-hoc seed funding for University of Maryland startups.", "url": "https://innovate.umd.edu/fund-it" }
+    ],
+    "takes_equity": { "value": "no", "terms": "Non-dilutive grants. Page adds a non-binding ask: 'All we ask is that you think of us when you take your company public.'", "quote": "This funding is given in the form of non-dilutive grants.", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving" },
+    "pays_for": [
+      { "value": "equipment purchases, website hosting, rapid prototyping, incorporation fees, or other costs that are a barrier to getting an idea to market", "quote": "Funding typically goes towards equipment purchases, website hosting, rapid prototyping, incorporation fees", "url": "https://innovate.umd.edu/fund-it" },
+      { "value": "can be stacked with Fearless Founders grants", "quote": "This funding can be in addition to any grants received through Fearless Founders funding.", "url": "https://innovate.umd.edu/fund-it" }
+    ],
+    "excludes": [
+      { "value": "not stated", "quote": "not stated", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving" }
+    ],
+    "conflicts": []
+  },
+  {
+    "key": "F29",
+    "pages": [
+      { "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving", "title": "Dingman-Lamone Center Resources & Giving", "ok": true, "note": "Spark Fund section links to an application form and requirements page (not read). No amount, dates or open/closed status." },
+      { "url": "https://innovate.umd.edu/fund-it", "title": "Fund It | University of Maryland Innovation Gateway", "ok": true, "note": "Found by search. Spark Fund text matches the Smith page. No amount, dates or status." },
+      { "url": "https://innovate.umd.edu/students", "title": "Students | University of Maryland Innovation Gateway", "ok": true, "note": "Found by search. Whole page read; it does not mention the Spark Fund." }
+    ],
+    "open_now": { "value": "not stated", "quote": "If you are interested in your student group receiving funding, read the requirements and fill out an application form.", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving" },
+    "next_deadline": { "value": "not stated", "quote": "not stated", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving" },
+    "amount": { "min": null, "max": null, "per": "not stated (described only as a small supplementary grant)", "quote": "The Spark Fund is a small supplementary grant", "url": "https://innovate.umd.edu/fund-it" },
+    "who_can_apply": [
+      { "value": "student groups organizing entrepreneurship-related events and programs (page does not say whether the group must be a registered student org)", "quote": "created to support student groups in organizing events and programs related to entrepreneurship.", "url": "https://innovate.umd.edu/fund-it" }
+    ],
+    "takes_equity": { "value": "not stated", "terms": "not stated", "quote": "not stated", "url": "https://innovate.umd.edu/fund-it" },
+    "pays_for": [
+      { "value": "event needs such as room reservation, catering, equipment, marketing", "quote": "Funding typically goes towards event needs such as room reservation, catering, equipment needs, marketing, etc.", "url": "https://innovate.umd.edu/fund-it" }
+    ],
+    "excludes": [
+      { "value": "not stated", "quote": "not stated", "url": "https://innovate.umd.edu/fund-it" }
+    ],
+    "conflicts": []
+  },
+  {
+    "key": "F30",
+    "pages": [
+      { "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/new-venture-practicum", "title": "New Venture Practicum | Robert H. Smith School of Business", "ok": true, "note": "Fearless Founders appears on this page only as the course name. Seed funding is mentioned with no amount, no dates, no years." },
+      { "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs", "title": "Initiatives & Programs | Robert H. Smith School of Business", "ok": true, "note": "Found by search. Describes the Fearless Founders course (BMGT 468R) and says students pitch for seed funding. No amount. Gives a different semester than the practicum page." },
+      { "url": "https://innovate.umd.edu/fund-it", "title": "Fund It | University of Maryland Innovation Gateway", "ok": true, "note": "Found by search. Mentions 'Fearless Founders funding' only inside the E-Fund text; gives no amount or terms for it." }
+    ],
+    "open_now": { "value": "not stated", "quote": "We accept about 20 students every fall.", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/new-venture-practicum" },
+    "next_deadline": { "value": "not stated", "quote": "not stated", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/new-venture-practicum" },
+    "amount": { "min": null, "max": null, "per": "not stated (seed funding for students who complete the course; no amount given on any page read)", "quote": "Upon completion of the program, students from the New Venture Practicum class will be eligible for seed funding", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/new-venture-practicum" },
+    "who_can_apply": [
+      { "value": "students who complete the New Venture Practicum (Fearless Founders) course; it is a for-credit course, about 20 students a year", "quote": "Upon completion of the program, students from the New Venture Practicum class will be eligible for seed funding", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/new-venture-practicum" },
+      { "value": "to apply directly to the cohort: completed interest form", "quote": "Completed the New Venture Practicum interest form.", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/new-venture-practicum" },
+      { "value": "to apply directly to the cohort: an actively worked business idea", "quote": "An idea for a business that you are actively working on.", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/new-venture-practicum" },
+      { "value": "course is for undergraduates with a validated idea", "quote": "This three-credit course is for undergraduate students committed to an idea after validation.", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs" }
+    ],
+    "takes_equity": { "value": "not stated", "terms": "not stated", "quote": "not stated", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/new-venture-practicum" },
+    "pays_for": [
+      { "value": "seed funding to move the business forward (no itemized uses)", "quote": "In the final class, students pitch for seed funding to move their business forward.", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs" }
+    ],
+    "excludes": [
+      { "value": "not stated", "quote": "not stated", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/new-venture-practicum" }
+    ],
+    "conflicts": [
+      {
+        "topic": "semester the New Venture Practicum / Fearless Founders course is offered",
+        "a": { "value": "fall semester", "quote": "Fearless Founders' “New Venture Practicum” is a for-credit course offered in the fall semester.", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/new-venture-practicum" },
+        "b": { "value": "spring semester", "quote": "New Venture Practicum is a three-credit spring semester course", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs" }
+      }
+    ]
+  },
+  {
+    "key": "F31",
+    "pages": [
+      { "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition", "title": "Pitch Dingman Competition | Robert H. Smith School of Business", "ok": true, "note": "Read four times. Headings '2026-27 Competition Tracks' and '2026-27 Competition Dates'. Fall 2026 Idea Track applications ran October 2 to October 18 (closed). Spring 2027 advanced tracks: VIP applications open January 5, all applications open January 27, deadline February 12 at 11:59 p.m., finals April 22. Prize pool here conflicts with three other official pages." },
+      { "url": "https://drive.usercontent.google.com/download?id=1Y2DMvHv9aAfPwVinR_-3GPNNl6_pM-sG&export=download", "title": "Rules Overview PDC 2026-27 (title from PDF metadata only)", "ok": false, "note": "Fetched twice. Returned a compressed PDF; WebFetch could not extract any readable text, so no facts were taken from it. Not opened locally, per the brief." },
+      { "url": "https://innovate.umd.edu/students", "title": "Students | University of Maryland Innovation Gateway", "ok": true, "note": "Whole page read. Says Pitch Dingman competitors 'compete for more than $150,000 in non-dilutive funding'. No dates or status." },
+      { "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving", "title": "Dingman-Lamone Center Resources & Giving", "ok": true, "note": "Says advancers may compete for a share of $30,000. No dates, no status. Looks like an old figure." },
+      { "url": "https://innovate.umd.edu/resources/pitch-dingman", "title": "Pitch Dingman Competition | University of Maryland Innovation Gateway", "ok": true, "note": "Mentions the 2026 finals and a pool of over $170,000. No application dates or status." }
+    ],
+    "open_now": { "value": "closed until 2027-01-05 (VIP applications) and 2027-01-27 (all Spring 2027 advanced-track applications); Fall 2026 Idea Track deadline passed on October 18", "quote": "All Applications open: January 27", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition" },
+    "next_deadline": { "value": "2027-02-12", "quote": "Application deadline: February 12 at 11:59 p.m.", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition" },
+    "amount": { "min": 500, "max": 25000, "per": "per prize, varies by track and place: Quattrone Tech Grand Prize $25,000 (2nd $10,000, 3rd $5,000); Main Street Grand Prize $15,000; Idea Track Best in Show $5,000, category awards $3,000, audience choice $1,000; semifinalist prize $500. Total pool is stated four different ways (see conflicts)", "quote": "Grand Prize: $25,000", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition" },
+    "who_can_apply": [
+      { "value": "all UMD students on each track", "quote": "Open to all UMD students.", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition" },
+      { "value": "current UMD-CP and Shady Grove undergraduates and graduates are encouraged to apply", "quote": "All current University of Maryland – College Park (UMD-CP) and UMD-CP at Shady Grove students are encouraged to apply.", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition" },
+      { "value": "needs a venture team that is at least half current UMD students", "quote": "Applicant teams must be at least half Terp.", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition" },
+      { "value": "half Terp means 50% of founders or 50% of equity held by current UMD-CP students", "quote": "at least 50% of the venture equity must be held by current UMD-CP students.", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition" },
+      { "value": "Main Street track needs a business with revenue", "quote": "small businesses with revenue (minimum $ 1,000)", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition" }
+    ],
+    "takes_equity": { "value": "no", "terms": "The Smith page states no equity terms. The Innovation Gateway students page calls the competition funding non-dilutive.", "quote": "compete for more than $150,000 in non-dilutive funding", "url": "https://innovate.umd.edu/students" },
+    "pays_for": [
+      { "value": "seed funding and access to venture development resources (page does not list permitted uses of prize money)", "quote": "compete for seed funding and exclusive access to venture development resources", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition" }
+    ],
+    "excludes": [
+      { "value": "Idea Track finalists cannot repeat in that track with the same venture", "quote": "Finalists in the Idea Track are not eligible to compete again in this same track with the same venture", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition" },
+      { "value": "last year's Quattrone Tech and Main Street finalists cannot compete in those tracks again this year", "quote": "are not eligible to compete in those tracks again this year.", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition" },
+      { "value": "ventures with current-student founders who were prior finalists must wait a year for advanced tracks", "quote": "If the founders are current students, these ventures must wait a year before competing again in the advanced student tracks.", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition" },
+      { "value": "founders who graduated in summer or earlier are ineligible", "quote": "If the founders have graduated in the summer or earlier, they are no longer eligible to compete at this time.", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition" },
+      { "value": "ventures past early stage must use spring tracks, not the Idea Track (e.g. over $1500 lifetime revenue)", "quote": "made more than $1500 in earned lifetime revenue", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition" }
+    ],
+    "conflicts": [
+      {
+        "topic": "total prize pool / funding",
+        "a": { "value": "over $100,000 in cash prizes", "quote": "Students compete for their share of a prize pool over $100,000 in cash prizes", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition" },
+        "b": { "value": "$30,000 in total funding", "quote": "may compete for a share of $30,000 in total funding.", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving" }
+      },
+      {
+        "topic": "total prize pool / funding",
+        "a": { "value": "over $100,000 in cash prizes", "quote": "Students compete for their share of a prize pool over $100,000 in cash prizes", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition" },
+        "b": { "value": "more than $150,000 in non-dilutive funding", "quote": "compete for more than $150,000 in non-dilutive funding", "url": "https://innovate.umd.edu/students" }
+      },
+      {
+        "topic": "total prize pool / funding",
+        "a": { "value": "over $100,000 in cash prizes", "quote": "Students compete for their share of a prize pool over $100,000 in cash prizes", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition" },
+        "b": { "value": "over $170,000 in cash prizes, plus AWS credits", "quote": "a pool of over $170,000 in cash prizes, as well as AWS credits and more.", "url": "https://innovate.umd.edu/resources/pitch-dingman" }
+      }
+    ]
+  },
+  {
+    "key": "F32",
+    "pages": [
+      { "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-center/initiatives-programs/stewart-dugal-fellowships", "title": "Kathryn Stewart and Dugal Impact Fellowships", "ok": true, "note": "Read twice. No application deadline, no cycle year, no open/closed status on the page. Students apply through an online form. Internship runs early June to early or mid-August, 8 weeks. Mandatory spring onboarding." },
+      { "url": "https://honors.umd.edu/2025/11/apply-for-a-kathryn-stewart-and-dugal-impact-fellowship/", "title": "Apply for a Kathryn Stewart and Dugal Impact Fellowship - University of Maryland Honors College", "ok": true, "note": "Found by search. Posted November 19, 2025, so it covers the 2025-26 cycle, not the current one. Says 'Priority deadline is December 7th.' and rolling review until January 9th. Filed under an 'Expired Opportunities' link. No 2026-27 deadline found anywhere." }
+    ],
+    "open_now": { "value": "not stated", "quote": "not stated", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-center/initiatives-programs/stewart-dugal-fellowships" },
+    "next_deadline": { "value": "not stated", "quote": "not stated", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-center/initiatives-programs/stewart-dugal-fellowships" },
+    "amount": { "min": null, "max": 5000, "per": "per fellow, summer internship stipend for an 8-week internship, paid in place of a startup salary", "quote": "provide up to a $5,000 stipend in place of a salary offered by the startup.", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-center/initiatives-programs/stewart-dugal-fellowships" },
+    "who_can_apply": [
+      { "value": "current UMD undergraduates only", "quote": "Open to current UMD undergraduate students.", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-center/initiatives-programs/stewart-dugal-fellowships" },
+      { "value": "needs an offer from a startup, or must work to get one (alone or with Dingman help)", "quote": "Student has received an offer from a startup, or will actively work independently or with Dingman", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-center/initiatives-programs/stewart-dugal-fellowships" },
+      { "value": "full-time commitment for the 8 weeks", "quote": "Student can commit to work full-time (40 hours/week) for the duration of an 8-week internship.", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-center/initiatives-programs/stewart-dugal-fellowships" },
+      { "value": "Stewart host company: has raised angel or VC money or $500,000+ in grants, and is under five years old", "quote": "Firm must either have already raised some Angel or VC funding or have received grant funding of $500,000 or more.", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-center/initiatives-programs/stewart-dugal-fellowships" },
+      { "value": "Dugal host company: revenue-generating with 5+ full-time employees", "quote": "The company must be revenue-generating and have 5+ full-time employees.", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-center/initiatives-programs/stewart-dugal-fellowships" }
+    ],
+    "takes_equity": { "value": "not stated", "terms": "not stated; it is a stipend, and the page has no equity terms", "quote": "not stated", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-center/initiatives-programs/stewart-dugal-fellowships" },
+    "pays_for": [
+      { "value": "summer internship salary at a startup (stipend replaces the startup's salary)", "quote": "Fellows will be awarded up to $5,000 as the summer internship salary.", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-center/initiatives-programs/stewart-dugal-fellowships" }
+    ],
+    "excludes": [
+      { "value": "graduate students (only undergraduates eligible)", "quote": "Open to current UMD undergraduate students.", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-center/initiatives-programs/stewart-dugal-fellowships" },
+      { "value": "Stewart: self-funded firms only if angel or VC funding is being actively pursued", "quote": "Self-funded firms will be considered in cases where angel or VC funding is being actively pursued.", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-center/initiatives-programs/stewart-dugal-fellowships" }
+    ],
+    "conflicts": [
+      {
+        "topic": "stipend amount (up to $5,000 versus flat $5,000)",
+        "a": { "value": "up to $5,000", "quote": "provide up to a $5,000 stipend in place of a salary offered by the startup.", "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-center/initiatives-programs/stewart-dugal-fellowships" },
+        "b": { "value": "$5,000 (2025 cycle posting)", "quote": "provide stipends of $5,000 to students (any major!)", "url": "https://honors.umd.edu/2025/11/apply-for-a-kathryn-stewart-and-dugal-impact-fellowship/" }
+      }
+    ]
+  },
+  {
+    "key": "F36",
+    "pages": [
+      { "url": "https://science.osti.gov/wdts/scgsr", "title": "Office of Science Graduate Student Research (SCGSR) Program", "ok": true, "note": "Read twice. States the program is closed for applications. No award amounts and no dates on this page." },
+      { "url": "https://science.osti.gov/wdts/scgsr/Eligibility", "title": "SCGSR Eligibility | U.S. DOE Office of Science (SC)", "ok": true, "note": "Read twice. Mentions '2026 SCGSR Solicitation 2' priority areas. No deadlines." },
+      { "url": "https://science.osti.gov/wdts/scgsr/Benefits", "title": "SCGSR Benefits | U.S. DOE Office of Science (SC)", "ok": true, "note": "Stipend up to $3,600 per month; travel up to $3,000 per award; optional research visit abroad up to 6 weeks, amount not stated." },
+      { "url": "https://science.osti.gov/wdts/scgsr/Key-Dates", "title": "SCGSR Key Dates | U.S. DOE Office of Science (SC)", "ok": true, "note": "Found via search. 2026 Solicitation 2: online application opened August 12, 2026, applications due November 4, 2026 (past). 2027 Solicitation 1: online application opens 'February, 2027', applications due 'May, 2027', offers 'September, 2027'. Footnote says all 2027 dates are tentative, so no day-level deadline is given." }
+    ],
+    "open_now": { "value": "closed until February 2027 (2027 Solicitation 1 online application opening, tentative)", "quote": "The Office of Science Graduate Student Research (SCGSR) Program is now closed for applications.", "url": "https://science.osti.gov/wdts/scgsr" },
+    "next_deadline": { "value": "not stated", "quote": "***All Dates are tentative.", "url": "https://science.osti.gov/wdts/scgsr/Key-Dates" },
+    "amount": { "min": null, "max": 3600, "per": "per month living stipend while at the host DOE lab, award period 3 to 12 consecutive months; plus travel up to $3,000 total per award", "quote": "a monthly stipend in the amount of up to $3,600", "url": "https://science.osti.gov/wdts/scgsr/Benefits" },
+    "who_can_apply": [
+      { "value": "U.S. citizens or lawful permanent residents", "quote": "Applicants must be U.S. Citizens or Lawful Permanent Residents (LPR) at the time of application", "url": "https://science.osti.gov/wdts/scgsr/Eligibility" },
+      { "value": "full-time PhD students (any U.S. institution, which includes UMD)", "quote": "Applicants must be enrolled full-time in a Qualified Graduate Program with the Ph.D. as their degree objective.", "url": "https://science.osti.gov/wdts/scgsr/Eligibility" },
+      { "value": "must already be a PhD candidate with a defined thesis project", "quote": "At the time of application, applicants must have obtained the Ph.D. candidacy at their home institution", "url": "https://science.osti.gov/wdts/scgsr/Eligibility" },
+      { "value": "thesis advisor must write a support letter", "quote": "The applicant's primary graduate thesis advisor must provide a Letter of Support.", "url": "https://science.osti.gov/wdts/scgsr/Eligibility" },
+      { "value": "part of the PhD thesis research is done at a DOE lab with a DOE scientist collaborator", "quote": "conduct part of their PhD thesis research at a host DOE laboratory/facility", "url": "https://science.osti.gov/wdts/scgsr" }
+    ],
+    "takes_equity": { "value": "not stated", "terms": "not stated", "quote": "not stated", "url": "https://science.osti.gov/wdts/scgsr/Benefits" },
+    "pays_for": [
+      { "value": "living stipend at the host DOE lab/facility", "quote": "a monthly stipend in the amount of up to $3,600", "url": "https://science.osti.gov/wdts/scgsr/Benefits" },
+      { "value": "round-trip transportation to the host lab (host must be more than 50 miles from home institution)", "quote": "limited to a total travel benefit of up to $3,000 per award.", "url": "https://science.osti.gov/wdts/scgsr/Benefits" }
+    ],
+    "excludes": [
+      { "value": "master's-terminal programs", "quote": "Applicant is in a Master’s degree program, with a Master’s as the terminal degree.", "url": "https://science.osti.gov/wdts/scgsr/Eligibility" },
+      { "value": "second PhD", "quote": "Applicant is seeking to pursue a second Ph.D. degree.", "url": "https://science.osti.gov/wdts/scgsr/Eligibility" },
+      { "value": "applicants who are not yet PhD candidates", "quote": "Applicant has not obtained the Ph.D. candidacy with an established thesis project at the time of application", "url": "https://science.osti.gov/wdts/scgsr/Eligibility" },
+      { "value": "social science graduate programs", "quote": "Graduate programs in the social sciences are also not eligible.", "url": "https://science.osti.gov/wdts/scgsr/Eligibility" },
+      { "value": "joint and professional degrees (BS/MS, DVM, MBA, MD, MD/PhD, and others)", "quote": "Graduate programs not eligible include: joint BS/MS degree programs, DVM, MBA, MD, joint MD/PhD", "url": "https://science.osti.gov/wdts/scgsr/Eligibility" },
+      { "value": "medical research and disease-model biology", "quote": "Medical research, or biological research on model systems for the purpose of understanding disease", "url": "https://science.osti.gov/wdts/scgsr/Eligibility" },
+      { "value": "one application per cycle", "quote": "Applicants are eligible to submit only one application per award cycle.", "url": "https://science.osti.gov/wdts/scgsr/Eligibility" },
+      { "value": "no extra money for supplies, materials or travel at the host lab", "quote": "does not provide additional support for supplies, materials, or travel", "url": "https://science.osti.gov/wdts/scgsr/Benefits" }
+    ],
+    "conflicts": []
+  },
+  {
+    "key": "F01",
+    "pages": [
+      { "url": "https://1517fund.com/medici", "title": "1517 Fund | Medici Project - $1k Cash Grants", "ok": true, "note": "Read three times. Page is undated (only a '© 2026. 1517 Fund.' footer); no open/closed status, no deadline. How to apply: email with a five minute Loom video. Not a UMD program: open to high school, college students and dropouts in North America." },
+      { "url": "https://www.1517fund.com/grants", "title": "1517 Fund | Grants", "ok": true, "note": "Found by search. Lists the Medici Project at $1k; no dates, no status, no equity terms. Has a general contact form that says a team member replies within two weeks." }
+    ],
+    "open_now": { "value": "not stated", "quote": "If you are interested in receiving a grant from 1517, we would love to hear from you.", "url": "https://1517fund.com/medici" },
+    "next_deadline": { "value": "not stated", "quote": "not stated", "url": "https://1517fund.com/medici" },
+    "amount": { "min": 1000, "max": null, "per": "per project (minimum stipend for you and your collaborators)", "quote": "As part of 1517 Medici Project, you and your collaborators will be granted a minimum $1K stipend to further your project.", "url": "https://1517fund.com/medici" },
+    "who_can_apply": [
+      { "value": "high school students, college students and dropouts (teams in North America)", "quote": "1517 Medici Project works with high school, college students, and dropouts to launch projects to make humanity better.", "url": "https://1517fund.com/medici" }
+    ],
+    "takes_equity": { "value": "no", "terms": "No strings attached; 1517 does not own the project, IP or future equity. If the project becomes a startup, 1517 may offer to invest more.", "quote": "we don’t own you, your project, any IP generated, future equity in anything you generate, etc.", "url": "https://1517fund.com/medici" },
+    "pays_for": [
+      { "value": "anything the recipient chooses to move the project forward; no itemized list", "quote": "We trust you to spend this money as you see fit,", "url": "https://1517fund.com/medici" }
+    ],
+    "excludes": [
+      { "value": "teams based outside North America", "quote": "we are unable to issue grants to teams based outside of North America.", "url": "https://1517fund.com/medici" },
+      { "value": "school projects, grades or admissions", "quote": "These projects should not be for school, a grade, admissions to other programs, etc.", "url": "https://1517fund.com/medici" },
+      { "value": "not a reward for past work", "quote": "This isn’t money for what you’ve done, it’s not an award.", "url": "https://1517fund.com/medici" }
+    ],
+    "conflicts": []
+  },
+  {
+    "key": "F03",
+    "pages": [
+      { "url": "https://arhu.umd.edu/academics/graduate-studies/fellowships-grants-awards", "title": "Graduate Fellowships, Grants & Awards (section: ARHU Graduate Student Travel Award, 2026-27)", "ok": true, "note": "Read four times. Round I deadline October 16, 2026; Round II deadline December 4, 2026 (passed yesterday); Round III deadline April 16, 2027. Page says when Round 2 opened (November 9, 2026) but not when Round 3 opens. No award amount or maximum. Old portal apply.arhu.umd.edu is being decommissioned; new portal forms.arhu.umd.edu. Contact Betsy Yuen, myuen@umd.edu. Page asks students to have their Director of Graduate Studies add a recommendation after submitting." }
+    ],
+    "open_now": { "value": "closed until Round III opens (opening date not stated); Round II deadline passed December 4, 2026", "quote": "Friday, December 4, 2026", "url": "https://arhu.umd.edu/academics/graduate-studies/fellowships-grants-awards" },
+    "next_deadline": { "value": "2027-04-16", "quote": "Friday, April 16, 2027", "url": "https://arhu.umd.edu/academics/graduate-studies/fellowships-grants-awards" },
+    "amount": { "min": null, "max": null, "per": "not stated (no award amount or cap on the page)", "quote": "not stated", "url": "https://arhu.umd.edu/academics/graduate-studies/fellowships-grants-awards" },
+    "who_can_apply": [
+      { "value": "ARHU graduate students", "quote": "The College of Arts and Humanities awards funds to support the professional development of its graduate students", "url": "https://arhu.umd.edu/academics/graduate-studies/fellowships-grants-awards" },
+      { "value": "must present at a conference with competitive or peer-reviewed selection", "quote": "Conference or presentation must include a competitive or peer-reviewed selection process.", "url": "https://arhu.umd.edu/academics/graduate-studies/fellowships-grants-awards" },
+      { "value": "may apply before acceptance is confirmed, if noted on the form", "quote": "Presenters can now apply without having yet received notice of acceptance,", "url": "https://arhu.umd.edu/academics/graduate-studies/fellowships-grants-awards" },
+      { "value": "priority for students near the end of graduate study and those with no prior ARHU travel award", "quote": "Priority will be given to students at the end of their graduate careers", "url": "https://arhu.umd.edu/academics/graduate-studies/fellowships-grants-awards" }
+    ],
+    "takes_equity": { "value": "not stated", "terms": "not stated", "quote": "not stated", "url": "https://arhu.umd.edu/academics/graduate-studies/fellowships-grants-awards" },
+    "pays_for": [
+      { "value": "conference fees and travel expenses, domestic and international", "quote": "Eligible expenses will include conference fees and travel expenses for domestic and international conferences.", "url": "https://arhu.umd.edu/academics/graduate-studies/fellowships-grants-awards" }
+    ],
+    "excludes": [
+      { "value": "regional conferences", "quote": "Conference must be national or international (i.e. not a regional conference).", "url": "https://arhu.umd.edu/academics/graduate-studies/fellowships-grants-awards" },
+      { "value": "travel outside the eligible window (start of 2026-27 academic year to October 15, 2027)", "quote": "Eligible travel dates start at the beginning of the 2026-27 academic year until 10/15/2027.", "url": "https://arhu.umd.edu/academics/graduate-studies/fellowships-grants-awards" }
+    ],
+    "conflicts": []
+  },
+  {
+    "key": "F20",
+    "pages": [
+      { "url": "https://ideafactory.umd.edu/learning/impact-seed-fund", "title": "Impact Seed Fund (H1: Donor to Student Entrepreneurs: Dream Big But Benefit Society)", "ok": true, "note": "Read three times. Undated; calls itself a 'new' program and shows only a '© 2026' footer. Says proposals are accepted on a rolling basis; contact mtecheducation@umd.edu. No equity or exclusion text. Page may be old content." },
+      { "url": "https://mtech.umd.edu/learning/mtech-impact-seed-fund", "title": "Mtech: Impact Seed Fund (title from search result)", "ok": false, "note": "Found by search. Server sent a 301 redirect to https://ideafactory.umd.edu/learning/mtech-impact-seed-fund, which returned HTTP 404 Not Found on two tries." },
+      { "url": "https://www.mtech.umd.edu/learning/mtech-impact-seed-fund-apply", "title": "Mtech: Impact Seed Fund Apply (title from search result)", "ok": false, "note": "Found by search. Server sent a 301 redirect to https://ideafactory.umd.edu/learning/mtech-impact-seed-fund-apply, which returned HTTP 404 Not Found on two tries. Search summaries of these dead pages suggest different eligibility and a $50,000-per-year fund size, but I did not read them, so none of that is recorded as fact." }
+    ],
+    "open_now": { "value": "rolling", "quote": "Proposals are accepted on a rolling basis.", "url": "https://ideafactory.umd.edu/learning/impact-seed-fund" },
+    "next_deadline": { "value": "not stated", "quote": "not stated", "url": "https://ideafactory.umd.edu/learning/impact-seed-fund" },
+    "amount": { "min": 500, "max": 5000, "per": "per grant (Opportunity Assessment Grants $500 to $1,000; Seed Fund Grants $2,000 to $5,000)", "quote": "The Impact Seed Fund offers grants, in $500 to $5,000 increments,", "url": "https://ideafactory.umd.edu/learning/impact-seed-fund" },
+    "who_can_apply": [
+      { "value": "students in Idea Factory programs with a business plan for a new company that benefits society", "quote": "to students in Idea Factory's programs who present business plans for new companies that benefit society.", "url": "https://ideafactory.umd.edu/learning/impact-seed-fund" },
+      { "value": "described as available to select UMD student entrepreneurs", "quote": "available to select University of Maryland student entrepreneurs.", "url": "https://ideafactory.umd.edu/learning/impact-seed-fund" },
+      { "value": "any plan with some positive impact is eligible; environment, education, healthcare, underserved markets favored", "quote": "any plan considering or offering some form of positive impact is eligible.", "url": "https://ideafactory.umd.edu/learning/impact-seed-fund" }
+    ],
+    "takes_equity": { "value": "not stated", "terms": "not stated", "quote": "not stated", "url": "https://ideafactory.umd.edu/learning/impact-seed-fund" },
+    "pays_for": [
+      { "value": "resources to execute on business ideas; no itemized uses; a committee-assigned mentor oversees use of funds", "quote": "while providing them with resources to execute on those ideas.", "url": "https://ideafactory.umd.edu/learning/impact-seed-fund" }
+    ],
+    "excludes": [
+      { "value": "not stated", "quote": "not stated", "url": "https://ideafactory.umd.edu/learning/impact-seed-fund" }
+    ],
+    "conflicts": []
+  },
+  {
+    "key": "F39",
+    "pages": [
+      { "url": "https://theclarice.umd.edu/vital-signs-mini-grants/creative-arts-for-black-lives", "title": "Vital Signs Mini-Grants: Creative Arts for Black Lives | The Clarice Smith Performing Arts Center", "ok": true, "note": "Read three times. Announces the 2026-2027 round with an 'Apply Now' button. Deadline is tomorrow (Sunday, December 6, 2026, 11:59PM ET). Required materials: a 150 to 300 word written piece, a 30 to 60 second video, a mood board, or an artistic work sample. Contact vitalsigns-theclarice@umd.edu. Past grantee list includes graduate students." },
+      { "url": "https://theclarice.umd.edu/vital-signs-mini-grants", "title": "Vital Signs Mini-Grants | The Clarice Smith Performing Arts Center", "ok": true, "note": "Found by search. Parent page still announces the 2025-2026 round and lists no deadline. Stale compared with the sub-page." }
+    ],
+    "open_now": { "value": "open", "quote": "The deadline to submit a project proposal for the 2026-2027 mini-grants is Sunday, December 6, 2026 at 11:59PM ET.", "url": "https://theclarice.umd.edu/vital-signs-mini-grants/creative-arts-for-black-lives" },
+    "next_deadline": { "value": "2026-12-06", "quote": "The deadline to submit a project proposal for the 2026-2027 mini-grants is Sunday, December 6, 2026 at 11:59PM ET.", "url": "https://theclarice.umd.edu/vital-signs-mini-grants/creative-arts-for-black-lives" },
+    "amount": { "min": 500, "max": 1000, "per": "per mini-grant; five awarded", "quote": "Five (5) mini-grants of $500-$1,000 USD each will be awarded to individual UMD student artists", "url": "https://theclarice.umd.edu/vital-signs-mini-grants/creative-arts-for-black-lives" },
+    "who_can_apply": [
+      { "value": "individual UMD student artists and UMD student organizations", "quote": "and UMD student organizations who are creating artistic and creative projects that explore Black life and vitality.", "url": "https://theclarice.umd.edu/vital-signs-mini-grants" },
+      { "value": "no student org membership needed", "quote": "Applicants do not need to be affiliated with a student organization.", "url": "https://theclarice.umd.edu/vital-signs-mini-grants/creative-arts-for-black-lives" },
+      { "value": "all backgrounds and levels of artistic experience", "quote": "We encourage students of all backgrounds and levels of artistic experience to apply.", "url": "https://theclarice.umd.edu/vital-signs-mini-grants/creative-arts-for-black-lives" }
+    ],
+    "takes_equity": { "value": "not stated", "terms": "not stated", "quote": "not stated", "url": "https://theclarice.umd.edu/vital-signs-mini-grants/creative-arts-for-black-lives" },
+    "pays_for": [
+      { "value": "costs of developing the project; no itemized list", "quote": "Mini-grant funds are intended to support costs associated with the development of these projects.", "url": "https://theclarice.umd.edu/vital-signs-mini-grants/creative-arts-for-black-lives" }
+    ],
+    "excludes": [
+      { "value": "projects must be in development during 2026-2027 and be creative and artistic", "quote": "Projects must be in development during the 2026-2027 academic year and must be creative and artistic in nature.", "url": "https://theclarice.umd.edu/vital-signs-mini-grants/creative-arts-for-black-lives" }
+    ],
+    "conflicts": [
+      {
+        "topic": "which year's round is current",
+        "a": { "value": "2025-2026 round (parent page, stale)", "quote": "announce the 2025-2026 round of Vital Signs: Creative Arts for Black Lives Mini-Grants.", "url": "https://theclarice.umd.edu/vital-signs-mini-grants" },
+        "b": { "value": "2026-2027 round with a December 6, 2026 deadline (sub-page)", "quote": "2026-2027 round of Vital Signs: Creative Arts for Black Lives Mini-Grants", "url": "https://theclarice.umd.edu/vital-signs-mini-grants/creative-arts-for-black-lives" }
+      }
+    ]
+  }
+]

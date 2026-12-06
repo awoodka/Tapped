@@ -1,0 +1,60 @@
+[
+ {
+  "key": "F40",
+  "name": "SGA student group funding",
+  "office": "SGA Committee on Financial Affairs",
+  "urls": [
+   "https://umdsgafinance.weebly.com/",
+   "https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf",
+   "https://umdsgafinance.weebly.com/faqs.html",
+   "https://stamp.umd.edu/get_involved/student_org_resource_center_sorc/sorc_finance",
+   "https://calendar.google.com/calendar/htmlembed?src=sgafinancecommittee%40umd.edu&ctz=America/New_York&mode=AGENDA&dates=20270201/20270301",
+   "https://calendar.google.com/calendar/htmlembed?src=sgafinancecommittee%40umd.edu&ctz=America/New_York&mode=AGENDA&dates=20270301/20270401",
+   "https://calendar.google.com/calendar/htmlembed?src=sgafinancecommittee%40umd.edu&ctz=America/New_York&mode=AGENDA&dates=20270401/20270501"
+  ]
+ },
+ {
+  "key": "F13",
+  "name": "Dorm Room Fund",
+  "office": "Dorm Room Fund",
+  "urls": [
+   "https://www.dormroomfund.com/",
+   "https://www.dormroomfund.com/how",
+   "https://innovate.umd.edu/students"
+  ]
+ },
+ {
+  "key": "F18",
+  "name": "Honors Research Grant",
+  "office": "University of Maryland Honors College",
+  "urls": [
+   "https://honors.umd.edu/current-students/grants-awards/",
+   "https://honors.umd.edu/2026/09/apply-for-an-honors-research-grant/"
+  ]
+ },
+ {
+  "key": "F25",
+  "name": "NSF Graduate Research Fellowship Program (GRFP)",
+  "office": "NSF Graduate Research Fellowship Program (GRFP), U.S. National Science Foundation",
+  "urls": [
+   "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program",
+   "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation"
+  ]
+ },
+ {
+  "key": "F07",
+  "name": "Awesome Foundation Washington, DC chapter",
+  "office": "Awesome Foundation Washington, DC chapter",
+  "urls": [
+   "https://www.awesomefoundation.org/en/chapters/dc"
+  ]
+ },
+ {
+  "key": "F24",
+  "name": "Maryland Industrial Partnerships (MIPS)",
+  "office": "Maryland Industrial Partnerships (MIPS)",
+  "urls": [
+   "https://mips.umd.edu/"
+  ]
+ }
+]

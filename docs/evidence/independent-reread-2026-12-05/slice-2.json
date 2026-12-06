@@ -1,0 +1,82 @@
+[
+ {
+  "key": "F22",
+  "name": "Discovery Fund",
+  "office": "UMD Office of Innovation (Innovation Gateway)",
+  "urls": [
+   "https://innovate.umd.edu/resources/discoveryfund"
+  ]
+ },
+ {
+  "key": "F23",
+  "name": "Terp Startup Accelerator",
+  "office": "Dingman-Lamone Center for Entrepreneurship",
+  "urls": [
+   "https://innovate.umd.edu/resources/terpstartupaccelerator",
+   "https://innovate.umd.edu/students",
+   "https://innovate.umd.edu/resources/dingman",
+   "https://www.rhsmith.umd.edu/news/terp-startup-accelerator-celebrates-decade-helping-student-entrepreneurs",
+   "https://www.rhsmith.umd.edu/news/dingman-center-announces-its-terp-startup-accelerator-2023-cohort",
+   "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving"
+  ]
+ },
+ {
+  "key": "F04",
+  "name": "ArtsAMP student grants",
+  "office": "Arts for All",
+  "urls": [
+   "https://arts.umd.edu/create/opportunities/artsamp-grants",
+   "https://arts.umd.edu/fall-2026-student-artsamp-grants"
+  ]
+ },
+ {
+  "key": "F05",
+  "name": "2027 Sadat Arts for Justice and Peace Competition",
+  "office": "Arts for All",
+  "urls": [
+   "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition"
+  ]
+ },
+ {
+  "key": "F38",
+  "name": "University Sustainability Fund",
+  "office": "UMD Office of Sustainability",
+  "urls": [
+   "https://sustainability.umd.edu/sustainability-fund",
+   "https://innovate.umd.edu/students",
+   "https://innovate.umd.edu/resources/sustainability-fund"
+  ]
+ },
+ {
+  "key": "F02",
+  "name": "AADHum Microgrants",
+  "office": "African American Digital & Experimental Humanities (AADHum)",
+  "urls": [
+   "https://aadhum.umd.edu/programs/microgrants"
+  ]
+ },
+ {
+  "key": "F06",
+  "name": "ASPIRE paid engineering research scholarship",
+  "office": "ASPIRE Program, A. James Clark School of Engineering",
+  "urls": [
+   "https://aspire.umd.edu/"
+  ]
+ },
+ {
+  "key": "F21",
+  "name": "Inflection Grants",
+  "office": "Inflection Grants",
+  "urls": [
+   "https://www.inflectiongrants.com/"
+  ]
+ },
+ {
+  "key": "F44",
+  "name": "Z Fellows",
+  "office": "Z Fellows",
+  "urls": [
+   "https://www.zfellows.com/"
+  ]
+ }
+]

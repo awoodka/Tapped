@@ -1,0 +1,206 @@
+[
+ {
+  "id": "Q01",
+  "answer": "No, you can't apply this month. The Do Good Mini-Grant (up to $500 for student-led, student-run proposals with a social or environmental impact) is offered in the fall semester only, and the fall 2026 window ran Aug 24 to Sep 14, so the guide lists it as closed until fall 2027. The guide posts no fall 2027 dates and gives no step-by-step application instructions; it only covers how awarded funds are paid out (Student Organization USource, Sponsoring Office USource or a state-issued check) and lists dogood@umd.edu as the office contact. If you want a Do Good option that is still ahead of you, the Do Good Challenge (a pitch competition for student-led teams) takes applications from Jan 11, 2027 to Feb 15, 2027.",
+  "sources": [
+   "dogood_minigrant",
+   "dogood_challenge"
+  ]
+ },
+ {
+  "id": "Q02",
+  "answer": "Not right now. The Mokhtarzada Hatchery (grants of up to $10,000 per team per year, no equity, with workspace and mentors) selects teams each fall, and the guide lists it as closed until fall 2027; the 2026 cohort was announced Oct 9, and no fall 2027 application dates are posted. The Hatchery's own pages disagree on eligibility (one says at least one team member must be a UMD Computer Science student, another says any current degree-seeking UMD student) and on whether it funds only tech startups. You would also need to form a company (LLC or corporation) before receiving funding and sign a pledge to pay it forward if the company has liquidity. The guide also lists the Dingman E-Fund ($250 to $1,000 grants for UMD startups) but gives no deadline for it.",
+  "sources": [
+   "hatchery",
+   "dingman_efund"
+  ]
+ },
+ {
+  "id": "Q03",
+  "answer": "The guide can't tell you how to sign up, because it has no application steps or deadline for the Terp Startup Accelerator. It describes an eight-week summer program from the Dingman-Lamone Center that pays accepted student entrepreneurs a stipend of up to $5,000 (not a guaranteed $5,000), and says you have to apply and be accepted. However, its program page is offline and no 2027 cohort is posted, so a summer 2027 round is unconfirmed. The sources also disagree on whether the up-to-$5,000 goes to each venture team (2023 announcement) or to each student (current resources page), and on eligibility (currently enrolled students, or applicants who skipped Dingman Jumpstart or New Venture Practicum but did initial customer discovery). The guide's contact is the Dingman-Lamone Center at rhsmith-dingman@umd.edu.",
+  "sources": [
+   "terp_startup_accelerator"
+  ]
+ },
+ {
+  "id": "Q04",
+  "answer": "The next deadline in the guide is Feb 12, 2027 at 11:59 p.m. for the spring 2027 round. Applications open Jan 27, 2027, and the source also lists a Jan 5 VIP opening for the advanced tracks; the guide labels these dates as covering the Quattrone Tech and Main Street tracks and gives no deadlines for other tracks. The student tracks accept only students who are active in the current academic year and semester, and at least half the founders (or half the equity) must belong to current UMD students.",
+  "sources": [
+   "pitch_dingman"
+  ]
+ },
+ {
+  "id": "Q05",
+  "answer": "The guide can't give one total, because UMD's own pages disagree: $30,000 (Dingman-Lamone Center Resources and Giving page), over $100,000 (the competition's own page), more than $150,000 (Innovation Gateway students page), and over $170,000 in cash prizes plus AWS credits (Innovation Gateway Pitch Dingman page). What is consistent is that individual awards run from $500 to $25,000, the funding is non-dilutive (no equity), and prize money only comes if you win. The guide's quotes from the 2026-27 rules overview do not state a total pool.",
+  "sources": [
+   "pitch_dingman"
+  ]
+ },
+ {
+  "id": "Q06",
+  "answer": "The guide's sources disagree. The Do Good Institute's own Challenge page says a total of $40,000 will be awarded this year (and elsewhere 'nearly $40,000'), with prizes of $10,000, $5,000 and $2,500, while the Innovate UMD Fund It page says the six finalist teams compete for a share of 'more than $20,000'. The Do Good Institute's own page is the more direct source, so $40,000 looks better supported, but the guide does not settle it. The next Challenge takes applications from Jan 11, 2027 to Feb 15, 2027.",
+  "sources": [
+   "dogood_challenge"
+  ]
+ },
+ {
+  "id": "Q07",
+  "answer": "No. SGA funding cannot be used to reimburse a purchase that has already been made, and clubs are told not to buy before completing the SORC Finance payment process (SORC Finance pays the vendor after the group's President or Treasurer files a request on TerpLink). The guide offers no other route to recover the $212 already spent. For next time, motor driver boards fall under Miscellaneous Supplies (electronics and tools), which SGA funds if approved before you buy; requests of $1,500 or less need a payment date at least 30 days after the SGA budget deadline, and the next posted funding application window (Spring 1) runs Feb 3 to Feb 10, 2027. Physical items are also capped at $80 per undergraduate member of the group.",
+  "sources": [
+   "sga_funding"
+  ]
+ },
+ {
+  "id": "Q08",
+  "answer": "No, not if the vendor is outside the U.S. SGA's Finance Manual says only payments to U.S.-based vendors will be funded, so a China-based PCB maker such as JLCPCB would not be covered (the guide does not name JLCPCB itself). The fix the guide gives is to buy the same item from a U.S. vendor. SGA does fund electronics and tools as Miscellaneous Supplies when the request is approved before you buy and SORC Finance pays the vendor, and physical items are capped at $80 per undergraduate member.",
+  "sources": [
+   "sga_funding"
+  ]
+ },
+ {
+  "id": "Q09",
+  "answer": "No. Solo Grant ($100 to $1,000 for one person) does not pay salaries or runway; its page says 'Parts, not payroll.' The money is for the build itself, such as parts, compute, PCBs, materials or a tool, and you apply with a budget of what it will buy. The guide lists Solo Grant as an external program with rules on file but not independently judged. If paid summer work is what you need, the guide's separate UMD options include SPIRE ($3,000 for faculty-mentored summer research).",
+  "sources": [
+   "solo_grants",
+   "spire"
+  ]
+ },
+ {
+  "id": "Q10",
+  "answer": "Yes, website hosting is one of the uses named for the Dingman E-Fund, along with equipment, rapid prototyping, incorporation fees and other barriers to getting an idea to market. Grants are $250 to $1,000, ad hoc and non-dilutive (no equity; the Center only asks you to think of it if you go public), and they can be stacked with Fearless Founders grants. The guide describes it as seed funding for University of Maryland startups, but it gives no application process, deadline or rule for where in the $250 to $1,000 range an award lands, so contact rhsmith-dingman@umd.edu.",
+  "sources": [
+   "dingman_efund"
+  ]
+ },
+ {
+  "id": "Q11",
+  "answer": "The guide does not state a per-organization annual limit. The SGA listing shows an amount of 'up to $60,000', but nothing in the record says whether that is per group, per year or a total pool. What the guide does document are limits on specific spending: non-single-use physical items are capped at $80 per undergraduate member, food is capped at $15 breakfast, $18 lunch and $30 dinner per expected undergraduate, and requests over $1,500 need a program date at least 60 days after a budget deadline. For the actual cap on your group, ask SGA's Committee on Financial Affairs at SGAfinancecommittee@umd.edu.",
+  "sources": [
+   "sga_funding"
+  ]
+ },
+ {
+  "id": "Q12",
+  "answer": "No. Z Fellows is a one-week program for early technical builders of any age, and the $10,000 is an optional investment at a $1B valuation cap that converts into company stock at your next priced round, so it takes equity. You can also take part without the money. The guide does not say it is limited to students or to UMD.",
+  "sources": [
+   "z_fellows"
+  ]
+ },
+ {
+  "id": "Q13",
+  "answer": "No, Dorm Room Fund invests rather than gives grants, and the guide has two conflicting amounts. Dorm Room Fund says it invests for 3% of your company with checks of $90K to $500K, often as the first money in, for current students and recent alumni, while UMD's Innovation Gateway students page says its standard investment is a $40,000 SAFE. Either way it is equity, not free money. The guide has no UMD-specific terms for it.",
+  "sources": [
+   "dorm_room_fund"
+  ]
+ },
+ {
+  "id": "Q14",
+  "answer": "No. The xFoundry Xperience prize is a SAFE investment, which is equity rather than a grant, and investment is not guaranteed because the Xponential investor panel makes all decisions after teams meet investment-readiness standards. It is a 12 to 18 month competition for teams of 3 to 6 students from at least three disciplines who build an MVP. The guide's sources disagree on the size: up to $2M on the Xperience page, up to $1M for the Before You Share Xperience on the xFoundry UMD page, and $250K for the 2025 School Safety winner. For Before You Share Xperience, registration runs Oct 20, 2026 to Feb 28, 2027, with submissions due Mar 17, 2027.",
+  "sources": [
+   "xfoundry_xperience"
+  ]
+ },
+ {
+  "id": "Q15",
+  "answer": "No, the Dingman Center Angels is an angel investment group, not a grant program. It takes equity (preferred stock or convertible notes) and typically invests $100,000 to $250,000 in growth seed and early-stage companies, mostly in the mid-Atlantic, that already show early traction; one quoted line puts the range at $100K to $1M. A student project without a company does not fit what the guide describes. The Dingman-Lamone Center's grant options in the guide are the Dingman E-Fund ($250 to $1,000, non-dilutive, for UMD startups) and the Dingman Spark Fund (for student groups' entrepreneurship events; amount not stated).",
+  "sources": [
+   "dingman_center_angels",
+   "dingman_efund",
+   "dingman_spark_fund"
+  ]
+ },
+ {
+  "id": "Q16",
+  "answer": "The guide's options for one person with no club and no company are mostly external. Solo Grant gives $100 to $1,000 to one person for parts, PCBs and materials (about ten days from application to funding on average), Inflection Grants gives $2,000 to people under 25 on a rolling basis, and the 1517 Medici Project gives at least $1,000 for a project that is not for school or a grade (apply by email with a five-minute Loom video; no grants to teams based outside North America). Awesome Foundation DC gives $1,000 but only for projects that directly benefit Washington, DC, with deadlines Dec 6, 2026 and Jan 17, 2027. On the UMD side, SGA money goes only through recognized student groups, the Hatchery and Do Good Mini-Grant are closed until fall 2027, and the Dingman E-Fund ($250 to $1,000) is described as being for UMD startups, so ask the Dingman-Lamone Center whether a pre-company project qualifies.",
+  "sources": [
+   "solo_grants",
+   "inflection_grants",
+   "medici_project",
+   "awesome_foundation_dc",
+   "sga_funding",
+   "hatchery",
+   "dogood_minigrant",
+   "dingman_efund"
+  ]
+ },
+ {
+  "id": "Q17",
+  "answer": "The guide lists three UMD options, and all are matching or reimbursement-style awards you apply for before you travel. The Goldhaber Travel Grant matches up to $250, $400 or $600 depending on the conference location, but you must secure matching funds first (paying yourself does not count). The ICSSA reimburses only the registration fee, up to $500, for international conferences held outside the US, not travel or lodging. The ARHU Graduate Student Travel Award (for College of Arts and Humanities graduate students) covers conference fees and travel to a competitive or peer-reviewed conference, with a required director-of-graduate-studies recommendation and no amount stated; its Round II deadline was Dec 4, 2026 and Round III is Apr 16, 2027. The Goldhaber and ICSSA can each be received once per graduate career, and the guide gives no deadlines for them beyond applying before your travel dates.",
+  "sources": [
+   "goldhaber_travel_grant",
+   "icssa",
+   "arhu_grad_travel_award"
+  ]
+ },
+ {
+  "id": "Q18",
+  "answer": "There are several in the guide, and the earliest deadline is tomorrow. The Vital Signs Mini-Grants (five grants of $500 to $1,000 for individual student artists and student organizations whose creative projects explore Black life and vitality) are due Dec 6, 2026 at 11:59 PM ET. The 2027 Sadat Arts for Justice and Peace Competition (visual art, poetry, film or music on the theme The American Dream; prizes of $250 to $2,500) is due Feb 15, 2027, though each category is limited to certain majors, courses or clubs that the guide does not specify. AADHum Microgrants ($500 for student-led creative or digital projects about Black life and culture) have no deadline in the guide, and ArtsAMP student grants (up to $1,500 per project, or $2,000 for graduate research, for arts-centered projects) had their fall 2026 round end with spring 2027 dates not yet posted. Open-ended external options such as Solo Grant ($100 to $1,000, creative projects allowed) and Inflection Grants ($2,000 for people under 25, including making art) also fit.",
+  "sources": [
+   "vital_signs_mini_grants",
+   "sadat_arts_justice_peace",
+   "aadhum_microgrants",
+   "artsamp_student_grants",
+   "solo_grants",
+   "inflection_grants"
+  ]
+ },
+ {
+  "id": "Q19",
+  "answer": "The guide has three UMD summer-research options for undergraduates. SPIRE pays $3,000 for a self-designed, faculty-mentored research project over eight weeks of summer 2027, but it cannot be combined with other UMD summer funding or with a wage for the same project, and the guide lists no deadline. The CMNS Alumni Network award gives CMNS majors $500 to $2,000 for summer research, travel or enrichment, due 5 PM Eastern on Feb 5, 2027 (seniors graduating in May or August 2027 are not funded). ASPIRE pays Clark School engineering undergraduates $4,000 for a summer of research with a Clark School faculty or staff mentor who must provide matching funds; the guide gives only a Spring 2027 deadline (4:00 p.m. Feb 10, 2027, though a table on the same page says to be confirmed), not a summer one. If a startup internship counts for you, the Stewart and Dugal Impact Fellowships pay up to $5,000, but you must secure the internship yourself.",
+  "sources": [
+   "spire",
+   "cmns_summer_award",
+   "aspire",
+   "stewart_dugal_fellowships"
+  ]
+ },
+ {
+  "id": "Q20",
+  "answer": "The application deadline is Feb 15, 2027. Visual art entrants must also submit the Intent to Submit Artwork Form by Feb 5, 2027 and deliver the physical artwork to the Herman Maril Gallery in late February 2027 at their scheduled drop-off time. The 2027 theme is The American Dream, prizes run from $250 to $2,500, and the top three finalists must attend the Winners Showcase on April 19, 2027.",
+  "sources": [
+   "sadat_arts_justice_peace"
+  ]
+ },
+ {
+  "id": "Q21",
+  "answer": "Applications for the Summer 2027 award are due by 5 PM Eastern on Friday, Feb 5, 2027, submitted electronically. The award is $500 to $2,000 for undergraduates in a CMNS major for summer research, travel or enrichment (not regular summer school tuition); seniors graduating in May or August 2027 are not funded, and one of the two recommenders must be a UMD faculty member. Recipients must be willing to present their results at an Alumni Association Network meeting or similar event.",
+  "sources": [
+   "cmns_summer_award"
+  ]
+ },
+ {
+  "id": "Q22",
+  "answer": "No, you can't apply directly. Your PhD program must nominate you (each program may nominate up to two students), and the program shares the cost of the $5,000 stipend, $2,500 from the Graduate School and $2,500 from the program. The nomination deadline is noon on Wednesday, Mar 3, 2027, and the guide says to ask your department for its earlier internal deadline. The fellowship is for mid-career doctoral students who need a summer of focused research to reach a key benchmark; you must be relieved of any graduate assistantship over the summer, and there is no tuition remission.",
+  "sources": [
+   "gs_summer_research_fellowship"
+  ]
+ },
+ {
+  "id": "Q23",
+  "answer": "At UMD you go through the National Scholarships Office, because every Goldwater candidate must be nominated by the university. The scholarship is up to $7,500 a year for U.S. citizen or permanent resident sophomores and juniors in science, engineering or math who plan graduate study. The guide does not give UMD's internal deadline, nomination steps or application materials, so contact scholarships@umd.edu or see scholarships.umd.edu/goldwater-scholarship.",
+  "sources": [
+   "goldwater_scholarship"
+  ]
+ },
+ {
+  "id": "Q24",
+  "answer": "Not by yourself, according to the guide. E-Team is described as a program for student invention teams with a faculty advisor, and VentureWell awards its grants to colleges and universities, not directly to individuals or ventures, so the money goes to your university. It offers up to $25,000 in non-dilutive grants plus training and mentorship. The Spring 2027 round opened Nov 9, 2026 and the deadline is Jan 25, 2027; the guide does not state a minimum team size.",
+  "sources": [
+   "venturewell_eteam"
+  ]
+ },
+ {
+  "id": "Q25",
+  "answer": "Yes, the guide describes the Awesome Foundation DC chapter as giving $1,000 to individuals and small groups, so a single person can apply. The catch is that the project must directly benefit the city of Washington, DC (the chapter weighs this heavily), and it heavily prefers projects that are only a month or two from starting, so a project a year away should wait. The next deadline is Sunday, Dec 6, 2026, followed by Jan 17, 2027. The page also points to Awesome Foundation chapters in Northern Virginia and Baltimore for projects focused on those regions.",
+  "sources": [
+   "awesome_foundation_dc"
+  ]
+ },
+ {
+  "id": "Q26",
+  "answer": "No, not based on the guide. SBIR and STTR fund for-profit U.S. small businesses owned and controlled by U.S. citizens or permanent residents, so you need a company. Phase I awards are $50,000 to $275,000 per the SBIR home page and $50,000 to $323,000 per its Apply page, and the About page says agencies may go up to $335,937 without SBA approval as of Oct 16, 2026, so the sources disagree on the maximum. The guide describes no route for an individual student without a company.",
+  "sources": [
+   "sbir_sttr"
+  ]
+ }
+]

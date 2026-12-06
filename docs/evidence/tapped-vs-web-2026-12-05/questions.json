@@ -1,0 +1,106 @@
+[
+ {
+  "id": "Q01",
+  "question": "I want to apply for the Do Good Institute Mini-Grant for a campus project this month. How do I apply and what's the deadline?"
+ },
+ {
+  "id": "Q02",
+  "question": "Can my startup team apply to the Hatchery at UMD right now to get funding?"
+ },
+ {
+  "id": "Q03",
+  "question": "I'd like to do the Terp Startup Accelerator next summer for the $5,000 stipend. How do I sign up?"
+ },
+ {
+  "id": "Q04",
+  "question": "When is the next Pitch Dingman Competition application deadline?"
+ },
+ {
+  "id": "Q05",
+  "question": "How much total prize money does the Pitch Dingman Competition give out?"
+ },
+ {
+  "id": "Q06",
+  "question": "How much money does the Do Good Challenge award in total?"
+ },
+ {
+  "id": "Q07",
+  "question": "I already bought $212 of motor driver boards for my robotics club. Can SGA reimburse us?"
+ },
+ {
+  "id": "Q08",
+  "question": "Can our club use SGA funding to order PCBs from JLCPCB in China?"
+ },
+ {
+  "id": "Q09",
+  "question": "Can I use a Solo Grant to pay myself over the summer while I build my project?"
+ },
+ {
+  "id": "Q10",
+  "question": "Will the Dingman E-Fund pay for website hosting for my startup, and how much can I get?"
+ },
+ {
+  "id": "Q11",
+  "question": "Is there a limit on how much SGA will fund my student org in a year?"
+ },
+ {
+  "id": "Q12",
+  "question": "Is Z Fellows a $10,000 grant for student builders?"
+ },
+ {
+  "id": "Q13",
+  "question": "Does Dorm Room Fund give UMD students grants? How much?"
+ },
+ {
+  "id": "Q14",
+  "question": "Is the xFoundry Xperience prize free money for my team?"
+ },
+ {
+  "id": "Q15",
+  "question": "Can I get a grant from the Dingman Center Angels for my student project?"
+ },
+ {
+  "id": "Q16",
+  "question": "I'm a UMD undergrad building a solo hardware project, no club and no company. What money can I apply for on my own right now?"
+ },
+ {
+  "id": "Q17",
+  "question": "I'm a UMD grad student presenting at a conference next spring. What travel funding can I get from UMD?"
+ },
+ {
+  "id": "Q18",
+  "question": "I'm a UMD art student. Are there grants or prizes for a creative project I can apply for this winter or spring?"
+ },
+ {
+  "id": "Q19",
+  "question": "I'm a UMD undergrad who wants paid summer research in 2027. What can I apply for?"
+ },
+ {
+  "id": "Q20",
+  "question": "When is the deadline for the Sadat Art for Justice and Peace competition?"
+ },
+ {
+  "id": "Q21",
+  "question": "When are CMNS Alumni Network summer award applications due?"
+ },
+ {
+  "id": "Q22",
+  "question": "Can I apply directly for the UMD Graduate School Summer Research Fellowship?"
+ },
+ {
+  "id": "Q23",
+  "question": "How do I apply for the Goldwater Scholarship at UMD?"
+ },
+ {
+  "id": "Q24",
+  "question": "Can I apply for a VentureWell E-Team grant by myself?"
+ },
+ {
+  "id": "Q25",
+  "question": "Can a single UMD student apply for an Awesome Foundation DC grant, and what's the catch?"
+ },
+ {
+  "id": "Q26",
+  "question": "Can I get an SBIR grant as a student without a company?"
+ }
+]

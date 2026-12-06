@@ -1,0 +1,1091 @@
+[
+ {
+  "key": "F22",
+  "pages": [
+   {
+    "url": "https://innovate.umd.edu/resources/discoveryfund",
+    "title": "Discovery Fund | University of Maryland Innovation Gateway",
+    "ok": true,
+    "note": "Read live. Only year on page is the 2026 copyright footer. This is a fund for companies, not individuals."
+   },
+   {
+    "url": "https://qsf.umd.edu/capital-connections/discovery-fund",
+    "title": "Discovery Fund | Quantum Startup Foundry",
+    "ok": true,
+    "note": "Extra official umd.edu page found by search. States annual budget, eligibility and that both dilutive and non-dilutive capital are offered; no deadline, no per-company amounts."
+   }
+  ],
+  "open_now": {
+   "value": "rolling",
+   "quote": "Applications are accepted on a rolling basis.",
+   "url": "https://innovate.umd.edu/resources/discoveryfund"
+  },
+  "next_deadline": {
+   "value": "not stated",
+   "quote": "not stated",
+   "url": "https://innovate.umd.edu/resources/discoveryfund"
+  },
+  "amount": {
+   "min": null,
+   "max": 300000,
+   "per": "per company: dilutive track initial investment up to $150,000 (up to $300,000 all-in with follow-on); non-dilutive grants up to $75,000 per year (can re-apply annually); whole fund up to $1 million a year",
+   "quote": "Initial investment: Up to $150,000; all-in including follow on investment(s) of up to $300,000 | Grants up to $75,000 annually; can re-apply annually. | with up to $1 million a year from the university.",
+   "url": "https://innovate.umd.edu/resources/discoveryfund"
+  },
+  "who_can_apply": [
+   {
+    "value": "needs a company located (or willing to locate) in Prince George's County, Maryland",
+    "quote": "Companies need to be located/(willing to locate) in Prince Georges County, Maryland",
+    "url": "https://innovate.umd.edu/resources/discoveryfund"
+   },
+   {
+    "value": "growth-focused start-up, not a lifestyle small business",
+    "quote": "Companies must be growth-focused start-ups (versus lifestyle small businesses)",
+    "url": "https://innovate.umd.edu/resources/discoveryfund"
+   },
+   {
+    "value": "seed stage company, beta through early commercialization",
+    "quote": "Seed stage: Companies in beta-to-launch-to-early commercialization development stages",
+    "url": "https://innovate.umd.edu/resources/discoveryfund"
+   },
+   {
+    "value": "raising under $1,000,000 with valuation or valuation cap under $10,000,000",
+    "quote": "Seeking to raise less than $1,000,000",
+    "url": "https://innovate.umd.edu/resources/discoveryfund"
+   },
+   {
+    "value": "valuation cap limit",
+    "quote": "Valuation/Valuation Cap less than $10,000,000",
+    "url": "https://innovate.umd.edu/resources/discoveryfund"
+   },
+   {
+    "value": "project must benefit the Prince George's County technology ecosystem",
+    "quote": "Provide significant strategic benefit to Prince George's County technology ecosystem",
+    "url": "https://innovate.umd.edu/resources/discoveryfund"
+   },
+   {
+    "value": "page does not say whether individual students without a company can apply",
+    "quote": "not stated",
+    "url": "https://innovate.umd.edu/resources/discoveryfund"
+   }
+  ],
+  "takes_equity": {
+   "value": "yes",
+   "terms": "Two tracks. Dilutive track takes preferred equity, convertible debt or SAFEs; non-dilutive track is grants up to $75,000 per year.",
+   "quote": "Preferred equity, convertible debt, SAFE's etc. | It offers both dilutive capital (e.g. equity and convertible debt) and non-dilutive capital (e.g. grants).",
+   "url": "https://innovate.umd.edu/resources/discoveryfund"
+  },
+  "pays_for": [
+   {
+    "value": "dilutive and non-dilutive capital for qualified companies and projects",
+    "quote": "The Discovery Fund provides access to dilutive and non-dilutive capital to qualified companies and projects",
+    "url": "https://innovate.umd.edu/resources/discoveryfund"
+   },
+   {
+    "value": "investment in early-stage technology companies and related projects",
+    "quote": "invests in promising early-stage technology companies and related projects",
+    "url": "https://innovate.umd.edu/resources/discoveryfund"
+   }
+  ],
+  "excludes": [
+   {
+    "value": "lifestyle small businesses",
+    "quote": "Companies must be growth-focused start-ups (versus lifestyle small businesses)",
+    "url": "https://innovate.umd.edu/resources/discoveryfund"
+   }
+  ],
+  "conflicts": []
+ },
+ {
+  "key": "F23",
+  "pages": [
+   {
+    "url": "https://innovate.umd.edu/resources/terpstartupaccelerator",
+    "title": "Terp Startup Accelerator | University of Maryland Innovation Gateway",
+    "ok": true,
+    "note": "Read live (twice, same result). No application dates or status. Image captions show 2022; footer 2026."
+   },
+   {
+    "url": "https://innovate.umd.edu/students",
+    "title": "Students | University of Maryland Innovation Gateway",
+    "ok": true,
+    "note": "Read first 100,000 of 115,518 characters; the last 15,518 were not read. Seed Funding section states stipend, non-dilutive, and Pitch Dingman prize pool."
+   },
+   {
+    "url": "https://innovate.umd.edu/resources/dingman",
+    "title": "Dingman-Lamone Center for Entrepreneurship | University of Maryland Innovation Gateway",
+    "ok": true,
+    "note": "Read live. Stipend up to $5,000, eight summer weeks; no dates."
+   },
+   {
+    "url": "https://www.rhsmith.umd.edu/news/terp-startup-accelerator-celebrates-decade-helping-student-entrepreneurs",
+    "title": "Terp Startup Accelerator Celebrates a Decade of Helping Student Entrepreneurs",
+    "ok": true,
+    "note": "News post dated 2024-09-10; describes summer 2024 cohort. Not a current-cycle page."
+   },
+   {
+    "url": "https://www.rhsmith.umd.edu/news/dingman-center-announces-its-terp-startup-accelerator-2023-cohort",
+    "title": "The Dingman Center Announces Its Terp Startup Accelerator 2023 Cohort",
+    "ok": true,
+    "note": "News post dated 2023-05-15; describes 2023 cohort of 12 teams from 35 applicants. Old cycle."
+   },
+   {
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+    "title": "Dingman-Lamone Center Resources & Giving | Robert H. Smith School of Business",
+    "ok": true,
+    "note": "Read live. Shows older-looking content (Financial Year 2022 Honor Roll); Pitch Dingman prize figure differs from innovate.umd.edu."
+   },
+   {
+    "url": "https://www.rhsmith.umd.edu/centers/dingman-center/initiatives-programs/terp-startup-accelerator",
+    "title": "Terp Startup Accelerator (rhsmith.umd.edu program page, found by search)",
+    "ok": false,
+    "note": "HTTP 403 Forbidden on both attempts."
+   },
+   {
+    "url": "https://innovate.umd.edu/node/75",
+    "title": "Terp Startup Accelerator | University of Maryland Innovation Gateway",
+    "ok": true,
+    "note": "Extra official page found by search; same content as the innovate.umd.edu Terp page."
+   }
+  ],
+  "open_now": {
+   "value": "not stated",
+   "quote": "not stated",
+   "url": "https://innovate.umd.edu/resources/terpstartupaccelerator"
+  },
+  "next_deadline": {
+   "value": "not stated",
+   "quote": "not stated",
+   "url": "https://innovate.umd.edu/resources/terpstartupaccelerator"
+  },
+  "amount": {
+   "min": null,
+   "max": 5000,
+   "per": "cash stipend for an accepted student entrepreneur or student venture team, for the eight-week summer program (2023 article says per student venture team; innovate page does not say per person or per team)",
+   "quote": "receive a cash stipend up to $5,000",
+   "url": "https://innovate.umd.edu/resources/terpstartupaccelerator"
+  },
+  "who_can_apply": [
+   {
+    "value": "currently enrolled and matriculating UMD student entrepreneurs",
+    "quote": "Currently enrolled and matriculating student entrepreneurs are eligible to participate in our Terp Startup Accelerator",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving"
+   },
+   {
+    "value": "student entrepreneurs who completed New Venture Practicum milestones",
+    "quote": "Student entrepreneurs who have completed milestones from the New Venture Practicum stage",
+    "url": "https://innovate.umd.edu/resources/terpstartupaccelerator"
+   },
+   {
+    "value": "students who want a summer on customer acquisition",
+    "quote": "Students who want to spend a summer executing on customer acquisition.",
+    "url": "https://innovate.umd.edu/resources/terpstartupaccelerator"
+   },
+   {
+    "value": "students without Dingman Jumpstart or New Venture Practicum may apply if they did initial customer discovery",
+    "quote": "Students who have not completed Dingman Jumpstart or New Venture Practicum may apply.",
+    "url": "https://innovate.umd.edu/resources/terpstartupaccelerator"
+   },
+   {
+    "value": "initial customer discovery required",
+    "quote": "These students must have conducted initial customer discovery.",
+    "url": "https://innovate.umd.edu/resources/terpstartupaccelerator"
+   },
+   {
+    "value": "selective program",
+    "quote": "Other student entrepreneurs can apply to participate in the selective program.",
+    "url": "https://www.rhsmith.umd.edu/news/terp-startup-accelerator-celebrates-decade-helping-student-entrepreneurs"
+   }
+  ],
+  "takes_equity": {
+   "value": "no",
+   "terms": "Stated under the Seed Funding section that describes the up to $5,000 summer stipend: all funding non-dilutive. The Terp page itself does not mention equity.",
+   "quote": "All funding is non-dilutive.",
+   "url": "https://innovate.umd.edu/students"
+  },
+  "pays_for": [
+   {
+    "value": "coworking space plus cash stipend up to $5,000",
+    "quote": "will receive access to coworking space in addition to a cash stipend of up to $5,000,",
+    "url": "https://innovate.umd.edu/resources/dingman"
+   },
+   {
+    "value": "stipend, mentors and coaches",
+    "quote": "Participants got a cash stipend of up to $5,000 and worked with mentors and coaches throughout the process.",
+    "url": "https://www.rhsmith.umd.edu/news/terp-startup-accelerator-celebrates-decade-helping-student-entrepreneurs"
+   },
+   {
+    "value": "workshops and other resources",
+    "quote": "They took part in workshops and had access to other resources",
+    "url": "https://www.rhsmith.umd.edu/news/terp-startup-accelerator-celebrates-decade-helping-student-entrepreneurs"
+   },
+   {
+    "value": "chance to apply for continuation resources and non-dilutive funding in the academic year",
+    "quote": "The opportunity to apply for a continuation of resources and non-dilutive funding during the academic year",
+    "url": "https://innovate.umd.edu/resources/terpstartupaccelerator"
+   }
+  ],
+  "excludes": [
+   {
+    "value": "not stated",
+    "quote": "not stated",
+    "url": "https://innovate.umd.edu/resources/terpstartupaccelerator"
+   }
+  ],
+  "conflicts": [
+   {
+    "topic": "Pitch Dingman Competition prize pool (related Dingman funding for the same students)",
+    "a": {
+     "value": "more than $150,000 in non-dilutive funding",
+     "quote": "student entrepreneurs who advance in our Pitch Dingman Competition may compete for a share of $150,000",
+     "url": "https://innovate.umd.edu/students"
+    },
+    "b": {
+     "value": "$30,000 total funding",
+     "quote": "Additionally, student entrepreneurs who advance in our Pitch Dingman Competition may compete for a share of $30,000",
+     "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving"
+    }
+   },
+   {
+    "topic": "Seed funding amount heading vs text on innovate.umd.edu/students",
+    "a": {
+     "value": "heading says $5,000+",
+     "quote": "Dingman-Lamone Center Seed Funding ($5,000+)",
+     "url": "https://innovate.umd.edu/students"
+    },
+    "b": {
+     "value": "text says up to $5,000",
+     "quote": "where student entrepreneurs can receive a stipend of up to $5,000",
+     "url": "https://innovate.umd.edu/students"
+    }
+   }
+  ]
+ },
+ {
+  "key": "F04",
+  "pages": [
+   {
+    "url": "https://arts.umd.edu/create/opportunities/artsamp-grants",
+    "title": "ArtsAMP Grants | Arts for All",
+    "ok": true,
+    "note": "Read live. Says multiple cycles each year, fall and spring; gives no current dates or status. Lists faculty grants too (not relevant to students)."
+   },
+   {
+    "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants",
+    "title": "Fall 2026 Student ArtsAMP Grants | Arts for All",
+    "ok": true,
+    "note": "Read live (twice). Fall 2026 round ended; contains the amounts, eligibility and allowed and unallowed expenses."
+   },
+   {
+    "url": "https://arts.umd.edu/funding/artsamp-grants/grant-faq",
+    "title": "ArtsAMP grant FAQ (found by search)",
+    "ok": false,
+    "note": "301 redirect to http://arts.umd.edu/create/opportunities; followed to that page."
+   },
+   {
+    "url": "http://arts.umd.edu/create/opportunities",
+    "title": "Opportunities | Arts for All",
+    "ok": true,
+    "note": "ArtsAMP Grants entry only says Amplify your work with our support.; no dates or status."
+   }
+  ],
+  "open_now": {
+   "value": "closed until next cycle (spring 2027 dates not stated)",
+   "quote": "The Fall 2026 grant application period has ended.",
+   "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants"
+  },
+  "next_deadline": {
+   "value": "not stated",
+   "quote": "Available in the fall and spring",
+   "url": "https://arts.umd.edu/create/opportunities/artsamp-grants"
+  },
+  "amount": {
+   "min": null,
+   "max": 2000,
+   "per": "per project: up to $2,000 for Graduate Student Research Grants; up to $1,500 for Collaborative Student Grants and Student Impact Grants",
+   "quote": "Up to $2,000 available per project | Up to $1,500 in funding per project",
+   "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants"
+  },
+  "who_can_apply": [
+   {
+    "value": "undergraduates, graduate students and student organizations (Collaborative Student Grants and Student Impact Grants)",
+    "quote": "Available to undergraduates, graduate students, and student organizations",
+    "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants"
+   },
+   {
+    "value": "current full-time students on the College Park campus",
+    "quote": "Current full-time undergraduate or graduate students on UMD’s College Park campus.",
+    "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants"
+   },
+   {
+    "value": "Graduate Student Research Grants: full-time grad students, individual or team of two",
+    "quote": "Individual graduate students OR teams of two graduate students may apply",
+    "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants"
+   },
+   {
+    "value": "no arts degree needed",
+    "quote": "Students do not need to be enrolled in an arts-based degree to apply.",
+    "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants"
+   },
+   {
+    "value": "must plan to stay enrolled full-time next term",
+    "quote": "Plan to be enrolled full-time next semester (Spring 2027)",
+    "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants"
+   }
+  ],
+  "takes_equity": {
+   "value": "not stated",
+   "terms": "not stated",
+   "quote": "not stated",
+   "url": "https://arts.umd.edu/create/opportunities/artsamp-grants"
+  },
+  "pays_for": [
+   {
+    "value": "programming and research expenses",
+    "quote": "Allowable expenses include (but are not limited to):",
+    "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants"
+   },
+   {
+    "value": "conference fees",
+    "quote": "conference fees",
+    "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants"
+   },
+   {
+    "value": "rentals or subscriptions",
+    "quote": "rentals or subscriptions",
+    "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants"
+   },
+   {
+    "value": "software",
+    "quote": "software",
+    "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants"
+   },
+   {
+    "value": "supplies and equipment directly related to the project",
+    "quote": "supplies and equipment directly related to the project",
+    "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants"
+   }
+  ],
+  "excludes": [
+   {
+    "value": "food, alcohol, travel",
+    "quote": "Unallowable expenses include (but are not limited to)",
+    "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants"
+   },
+   {
+    "value": "food",
+    "quote": "Food",
+    "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants"
+   },
+   {
+    "value": "alcohol",
+    "quote": "Alcohol",
+    "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants"
+   },
+   {
+    "value": "travel",
+    "quote": "Travel",
+    "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants"
+   },
+   {
+    "value": "no payment to the applicant as stipend, course release or summer salary",
+    "quote": "the applicant cannot use the award",
+    "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants"
+   }
+  ],
+  "conflicts": [
+   {
+    "topic": "Next-semester enrollment requirement on the Fall 2026 page",
+    "a": {
+     "value": "Collaborative Student Grants say Spring 2027",
+     "quote": "Plan to be enrolled full-time next semester (Spring 2027)",
+     "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants"
+    },
+    "b": {
+     "value": "Student Impact Grants say Spring 2026, which is a past term",
+     "quote": "Plan to be enrolled full-time next semester (Spring 2026)",
+     "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants"
+    }
+   }
+  ]
+ },
+ {
+  "key": "F05",
+  "pages": [
+   {
+    "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition",
+    "title": "2027 Sadat Arts for Justice and Peace Competition | Arts for All",
+    "ok": true,
+    "note": "Read live (three times). Timeline Application opens Sept 3, 2026, Deadline to apply Feb 15, 2027, Winners selected Mar 15, 2027. Visual Art needs an earlier Intent to Submit form by Feb 5, 2027. Eligibility differs by category."
+   },
+   {
+    "url": "https://arts.umd.edu/create/opportunities/awards-and-competitions/sadat-arts-justice-and-peace-competition",
+    "title": "The Sadat Arts for Justice and Peace Competition | Arts for All",
+    "ok": true,
+    "note": "Extra official page found by search. General description plus an Apply now button; no dates or prizes."
+   },
+   {
+    "url": "https://sadat.umd.edu/programs/sadat-arts-justice-and-peace-program",
+    "title": "The Sadat Arts for Justice and Peace Program | SADAT | University of Maryland",
+    "ok": true,
+    "note": "Extra official page found by search. Last modified 09/17/2026; no dates, no prizes."
+   },
+   {
+    "url": "http://arts.umd.edu/create/opportunities",
+    "title": "Opportunities | Arts for All",
+    "ok": true,
+    "note": "Also read (for the ArtsAMP entry). States the competition is accepting student artwork; this is a third extra page beyond the two allowed."
+   }
+  ],
+  "open_now": {
+   "value": "open",
+   "quote": "Arts for All is accepting student artwork for the 2027 Sadat Arts for Justice and Peace Competition!",
+   "url": "http://arts.umd.edu/create/opportunities"
+  },
+  "next_deadline": {
+   "value": "2027-02-15",
+   "quote": "Deadline to apply | Feb 15, 2027",
+   "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition"
+  },
+  "amount": {
+   "min": 250,
+   "max": 2500,
+   "per": "per winner, by category and place (cash prizes). Visual Art: 1st $2,500, 2nd $1,000, 3rd $750, Honorable Mention $250. Poetry, Film, Music Composition, Chamber Music: 1st $1,500, 2nd $750, Honorable mention $250.",
+   "quote": "1st Place Prize of $2,500 | 2nd Place Prize of $1,000 | 3rd Place Prize of $750 | Honorable Mention Prize of $250 | 1st Place Prize of $1,500 | 2nd Place Prize of $750",
+   "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition"
+  },
+  "who_can_apply": [
+   {
+    "value": "Visual Art: undergrad or grad, declared Studio Arts or Immersive Media Design major, or enrolled in a Department of Arts course",
+    "quote": "Be an undergraduate or graduate student that is a declared Studio Arts or Immersive Media Design major",
+    "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition"
+   },
+   {
+    "value": "Visual Art alternative route",
+    "quote": "OR currently enrolled in a Department of Arts course.",
+    "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition"
+   },
+   {
+    "value": "Poetry: declared English major, undergrad or grad",
+    "quote": "Be a declared English major (undergraduate or graduate, including MFAs, MAs and PhDs)",
+    "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition"
+   },
+   {
+    "value": "Film: undergrad or grad with affiliation to a listed academic program",
+    "quote": "Be an undergraduate or graduate student who has affiliation with one of the academic programs.",
+    "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition"
+   },
+   {
+    "value": "Music Composition and Chamber Music: enrolled in a UMD School of Music degree program",
+    "quote": "Be an undergraduate or graduate student currently enrolled in a degree program in the UMD School of Music",
+    "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition"
+   }
+  ],
+  "takes_equity": {
+   "value": "not stated",
+   "quote": "not stated",
+   "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition",
+   "terms": "not stated"
+  },
+  "pays_for": [
+   {
+    "value": "cash prizes only; the page does not say anything about covering materials or travel",
+    "quote": "Cash Prizes:",
+    "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition"
+   }
+  ],
+  "excludes": [
+   {
+    "value": "poetry entries with the student's name in the document or file name are disqualified",
+    "quote": "Submissions may not include the student's name within the document or in the document name",
+    "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition"
+   },
+   {
+    "value": "poetry entries with identifying information in the PDF are disqualified",
+    "quote": "submissions with identifying information within the PDF will be disqualified.",
+    "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition"
+   },
+   {
+    "value": "condition, not an exclusion: Visual Art finalists must attend the showcase",
+    "quote": "The top three finalists will be required to attend the Winners Showcase on April 19, 2027 from 5-8 PM",
+    "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition"
+   }
+  ],
+  "conflicts": [
+   {
+    "topic": "Visual Art deadline",
+    "a": {
+     "value": "Deadline to apply is Feb 15, 2027",
+     "quote": "Deadline to apply | Feb 15, 2027",
+     "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition"
+    },
+    "b": {
+     "value": "Visual Art Step 1 form is due earlier, Feb 5, 2027",
+     "quote": "Step 1: Students must submit the Intent to Submit Artwork Form by February 5, 2027",
+     "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition"
+    }
+   },
+   {
+    "topic": "Which student groups may enter",
+    "a": {
+     "value": "Arts for All page lists five categories including film",
+     "quote": "You can submit your original work in the categories of poetry, music composition, chamber music ensemble, visual art and film",
+     "url": "https://arts.umd.edu/create/opportunities/awards-and-competitions/sadat-arts-justice-and-peace-competition"
+    },
+    "b": {
+     "value": "sadat.umd.edu names only three units, no film program",
+     "quote": "asks students affiliated with the School of Music, the Department of English, and the Department of Art",
+     "url": "https://sadat.umd.edu/programs/sadat-arts-justice-and-peace-program"
+    }
+   }
+  ]
+ },
+ {
+  "key": "F38",
+  "pages": [
+   {
+    "url": "https://sustainability.umd.edu/sustainability-fund",
+    "title": "University Sustainability Fund (sustainability.umd.edu)",
+    "ok": false,
+    "note": "HTTP 403 Forbidden on both attempts."
+   },
+   {
+    "url": "https://innovate.umd.edu/students",
+    "title": "Students | University of Maryland Innovation Gateway",
+    "ok": true,
+    "note": "Read first 100,000 of 115,518 characters. Says the fund provides more than $300,000 annually; no deadline or per-award size."
+   },
+   {
+    "url": "https://innovate.umd.edu/resources/sustainability-fund",
+    "title": "Sustainability Fund | University of Maryland Innovation Gateway",
+    "ok": true,
+    "note": "Read live. Deadlines Oct 15 or Jan 15 each year; $800,000 per fiscal year; minimum $2,000; mini-grants under $2,000."
+   },
+   {
+    "url": "https://sustainability.umd.edu/about/grants",
+    "title": "Sustainability Fund Grant | SustainableUMD",
+    "ok": true,
+    "note": "Extra official page found by search. Office of Sustainability's own page: $2,001 - $600,000 per award; priority deadline Oct 15, final deadline Jan 15; years not given for deadlines."
+   },
+   {
+    "url": "https://sustainability.umd.edu/umd-sustainability-fund-grant",
+    "title": "Sustainability Fund Grant | SustainableUMD",
+    "ok": true,
+    "note": "Extra official page found by search. Same content as the about/grants page."
+   }
+  ],
+  "open_now": {
+   "value": "not stated",
+   "quote": "Proposals are due by October 15th or January 15th, each year.",
+   "url": "https://sustainability.umd.edu/about/grants"
+  },
+  "next_deadline": {
+   "value": "2027-01-15",
+   "quote": "There are two deadlines for applying to the Sustainability Fund each academic year: October 15th (priority deadline) and January 15th (final deadline).",
+   "url": "https://sustainability.umd.edu/about/grants"
+  },
+  "amount": {
+   "min": 2001,
+   "max": 600000,
+   "per": "per award for Sustainability Fund grants (over $2,000); mini-grants under $2,000 are a separate track. Total fund pool is stated differently on different pages.",
+   "quote": "$2,001 - $600,000 per award",
+   "url": "https://sustainability.umd.edu/about/grants"
+  },
+  "who_can_apply": [
+   {
+    "value": "any UMD student, faculty or staff member",
+    "quote": "Any student, faculty, or staff at UMD can receive funding for initiatives and projects that benefit sustainability!",
+    "url": "https://innovate.umd.edu/resources/sustainability-fund"
+   },
+   {
+    "value": "only UMD students, staff and faculty may propose",
+    "quote": "Only UMD students, staff members, and/or faculty members can propose projects.",
+    "url": "https://sustainability.umd.edu/about/grants"
+   },
+   {
+    "value": "students may apply for a student organization or for their own project",
+    "quote": "Students who apply for funds can do so on behalf of a student organization or to fund their own projects",
+    "url": "https://sustainability.umd.edu/about/grants"
+   },
+   {
+    "value": "student applicants need a faculty or staff advisor",
+    "quote": "a student applicant must have a faculty or staff advisor for his/her project.",
+    "url": "https://sustainability.umd.edu/about/grants"
+   },
+   {
+    "value": "proposals must name a business officer",
+    "quote": "All proposers must include the name and contact information for a business officer",
+    "url": "https://sustainability.umd.edu/umd-sustainability-fund-grant"
+   }
+  ],
+  "takes_equity": {
+   "value": "not stated",
+   "terms": "not stated",
+   "quote": "not stated",
+   "url": "https://sustainability.umd.edu/about/grants"
+  },
+  "pays_for": [
+   {
+    "value": "materials and skilled labor to implement the project",
+    "quote": "to cover the costs for materials and/or skilled labor to implement the project",
+    "url": "https://sustainability.umd.edu/about/grants"
+   },
+   {
+    "value": "projects that improve campus operations, build student sustainability skills, or involve research meeting Fund criteria",
+    "quote": "The Sustainability Fund provides grants for projects that improve environmental performance of campus operations,",
+    "url": "https://innovate.umd.edu/resources/sustainability-fund"
+   },
+   {
+    "value": "multi-year funding up to three years",
+    "quote": "Applicants can now request up to three years of funding for projects that require more than one year to execute",
+    "url": "https://sustainability.umd.edu/about/grants"
+   }
+  ],
+  "excludes": [
+   {
+    "value": "one-time costs only",
+    "quote": "Fund money should cover only one-time costs and not ongoing costs beyond the award end date.",
+    "url": "https://sustainability.umd.edu/about/grants"
+   },
+   {
+    "value": "no routine maintenance, equipment replacement or code-compliant activities",
+    "quote": "The project is innovative and does not include routine maintenance/equipment replacement or code-compliant activities.",
+    "url": "https://sustainability.umd.edu/about/grants"
+   },
+   {
+    "value": "no dissertation support",
+    "quote": "The proposed project does not support a dissertation.",
+    "url": "https://sustainability.umd.edu/about/grants"
+   },
+   {
+    "value": "no projects lacking essential stakeholders",
+    "quote": "Projects cannot be funded if they are not supported by essential stakeholders.",
+    "url": "https://sustainability.umd.edu/about/grants"
+   }
+  ],
+  "conflicts": [
+   {
+    "topic": "Minimum grant request",
+    "a": {
+     "value": "$2,001 (Office of Sustainability page)",
+     "quote": "The minimum grant request is $2,001 for fund grants.",
+     "url": "https://sustainability.umd.edu/about/grants"
+    },
+    "b": {
+     "value": "$2,000 (Innovation Gateway page)",
+     "quote": "The minimum grant request is $2,000 for fund grants.",
+     "url": "https://innovate.umd.edu/resources/sustainability-fund"
+    }
+   },
+   {
+    "topic": "Minimum request within one page",
+    "a": {
+     "value": "$2,001",
+     "quote": "The minimum grant request is $2,001 for fund grants.",
+     "url": "https://sustainability.umd.edu/about/grants"
+    },
+    "b": {
+     "value": "no less than $2,000",
+     "quote": "The proposer requests no less than $2,000 and no more than the total amount available in the Sustainability Fund.",
+     "url": "https://sustainability.umd.edu/about/grants"
+    }
+   },
+   {
+    "topic": "Annual fund size",
+    "a": {
+     "value": "approximately $800,000 per fiscal year",
+     "quote": "Approximately $800,000 is available each fiscal year in the Sustainability Fund,",
+     "url": "https://innovate.umd.edu/resources/sustainability-fund"
+    },
+    "b": {
+     "value": "more than $300,000 annually",
+     "quote": "provides more than $300,000 annually for projects that improve environmental performance of campus operations",
+     "url": "https://innovate.umd.edu/students"
+    }
+   }
+  ]
+ },
+ {
+  "key": "F02",
+  "pages": [
+   {
+    "url": "https://aadhum.umd.edu/programs/microgrants",
+    "title": "Microgrants | AADHum",
+    "ok": true,
+    "note": "Read live (twice). $500 award, rolling, reviewed monthly August through April; open to University System of Maryland students, not only UMD."
+   },
+   {
+    "url": "https://aadhum.umd.edu/news/microgrants",
+    "title": "The AADHum student microgrant program - Monthly deadlines",
+    "ok": true,
+    "note": "Extra official page found by search. Dated Nov 15, 2023; old cycle with up to $250 and monthly deadlines; superseded by the program page."
+   }
+  ],
+  "open_now": {
+   "value": "rolling",
+   "quote": "Applications are accepted year-round and reviewed on the first of every month from August through April.",
+   "url": "https://aadhum.umd.edu/programs/microgrants"
+  },
+  "next_deadline": {
+   "value": "not stated",
+   "quote": "Apply anytime throughout the year",
+   "url": "https://aadhum.umd.edu/programs/microgrants"
+  },
+  "amount": {
+   "min": 500,
+   "max": 500,
+   "per": "per award; each award is given to a single student (collaborators each apply separately)",
+   "quote": "is excited to offer $500 microgrants to support student creativity",
+   "url": "https://aadhum.umd.edu/programs/microgrants"
+  },
+  "who_can_apply": [
+   {
+    "value": "currently enrolled undergraduate and graduate students at any University System of Maryland school",
+    "quote": "All currently enrolled undergraduate and graduate students at any school in the University System of Maryland",
+    "url": "https://aadhum.umd.edu/programs/microgrants"
+   },
+   {
+    "value": "Morgan State University students also eligible",
+    "quote": "and Morgan State University are eligible.",
+    "url": "https://aadhum.umd.edu/programs/microgrants"
+   },
+   {
+    "value": "must be student-initiated and student-led",
+    "quote": "No. All microgrants must be for student initiated and led projects",
+    "url": "https://aadhum.umd.edu/programs/microgrants"
+   }
+  ],
+  "takes_equity": {
+   "value": "not stated",
+   "terms": "not stated",
+   "quote": "not stated",
+   "url": "https://aadhum.umd.edu/programs/microgrants"
+  },
+  "pays_for": [
+   {
+    "value": "costs of developing the project",
+    "quote": "Microgrant funds are intended to support the costs associated the development of the project.",
+    "url": "https://aadhum.umd.edu/programs/microgrants"
+   },
+   {
+    "value": "a whole project or part of a larger one",
+    "quote": "You can apply to fund an entire project or a small part of a large project.",
+    "url": "https://aadhum.umd.edu/programs/microgrants"
+   }
+  ],
+  "excludes": [
+   {
+    "value": "projects with faculty as primary investigators",
+    "quote": "We are unfortunately unable to fund projects that have faculty as primary investigators.",
+    "url": "https://aadhum.umd.edu/programs/microgrants"
+   },
+   {
+    "value": "class or thesis projects may apply but get no priority",
+    "quote": "Yes, but we cannot give priority to projects deriving from class or thesis work.",
+    "url": "https://aadhum.umd.edu/programs/microgrants"
+   }
+  ],
+  "conflicts": [
+   {
+    "topic": "Award amount",
+    "a": {
+     "value": "$500 (current program page)",
+     "quote": "is excited to offer $500 microgrants to support student creativity",
+     "url": "https://aadhum.umd.edu/programs/microgrants"
+    },
+    "b": {
+     "value": "up to $250 (Nov 2023 news page)",
+     "quote": "Students can apply for up to $250 to support digital and/ or experimental projects",
+     "url": "https://aadhum.umd.edu/news/microgrants"
+    }
+   },
+   {
+    "topic": "Deadline structure",
+    "a": {
+     "value": "current page: apply anytime, reviewed first of each month Aug-April",
+     "quote": "Applications are accepted year-round and reviewed on the first of every month from August through April.",
+     "url": "https://aadhum.umd.edu/programs/microgrants"
+    },
+    "b": {
+     "value": "Nov 2023 page: deadlines on the first of each month",
+     "quote": "Applications will be accepted on a rolling basis throughout the year, with deadlines on the first of each month.",
+     "url": "https://aadhum.umd.edu/news/microgrants"
+    }
+   }
+  ]
+ },
+ {
+  "key": "F06",
+  "pages": [
+   {
+    "url": "https://aspire.umd.edu/",
+    "title": "ASPIRE Program",
+    "ok": true,
+    "note": "Read live (twice). Page never says open or closed. Deadline table says To be confirmed for Spring 2027 and Summer 2027, while text and card say Spring 2027 due 2/10 (February 10, 2027, 4:00 p.m.). Fall 2026 card has no deadline. Clark School undergrad engineering majors only."
+   },
+   {
+    "url": "https://aspire.umd.edu/applying",
+    "title": "ASPIRE applying page (found by search)",
+    "ok": false,
+    "note": "HTTP 404 Not Found."
+   },
+   {
+    "url": "https://aspire.umd.edu/eligibility",
+    "title": "ASPIRE eligibility page (found by search)",
+    "ok": false,
+    "note": "HTTP 404 Not Found."
+   }
+  ],
+  "open_now": {
+   "value": "not stated",
+   "quote": "Spring 2027 applications are due 2/10",
+   "url": "https://aspire.umd.edu/"
+  },
+  "next_deadline": {
+   "value": "2027-02-10",
+   "quote": "Spring 2027 applications are due 2/10",
+   "url": "https://aspire.umd.edu/"
+  },
+  "amount": {
+   "min": 1200,
+   "max": 4000,
+   "per": "per term: $1,200 per semester (fall or spring), $4,000 for the summer; maximum of two ASPIRE awards per student",
+   "quote": "$1,200 | Per Semester | $4,000 | For The Summer | Maximum of two ASPIRE awards per student",
+   "url": "https://aspire.umd.edu/"
+  },
+  "who_can_apply": [
+   {
+    "value": "undergraduate engineering majors in the Clark School",
+    "quote": "Are an undergraduate engineering major in the A. James Clark School of Engineering",
+    "url": "https://aspire.umd.edu/"
+   },
+   {
+    "value": "at least 14 credit hours",
+    "quote": "Have completed at least 14 credit hours",
+    "url": "https://aspire.umd.edu/"
+   },
+   {
+    "value": "GPA 3.0 or higher, lower may be accepted when budget allows",
+    "quote": "Have a GPA of 3.0 or higher",
+    "url": "https://aspire.umd.edu/"
+   },
+   {
+    "value": "lower GPA exception",
+    "quote": "In terms where the budget allows, a lower GPA may be accepted. Apply anyway if you're close.",
+    "url": "https://aspire.umd.edu/"
+   },
+   {
+    "value": "needs a Clark School faculty or staff project mentor",
+    "quote": "Have, or will find, a project mentor who is Clark School engineering faculty or staff",
+    "url": "https://aspire.umd.edu/"
+   },
+   {
+    "value": "fewer than two previous ASPIRE awards",
+    "quote": "Have received fewer than two previous ASPIRE awards",
+    "url": "https://aspire.umd.edu/"
+   }
+  ],
+  "takes_equity": {
+   "value": "not stated",
+   "terms": "not stated",
+   "quote": "not stated",
+   "url": "https://aspire.umd.edu/"
+  },
+  "pays_for": [
+   {
+    "value": "paid scholarship for engineering research, credited to the student account",
+    "quote": "Funds are credited to your university student account through the financial aid office.",
+    "url": "https://aspire.umd.edu/"
+   },
+   {
+    "value": "paid research work",
+    "quote": "Get paid to do real engineering research.",
+    "url": "https://aspire.umd.edu/"
+   }
+  ],
+  "excludes": [
+   {
+    "value": "summer scholars may not have a major simultaneous time commitment to another program",
+    "quote": "No. Summer scholars may not have a major simultaneous time commitment to another program.",
+    "url": "https://aspire.umd.edu/"
+   },
+   {
+    "value": "summer awards may reduce need-based aid",
+    "quote": "Summer awards may reduce need-based aid — contact the Office of Student Financial Aid before applying.",
+    "url": "https://aspire.umd.edu/"
+   },
+   {
+    "value": "only two awards per student",
+    "quote": "Maximum of two ASPIRE awards per student",
+    "url": "https://aspire.umd.edu/"
+   }
+  ],
+  "conflicts": [
+   {
+    "topic": "Spring 2027 application deadline",
+    "a": {
+     "value": "text: due 2/10",
+     "quote": "Spring 2027 applications are due 2/10",
+     "url": "https://aspire.umd.edu/"
+    },
+    "b": {
+     "value": "deadline table still reads to be confirmed",
+     "quote": "To be confirmed",
+     "url": "https://aspire.umd.edu/"
+    }
+   }
+  ]
+ },
+ {
+  "key": "F21",
+  "pages": [
+   {
+    "url": "https://www.inflectiongrants.com/",
+    "title": "Inflection Grants",
+    "ok": true,
+    "note": "Read live (twice). Rolling review, $2,000, under 25. Run by Edge City, not by UMD; not UMD-specific. Only year shown is 2015 (first grant)."
+   },
+   {
+    "url": "https://edgecity.notion.site/Inflection-Grants-187d45cdfc5980779d53dee3fc7fe23e",
+    "title": "Inflection Grants 2025 (Edge City Notion page, found by search)",
+    "ok": false,
+    "note": "Fetch returned only the title Notion with no text (page needs scripts). Not on the sponsor's own domain anyway. No other page on inflectiongrants.com turned up in the search."
+   }
+  ],
+  "open_now": {
+   "value": "rolling",
+   "quote": "Applications are reviewed on a rolling basis.",
+   "url": "https://www.inflectiongrants.com/"
+  },
+  "next_deadline": {
+   "value": "not stated",
+   "quote": "not stated",
+   "url": "https://www.inflectiongrants.com/"
+  },
+  "amount": {
+   "min": null,
+   "max": 2000,
+   "per": "per grantee (an individual under 25, for their project or themselves)",
+   "quote": "Inflection Grants provide $2,000 to help turn unusual ideas into reality",
+   "url": "https://www.inflectiongrants.com/"
+  },
+  "who_can_apply": [
+   {
+    "value": "people under 25",
+    "quote": "Apply if you’re under 25, and up to $2000 would help fuel your passion, your idea, or yourself.",
+    "url": "https://www.inflectiongrants.com/"
+   }
+  ],
+  "takes_equity": {
+   "value": "not stated",
+   "terms": "not stated",
+   "quote": "not stated",
+   "url": "https://www.inflectiongrants.com/"
+  },
+  "pays_for": [
+   {
+    "value": "personal growth, project or idea",
+    "quote": "It’s yours to spend on personal growth.",
+    "url": "https://www.inflectiongrants.com/"
+   }
+  ],
+  "excludes": [
+   {
+    "value": "not stated",
+    "quote": "not stated",
+    "url": "https://www.inflectiongrants.com/"
+   }
+  ],
+  "conflicts": [
+   {
+    "topic": "Whether the amount is fixed or a cap",
+    "a": {
+     "value": "fixed $2,000",
+     "quote": "Inflection Grants provide $2,000 to help turn unusual ideas into reality",
+     "url": "https://www.inflectiongrants.com/"
+    },
+    "b": {
+     "value": "up to $2000",
+     "quote": "Apply if you’re under 25, and up to $2000 would help fuel your passion, your idea, or yourself.",
+     "url": "https://www.inflectiongrants.com/"
+    }
+   }
+  ]
+ },
+ {
+  "key": "F44",
+  "pages": [
+   {
+    "url": "https://www.zfellows.com/",
+    "title": "Z Fellows | Get Fast-Tracked into Silicon Valley",
+    "ok": true,
+    "note": "Read live (twice). Rolling, no deadline, no dates or years on page. Cohorts mostly virtual with last day in person in SF or NYC. Not UMD-specific. The search turned up no other page on zfellows.com."
+   }
+  ],
+  "open_now": {
+   "value": "rolling",
+   "quote": "Applications are reviewed on a rolling basis and there is no deadline to submit an application.",
+   "url": "https://www.zfellows.com/"
+  },
+  "next_deadline": {
+   "value": "not stated",
+   "quote": "We run multiple cohorts every year. Apply and you'll be considered for the next one.",
+   "url": "https://www.zfellows.com/"
+  },
+  "amount": {
+   "min": null,
+   "max": 10000,
+   "per": "investment offered per accepted application (page does not say per person or per team); optional",
+   "quote": "It's up to you. You can participate without money or we can give you a $10,000 investment at a $1B valuation cap.",
+   "url": "https://www.zfellows.com/"
+  },
+  "who_can_apply": [
+   {
+    "value": "technical builders of any age working on side projects or startups",
+    "quote": "Z Fellows are technical builders of all ages working on side projects and startups.",
+    "url": "https://www.zfellows.com/"
+   },
+   {
+    "value": "no age restriction",
+    "quote": "there's no age restriction to apply!",
+    "url": "https://www.zfellows.com/"
+   },
+   {
+    "value": "solo or with co-founders",
+    "quote": "No. You can apply solo or with your co-founders.",
+    "url": "https://www.zfellows.com/"
+   },
+   {
+    "value": "a company is not required",
+    "quote": "No. We can help you set up one.",
+    "url": "https://www.zfellows.com/"
+   }
+  ],
+  "takes_equity": {
+   "value": "yes",
+   "terms": "Optional. The $10,000 is an investment at a $1B valuation cap that converts into stock at the next priced round; you can take part without the money.",
+   "quote": "This $10,000 investment will convert into stock at your next priced round.",
+   "url": "https://www.zfellows.com/"
+  },
+  "pays_for": [
+   {
+    "value": "one-week program with founders of billion dollar companies, plus $10,000 investment if taken",
+    "quote": "A one-week experience bringing together ten builders with founders of billion dollar companies.",
+    "url": "https://www.zfellows.com/"
+   },
+   {
+    "value": "ongoing help after the week",
+    "quote": "It doesn't end after one week—we continue to help you for the life of your company.",
+    "url": "https://www.zfellows.com/"
+   }
+  ],
+  "excludes": [
+   {
+    "value": "not stated",
+    "quote": "not stated",
+    "url": "https://www.zfellows.com/"
+   }
+  ],
+  "conflicts": []
+ }
+]

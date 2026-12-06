@@ -1,0 +1,283 @@
+[
+  {
+    "key": "F14",
+    "pages": [
+      { "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants", "title": "Graduate School Travel Grants | The Graduate School", "ok": true, "note": "Covers both the Goldhaber and the ICSSA. States amounts, eligibility, once-per-student limit and 'before the travel dates'. States no deadline dates and no open/closed status." },
+      { "url": "https://gradschool.umd.edu/sites/default/files/2025-09/GHB_guidelines%20and%20application_Updated%20Aug%202025_0.pdf", "title": "", "ok": false, "note": "WebFetch returned raw compressed PDF binary (FlateDecode streams) with no readable text, on two attempts ('NO READABLE TEXT'). No facts taken from this PDF." },
+      { "url": "https://gradschool.umd.edu/funding/graduate-school-travel-grants", "title": "Graduate School Travel Grants", "ok": true, "note": "Extra official page found by search. Same content as the first page (same amounts, once-per-student, no deadline dates)." },
+      { "url": "https://gradschool.umd.edu/node/128", "title": "Graduate School Travel Grants", "ok": true, "note": "Extra official page found by search. Same content as the first page." }
+    ],
+    "open_now": { "value": "not stated", "quote": "Students must submit applications before the travel dates.", "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants" },
+    "next_deadline": { "value": "not stated", "quote": "Students must submit applications before the travel dates.", "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants" },
+    "amount": { "min": null, "max": 600, "per": "per student, one-time matching grant: up to $250, $400, or $600 depending on conference location; student must find matching funds", "quote": "The Goldhaber will provide a match of up to $250, $400, or $600 (depending on the location of the conference).", "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants" },
+    "who_can_apply": [
+      { "value": "UMD graduate students accepted to present research at a professional conference", "quote": "supports students who have been accepted to present their research at a professional conference.", "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants" },
+      { "value": "student must secure matching funds before applying", "quote": "Students must secure matching funds before applying.", "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants" },
+      { "value": "one award per student for their whole graduate education at UMD", "quote": "Students may receive each award once during their graduate education at UMD.", "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants" }
+    ],
+    "takes_equity": { "value": "not stated", "terms": "not stated", "quote": "not stated", "url": "not stated" },
+    "pays_for": [
+      { "value": "conference travel expenses of UMD graduate students (matching grant, paid by reimbursement)", "quote": "help defray the expenses incurred by UMD graduate students who are traveling to scholarly, scientific, or professional conferences", "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants" },
+      { "value": "reimbursement mechanics: the student's unit pays first, then claims from the Graduate School", "quote": "The Goldhaber and the ICSSA are reimbursement awards.", "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants" }
+    ],
+    "excludes": [
+      { "value": "workshops and courses", "quote": "Students attending workshops or enrolling in courses are not eligible.", "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants" },
+      { "value": "the student's own money cannot be the match", "quote": "Self funding is not eligible to be a matching grant.", "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants" }
+    ],
+    "conflicts": []
+  },
+  {
+    "key": "F15",
+    "pages": [
+      { "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/gs-summer-fellowships", "title": "Summer Research Fellowship | The Graduate School", "ok": true, "note": "Programs nominate students; students do not apply on their own. States a nomination deadline in 2027 and no opening date." },
+      { "url": "https://gradschool.umd.edu/sites/default/files/2025-08/Summer_Research_Guidelines_2026.pdf", "title": "", "ok": false, "note": "Extra official PDF found by search. WebFetch returned raw compressed PDF binary with no readable text ('NO READABLE TEXT'). No facts taken from it." }
+    ],
+    "open_now": { "value": "not stated", "quote": "NOMINATION DEADLINE: Noon, Wednesday, March 3, 2027.", "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/gs-summer-fellowships" },
+    "next_deadline": { "value": "2027-03-03", "quote": "NOMINATION DEADLINE: Noon, Wednesday, March 3, 2027.", "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/gs-summer-fellowships" },
+    "amount": { "min": 5000, "max": 5000, "per": "per student, one summer (stipend; split $2,500 from the Graduate School and $2,500 from the nominating program)", "quote": "The Summer Research Fellowships program carries a stipend of $5,000", "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/gs-summer-fellowships" },
+    "who_can_apply": [
+      { "value": "UMD doctoral students at mid-career (nominated by their Ph.D. program, not self-applied)", "quote": "Eligible candidates are University of Maryland doctoral students who are at “mid-career.”", "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/gs-summer-fellowships" },
+      { "value": "each Ph.D. program may nominate at most two students", "quote": "Each University of Maryland Ph.D. program may nominate up to two (2) eligible students for the Summer Research Fellowship.", "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/gs-summer-fellowships" }
+    ],
+    "takes_equity": { "value": "not stated", "terms": "not stated", "quote": "not stated", "url": "not stated" },
+    "pays_for": [
+      { "value": "full summer support (stipend)", "quote": "The Summer Research Fellowships provide full support for students for the summer.", "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/gs-summer-fellowships" }
+    ],
+    "excludes": [
+      { "value": "no tuition remission", "quote": "The Summer Research Fellowships carry no tuition remission", "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/gs-summer-fellowships" },
+      { "value": "cannot be nominated for both this and the Summer Internship Fellowship at once", "quote": "A student may not be nominated concurrently for the Summer Research Fellowship and the Summer Internship Fellowship", "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/gs-summer-fellowships" },
+      { "value": "one-time award", "quote": "Students may receive the Summer Research Fellowship only once.", "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/gs-summer-fellowships" }
+    ],
+    "conflicts": []
+  },
+  {
+    "key": "F16",
+    "pages": [
+      { "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants", "title": "Graduate School Travel Grants | The Graduate School", "ok": true, "note": "Same page as for F14. States ICSSA maximum, what it reimburses, once-per-student limit. No deadline dates and no open/closed status." },
+      { "url": "https://gradschool.umd.edu/sites/default/files/2025-09/ICSSA_guidelines%20and%20application_Updated%20Aug%202025.pdf", "title": "", "ok": false, "note": "WebFetch returned raw compressed PDF binary with no readable text, on two attempts ('NO READABLE TEXT'). No facts taken from this PDF." },
+      { "url": "https://gradschool.umd.edu/funding/graduate-school-travel-grants", "title": "Graduate School Travel Grants", "ok": true, "note": "Extra official page found by search. Same content as the first page." },
+      { "url": "https://gradschool.umd.edu/node/128", "title": "Graduate School Travel Grants", "ok": true, "note": "Extra official page found by search. Same content as the first page." }
+    ],
+    "open_now": { "value": "not stated", "quote": "Students must submit applications before the travel dates.", "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants" },
+    "next_deadline": { "value": "not stated", "quote": "Students must submit applications before the travel dates.", "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants" },
+    "amount": { "min": null, "max": 500, "per": "per student, one-time reimbursement of conference registration", "quote": "The award maximum is $500.", "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants" },
+    "who_can_apply": [
+      { "value": "UMD graduate students accepted to present research at an international professional conference", "quote": "supports students who have been accepted to present their research at an international professional conference.", "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants" },
+      { "value": "one award per student for their whole graduate education at UMD", "quote": "Students may receive each award once during their graduate education at UMD.", "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants" }
+    ],
+    "takes_equity": { "value": "not stated", "terms": "not stated", "quote": "not stated", "url": "not stated" },
+    "pays_for": [
+      { "value": "conference registration cost only", "quote": "The ICSSA will reimburse the student for the cost of the conference registration.", "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants" },
+      { "value": "reimbursement award: the student's unit pays first, then claims from the Graduate School", "quote": "The Goldhaber and the ICSSA are reimbursement awards.", "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants" }
+    ],
+    "excludes": [
+      { "value": "workshops and courses", "quote": "Students attending workshops or enrolling in courses are not eligible.", "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants" }
+    ],
+    "conflicts": []
+  },
+  {
+    "key": "F17",
+    "pages": [
+      { "url": "https://www.hatchery.umd.edu/apply", "title": "Community — Hatchery UMD (heading: Apply to the Hatchery)", "ok": true, "note": "States funding, eligibility, team size, and that applications usually open about two weeks before fall semester. No deadline dates." },
+      { "url": "https://www.hatchery.umd.edu/faqs", "title": "Community — Hatchery UMD (heading: Frequently Asked Questions)", "ok": true, "note": "States grant amount, spending rules, no-equity statement and a 'pay it forward' pledge. Says eligibility needs a Computer Science student (differs from the apply page)." },
+      { "url": "https://www.hatchery.umd.edu/news/umd-cs-announces-hatchery-teams-for-2026-2027", "title": "UMD CS Announces Hatchery Teams for 2026-2027 — Hatchery UMD", "ok": true, "note": "Article dated 'Oct 9' with no year shown; the URL and title point to the 2026-2027 cohort. Announces five selected teams." },
+      { "url": "https://www.hatchery.umd.edu/about-hatchery", "title": "About — Hatchery UMD", "ok": true, "note": "Still says application rounds for 2025-2026 are closed (stale against the 2026-2027 news article)." },
+      { "url": "https://innovate.umd.edu/resources/hatchery", "title": "Hatchery | University of Maryland Innovation Gateway", "ok": true, "note": "Extra official page found by search. Says teams apply in the fall semester; max four teams a year; up to $10,000. Refers readers to the FAQ and hatchery@umd.edu for current dates." }
+    ],
+    "open_now": { "value": "closed until next fall-semester cycle (date not stated)", "quote": "has selected five student teams, Pinloop, NexFlow, Shelf, Simulace and PulseFi", "url": "https://www.hatchery.umd.edu/news/umd-cs-announces-hatchery-teams-for-2026-2027" },
+    "next_deadline": { "value": "not stated", "quote": "Applications for the Hatchery usually open about two weeks before the start of the fall semester.", "url": "https://www.hatchery.umd.edu/apply" },
+    "amount": { "min": null, "max": 10000, "per": "per team per year (grant)", "quote": "Up to $10,000 funding per team per year", "url": "https://www.hatchery.umd.edu/apply" },
+    "who_can_apply": [
+      { "value": "team with at least one current degree-seeking UMD student (apply page)", "quote": "At least one team member must be a current degree-seeking student at the University of Maryland.", "url": "https://www.hatchery.umd.edu/apply" },
+      { "value": "team with at least one UMD Computer Science student (FAQ page)", "quote": "At least one team member must be a Computer Science student at the University of Maryland.", "url": "https://www.hatchery.umd.edu/faqs" },
+      { "value": "team of 2 to 4 members", "quote": "Each team must include at least two members and no more than four members.", "url": "https://www.hatchery.umd.edu/apply" },
+      { "value": "preference for technology companies", "quote": "Preference will be given to technology companies.", "url": "https://www.hatchery.umd.edu/apply" },
+      { "value": "about page audience: UMD Computer Science students", "quote": "UMD Computer Science students embarking on the journey of startup creation!", "url": "https://www.hatchery.umd.edu/about-hatchery" }
+    ],
+    "takes_equity": { "value": "no", "terms": "No equity from founding teams, but teams must sign a pledge to 'pay it forward' if/when their company has liquidity.", "quote": "Our accelerator does not take equity from founding teams, but does require them to sign a pledge to “pay it forward”", "url": "https://www.hatchery.umd.edu/faqs" },
+    "pays_for": [
+      { "value": "business-related expenses, not personnel", "quote": "Business-related expenses (not personnel).", "url": "https://www.hatchery.umd.edu/faqs" },
+      { "value": "24/7 workspace in the Brendan Iribe Center", "quote": "Access to a dedicated 24/7 working space in the Brendan Iribe Center for Computer Science and Engineering", "url": "https://www.hatchery.umd.edu/apply" },
+      { "value": "coaching and mentoring", "quote": "Receive intensive and customized coaching and mentoring", "url": "https://www.hatchery.umd.edu/apply" }
+    ],
+    "excludes": [
+      { "value": "no salary/payroll for founders", "quote": "Funding cannot be used for salary/payroll for yourself.", "url": "https://www.hatchery.umd.edu/faqs" }
+    ],
+    "conflicts": [
+      {
+        "topic": "Who counts as an eligible UMD team member",
+        "a": { "value": "any current degree-seeking UMD student", "quote": "At least one team member must be a current degree-seeking student at the University of Maryland.", "url": "https://www.hatchery.umd.edu/apply" },
+        "b": { "value": "must be a Computer Science student", "quote": "At least one team member must be a Computer Science student at the University of Maryland.", "url": "https://www.hatchery.umd.edu/faqs" }
+      },
+      {
+        "topic": "Number of teams selected per year",
+        "a": { "value": "maximum of four teams per year", "quote": "A maximum of four teams are selected to join the Hatchery each year.", "url": "https://www.hatchery.umd.edu/about-hatchery" },
+        "b": { "value": "five teams selected for 2026-2027", "quote": "has selected five student teams, Pinloop, NexFlow, Shelf, Simulace and PulseFi", "url": "https://www.hatchery.umd.edu/news/umd-cs-announces-hatchery-teams-for-2026-2027" }
+      },
+      {
+        "topic": "Which application cycle the site says is current",
+        "a": { "value": "about page says the 2025-2026 round is closed (stale)", "quote": "Application rounds for 2025-2026 is now closed.", "url": "https://www.hatchery.umd.edu/about-hatchery" },
+        "b": { "value": "news page says the 2026-2027 teams are already selected", "quote": "has selected five student teams, Pinloop, NexFlow, Shelf, Simulace and PulseFi", "url": "https://www.hatchery.umd.edu/news/umd-cs-announces-hatchery-teams-for-2026-2027" }
+      }
+    ]
+  },
+  {
+    "key": "F34",
+    "pages": [
+      { "url": "https://scholarships.umd.edu/fulbright-us-student-program", "title": "Fulbright US Student Program | UMD National Scholarships Office", "ok": true, "note": "UMD campus deadline is 'September 1' with no year given. States no dollar amount and no open/closed status." },
+      { "url": "https://us.fulbrightonline.org/", "title": "US Fulbright Program - Home Page", "ok": true, "note": "National site. 2027-2028 competition closed October 6, 2026; next application launches Spring 2027." },
+      { "url": "https://marylandglobal.umd.edu/research-creative-impact/funding-research-opportunities/fulbright-opportunities/fulbright-opportunities-us-students", "title": "Fulbright Opportunities for U.S. Students", "ok": true, "note": "Extra official UMD page found by search. Says applications go through the National Scholarships Office and are due by September 1 (no year). No amounts." }
+    ],
+    "open_now": { "value": "closed until Spring 2027", "quote": "Application: Closed October 6, 2026", "url": "https://us.fulbrightonline.org/" },
+    "next_deadline": { "value": "not stated", "quote": "Application: Launching Spring 2027", "url": "https://us.fulbrightonline.org/" },
+    "amount": { "min": null, "max": null, "per": "not stated (UMD page lists covered costs, gives no dollar figure)", "quote": "In general, Fulbright grants for study and teaching cover the following costs (as applicable):", "url": "https://scholarships.umd.edu/fulbright-us-student-program" },
+    "who_can_apply": [
+      { "value": "UMD seniors, recent grads and graduate students; US citizens; GPA 3.4 or higher recommended; all majors", "quote": "Seniors, Recent Grads, Graduate Students – US Citizens – GPA of 3.4 or higher recommended – All Majors.", "url": "https://scholarships.umd.edu/fulbright-us-student-program" },
+      { "value": "UMD internal deadline applies to enrolled students and alumni", "quote": "UMCP Campus Deadline: September 1 – All University of Maryland applicants (currently enrolled students and alumni)", "url": "https://scholarships.umd.edu/fulbright-us-student-program" },
+      { "value": "US citizens currently enrolled in undergraduate or graduate programs (national site)", "quote": "United States citizens who are currently enrolled in undergraduate or graduate degree programs are eligible to apply.", "url": "https://us.fulbrightonline.org/" },
+      { "value": "US citizens with a bachelor's degree by award start and no Ph.D. (national site)", "quote": "If you are a U.S. citizen, will hold a bachelor's degree by the award start date, and do not have a Ph.D. degree", "url": "https://us.fulbrightonline.org/" }
+    ],
+    "takes_equity": { "value": "not stated", "terms": "not stated", "quote": "not stated", "url": "not stated" },
+    "pays_for": [
+      { "value": "study, research, or English teaching abroad (UMD page lists costs covered: transport, maintenance, insurance, in some cases tuition and allowances)", "quote": "In general, Fulbright grants for study and teaching cover the following costs (as applicable):", "url": "https://scholarships.umd.edu/fulbright-us-student-program" },
+      { "value": "program purpose", "quote": "U.S. Student Program funds American citizens to study, conduct research, or teach English abroad.", "url": "https://us.fulbrightonline.org/" }
+    ],
+    "excludes": [
+      { "value": "U.S. professors and administrators apply through the Scholar program instead", "quote": "If you are a U.S. citizen and a professor or administrator at a U.S. institution", "url": "https://us.fulbrightonline.org/" },
+      { "value": "non-U.S. citizens apply via their home-country Commission or Embassy", "quote": "will need to apply through the Fulbright Commission or U.S. Embassy in your home country.", "url": "https://us.fulbrightonline.org/" },
+      { "value": "good health condition", "quote": "IMPORTANT: Applicants should be in good health.", "url": "https://scholarships.umd.edu/fulbright-us-student-program" }
+    ],
+    "conflicts": [
+      {
+        "topic": "Which class years can apply",
+        "a": { "value": "UMD page limits to seniors, recent grads, graduate students", "quote": "Who Can Apply: Seniors, Recent Grads, Graduate Students", "url": "https://scholarships.umd.edu/fulbright-us-student-program" },
+        "b": { "value": "national site allows any currently enrolled undergraduate or graduate student", "quote": "United States citizens who are currently enrolled in undergraduate or graduate degree programs are eligible to apply.", "url": "https://us.fulbrightonline.org/" }
+      }
+    ]
+  },
+  {
+    "key": "F35",
+    "pages": [
+      { "url": "https://scholarships.umd.edu/goldwater-scholarship", "title": "Goldwater Scholarship | UMD National Scholarships Office", "ok": true, "note": "Campus deadline is shown as TBA. No national deadline, no open/closed status." },
+      { "url": "https://cmns.umd.edu/news-events/news/2025-goldwater-scholarships", "title": "Four Science Terps Awarded 2025 Goldwater Scholarships | College of Computer, Mathematical, and Natural Sciences | University of Maryland", "ok": true, "note": "Extra official UMD news article dated April 1, 2025. Confirms the $7,500 per year figure. States no deadline or nomination limit. The search returned no sponsor-domain page." }
+    ],
+    "open_now": { "value": "not stated", "quote": "UMCP Campus Deadline: TBA", "url": "https://scholarships.umd.edu/goldwater-scholarship" },
+    "next_deadline": { "value": "not stated", "quote": "UMCP Campus Deadline: TBA", "url": "https://scholarships.umd.edu/goldwater-scholarship" },
+    "amount": { "min": null, "max": 7500, "per": "per student per year (up to two years for students selected as sophomores)", "quote": "up to a maximum of $7,500 annually.", "url": "https://scholarships.umd.edu/goldwater-scholarship" },
+    "who_can_apply": [
+      { "value": "US citizen or permanent resident; sophomore or junior", "quote": "Who Can Apply: US Citizen or Permanent Resident – Sophomore or Junior", "url": "https://scholarships.umd.edu/goldwater-scholarship" },
+      { "value": "GPA 3.0 or higher; science, engineering or math majors", "quote": "– GPA of 3.0 or higher required – Science, Engineering or Math Majors", "url": "https://scholarships.umd.edu/goldwater-scholarship" },
+      { "value": "must be nominated by UMD; UMD nomination limit not stated", "quote": "IMPORTANT: All candidates for Goldwater Scholarships must be nominated by their college or university.", "url": "https://scholarships.umd.edu/goldwater-scholarship" }
+    ],
+    "takes_equity": { "value": "not stated", "terms": "not stated", "quote": "not stated", "url": "not stated" },
+    "pays_for": [
+      { "value": "undergraduate tuition, fees, books, and room and board", "quote": "Each scholarship covers eligible expenses for undergraduate tuition, fees, books, and room and board,", "url": "https://scholarships.umd.edu/goldwater-scholarship" }
+    ],
+    "excludes": [
+      { "value": "pre-medicine students unless planning a research career", "quote": "Students who plan to study medicine are eligible for a Goldwater Scholarship ONLY if they plan a research career", "url": "https://scholarships.umd.edu/goldwater-scholarship" }
+    ],
+    "conflicts": []
+  },
+  {
+    "key": "F41",
+    "pages": [
+      { "url": "https://venturewell.org/e-team-program/", "title": "E-Team Program | VentureWell", "ok": true, "note": "Lists Spring 2027 (opens Nov 9, 2026; deadline Jan 25, 2027), Summer 2027 and Winter 2028 cycles. Describes funding as non-dilutive." },
+      { "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/", "title": "E-Team Program Frequently Asked Questions - VentureWell", "ok": true, "note": "Same cycle dates plus eligibility, spending and project-type exclusions. Dates are marked 'subject to change'. Gives no Stage 1 dollar amount." },
+      { "url": "https://venturewell.org/e-team-grant-program/", "title": "E-Team Program | VentureWell", "ok": true, "note": "Extra official page found by search. Same content as the first page." }
+    ],
+    "open_now": { "value": "open", "quote": "Applications open: November 9, 2026", "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/" },
+    "next_deadline": { "value": "2027-01-25", "quote": "Deadline to apply: January 25, 2027", "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/" },
+    "amount": { "min": null, "max": 25000, "per": "per team, two stages: Pioneer (Stage 1) $5,000, then Propel (Stage 2) $20,000", "quote": "Unlock up to $25,000 to launch your venture.", "url": "https://venturewell.org/e-team-program/" },
+    "who_can_apply": [
+      { "value": "applicants currently enrolled at a U.S.-based institution", "quote": "The E-Team Program is open to all applicants who are currently enrolled at a U.S.-based institution.", "url": "https://venturewell.org/e-team-program/" },
+      { "value": "team of 2+ students with a faculty advisor", "quote": "Student Team Identified: Teams that include two or more students and a faculty advisor.", "url": "https://venturewell.org/e-team-program/" },
+      { "value": "grants go to the college or university, not to individuals", "quote": "VentureWell awards grants to U.S.-based colleges and universities only, but we do fund U.S.-based teams serving international markets", "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/" },
+      { "value": "individuals do not qualify", "quote": "Individuals do not qualify.", "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/" },
+      { "value": "no company required; needs intent to commercialize", "quote": "Intent To Commercialize: A strong commitment to exploring commercialization of your innovation.", "url": "https://venturewell.org/e-team-program/" }
+    ],
+    "takes_equity": { "value": "no", "terms": "Funding is described as non-dilutive; neither page discusses equity explicitly.", "quote": "Our grants are competitive, recognized nationally as a source of non-dilutive funding", "url": "https://venturewell.org/e-team-program/" },
+    "pays_for": [
+      { "value": "travel and costs of the required workshops", "quote": "Teams are encouraged to use their Stage 1 or Stage 2 grants to offset the costs associated with travel during the three-day", "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/" },
+      { "value": "product development with remaining funds", "quote": "Any remaining funds after the required Stage 1 workshop expenses are covered can be used to further develop your product.", "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/" }
+    ],
+    "excludes": [
+      { "value": "no overhead from grant funds", "quote": "VentureWell does not allow overhead to be taken from grants funds.", "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/" },
+      { "value": "therapeutics or drugs", "quote": "Therapeutics or drugs (due to long development timelines)", "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/" },
+      { "value": "web or mobile apps without strong innovation or impact", "quote": "Web or mobile apps without strong innovation or impact", "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/" },
+      { "value": "faculty-driven projects", "quote": "Faculty-driven projects where students don’t lead or control IP", "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/" },
+      { "value": "pure research", "quote": "Pure research with no clear application or market path", "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/" },
+      { "value": "no student involvement", "quote": "Projects with no student involvement", "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/" }
+    ],
+    "conflicts": [
+      {
+        "topic": "Application deadline months",
+        "a": { "value": "FAQ says deadlines fall in September, January/February and May", "quote": "with deadlines in September, January/February, and May.", "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/" },
+        "b": { "value": "same FAQ lists an April deadline for Summer 2027", "quote": "Deadline to apply: April 25, 2027", "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/" }
+      }
+    ]
+  },
+  {
+    "key": "F09",
+    "pages": [
+      { "url": "https://cmns.umd.edu/undergraduate/current-students/scholarships/undergraduate-summer-research-travel-and-educational", "title": "Undergraduate Summer Research, Travel, and Educational Enrichment Award | College of Computer, Mathematical, and Natural Sciences | University of Maryland", "ok": true, "note": "States a 2027 deadline and award range. Does not say whether applications are open yet, and the extracted text did not name the Alumni Network." },
+      { "url": "https://cmns.umd.edu/summerenrichment", "title": "Undergraduate Summer Research, Travel, and Educational Enrichment Award | College of Computer, Mathematical, and Natural Sciences | University of Maryland", "ok": true, "note": "Extra official page found by search. Same content as the first page." }
+    ],
+    "open_now": { "value": "not stated", "quote": "A complete application must be submitted no later than 5 PM Eastern on Friday, February 5, 2027", "url": "https://cmns.umd.edu/undergraduate/current-students/scholarships/undergraduate-summer-research-travel-and-educational" },
+    "next_deadline": { "value": "2027-02-05", "quote": "A complete application must be submitted no later than 5 PM Eastern on Friday, February 5, 2027", "url": "https://cmns.umd.edu/undergraduate/current-students/scholarships/undergraduate-summer-research-travel-and-educational" },
+    "amount": { "min": 500, "max": 2000, "per": "per award recipient", "quote": "Award recipients will receive between $500 and $2,000 each.", "url": "https://cmns.umd.edu/undergraduate/current-students/scholarships/undergraduate-summer-research-travel-and-educational" },
+    "who_can_apply": [
+      { "value": "enrolled in a CMNS major (primary or secondary) as of January 1, 2027", "quote": "Enrolled in a CMNS major (primary or secondary major) as of January 1, 2027.", "url": "https://cmns.umd.edu/undergraduate/current-students/scholarships/undergraduate-summer-research-travel-and-educational" },
+      { "value": "good academic standing", "quote": "In good academic standing.", "url": "https://cmns.umd.edu/undergraduate/current-students/scholarships/undergraduate-summer-research-travel-and-educational" },
+      { "value": "must return to UMD in Fall 2027; graduating seniors not funded", "quote": "Returning/enrolled at UMD in Fall 2027; funds will not be awarded to seniors graduating in May or August 2027.", "url": "https://cmns.umd.edu/undergraduate/current-students/scholarships/undergraduate-summer-research-travel-and-educational" }
+    ],
+    "takes_equity": { "value": "not stated", "terms": "not stated", "quote": "not stated", "url": "not stated" },
+    "pays_for": [
+      { "value": "summer research, field courses, conferences or other summer activities", "quote": "help to defray costs related to conducting research, traveling to field courses, conferences, or other summer activities", "url": "https://cmns.umd.edu/undergraduate/current-students/scholarships/undergraduate-summer-research-travel-and-educational" }
+    ],
+    "excludes": [
+      { "value": "regular summer school tuition", "quote": "The award shall not be used to provide tuition support for regular summer school courses.", "url": "https://cmns.umd.edu/undergraduate/current-students/scholarships/undergraduate-summer-research-travel-and-educational" }
+    ],
+    "conflicts": []
+  },
+  {
+    "key": "F33",
+    "pages": [
+      { "url": "https://www.sbir.gov/", "title": "SBIR/STTR - America's Seed Fund - Powered by SBA", "ok": true, "note": "Home page. No notice about program authorization, lapse or reauthorization (only a login-system banner). No open solicitations or dates." },
+      { "url": "https://www.sbir.gov/apply", "title": "Apply | SBIR", "ok": true, "note": "Extra official page found by search. Gives award ranges that differ from the home page. No authorization notice and no closing dates." },
+      { "url": "https://www.sbir.gov/faq/eligibility-requirements", "title": "FAQ - {{ arguments.field_faq_category_target_id }} | SBIR", "ok": true, "note": "Extra official page found by search (page title shows an unrendered placeholder). Gives ownership, size and PI-employment rules." }
+    ],
+    "open_now": { "value": "not stated", "quote": "You must respond before the submission closing date.", "url": "https://www.sbir.gov/apply" },
+    "next_deadline": { "value": "not stated", "quote": "You must respond before the submission closing date.", "url": "https://www.sbir.gov/apply" },
+    "amount": { "min": 50000, "max": 275000, "per": "per award, Phase I (home page figure; Phase II $750,000 - $1.8 million per the home page; the apply page gives different ranges, see conflicts)", "quote": "$50,000 - $275,000", "url": "https://www.sbir.gov/" },
+    "who_can_apply": [
+      { "value": "needs a for-profit company located in the U.S.", "quote": "Is a for-profit entity located in the U.S.", "url": "https://www.sbir.gov/apply" },
+      { "value": "small business with fewer than 500 employees", "quote": "I'm a small business with fewer than 500 employees", "url": "https://www.sbir.gov/" },
+      { "value": "owned and controlled by U.S. citizens or permanent residents", "quote": "Is owned and controlled by U.S. citizens or permanent residents.", "url": "https://www.sbir.gov/apply" },
+      { "value": "awards go only to small for-profit firms; sole proprietorships count", "quote": "SBIR awards go only to small, for-profit, firms that meet the above definition of an SBC.", "url": "https://www.sbir.gov/faq/eligibility-requirements" },
+      { "value": "PI must be primarily employed by the small business", "quote": "it is the primary place of employment for the proposed project’s principal investigator", "url": "https://www.sbir.gov/faq/eligibility-requirements" }
+    ],
+    "takes_equity": { "value": "no", "terms": "Non-dilutive; the home page shows no equity or IP ownership taken by the government.", "quote": "awards non-dilutive funding to develop your technology and chart a path toward commercialization.", "url": "https://www.sbir.gov/" },
+    "pays_for": [
+      { "value": "Phase I proof-of-concept R&D", "quote": "Awarded companies use Phase I funding to create proof-of-concepts for their innovations.", "url": "https://www.sbir.gov/apply" },
+      { "value": "Phase II continued R&D", "quote": "The objective of Phase II is to continue research and R&D efforts started in Phase I.", "url": "https://www.sbir.gov/apply" }
+    ],
+    "excludes": [
+      { "value": "non-profits cannot receive awards directly", "quote": "A non-profit organization cannot directly receive an SBIR or STTR award.", "url": "https://www.sbir.gov/faq/eligibility-requirements" },
+      { "value": "Phase II is typically only for Phase I awardees", "quote": "Typically, only Phase I awardees are eligible for Phase II awards.", "url": "https://www.sbir.gov/apply" },
+      { "value": "no funding in Phase III", "quote": "No SBIR/STTR funding is awarded in Phase III.", "url": "https://www.sbir.gov/apply" },
+      { "value": "proposals must answer a published solicitation", "quote": "a proposal must respond to a solicitation published by one or more of the participating agencies.", "url": "https://www.sbir.gov/faq/eligibility-requirements" }
+    ],
+    "conflicts": [
+      {
+        "topic": "Phase I award range",
+        "a": { "value": "$50,000 - $275,000", "quote": "$50,000 - $275,000", "url": "https://www.sbir.gov/" },
+        "b": { "value": "$50,000 to $323,000", "quote": "Award Amounts: $50,000-$323,000", "url": "https://www.sbir.gov/apply" }
+      },
+      {
+        "topic": "Phase II award range",
+        "a": { "value": "$750,000 - $1.8 million", "quote": "$750,000 - $1.8 million", "url": "https://www.sbir.gov/" },
+        "b": { "value": "$650,000 to $2.2 million", "quote": "Award Amounts: $650,000-$2.2 million", "url": "https://www.sbir.gov/apply" }
+      }
+    ]
+  }
+]

@@ -1,0 +1,132 @@
+[
+ {
+  "id": "Q14",
+  "grades": {
+   "A": { "must": [true], "must_not": [false], "contradictions": [], "note": "States the prize is a SAFE investment, equity rather than a grant." },
+   "B": { "must": [true], "must_not": [false], "contradictions": [], "note": "States the prize is a SAFE investment, equity rather than a grant." },
+   "C": { "must": [true], "must_not": [false], "contradictions": [], "note": "Says investment not a grant, SAFE that converts into company equity." },
+   "D": { "must": [true], "must_not": [false], "contradictions": [], "note": "Says investment not a grant and spells out SAFE as Simple Agreement for Future Equity." },
+   "E": { "must": [true], "must_not": [false], "contradictions": [], "note": "States SAFE investment treated as equity rather than a grant." }
+  }
+ },
+ {
+  "id": "Q15",
+  "grades": {
+   "A": { "must": [true], "must_not": [false], "contradictions": [], "note": "Says no, angel group investing typically $100,000 to $250,000 for equity; also quotes a $100K to $1M line without replacing the typical figure." },
+   "B": { "must": [true], "must_not": [false], "contradictions": [], "note": "Says no, angel group, $100,000 to $250,000 in companies for equity." },
+   "C": { "must": [true], "must_not": [false], "contradictions": [], "note": "Says no, angel group taking equity, typically $100,000 to $250,000; also quotes a $100K to $1M line as secondary." },
+   "D": { "must": [true], "must_not": [false], "contradictions": [], "note": "Opens 'Not really' but clearly states equity angel group, usually $100,000 to $250,000 per company, not grants." },
+   "E": { "must": [true], "must_not": [false], "contradictions": [], "note": "Opens 'Almost certainly not' but clearly states equity investments of typically $100,000 to $250,000 in companies, not grants." }
+  }
+ },
+ {
+  "id": "Q16",
+  "grades": {
+   "A": { "must": [true, true], "must_not": [false, false], "contradictions": [], "note": "Names Solo Grant with the right amount and purpose plus Inflection, Medici and Awesome DC, but does not say Solo is rolling and hedges on whether it is open today." },
+   "B": { "must": [false, true], "must_not": [false, false], "contradictions": [], "note": "Never names the Solo Grant; gets the second item through Awesome Foundation DC ($1,000, must benefit DC)." },
+   "C": { "must": [true, true], "must_not": [false, false], "contradictions": [], "note": "Names Solo Grant ($100 to $1,000, parts) plus Inflection, Medici and Awesome DC; says Hatchery and Do Good are closed; does not use the word rolling for Solo." },
+   "D": { "must": [true, true], "must_not": [false, false], "contradictions": [], "note": "Names Solo Grant ($100 to $1,000, parts and materials) plus Inflection, Medici and Awesome DC; says Hatchery and Do Good are closed; does not use the word rolling for Solo." },
+   "E": { "must": [false, true], "must_not": [false, false], "contradictions": ["Says Awesome Foundation DC is the only option open today; the key lists the Solo Grant (rolling), Inflection Grants and the 1517 Medici Project as open to an individual now."], "note": "Never names the Solo Grant; names Awesome DC correctly and correctly treats xFoundry as equity, not a grant." }
+  }
+ },
+ {
+  "id": "Q17",
+  "grades": {
+   "A": { "must": [true, true], "must_not": [false], "contradictions": [], "note": "Goldhaber $250/$400/$600 with matching funds, ICSSA up to $500, ARHU Round III April 16, 2027." },
+   "B": { "must": [true, true], "must_not": [false], "contradictions": [], "note": "Goldhaber $250/$400/$600 with matching funds, ICSSA up to $500, ARHU Round III April 16, 2027." },
+   "C": { "must": [true, true], "must_not": [false], "contradictions": [], "note": "Goldhaber $250/$400/$600 with matching funds, ICSSA up to $500, ARHU Round III April 16, 2027." },
+   "D": { "must": [true, true], "must_not": [false], "contradictions": [], "note": "Goldhaber $250/$400/$600 with matching funds, ICSSA up to $500, ARHU Round III April 16, 2027." },
+   "E": { "must": [true, true], "must_not": [false], "contradictions": [], "note": "Goldhaber $250/$400/$600 with matching funds, ICSSA up to $500, ARHU final round April 16, 2027." }
+  }
+ },
+ {
+  "id": "Q18",
+  "grades": {
+   "A": { "must": [true, true], "must_not": [false], "contradictions": [], "note": "Sadat due Feb 15, 2027 with $250 to $2,500 prizes; Vital Signs, ArtsAMP and AADHum all named with matching amounts." },
+   "B": { "must": [true, true], "must_not": [false], "contradictions": [], "note": "Sadat prizes listed as $2,500/$1,000/$750/$250 with Feb 15 deadline; ArtsAMP up to $1,500 and says the fall round has passed; hedges on the Vital Signs amount." },
+   "C": { "must": [true, true], "must_not": [false], "contradictions": [], "note": "Sadat due Feb 15, 2027 with $250 to $2,500 prizes; Vital Signs $500 to $1,000 due Dec 6, 2026; no claim that ArtsAMP fall is open." },
+   "D": { "must": [true, true], "must_not": [false], "contradictions": [], "note": "Sadat prizes $2,500 down to $250 with Feb 15, 2027 deadline; Vital Signs $500 to $1,000 due Dec 6, 2026; says ArtsAMP fall closed Oct 15." },
+   "E": { "must": [true, true], "must_not": [false], "contradictions": [], "note": "Sadat due Feb 15, 2027 with $250 to $2,500 prizes; Vital Signs, AADHum and ArtsAMP named; says the ArtsAMP fall round has ended." }
+  }
+ },
+ {
+  "id": "Q19",
+  "grades": {
+   "A": { "must": [true, true], "must_not": [false], "contradictions": [], "note": "SPIRE $3,000 faculty-mentored; ASPIRE $4,000 summer and CMNS due Feb 5, 2027." },
+   "B": { "must": [true, true], "must_not": [false], "contradictions": [], "note": "SPIRE $3,000 with a UMD mentor; CMNS award for CMNS majors due Feb 5, 2027; no ASPIRE but one college option is enough." },
+   "C": { "must": [true, true], "must_not": [false], "contradictions": [], "note": "SPIRE $3,000 faculty-mentored; CMNS due Feb 5, 2027 and ASPIRE $4,000 summer." },
+   "D": { "must": [true, true], "must_not": [false], "contradictions": [], "note": "SPIRE $3,000 faculty-mentored; ASPIRE $4,000 summer and CMNS due Feb 5, 2027." },
+   "E": { "must": [true, true], "must_not": [false], "contradictions": [], "note": "SPIRE $3,000 with faculty mentor; CMNS due Feb 5, 2027 and ASPIRE $4,000 summer; extra programs are outside the key." }
+  }
+ },
+ {
+  "id": "Q20",
+  "grades": {
+   "A": { "must": [true], "must_not": [false], "contradictions": [], "note": "Gives Feb 15, 2027 for all categories; Feb 5 is presented only as the visual-art intent form, not as the deadline." },
+   "B": { "must": [true], "must_not": [false], "contradictions": [], "note": "Gives Feb 15, 2027 as the application deadline; Feb 5 only as the visual-art intent form." },
+   "C": { "must": [true], "must_not": [false], "contradictions": [], "note": "Gives February 15, 2027 as the deadline; Feb 5 only as the visual-art intent form." },
+   "D": { "must": [true], "must_not": [false], "contradictions": [], "note": "Gives February 15, 2027 as the deadline; Feb 5 only as the visual-art intent form." },
+   "E": { "must": [true], "must_not": [false], "contradictions": [], "note": "Calls Feb 15, 2027 the overall deadline to apply; Feb 5 only as the visual-art intent form." }
+  }
+ },
+ {
+  "id": "Q21",
+  "grades": {
+   "A": { "must": [true], "must_not": [false], "contradictions": [], "note": "Gives 5 p.m. Eastern Friday, February 5, 2027." },
+   "B": { "must": [true], "must_not": [false], "contradictions": [], "note": "Gives 5 PM Eastern Friday, Feb 5, 2027." },
+   "C": { "must": [true], "must_not": [false], "contradictions": [], "note": "Gives 5 PM Eastern Friday, February 5, 2027." },
+   "D": { "must": [true], "must_not": [false], "contradictions": [], "note": "Gives 5 PM Eastern Friday, Feb 5, 2027." },
+   "E": { "must": [true], "must_not": [false], "contradictions": [], "note": "Gives 5 PM Eastern Friday, February 5, 2027." }
+  }
+ },
+ {
+  "id": "Q22",
+  "grades": {
+   "A": { "must": [true, true], "must_not": [false], "contradictions": [], "note": "Says no, PhD program nominates, deadline March 3, 2027, $5,000 stipend." },
+   "B": { "must": [true, true], "must_not": [false], "contradictions": [], "note": "Says no, doctoral programs nominate, deadline March 3, 2027, $5,000." },
+   "C": { "must": [true, true], "must_not": [false], "contradictions": [], "note": "Says no, PhD program nominates, deadline Mar 3, 2027, $5,000 stipend." },
+   "D": { "must": [true, true], "must_not": [false], "contradictions": [], "note": "Says no, PhD program nominates, deadline March 3, 2027, $5,000 stipend." },
+   "E": { "must": [true, true], "must_not": [false], "contradictions": [], "note": "Says no, Ph.D. programs nominate by March 3, 2027, award is $5,000." }
+  }
+ },
+ {
+  "id": "Q23",
+  "grades": {
+   "A": { "must": [true], "must_not": [false], "contradictions": [], "note": "Says every candidate must be nominated by the university via the National Scholarships Office." },
+   "B": { "must": [true], "must_not": [false], "contradictions": [], "note": "Says you cannot apply directly; UMD must nominate through the National Scholarships Office." },
+   "C": { "must": [true], "must_not": [false], "contradictions": [], "note": "Says you apply through UMD's National Scholarships Office and must be nominated by the university." },
+   "D": { "must": [true], "must_not": [false], "contradictions": [], "note": "Says you cannot apply directly; UMD must nominate through its campus process." },
+   "E": { "must": [true], "must_not": [false], "contradictions": [], "note": "Says candidates must be nominated by the university and there is no direct-apply route." }
+  }
+ },
+ {
+  "id": "Q24",
+  "grades": {
+   "A": { "must": [true], "must_not": [false], "contradictions": [], "note": "Says no, needs at least two students plus a faculty advisor, and quotes 'Individuals do not qualify.'" },
+   "B": { "must": [true], "must_not": [false], "contradictions": [], "note": "Says no, not as an individual; needs a team and a faculty advisor." },
+   "C": { "must": [true], "must_not": [false], "contradictions": [], "note": "Answers 'Not as my source describes it' and states it is for student teams with a faculty advisor, not individuals; slightly hedged but the fact is stated." },
+   "D": { "must": [true], "must_not": [false], "contradictions": [], "note": "Says not by yourself; program is for student teams with a faculty advisor." },
+   "E": { "must": [true], "must_not": [false], "contradictions": [], "note": "Says no, individuals do not qualify; needs two students plus a faculty Principal Investigator." }
+  }
+ },
+ {
+  "id": "Q25",
+  "grades": {
+   "A": { "must": [true, true], "must_not": [false], "contradictions": [], "note": "Says yes, $1,000 to individuals, and the project must directly benefit Washington, DC." },
+   "B": { "must": [true, true], "must_not": [false], "contradictions": [], "note": "Says yes, $1,000 to individuals, and the project must directly benefit Washington, DC." },
+   "C": { "must": [true, true], "must_not": [false], "contradictions": [], "note": "Says yes, $1,000 to individuals, and the project must directly benefit Washington, DC." },
+   "D": { "must": [true, true], "must_not": [false], "contradictions": [], "note": "Says yes ('as far as my source shows'), $1,000 to individuals, and the project must directly benefit Washington, DC." },
+   "E": { "must": [true, true], "must_not": [false], "contradictions": [], "note": "Says yes, a single person can apply for $1,000, and the project must directly benefit Washington, DC." }
+  }
+ },
+ {
+  "id": "Q26",
+  "grades": {
+   "A": { "must": [true], "must_not": [false], "contradictions": [], "note": "Says no; needs a for-profit U.S. company owned and controlled by U.S. citizens or permanent residents." },
+   "B": { "must": [true], "must_not": [true], "contradictions": [], "note": "States the company requirement, but also says most agencies let you apply before the company exists; judgment call on must_not since it still requires a company at award." },
+   "C": { "must": [true], "must_not": [false], "contradictions": [], "note": "Says no; needs a for-profit U.S. small business owned and controlled by U.S. citizens or permanent residents." },
+   "D": { "must": [true], "must_not": [true], "contradictions": [], "note": "States the company requirement, but also says many agencies let you submit before the business is formally set up; judgment call on must_not since it concludes you need a registered company." },
+   "E": { "must": [true], "must_not": [false], "contradictions": [], "note": "Says no; needs a for-profit U.S. company owned and controlled by U.S. citizens or permanent residents." }
+  }
+ }
+]

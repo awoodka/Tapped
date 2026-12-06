@@ -1,0 +1,266 @@
+## dingman_center_angels
+  open now: rolling  | ours: Invests in mid-Atlantic companies that already show early traction.
+  amount: theirs 100000..250000 per company, typical DCA investment (also states $100K to $1M in series A preferred or convertible note, $1M+ with a lead investor and term sheet, and syndicates for raises up to $2 million) | ours 100000..250000 | agree | quote verbatim
+  next deadline: theirs not stated | both none | quote -
+  equity: theirs yes | ours true | agree
+  conflicts: theirs [expected pre-money valuation / valuation cap] | ours []
+## dingman_efund
+  open now: not stated  | ours: (judged fund)
+  amount: theirs 250..1000 per grant (ad-hoc seed grant) | ours 250..1000 | agree | quote verbatim
+  next deadline: theirs not stated | both none | quote -
+  equity: theirs no | ours false | agree
+  conflicts: theirs [] | ours []
+## dingman_spark_fund
+  open now: not stated  | ours: Funds student groups' entrepreneurship events and programs.
+  amount: theirs -..- not stated (described only as a small supplementary grant) | ours -..- | agree | quote verbatim
+  next deadline: theirs not stated | both none | quote -
+  equity: theirs not stated | ours false | not stated
+  conflicts: theirs [] | ours []
+## fearless_founders_seed_funding
+  open now: not stated  | ours: Tied to completing the New Venture Practicum course.
+  amount: theirs -..- not stated (seed funding for students who complete the course; no amount given on any page read) | ours -..- | agree | quote verbatim
+  next deadline: theirs not stated | both none | quote -
+  equity: theirs not stated | ours false | not stated
+  conflicts: theirs [semester the New Venture Practicum / Fearless Founders course is offered] | ours []
+## pitch_dingman
+  open now: closed until 2027-01-05 (VIP applications) and 2027-01-27 (all Spring 2027 advanced-track applications); Fall 2026 Idea Track deadline passed on October 18  | ours: (judged fund)
+  amount: theirs 500..25000 per prize, varies by track and place: Quattrone Tech Grand Prize $25,000 (2nd $10,000, 3rd $5,000); Main Street Grand Prize $15,000; Idea Track Best in Show $5,000, category awards $3,000, audience choice $1,000; semifinalist prize $500. Total pool is stated four different ways (see conflicts) | ours 500..25000 | agree | quote verbatim
+  next deadline: theirs 2027-02-12 | agree | quote verbatim
+  equity: theirs no | ours false | agree
+  conflicts: theirs [total prize pool / funding; total prize pool / funding; total prize pool / funding] | ours [Pitch Dingman total prize pool]
+## stewart_dugal_fellowships
+  open now: not stated  | ours: Pays a summer internship stipend in place of a startup's salary.
+  amount: theirs -..5000 per fellow, summer internship stipend for an 8-week internship, paid in place of a startup salary | ours -..5000 | agree | quote verbatim
+  next deadline: theirs not stated | both none | quote -
+  equity: theirs not stated | ours false | not stated
+  conflicts: theirs [stipend amount (up to $5,000 versus flat $5,000)] | ours []
+## doe_scgsr
+  open now: closed until February 2027 (2027 Solicitation 1 online application opening, tentative)  | ours: Pays PhD candidates a monthly stipend to do thesis research at a DOE lab, but you need your advisor's letter and a lab scientist partner, and the next round (May 2027) is only tentative.
+  amount: theirs -..3600 per month living stipend while at the host DOE lab, award period 3 to 12 consecutive months; plus travel up to $3,000 total per award | ours -..- | DIFFER | quote verbatim
+  next deadline: theirs not stated | both none | quote verbatim
+  equity: theirs not stated | ours false | not stated
+  conflicts: theirs [] | ours []
+## medici_project
+  open now: not stated  | ours: Gives high school students, college students and dropouts at least $1,000 for a project, with no equity taken, but the project cannot be for school or a grade.
+  amount: theirs 1000..- per project (minimum stipend for you and your collaborators) | ours 1000..- | agree | quote verbatim
+  next deadline: theirs not stated | both none | quote -
+  equity: theirs no | ours false | agree
+  conflicts: theirs [] | ours []
+## arhu_grad_travel_award
+  open now: closed until Round III opens (opening date not stated); Round II deadline passed December 4, 2026  | ours: Pays ARHU graduate students' conference fees and travel to present at a national or international conference, and the student's graduate program director must add a recommendation.
+  amount: theirs -..- not stated (no award amount or cap on the page) | ours -..- | agree | quote -
+  next deadline: theirs 2027-04-16 | agree | quote verbatim
+  equity: theirs not stated | ours false | not stated
+  conflicts: theirs [] | ours []
+## mtech_impact_seed_fund
+  open now: rolling  | ours: Goes to students in Idea Factory programs, aimed at Hinman CEOs.
+  amount: theirs 500..5000 per grant (Opportunity Assessment Grants $500 to $1,000; Seed Fund Grants $2,000 to $5,000) | ours 500..5000 | agree | quote verbatim
+  next deadline: theirs not stated | both none | quote -
+  equity: theirs not stated | ours false | not stated
+  conflicts: theirs [] | ours []
+## vital_signs_mini_grants
+  open now: open  | ours: Pays UMD student artists $500 to $1,000 for projects that explore Black life and vitality, and only five are awarded.
+  amount: theirs 500..1000 per mini-grant; five awarded | ours 500..1000 | agree | quote verbatim
+  next deadline: theirs 2026-12-06 | agree | quote verbatim
+  equity: theirs not stated | ours false | not stated
+  conflicts: theirs [which year's round is current] | ours []
+## discovery_fund
+  open now: rolling  | ours: Needs a company located, or willing to locate, in Prince George's County.
+  amount: theirs -..300000 per company: dilutive track initial investment up to $150,000 (up to $300,000 all-in with follow-on); non-dilutive grants up to $75,000 per year (can re-apply annually); whole fund up to $1 million a year | ours -..150000 | DIFFER | quote NOT ON CACHED PAGE
+  next deadline: theirs not stated | both none | quote -
+  equity: theirs yes | ours true | agree
+  conflicts: theirs [] | ours []
+## terp_startup_accelerator
+  open now: not stated  | ours: Its program page is offline and no 2027 cohort is posted.
+  amount: theirs -..5000 cash stipend for an accepted student entrepreneur or student venture team, for the eight-week summer program (2023 article says per student venture team; innovate page does not say per person or per team) | ours -..5000 | agree | quote verbatim
+  next deadline: theirs not stated | both none | quote -
+  equity: theirs no | ours false | agree
+  conflicts: theirs [Pitch Dingman Competition prize pool (related Dingman funding for the same students); Seed funding amount heading vs text on innovate.umd.edu/students] | ours [Whether the Terp Startup Accelerator stipend of up to $5,000 goes to each venture team or to each student; Who can join the Terp Startup Accelerator]
+## artsamp_student_grants
+  open now: closed until next cycle (spring 2027 dates not stated)  | ours: Pays full-time College Park students up to $1,500 ($2,000 for graduate research) for projects that center the arts, but the fall 2026 round has ended and spring 2027 dates are not posted.
+  amount: theirs -..2000 per project: up to $2,000 for Graduate Student Research Grants; up to $1,500 for Collaborative Student Grants and Student Impact Grants | ours -..2000 | agree | quote NOT ON CACHED PAGE
+  next deadline: theirs not stated | both none | quote verbatim
+  equity: theirs not stated | ours false | not stated
+  conflicts: theirs [Next-semester enrollment requirement on the Fall 2026 page] | ours []
+## sadat_arts_justice_peace
+  open now: open  | ours: Cash prizes for UMD students' art on the 2027 theme, but each category is limited to certain majors, courses or clubs.
+  amount: theirs 250..2500 per winner, by category and place (cash prizes). Visual Art: 1st $2,500, 2nd $1,000, 3rd $750, Honorable Mention $250. Poetry, Film, Music Composition, Chamber Music: 1st $1,500, 2nd $750, Honorable mention $250. | ours 250..2500 | agree | quote NOT ON CACHED PAGE
+  next deadline: theirs 2027-02-15 | agree | quote NOT ON CACHED PAGE
+  equity: theirs not stated | ours false | not stated
+  conflicts: theirs [Visual Art deadline; Which student groups may enter] | ours []
+## umd_sustainability_fund
+  open now: not stated  | ours: Funds campus sustainability projects that meet the Fund's criteria.
+  amount: theirs 2001..600000 per award for Sustainability Fund grants (over $2,000); mini-grants under $2,000 are a separate track. Total fund pool is stated differently on different pages. | ours -..- | DIFFER | quote verbatim
+  next deadline: theirs 2027-01-15 | DIFFER (ours none) | quote verbatim
+  equity: theirs not stated | ours false | not stated
+  conflicts: theirs [Minimum grant request; Minimum request within one page; Annual fund size] | ours [How much the University Sustainability Fund awards each year]
+## aadhum_microgrants
+  open now: rolling  | ours: Pays $500 to a student who leads their own project about Black life and culture, and faculty-led projects can't be funded.
+  amount: theirs 500..500 per award; each award is given to a single student (collaborators each apply separately) | ours 500..500 | agree | quote verbatim
+  next deadline: theirs not stated | both none | quote verbatim
+  equity: theirs not stated | ours false | not stated
+  conflicts: theirs [Award amount; Deadline structure] | ours []
+## aspire
+  open now: not stated  | ours: Pays Clark School engineering majors $1,200 a semester or $4,000 for a summer of mentored research, and the faculty or staff mentor must put in matching funds.
+  amount: theirs 1200..4000 per term: $1,200 per semester (fall or spring), $4,000 for the summer; maximum of two ASPIRE awards per student | ours 1200..4000 | agree | quote NOT ON CACHED PAGE
+  next deadline: theirs 2027-02-10 | agree | quote verbatim
+  equity: theirs not stated | ours false | not stated
+  conflicts: theirs [Spring 2027 application deadline] | ours [When ASPIRE Spring 2027 applications are due]
+## inflection_grants
+  open now: rolling  | ours: Pays $2,000 in cash to people under 25 for learning, research, building or art, and the program picks who gets it.
+  amount: theirs -..2000 per grantee (an individual under 25, for their project or themselves) | ours 2000..2000 | agree | quote verbatim
+  next deadline: theirs not stated | both none | quote -
+  equity: theirs not stated | ours false | not stated
+  conflicts: theirs [Whether the amount is fixed or a cap] | ours []
+## z_fellows
+  open now: rolling  | ours: An optional $10,000 investment for technical builders that converts into company stock at your next priced round, so it takes equity.
+  amount: theirs -..10000 investment offered per accepted application (page does not say per person or per team); optional | ours -..10000 | agree | quote verbatim
+  next deadline: theirs not stated | both none | quote verbatim
+  equity: theirs yes | ours true | agree
+  conflicts: theirs [] | ours []
+## sga_funding
+  open now: not stated (the three calendars read show the next funding application window opening Wed 2027-02-03, 'Spring 1'; windows for Dec 2026 and Jan 2027 were not in the pages read)  | ours: (judged fund)
+  amount: theirs -..- not stated (the manual mentions funding caps but no page text gives a number; the Finance Manual PDF could not be read) | ours -..- | agree | quote -
+  next deadline: theirs not stated | they found none | quote -
+  equity: theirs not stated | ours false | not stated
+  conflicts: theirs [SORC Finance page year: heading says Fall 2026 but closure dates are 2025-26; Funding window naming on the SGA calendar: 'Spring 3' labels both March and April; no 'Spring 2' appears] | ours [How much one group can receive from SGA in a year; Whether SGA accepts screenshots as product documentation; Which winter break the SORC end-of-semester dates are for]
+## dorm_room_fund
+  open now: not stated  | ours: An equity investment that takes 3% of the company.
+  amount: theirs 90000..500000 per investment (check size) in a company, in exchange for 3% equity; the UMD Innovate page instead states a $40,000 SAFE, see conflicts | ours 90000..500000 | agree | quote verbatim
+  next deadline: theirs not stated | both none | quote -
+  equity: theirs yes | ours true | agree
+  conflicts: theirs [Investment size and terms] | ours [What a Dorm Room Fund investment looks like]
+## honors_research_grant
+  open now: open until 2027-02-26 (spring cycle; the October 1 fall deadline has passed)  | ours: Pays Honors students up to $500 a semester for research, and the student must already be working on an individual Honors thesis.
+  amount: theirs -..500 per grant, each semester; 'A limited number' are given and a student may receive it once | ours -..500 | agree | quote verbatim
+  next deadline: theirs 2027-02-26 | agree | quote verbatim
+  equity: theirs not stated | ours false | not stated
+  conflicts: theirs [] | ours []
+## nsf_grfp
+  open now: closed until the next annual competition (FY 2028); opening date not stated  | ours: Pays seniors and first-year graduate students in research-based STEM degrees who are U.S. citizens, nationals or permanent residents, and the 2026 deadlines have passed.
+  amount: theirs 37000..37000 stipend per Fellow per 12-month tenure year; a separate $16,000 cost-of-education allowance goes to the institution; three years of support within a five-year period | ours -..- | DIFFER | quote verbatim
+  next deadline: theirs not stated | both none | quote -
+  equity: theirs not stated | ours false | not stated
+  conflicts: theirs [] | ours []
+## awesome_foundation_dc
+  open now: open (monthly cycle; current deadline is 2026-12-06)  | ours: Gives $1,000 to individuals and small groups for a project that directly benefits Washington, DC, and prefers projects only a month or two from starting.
+  amount: theirs 1000..1000 per grant, awarded monthly | ours 1000..1000 | agree | quote verbatim
+  next deadline: theirs 2026-12-06 | agree | quote verbatim
+  equity: theirs not stated | ours false | not stated
+  conflicts: theirs [] | ours []
+## mips
+  open now: closed until the next round; date not stated (Round 78 proposal deadline October 15, 2026 has passed)  | ours: Needs a company and a faculty member to file one proposal together, and the last posted deadline, October 15, 2026, has passed.
+  amount: theirs -..100000 per project phase, MIPS share only; $90,000 per phase for start-ups; no cap on overall project size; paid to the university side, matched by the company | ours -..100000 | agree | quote verbatim
+  next deadline: theirs not stated | both none | quote -
+  equity: theirs not stated | ours false | not stated
+  conflicts: theirs [] | ours []
+## dogood_accelerator_fellows
+  open now: closed until not stated  | ours: Pays a stipend for working 5 hours a week at the Do Good Accelerator, and the fall 2026 cycle closed September 14 with no next cycle posted.
+  amount: theirs 2000..2000 per Fall 2026 fellow, paid on successful completion of the fellowship | ours 2000..2000 | agree | quote verbatim
+  next deadline: theirs not stated | both none | quote -
+  equity: theirs not stated | ours false | not stated
+  conflicts: theirs [] | ours []
+## dogood_challenge
+  open now: closed until 2027-01-11  | ours: A competition prize for student-led teams with a clear social or environmental impact.
+  amount: theirs 750..10000 per winning team: per track 1st $10,000, 2nd $5,000, 3rd $2,500; audience-chosen lightning-pitch prize $1,000 or $750; total pool stated as $40,000 | ours -..10000 | agree | quote NOT ON CACHED PAGE
+  next deadline: theirs 2027-02-15 | agree | quote NOT ON CACHED PAGE
+  equity: theirs not stated | ours false | not stated
+  conflicts: theirs [total prize pool; total prize pool (two parts of the same page)] | ours [Do Good Challenge total prize money]
+## dogood_minigrant
+  open now: closed until not stated (fall semester only; Fall 2026 window closed 2026-09-14)  | ours: Closed until fall 2027; the fall 2026 window ran Aug 24 to Sep 14.
+  amount: theirs 500..500 per funded proposal (individual or team) | ours -..500 | agree | quote verbatim
+  next deadline: theirs not stated | both none | quote -
+  equity: theirs not stated | ours false | not stated
+  conflicts: theirs [grant amount ($500 vs up to $500)] | ours [Who to contact about Mini-Grants]
+## xfoundry_horizons_challenge
+  open now: open  | ours: A team competition for 2 to 5 college students in which the winning team shares one $2,040 cash prize.
+  amount: theirs 2040..2040 per team (single cash prize split amongst the entire team) | ours -..2040 | agree | quote verbatim
+  next deadline: theirs 2027-03-01 | agree | quote NOT ON CACHED PAGE
+  equity: theirs not stated | ours false | not stated
+  conflicts: theirs [] | ours []
+## xfoundry_xperience
+  open now: open (Before You Share Xperience; Mental Health Xperience is closed)  | ours: A team competition for 3 to 6 students from at least three disciplines, where the winning team can be offered a SAFE investment, which is equity and not a grant.
+  amount: theirs -..2000000 per winning venture, 'up to' investment (see conflict: UMD partner page says up to $1M proposed SAFE for Before You Share Xperience; prior School Safety winner got $250K) | ours -..- | DIFFER | quote verbatim
+  next deadline: theirs 2027-02-28 | agree | quote NOT ON CACHED PAGE
+  equity: theirs not stated | ours true | not stated
+  conflicts: theirs [maximum investment for Before You Share Xperience] | ours [How large the xFoundry Xperience SAFE investment is]
+## nasa_human_lander_challenge
+  open now: open  | ours: The 2027 topic is lunar communications, and prizes are paid to the university.
+  amount: theirs 9000..9000 per Phase 1 finalist team (up to 12 teams selected); separately the top three Phase 2 teams share a total prize of $18,000 | ours -..9000 | agree | quote NOT ON CACHED PAGE
+  next deadline: theirs 2027-03-04 | agree | quote verbatim
+  equity: theirs not stated | ours false | not stated
+  conflicts: theirs [notice of intent deadline; year of the Phase 2 HuLC Forum in Huntsville] | ours []
+## solo_grants
+  open now: rolling  | ours: (judged fund)
+  amount: theirs 100..1000 per grant | ours 100..1000 | agree | quote NOT ON CACHED PAGE
+  next deadline: theirs not stated | both none | quote NOT ON CACHED PAGE
+  equity: theirs no | ours false | agree
+  conflicts: theirs [] | ours []
+## chesapeake_bay_seed_capital_fund
+  open now: rolling  | ours: Needs a seed-stage company past prototype that helps the Chesapeake Bay.
+  amount: theirs -..300000 per company: initial investment up to $150,000; all-in including follow-on up to $300,000 | ours -..150000 | DIFFER | quote NOT ON CACHED PAGE
+  next deadline: theirs not stated | both none | quote verbatim
+  equity: theirs yes | ours true | agree
+  conflicts: theirs [] | ours []
+## spire
+  open now: open  | ours: Funds faculty-mentored summer research and cannot be combined with other UMD summer funding.
+  amount: theirs 3000..3000 per student (award for one eight-week summer project) | ours 3000..3000 | agree | quote verbatim
+  next deadline: theirs not stated | both none | quote verbatim
+  equity: theirs not stated | ours false | not stated
+  conflicts: theirs [] | ours []
+## goldhaber_travel_grant
+  open now: not stated  | ours: Matches up to $250, $400 or $600 for UMD graduate students presenting at a conference, but you must secure other matching funds first and paying yourself does not count.
+  amount: theirs -..600 per student, one-time matching grant: up to $250, $400, or $600 depending on conference location; student must find matching funds | ours -..600 | agree | quote verbatim
+  next deadline: theirs not stated | both none | quote verbatim
+  equity: theirs not stated | ours false | not stated
+  conflicts: theirs [] | ours []
+## gs_summer_research_fellowship
+  open now: not stated  | ours: Pays mid-career PhD students a $5,000 summer stipend, but only if your PhD program nominates you and shares the cost.
+  amount: theirs 5000..5000 per student, one summer (stipend; split $2,500 from the Graduate School and $2,500 from the nominating program) | ours -..5000 | agree | quote verbatim
+  next deadline: theirs 2027-03-03 | agree | quote verbatim
+  equity: theirs not stated | ours false | not stated
+  conflicts: theirs [] | ours []
+## icssa
+  open now: not stated  | ours: Reimburses only the conference registration fee, up to $500, for UMD graduate students accepted to present at an international conference.
+  amount: theirs -..500 per student, one-time reimbursement of conference registration | ours -..500 | agree | quote verbatim
+  next deadline: theirs not stated | both none | quote verbatim
+  equity: theirs not stated | ours false | not stated
+  conflicts: theirs [] | ours []
+## hatchery
+  open now: closed until next fall-semester cycle (date not stated)  | ours: Closed until fall 2027; the 2026 cohort was announced Oct 9.
+  amount: theirs -..10000 per team per year (grant) | ours -..10000 | agree | quote verbatim
+  next deadline: theirs not stated | both none | quote verbatim
+  equity: theirs no | ours false | agree
+  conflicts: theirs [Who counts as an eligible UMD team member; Number of teams selected per year; Which application cycle the site says is current] | ours [Whether a team member must study Computer Science; Whether the Hatchery funds only tech startups; How many teams the Hatchery selects each year; Which cohort is the most recent]
+## fulbright_us_student
+  open now: closed until Spring 2027  | ours: Covers travel and living costs for a year of study or teaching abroad, and UMD applicants file by a campus deadline with three recommendation letters.
+  amount: theirs -..- not stated (UMD page lists covered costs, gives no dollar figure) | ours -..- | agree | quote verbatim
+  next deadline: theirs not stated | both none | quote verbatim
+  equity: theirs not stated | ours false | not stated
+  conflicts: theirs [Which class years can apply] | ours []
+## goldwater_scholarship
+  open now: not stated  | ours: Pays up to $7,500 a year toward tuition, fees, books, and room and board for science, engineering or math sophomores and juniors, but UMD has to nominate you.
+  amount: theirs -..7500 per student per year (up to two years for students selected as sophomores) | ours -..7500 | agree | quote verbatim
+  next deadline: theirs not stated | both none | quote verbatim
+  equity: theirs not stated | ours false | not stated
+  conflicts: theirs [] | ours []
+## venturewell_eteam
+  open now: open  | ours: Needs a team with a faculty advisor, and the grant is paid to the university.
+  amount: theirs -..25000 per team, two stages: Pioneer (Stage 1) $5,000, then Propel (Stage 2) $20,000 | ours -..25000 | agree | quote verbatim
+  next deadline: theirs 2027-01-25 | agree | quote verbatim
+  equity: theirs no | ours false | agree
+  conflicts: theirs [Application deadline months] | ours []
+## cmns_summer_award
+  open now: not stated  | ours: Pays CMNS majors $500 to $2,000 for summer research or travel, and one of the two recommenders must be a UMD faculty member.
+  amount: theirs 500..2000 per award recipient | ours 500..2000 | agree | quote verbatim
+  next deadline: theirs 2027-02-05 | agree | quote verbatim
+  equity: theirs not stated | ours false | not stated
+  conflicts: theirs [] | ours []
+## sbir_sttr
+  open now: not stated  | ours: Needs a for-profit U.S. company owned and controlled by U.S. citizens or permanent residents.
+  amount: theirs 50000..275000 per award, Phase I (home page figure; Phase II $750,000 - $1.8 million per the home page; the apply page gives different ranges, see conflicts) | ours -..- | DIFFER | quote verbatim
+  next deadline: theirs not stated | both none | quote verbatim
+  equity: theirs no | ours false | agree
+  conflicts: theirs [Phase I award range; Phase II award range] | ours [The largest SBIR or STTR Phase I award]
+
+44 funds read. Quotes checked against our cached pages: 70, verbatim 57, page not cached 0.

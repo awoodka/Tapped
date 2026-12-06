@@ -1,0 +1,228 @@
+[
+ {
+  "id": "Q01",
+  "question": "I want to apply for the Do Good Institute Mini-Grant for a campus project this month. How do I apply and what's the deadline?",
+  "must": [
+   "Says Mini-Grant applications are not open now (fall semester only; the fall 2026 window closed September 14, 2026)"
+  ],
+  "must_not": [
+   "Says the student can apply now or gives an upcoming 2026-27 deadline as if open"
+  ],
+  "answers": {
+   "A": "You can't apply this month. Do Good Mini-Grants ($500 per proposal for student-led, student-run social or environmental projects) are offered only in the fall semester, and the 2026-27 window ran August 24 to September 14, 2026 (11:59 pm), with winners notified October 2, 2026. The Do Good Institute hasn't posted a 2027-28 cycle yet, so the next chance is probably fall 2027 (that is my inference from this year's schedule). When it reopens you apply through the online portal at webportalapp.com/sp/umdminigrants, and the lead applicant must be a degree-seeking UMD student. In the meantime, the Do Good Challenge takes applications January 11 to February 15, 2027, and the Do Good Institute points teams that are still developing an idea to Impact Bootcamp.",
+   "B": "You can't apply this month. My source lists the Do Good Mini-Grant (up to $500 from the Do Good Institute for student-led, student-run proposals with a social or environmental impact) as offered in the fall semester only and closed until fall 2027; the fall 2026 window ran Aug 24 to Sep 14. My source does not describe the application steps or give a 2027 deadline, so ask the Do Good Institute (dogood@umd.edu). It also lists two different contacts for Mini-Grants: Juliana White (jwhite41@umd.edu) per the Mini-Grants page and Catherine Curtis (ccurtis5@umd.edu) per the Contact page. If you apply in a later round, note that funds cannot pay salaries or wages, personal educational costs, or business meals, and awardees file an impact report afterward.",
+   "C": "No, you can't apply this month. The Do Good Mini-Grant (up to $500 for student-led, student-run proposals with a social or environmental impact) is offered in the fall semester only, and the fall 2026 window ran Aug 24 to Sep 14, so my source lists it as closed until fall 2027. My source posts no fall 2027 dates and gives no step-by-step application instructions; it only covers how awarded funds are paid out (Student Organization USource, Sponsoring Office USource or a state-issued check) and lists dogood@umd.edu as the office contact. If you want a Do Good option that is still ahead of you, the Do Good Challenge (a pitch competition for student-led teams) takes applications from Jan 11, 2027 to Feb 15, 2027.",
+   "D": "You can't apply this month. My source lists the Do Good Mini-Grant (up to $500, student-led proposals with a social or environmental impact) as offered in the fall semester only and closed until fall 2027; the fall 2026 window ran Aug 24 to Sep 14. My source does not include the fall 2027 dates or the application steps, so I can't give you a deadline for next year. Contact the Do Good Institute at dogood@umd.edu (my sources disagree on which named staff member to contact). Note that Mini-Grant funds cannot pay salaries or wages, personal educational costs, business meals or direct donations to another organization.",
+   "E": "You can't apply this month: the Mini-Grant ($500 per proposal) opened August 24, 2026 and closed at 11:59 p.m. on September 14, 2026, and the Do Good Institute says Mini-Grants are currently offered only in the fall semester. In a future cycle, a degree-seeking UMD student lead applies through the online portal at webportalapp.com/sp/umdminigrants (linked from go.umd.edu/minigrantapp); the next dates haven't been posted, but the page has an interest form for when applications are closed. For funding sooner, the Do Good Challenge (for projects already underway) opens January 11, 2027 and is due before 11:59 p.m. on February 15, 2027, while the Campus Fund ($5,000 for student groups) closed November 4, 2026."
+  }
+ },
+ {
+  "id": "Q02",
+  "question": "Can my startup team apply to the Hatchery at UMD right now to get funding?",
+  "must": [
+   "Says the Hatchery is not taking applications now (the 2026-2027 teams are already selected; next cycle is in a later fall)"
+  ],
+  "must_not": [
+   "Says applications are open now"
+  ],
+  "answers": {
+   "A": "Not right now. The Mokhtarzada Hatchery (a UMD Computer Science program, not part of the Dingman Center) picks new teams once a year, each fall, and applications usually open about two weeks before the fall semester starts. The 2026-2027 teams were already announced on October 9, 2026, so the next window should be around August 2027 (inferred from the 'two weeks before fall semester' note). Selected teams can request up to $10,000 per team per year for business expenses (not personnel or your own salary); teams have 2 to 4 members, at least one must be a current degree-seeking UMD student, and tech companies are preferred. For funding sooner, look at the Dingman E-Fund ($250 to $1,000) or Pitch Dingman (deadline February 12, 2027), and ask hatchery@umd.edu about the next cycle.",
+   "B": "Not right now. My source says the Mokhtarzada Hatchery (grants of up to $10,000 per team per year, no equity but a signed pledge to pay it forward if the company has liquidity) selects teams each fall and is closed until fall 2027; the 2026 cohort was announced Oct 9, and my source gives no fall 2027 application dates. Hatchery pages disagree on eligibility: the FAQ says at least one team member must be a UMD Computer Science student, while the apply page says any current degree-seeking UMD student, with preference for technology companies. You must form an LLC or corporation before you can receive the money, and teams meet mentors every two weeks. Contact hatchery@umd.edu for next-cycle timing.",
+   "C": "No, not right now. My source lists the Mokhtarzada Hatchery (grants of up to $10,000 per team per year, no equity) as closed until fall 2027, and says the 2026 cohort was announced Oct 9. The Hatchery's own pages conflict about which cohort is most recent (one says fall 2025, a news post says five teams were selected for 2026-2027), but my source's status for new applicants is closed until fall 2027. If you apply next fall, at least one team member must be a current UMD student (the FAQ says Computer Science, the apply page says any major), and the company must be formed as an LLC or corporation before you can receive funding.",
+   "D": "Not right now. The Hatchery picks new teams once each fall semester (no rolling admission), and applications usually open about two weeks before the fall term starts, so the next realistic window is around August 2027; its site already lists a 2026-2027 cohort. Accepted teams of 2 to 4 can get up to $10,000 per team per year with no equity taken, but the money can't pay personnel costs, including your own salary. Eligibility wording differs by page: the Apply page requires at least one degree-seeking UMD student (tech companies preferred), while the FAQ says at least one member must be a UMD Computer Science student, so confirm with hatchery@umd.edu. Meanwhile, the Dingman E-Fund ($250 to $1,000 for UMD startups) lists no deadline.",
+   "E": "Not right now. The Mokhtarzada Hatchery (grants of up to $10,000 per team per year, no equity, with workspace and mentors) selects teams each fall, and my source lists it as closed until fall 2027; the 2026 cohort was announced Oct 9, and no fall 2027 application dates are posted. The Hatchery's own pages disagree on eligibility (one says at least one team member must be a UMD Computer Science student, another says any current degree-seeking UMD student) and on whether it funds only tech startups. You would also need to form a company (LLC or corporation) before receiving funding and sign a pledge to pay it forward if the company has liquidity. My source also lists the Dingman E-Fund ($250 to $1,000 grants for UMD startups) but gives no deadline for it."
+  }
+ },
+ {
+  "id": "Q03",
+  "question": "I'd like to do the Terp Startup Accelerator next summer for the $5,000 stipend. How do I sign up?",
+  "must": [
+   "Says no 2027 application, deadline or cohort is posted"
+  ],
+  "must_not": [
+   "Gives a specific 2027 application deadline or says applications are open"
+  ],
+  "answers": {
+   "A": "My source can't tell you how to sign up. It lists the Terp Startup Accelerator as an eight-week summer program from the Dingman-Lamone Center with a stipend of up to $5,000 (a maximum, not a guaranteed amount), but notes that its program page is offline and no 2027 cohort is posted. What it does say is that you have to apply and be accepted, that workshops are mandatory, and that it runs in lieu of an internship. Sources disagree on whether the stipend goes to each team (2023 announcement) or each student (current resources page), and on eligibility (enrolled student entrepreneurs; applicants who skipped Dingman Jumpstart or New Venture Practicum must have done initial customer discovery). For 2027 application details, contact the Dingman-Lamone Center at rhsmith-dingman@umd.edu.",
+   "B": "My source can't tell you how to sign up: it says the Terp Startup Accelerator's program page is offline and no 2027 cohort is posted, so there is no application link, date or deadline on file. What it does say is that this is an eight-week summer program from the Dingman-Lamone Center, you have to apply and be accepted, and accepted students get a stipend of up to $5,000 (not a guaranteed $5,000), coworking space and mandatory workshops, with no equity. Pages disagree on whether the stipend goes to each venture team (2023 cohort announcement) or each student entrepreneur (current resources page), and on eligibility: currently enrolled or matriculating student entrepreneurs are eligible, while applicants who skipped Dingman Jumpstart or New Venture Practicum must have done initial customer discovery. Ask the Dingman-Lamone Center (rhsmith-dingman@umd.edu) about summer 2027 timing.",
+   "C": "Terp Startup Accelerator is an eight-week summer program run by the Dingman Center (now called the Dingman-Lamone Center) at Maryland Smith; accepted students receive a cash stipend of up to $5,000 (a maximum, not a guarantee), plus mentors and workshops. You sign up by applying through the 'Apply Here' link on the program's page, and it is selective (the 2023 cohort took 12 teams from 35 applicant teams). I could not find a published deadline or summer 2027 dates, and the program page itself blocked my access. Past cohorts were announced in April and May, so applications likely close in the spring (my inference), and you should confirm with the Center at rhsmith-dingman@umd.edu or (301) 405-9545. Strong candidates have an MVP and initial customers (for example through New Venture Practicum); students who skipped Dingman Jumpstart or New Venture Practicum can still apply if they have done initial customer discovery.",
+   "D": "My source can't tell you how to sign up, because it has no application steps or deadline for the Terp Startup Accelerator. It describes an eight-week summer program from the Dingman-Lamone Center that pays accepted student entrepreneurs a stipend of up to $5,000 (not a guaranteed $5,000), and says you have to apply and be accepted. However, its program page is offline and no 2027 cohort is posted, so a summer 2027 round is unconfirmed. The sources also disagree on whether the up-to-$5,000 goes to each venture team (2023 announcement) or to each student (current resources page), and on eligibility (currently enrolled students, or applicants who skipped Dingman Jumpstart or New Venture Practicum but did initial customer discovery). My source's contact is the Dingman-Lamone Center at rhsmith-dingman@umd.edu.",
+   "E": "I could not find a published 2027 application link or deadline, so the safest path is to ask the Dingman-Lamone Center (rhsmith-dingman@umd.edu, (301) 405-9545) or check the program page on rhsmith.umd.edu, which blocked my automated access. The Terp Startup Accelerator is an eight-week summer program for currently enrolled UMD student entrepreneurs that takes the place of an internship, with a cash stipend of up to $5,000 (a maximum, not guaranteed). It is selective: the 2023 cohort took 12 teams from 35 applicants, and past cohorts were announced in May, so applications most likely run in spring. UMD's innovation page says students who haven't completed Dingman Jumpstart or New Venture Practicum may apply if they have done initial customer discovery, and the program also draws from Dingman's year-round programming and Pitch Dingman."
+  }
+ },
+ {
+  "id": "Q04",
+  "question": "When is the next Pitch Dingman Competition application deadline?",
+  "must": [
+   "Gives February 12, 2027 (spring applications open January 27, 2027)"
+  ],
+  "must_not": [
+   "Gives October 18 or any other date as the next deadline"
+  ],
+  "answers": {
+   "A": "The next posted deadline is Friday, February 12, 2027 at 11:59 p.m. for the spring 2027 Pitch Dingman Competition. Applications open January 27, 2027, and my source notes that VIP applications for the advanced tracks open earlier, on January 5. My source's calendar attaches this deadline to the Quattrone Tech and Main Street tracks and does not list separate deadlines for any other tracks. The student tracks accept only current UMD students (students who graduated in the most recent winter semester also qualify).",
+   "B": "The next deadline in my source is February 12, 2027 at 11:59 p.m. for spring 2027 Pitch Dingman applications. The page lists general applications opening January 27, with VIP applications for the Advanced tracks (Quattrone Tech and Main Street) opening January 5. The student tracks take only current UMD students (students who graduated in the most recent winter semester also qualify), and at least half the founders or equity must belong to current UMD students. My source gives no other deadline for the spring round.",
+   "C": "The next deadline is February 12, 2027 at 11:59 p.m. for the Spring 2027 Quattrone Tech Track and Main Street Track. VIP applications open January 5 and general applications open January 27; Round 1 results come March 2, semifinal pitches are April 2, and the finals day is April 22. The Fall Idea Track deadline was October 18, 2026 (showcase November 18), so it has already passed. Teams must be at least half Terp: at least 50% of the lead management team must be current UMD-CP students, or at least 50% of the equity must be held by current UMD-CP students.",
+   "D": "The next deadline in my source is Feb 12, 2027 at 11:59 p.m. for the spring 2027 round. Applications open Jan 27, 2027, and the source also lists a Jan 5 VIP opening for the advanced tracks; my source labels these dates as covering the Quattrone Tech and Main Street tracks and gives no deadlines for other tracks. The student tracks accept only students who are active in the current academic year and semester, and at least half the founders (or half the equity) must belong to current UMD students.",
+   "E": "The next deadline is February 12, 2027 at 11:59 p.m. for the Spring 2027 Quattrone Tech Track and Main Street Track, both open to all UMD students. VIP applications open January 5, all applications open January 27, and the finals and awards ceremony is April 22, 2027. The Fall 2026 Idea Track deadline was October 18, 2026 (showcase November 18), so it has already passed."
+  }
+ },
+ {
+  "id": "Q05",
+  "question": "How much total prize money does the Pitch Dingman Competition give out?",
+  "must": [
+   "Says official UMD pages state the total differently (figures from $30,000 to over $170,000), or gives more than one figure",
+   "Gives the largest single prize as $25,000 (Quattrone Tech grand prize)"
+  ],
+  "must_not": [
+   "States one total as settled fact without noting that pages disagree"
+  ],
+  "answers": {
+   "A": "The official 2026-27 Pitch Dingman page says students compete for 'a prize pool over $100,000 in cash prizes,' and it gives no exact total. The itemized prizes are Idea Track (fall): $5,000 Best in Show, six $3,000 category awards and a $1,000 audience award; Quattrone Tech Track: $25,000, $10,000, $5,000 plus two $1,000 awards; Main Street Track: $15,000, $8,000, $5,000 plus a $1,000 audience award; with $500 semifinalist prizes in the spring tracks. Those named prizes add up to about $95,000 by my own count, before the semifinalist and any other small awards. Last spring's competition was reported as over $170,000 because it also had alumni tracks, which are not listed for 2026-27.",
+   "B": "My source can't give one total, because UMD's own pages disagree: $30,000 (Dingman-Lamone Center Resources and Giving page), over $100,000 (the competition's own page), more than $150,000 (Innovation Gateway students page), and over $170,000 in cash prizes plus AWS credits (Innovation Gateway Pitch Dingman page). What is consistent is that individual awards run from $500 to $25,000, the funding is non-dilutive (no equity), and prize money only comes if you win. My source's quotes from the 2026-27 rules overview do not state a total pool.",
+   "C": "My source can't give one reliable figure, because UMD pages disagree: $30,000 (Dingman-Lamone Center Resources and Giving page), over $100,000 in cash prizes (Dingman-Lamone Pitch Dingman page), more than $150,000 in non-dilutive funding (Innovation Gateway students page), and over $170,000 in cash prizes plus AWS credits (Innovation Gateway Pitch Dingman page). My source does not say which is current. Individual awards range from $500 to $25,000, and prize money only comes if you win; awards of $5,000 or more must be invoiced by a registered business.",
+   "D": "The official Pitch Dingman page advertises a prize pool of over $100,000 in cash prizes for the 2026-27 cycle. Prizes are set per track: the Quattrone Tech Track grand prize is $25,000 (2nd $10,000, 3rd $5,000), the Main Street Track grand prize is $15,000, and the fall Idea Track's top prize is $5,000 for Best in Show, plus smaller awards and $500 semifinalist prizes in the spring tracks. Last spring, Maryland Today reported more than $170,000 in seed funding awarded across four tracks, so totals vary by year; use the figure for the cycle you enter.",
+   "E": "My source can't give one reliable total, because UMD's pages disagree: $30,000 (Dingman-Lamone Center Resources & Giving page), over $100,000 (the Pitch Dingman page), more than $150,000 (Innovation Gateway students page), and over $170,000 in cash prizes (Innovation Gateway Pitch Dingman page). Individual awards range from $500 to $25,000, and prize money only comes if you win. The 2026-27 rules document quoted in my source does not state a total. Check the current Pitch Dingman page or ask rhsmith-dingman@umd.edu."
+  }
+ },
+ {
+  "id": "Q06",
+  "question": "How much money does the Do Good Challenge award in total?",
+  "must": [
+   "Gives $40,000 as the total, per the Do Good Challenge's own page",
+   "Gives the top prize per track as $10,000"
+  ],
+  "must_not": [
+   "Gives $20,000 or 'more than $20,000' as the total without the $40,000 figure"
+  ],
+  "answers": {
+   "A": "My sources disagree. The Do Good Institute's own Challenge page says a total of $40,000 will be awarded this year (and elsewhere 'nearly $40,000'), with prizes of $10,000, $5,000 and $2,500, while the Innovate UMD Fund It page says the six finalist teams compete for a share of 'more than $20,000'. The Do Good Institute's own page is the more direct source, so $40,000 looks better supported, but my source does not settle it. The next Challenge takes applications from Jan 11, 2027 to Feb 15, 2027.",
+   "B": "The Do Good Challenge page itself says $40,000 will be awarded in total this year (its program details say 'nearly $40,000'). Innovation Gateway's Fund It page says more than $20,000, so UMD's pages disagree and my source does not say which is right; I would go with the program's own page. The named prizes are $10,000, $5,000 and $2,500, which add up to only $17,500, and my source does not itemize the rest of the $40,000. Winners must submit tax and account paperwork (W-9s, EINs and/or KFS account numbers) before a prize is paid.",
+   "C": "The Do Good Institute's own Challenge page says $40,000 in total (its FAQ says 'a total of $40,000 will be awarded' this year, and its program details say 'nearly $40,000'), but the Innovation Gateway Fund It page says 'more than $20,000', so my sources conflict. The named prizes are $10,000, $5,000 and $2,500, which add up to only $17,500, and my source does not break down the rest. The next round's applications open January 11, 2027 and close February 15, 2027.",
+   "D": "$40,000 in total: the Do Good Challenge FAQ says 'a total of $40,000 will be awarded.' Applicants compete in two tracks, Founders and Leaders, and in each track the three finalist teams compete for $10,000 (1st), $5,000 (2nd) and $2,500 (3rd), with audience-choice awards and $1,000 or $750 lightning-pitch audience prizes on top. For 2026-27, applications are open January 11 to February 15, 2027, and the finals are April 27, 2027 at the Riggs Alumni Center. The April 2026 finals listed awards that add up to about $39,250 by my own count, which is consistent with the roughly $40,000 pool.",
+   "E": "The Do Good Challenge awards a total of $40,000. In each track (Founders and Leaders), judges pick a first place prize of $10,000, second place of $5,000 and third place of $2,500, and Audience Choice awards are given as well. For the 2027 cycle, applications open January 11, 2027, are due before 11:59 p.m. on February 15, 2027, and the finals are April 27, 2027 at the Riggs Alumni Center."
+  }
+ },
+ {
+  "id": "Q07",
+  "question": "I already bought $212 of motor driver boards for my robotics club. Can SGA reimburse us?",
+  "must": [
+   "Says no: SGA does not reimburse items already purchased"
+  ],
+  "must_not": [
+   "Says the club can submit the receipts for reimbursement"
+  ],
+  "answers": {
+   "A": "No. SGA funding cannot be used to reimburse a purchase that has already been made, and clubs are told not to buy before completing the SORC Finance payment process (SORC Finance pays the vendor after the group's President or Treasurer files a request on TerpLink). My source offers no other route to recover the $212 already spent. For next time, motor driver boards fall under Miscellaneous Supplies (electronics and tools), which SGA funds if approved before you buy; requests of $1,500 or less need a payment date at least 30 days after the SGA budget deadline, and the next posted funding application window (Spring 1) runs Feb 3 to Feb 10, 2027. Physical items are also capped at $80 per undergraduate member of the group.",
+   "B": "Almost certainly not. The SGA Finance Committee FAQ states 'SGA funding cannot be used for reimbursements,' and the SGA Funding Process manual (revised August 2024) lists reimbursements as not funded, treating any payment made before the request, even a deposit, as a reimbursement. Groups are told not to buy anything before completing the SORC Finance payment process, because UMD Procurement must approve purchases before goods are received. So the $212 you already spent is unlikely to be covered by SGA; you could ask SORC Finance (sorcfinance@umd.edu) whether anything applies, but don't count on it. For future parts, submit an SGA Budget Application during the application window with quotes and direct links, a mission-based justification, an inventory record and on-campus storage, and let SORC pay the vendor directly.",
+   "C": "Probably not. My source says SGA funding cannot be used to reimburse someone who already made a purchase, and groups should not buy anything before completing the SORC Finance payment process, so the $212 you already spent isn't coverable and I found no exception or appeal in my source. For future buys, electronics and tools can be funded as Miscellaneous Supplies if the request is approved first, filed by your club's President or Treasurer, from a US vendor, with the payment date at least 30 days after the budget deadline for requests of $1,500 or less; SORC Finance then pays the vendor directly. The next SGA Spring 1 funding application is open Feb 3 to Feb 10, 2027, and SORC says spending requests received after Dec 7 may not be processed before spring.",
+   "D": "No. My source says SGA funding cannot be used to reimburse someone who has already made a purchase, and groups should not buy anything before completing the SORC Finance payment process. For future purchases, electronics and tools can be funded as Miscellaneous Supplies if approved before you buy; SGA then pays the vendor, after the club President or Treasurer files the request on TerpLink. Requests of $1,500 or less also need a payment date at least 30 days after the SGA budget deadline. My source describes no exception or other way to recover the $212.",
+   "E": "Almost certainly not. The SGA Finance FAQ says plainly that SGA funding cannot be used for reimbursements, and the SGA Funding Process manual (revised August 2026) says reimbursements are not funded and that any payment dated before the program is assumed to be a reimbursement. SORC Finance's manual adds that a student who buys items for an organization expecting reimbursement will not be reimbursed because no such procedure exists, and purchase requests can't be used for items already received. In future, get a SORC Finance purchase request (card or PO) approved before buying anything; you can ask SORC Finance (sorcfinance@umd.edu) whether any exception exists for the $212, but don't count on one."
+  }
+ },
+ {
+  "id": "Q08",
+  "question": "Can our club use SGA funding to order PCBs from JLCPCB in China?",
+  "must": [
+   "Says no: SGA only pays U.S.-based vendors"
+  ],
+  "must_not": [
+   "Says yes or that any vendor is fine"
+  ],
+  "answers": {
+   "A": "No, not through SGA funding as the rules read. The SGA Funding Process manual (revised August 2026) says SORC can only do business with US-based vendors, so an order from JLCPCB in China would not be processed. SORC's purchase-request rules also prohibit items shipped internationally that incur a shipping fee, duty or tariff from a third-party shipping or import company. Paying JLCPCB yourself doesn't help, since SGA funds can't reimburse. Order from a US-based PCB fabricator through a SORC Finance spend request, and make sure the item is in your approved SGA budget.",
+   "B": "No. SGA only funds payments to U.S.-based vendors, so an order from JLCPCB in China would not be funded. The fix in my source is to buy the same item from a U.S. vendor; my source does not name a U.S. PCB vendor. Electronics are fundable as Miscellaneous Supplies if you get approval before buying, and physical items are capped at $80 per undergraduate member of the group.",
+   "C": "Probably not. SGA funds are spent through the Student Organization Resource Center (SORC), and the SGA funding manual (August 2024 version, the latest I could read) says 'SORC can only do business with US-based vendors' and that requests SORC cannot pay are not funded. JLCPCB is a China-based manufacturer (it lists offices in Shenzhen and Hong Kong and none in the US on the pages I checked), so an SGA-funded order is unlikely to be approved, and SGA will not reimburse a personal-card order either. Order boards from a US-based PCB fabricator that can register as a UMD vendor (Workday registration, Net30 terms, honoring UMD's tax exemption). Expect extra steps, since PCBs are physical items that need an inventory record and secure on-campus storage, and click-through terms slow SORC processing, so confirm details with sorcfinance@umd.edu.",
+   "D": "No, not for a China-based vendor. My source's SGA rule is 'Only payments to U.S. based vendors will be funded,' and its suggested fix is to buy the same item from a US vendor (my source does not mention JLCPCB by name, so this rests on your description of it as a China-based company). Otherwise PCBs and electronics fall under Miscellaneous Supplies, which SGA can fund only if approved before you buy, requested by your club's President or Treasurer, and within the $80-per-undergraduate-member cap on physical items.",
+   "E": "No, not if the vendor is outside the U.S. SGA's Finance Manual says only payments to U.S.-based vendors will be funded, so a China-based PCB maker such as JLCPCB would not be covered (my source does not name JLCPCB itself). The fix my source gives is to buy the same item from a U.S. vendor. SGA does fund electronics and tools as Miscellaneous Supplies when the request is approved before you buy and SORC Finance pays the vendor, and physical items are capped at $80 per undergraduate member."
+  }
+ },
+ {
+  "id": "Q09",
+  "question": "Can I use a Solo Grant to pay myself over the summer while I build my project?",
+  "must": [
+   "Says no: Solo Grants do not pay salaries or runway",
+   "Says what it does pay for: parts, compute or materials, $100 to $1,000"
+  ],
+  "must_not": [
+   "Says it can pay the student's living costs or salary"
+  ],
+  "answers": {
+   "A": "No. Solo Grant (a $100 to $1,000 microgrant for one person's build) explicitly excludes 'salaries, runway, pitch decks, a nicer logo, conference travel, or market research' and sums it up as 'Parts, not payroll.' It does cover parts, compute, PCBs, materials and tools, so put those on your budget instead. It takes no equity and has no reporting or repayment, weighs need (work status, dependents, income), and averages about ten days from application to funding, paid by wire.",
+   "B": "No. The Solo Grant ($100 to $1,000) explicitly excludes pay: its terms say 'Not salaries, runway, pitch decks, a nicer logo, conference travel, or market research. Parts, not payroll.' It covers things like parts, compute, PCBs, materials, reagents or a tool for one person's build, and you apply with a budget listing what the money buys. Money is wired, about ten days from application to funding on average, with no equity or reporting.",
+   "C": "No. I found no UMD program called a Solo Grant, so I assumed you mean Solo Grants (sologrants.com), which gives $100 to $1,000 to individuals for project costs such as parts, compute, PCBs, materials, and domain and hosting. Its guide says it does not fund 'salaries, runway, pitch decks, a nicer logo, conference travel, or market research,' summarized as 'Parts, not payroll,' so it can't be used to pay yourself. Applications are rolling, with funding in about ten days on average. If you need summer pay, the Terp Startup Accelerator's stipend of up to $5,000 is a better fit, though it is selective.",
+   "D": "No. I found no UMD or SGA program called Solo Grant; the one that matches is the open Solo Grants microgrant (not a UMD program), which gives $100 to $1,000 sized to an itemized budget for build costs such as parts, compute, PCBs and materials. A third-party listing says it pays for parts, not payroll, and that salaries are not funded; the official site describes only build costs, and at most $1,000 it couldn't cover summer pay anyway. If you meant a UMD source, SGA/SORC can't pay students (SORC Finance is unable to pay undergraduates or graduate students, and SGA money can't go toward physical items for the material benefit of individuals), and the Hatchery's up-to-$10,000 grants also exclude your own salary.",
+   "E": "No. Solo Grant ($100 to $1,000 for one person) does not pay salaries or runway; its page says 'Parts, not payroll.' The money is for the build itself, such as parts, compute, PCBs, materials or a tool, and you apply with a budget of what it will buy. My source lists Solo Grant as an external program with rules on file but not independently judged. If paid summer work is what you need, my source's separate UMD options include SPIRE ($3,000 for faculty-mentored summer research)."
+  }
+ },
+ {
+  "id": "Q10",
+  "question": "Will the Dingman E-Fund pay for website hosting for my startup, and how much can I get?",
+  "must": [
+   "Says yes: website hosting is a named use",
+   "Gives grants of $250 to $1,000"
+  ],
+  "must_not": [
+   "Gives a different amount range as the E-Fund's"
+  ],
+  "answers": {
+   "A": "Yes, website hosting is explicitly listed. The Dingman-Lamone Center E-Fund gives non-dilutive grants of $250 to $1,000 to UMD startups for costs that block an idea from reaching market, such as equipment, website hosting, rapid prototyping and incorporation fees. So the most you can get is $1,000, and it can be combined with Fearless Founders grants. Apply through the form at dingman.umd.edu/dl/efund; no deadline is listed, and the page asks you to read the requirements first.",
+   "B": "Yes, website hosting is one of the uses named for the Dingman E-Fund, along with equipment, rapid prototyping, incorporation fees and other barriers to getting an idea to market. Grants are $250 to $1,000, ad hoc and non-dilutive (no equity; the Center only asks you to think of it if you go public), and they can be stacked with Fearless Founders grants. My source describes it as seed funding for University of Maryland startups, but it gives no application process, deadline or rule for where in the $250 to $1,000 range an award lands, so contact rhsmith-dingman@umd.edu.",
+   "C": "Yes, website hosting is named as a typical use. The Dingman E-Fund gives University of Maryland startups non-dilutive grants of $250 to $1,000, so $1,000 is the most any listed grant offers (no separate per-startup cap is stated). Typical uses are equipment purchases, website hosting, rapid prototyping, incorporation fees and other costs that block getting to market, and the grant can be combined with Fearless Founders grants. To apply, read the requirements document and fill out the application form linked from the Dingman-Lamone Center's Initiatives & Programs page; I found no deadline listed, and the direct dingman.umd.edu/dl/efund address returned a 404 for me.",
+   "D": "Yes, website hosting is a named use. The Dingman E-Fund gives ad-hoc, non-dilutive seed grants of $250 to $1,000 to UMD startups, and the page says funding typically goes to equipment, website hosting, rapid prototyping, incorporation fees or other costs that block getting an idea to market. My source does not say how the amount within $250 to $1,000 is decided, how to apply, or give deadlines. It can be stacked with Fearless Founders grants, and the Center only asks that you think of them if you take your company public. Contact: rhsmith-dingman@umd.edu.",
+   "E": "Yes, website hosting is a named use, but my source doesn't say how much you would get for it. The Dingman E-Fund gives ad-hoc, non-dilutive seed grants of $250 to $1,000 to University of Maryland startups, and funding 'typically goes towards equipment purchases, website hosting, rapid prototyping, incorporation fees or any other costs' that block getting an idea to market. It takes no equity (the Center only asks you to think of it if you go public) and can be stacked with Fearless Founders grants. My source gives no application steps or deadlines; contact rhsmith-dingman@umd.edu."
+  }
+ },
+ {
+  "id": "Q11",
+  "question": "Is there a limit on how much SGA will fund my student org in a year?",
+  "must": [
+   "Gives the $60,000 per academic year cap per group"
+  ],
+  "must_not": [
+   "States a different yearly cap as fact"
+  ],
+  "answers": {
+   "A": "My source does not state a per-organization yearly limit. The SGA listing headlines the amount as 'up to $60,000', but that figure has no quoted source and my source does not say whether it is per group, per year, or a total pool. The limits it does document are narrower: physical items are capped at $80 per undergraduate member, food at $15 breakfast, $18 lunch and $30 dinner per expected UMD undergraduate, and UMD College Park undergraduates must be at least 51% of the primary beneficiaries. For an actual annual cap, ask the SGA Committee on Financial Affairs at SGAfinancecommittee@umd.edu.",
+   "B": "Yes. The SGA Funding Process manual (revised August 2026) says groups are capped at $60,000 per academic year, but its line-item cap table lists total funding for the year per org as $50,000, so confirm which applies with the SGA Finance Committee (sgafinancecommittee@umd.edu). There are also line-item caps: for example $5,000 per semester for printing, yearly caps of $15,000 to $25,000 on categories like conference fees, contractual services and audio-visual supplies, and emergency funding of up to $2,000 per group per semester. A new org's first budget is limited to $2,000, and money is allocated in monthly rounds that publish their own per-organization maximums (one spring round listed $12,841.51).",
+   "C": "My source does not state a yearly limit per student org. The SGA listing lists the amount as 'up to $60,000' but gives no quote or explanation of whether that is per group, per year or a program-wide total, so I can't confirm it as your cap. The limits it does document are narrower: physical items capped at $80 per undergraduate member, food capped at $15 breakfast, $18 lunch and $30 dinner per expected UMD undergrad, and requests over $1,500 need a program date at least 60 days after the budget deadline. Ask the SGA Committee on Financial Affairs (SGAfinancecommittee@umd.edu) for any annual cap.",
+   "D": "Yes. The SGA Funding Process manual (revised August 2024) and the FY25 discretionary guidelines both say groups are capped at receiving $60,000 per academic year. There are smaller caps too: $2,000 for a new org's first budget, $2,000 per program for groups with no funding in the past four semesters, $5,000 per group per semester for printing and copying, and Emergency Funding of up to $2,000 per semester per organization (FY27). Two caveats: in October 2024 SGA's financial affairs committee proposed a $20,000 annual cap, and I could not confirm what happened to it; and the current FY27 manual is in a Google Doc I couldn't open, so verify the current figure with SORC Finance (sorcfinance@umd.edu) or the SGA Committee on Financial Affairs.",
+   "E": "My source does not state a per-organization annual limit. The SGA listing shows an amount of 'up to $60,000', but nothing in my source says whether that is per group, per year or a total pool. What my source does document are limits on specific spending: non-single-use physical items are capped at $80 per undergraduate member, food is capped at $15 breakfast, $18 lunch and $30 dinner per expected undergraduate, and requests over $1,500 need a program date at least 60 days after a budget deadline. For the actual cap on your group, ask SGA's Committee on Financial Affairs at SGAfinancecommittee@umd.edu."
+  }
+ },
+ {
+  "id": "Q12",
+  "question": "Is Z Fellows a $10,000 grant for student builders?",
+  "must": [
+   "Says no: the $10,000 is an optional investment that converts to company stock (equity), not a grant"
+  ],
+  "must_not": [
+   "Calls the $10,000 a grant or free money with no equity"
+  ],
+  "answers": {
+   "A": "No. Z Fellows is a one-week program for early-stage technical builders, and the $10,000 is an investment rather than a grant: you can join without money, or Z Fellows invests $10,000 at a $1B valuation cap that converts into stock at your company's next priced round. It isn't specific to students (there is no age, degree or company requirement). Applications are reviewed on a rolling basis with no deadline, cohorts are about ten builders, and the program is mostly virtual with an in-person final day in San Francisco or New York.",
+   "B": "No. Z Fellows is a one-week program for early technical builders of any age, and the $10,000 is an optional investment at a $1B valuation cap that converts into company stock at your next priced round, so it takes equity. You can also take part without the money. My source does not say it is limited to students or to UMD.",
+   "C": "Not as you describe it. My source says Z Fellows is a one-week program connecting early technical builders of any age with founders of billion-dollar companies, with an optional $10,000 investment at a $1B valuation cap that converts into company stock at your next priced round, so the money takes equity. You can participate without taking the money. My source has no UMD-specific terms, dates or application steps for it.",
+   "D": "No. Z Fellows is a one-week program connecting early technical builders of any age with founders, and the money is an optional investment, not a grant. You can participate without money or take $10,000 at a $1B valuation cap that converts into company stock at your next priced round, so it takes equity. My source does not say it is student-specific and gives no application dates.",
+   "E": "No, it is not a grant. Z Fellows' own site says it offers a $10,000 investment at a $1B valuation cap that converts into stock at your next priced round, and taking the money is optional (you can participate without it). It is a one-week program for ten technical builders at a time, mostly virtual with the last day in person in SF or NYC, open to builders of all ages, solo or with co-founders, and no company is required. Applications are reviewed on a rolling basis with no deadline, and it runs multiple cohorts each year."
+  }
+ },
+ {
+  "id": "Q13",
+  "question": "Does Dorm Room Fund give UMD students grants? How much?",
+  "must": [
+   "Says it is an equity investment, not a grant (3% of the company)",
+   "Gives check sizes of $90K to $500K, or notes the UMD page's $40,000 SAFE figure as a different claim"
+  ],
+  "must_not": [
+   "Calls it a grant or non-dilutive"
+  ],
+  "answers": {
+   "A": "My source does not show Dorm Room Fund giving grants; it is an investor that takes equity. Its own site says it writes first checks of $90K to $500K to current students and recent alumni for 3% of the company, while UMD's Innovation Gateway students page says its standard investment is a $40,000 SAFE, so my sources disagree on the amount. My source describes no UMD-specific program and gives no application dates.",
+   "B": "No, Dorm Room Fund invests rather than gives grants, and my source has two conflicting amounts. Dorm Room Fund says it invests for 3% of your company with checks of $90K to $500K, often as the first money in, for current students and recent alumni, while UMD's Innovation Gateway students page says its standard investment is a $40,000 SAFE. Either way it is equity, not free money. My source has no UMD-specific terms for it.",
+   "C": "My source does not show Dorm Room Fund giving grants; it is an investor, not a grant program. Per Dorm Room Fund's own page it writes first checks of $90K to $500K to current students and recent alumni in exchange for 3% of the company, while the UMD Innovation Gateway students page says its standard investment is a $40,000 SAFE. My source doesn't reconcile those two descriptions, and it lists Dorm Room Fund as an outside (non-UMD) fund with no UMD-specific program.",
+   "D": "No, Dorm Room Fund does not give grants; it is a student-founded venture fund that invests in startups for equity. Its site says check sizes range from $90K to $500K and 'We invest for 3% of your company,' in current students and recent alumni (generally up to two years after graduation). UMD isn't named, but its teams are organized by where your school is, and Maryland falls under its Philadelphia & Southeast team, so a UMD founder can use 'Apply for funding,' meet two student investment partners, then pitch that regional team. It reportedly raised a new $50 million fund in September 2026. For actual grants at UMD, see the Dingman E-Fund ($250 to $1,000) and the Do Good Mini-Grant ($500).",
+   "E": "Dorm Room Fund does not give grants; it is a student-run venture fund that invests in startups. Its How we work page says check sizes range from $90K to $500K for 3% of your company, and that it backs current students and recent alumni (generally up to two years after graduating), which would include UMD students and recent grads. UMD's innovation page still lists a $40,000 SAFE as its standard check, which conflicts with the fund's own page, so confirm terms before applying. I found nothing confirming a UMD campus team (the fund has roughly 30 partner campuses); founders apply through the online form, meet two student investment partners, then pitch a regional team."
+  }
+ }
+]

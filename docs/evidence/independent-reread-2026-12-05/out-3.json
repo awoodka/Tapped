@@ -1,0 +1,701 @@
+[
+ {
+  "key": "F40",
+  "pages": [
+   {
+    "url": "https://umdsgafinance.weebly.com/",
+    "title": "University of Maryland SGA Committee on Financial Affairs (home)",
+    "ok": true,
+    "note": "No dollar caps, no dated deadlines in page text; the important-dates calendar is an embed with no readable dates. Has a '2026-2027 Updates' section about where forms moved."
+   },
+   {
+    "url": "https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf",
+    "title": "Finance Manual Support Document",
+    "ok": false,
+    "note": "Fetched twice. Both times the tool returned the raw PDF with FlateDecode-compressed streams and could not extract body text; only the title and link annotations were readable. Caps, deadlines and eligibility in the manual were NOT read. The local copy the tool saved was not opened, per the brief."
+   },
+   {
+    "url": "https://umdsgafinance.weebly.com/faqs.html",
+    "title": "FAQs - SGA Committee on Financial Affairs",
+    "ok": true,
+    "note": "States who can submit, 51% undergraduate beneficiary rule, reimbursement ban, food rules, emergency funding rule. No dollar caps or dated deadlines."
+   },
+   {
+    "url": "https://stamp.umd.edu/get_involved/student_org_resource_center_sorc/sorc_finance",
+    "title": "SORC Finance (stamp.umd.edu)",
+    "ok": true,
+    "note": "Section is headed 'Fall 2026 End-of-Semester Updates' but the closure dates in it are December 2025 / January 2026; December 7 and December 14 carry no year. Looks like a stale or mislabeled copy. No eligibility or amounts."
+   },
+   {
+    "url": "https://calendar.google.com/calendar/htmlembed?src=sgafinancecommittee%40umd.edu&ctz=America/New_York&mode=AGENDA&dates=20270201/20270301",
+    "title": "SGA Finance Committee calendar, Feb 2027",
+    "ok": true,
+    "note": "Lists 'Spring 1: Funding application open' on each day Feb 3 to Feb 10, 2027 and 'Appeals' Feb 22 and 23, 2027 at 4pm. No closing deadline or committee meeting entries."
+   },
+   {
+    "url": "https://calendar.google.com/calendar/htmlembed?src=sgafinancecommittee%40umd.edu&ctz=America/New_York&mode=AGENDA&dates=20270301/20270401",
+    "title": "SGA Finance Committee calendar, Mar 2027",
+    "ok": true,
+    "note": "Lists 'Spring 3: Funding application open' each day Mar 3 to Mar 10, 2027 and 'Appeals' Mar 22 and 23, 2027 at 4pm. No 'Spring 2' appears anywhere on the three calendars."
+   },
+   {
+    "url": "https://calendar.google.com/calendar/htmlembed?src=sgafinancecommittee%40umd.edu&ctz=America/New_York&mode=AGENDA&dates=20270401/20270501",
+    "title": "SGA Finance Committee calendar, Apr 2027",
+    "ok": true,
+    "note": "Lists 'Spring 3 & Beginning FY28' each day Apr 7 to Apr 14, 2027 and 'Appeals' Apr 26 and 27, 2027 at 4pm."
+   },
+   {
+    "url": "https://umdsgafinance.weebly.com/funding-process.html",
+    "title": "Funding Process (sponsor site, found via home page nav)",
+    "ok": true,
+    "note": "No dates, caps or eligibility list in text; says to 'Check the calendar below'. The manual holds the caps."
+   },
+   {
+    "url": "https://umdsgafinance.weebly.com/policy-on-the-disbursement-of-the-student-activities-fee.html",
+    "title": "Policy on the Disbursement of the Student Activities Fee (sponsor site)",
+    "ok": true,
+    "note": "No caps, no policy year stated."
+   }
+  ],
+  "open_now": {
+   "value": "not stated (the three calendars read show the next funding application window opening Wed 2027-02-03, 'Spring 1'; windows for Dec 2026 and Jan 2027 were not in the pages read)",
+   "quote": "Spring 1: Funding application open",
+   "url": "https://calendar.google.com/calendar/htmlembed?src=sgafinancecommittee%40umd.edu&ctz=America/New_York&mode=AGENDA&dates=20270201/20270301"
+  },
+  "next_deadline": {
+   "value": "not stated",
+   "quote": "not stated",
+   "url": "https://calendar.google.com/calendar/htmlembed?src=sgafinancecommittee%40umd.edu&ctz=America/New_York&mode=AGENDA&dates=20270201/20270301"
+  },
+  "amount": {
+   "min": null,
+   "max": null,
+   "per": "not stated (the manual mentions funding caps but no page text gives a number; the Finance Manual PDF could not be read)",
+   "quote": "not stated",
+   "url": "https://umdsgafinance.weebly.com/funding-process.html"
+  },
+  "who_can_apply": [
+   {
+    "value": "An SGA-recognized student organization; only its President or Treasurer may submit (a person cannot apply alone)",
+    "quote": "A funding application may only be submitted by the President or Treasurer of an SGA-recognized student organization.",
+    "url": "https://umdsgafinance.weebly.com/faqs.html"
+   },
+   {
+    "value": "Submitter must be an undergraduate officer listed on TerpLink and have finished SGA Finance and SPEND trainings",
+    "quote": "The submitter must be an undergraduate student, be accurately listed as an officer on TerpLink",
+    "url": "https://umdsgafinance.weebly.com/faqs.html"
+   },
+   {
+    "value": "At least 51% of primary beneficiaries must be UMD College Park undergraduates",
+    "quote": "At least 51% of the primary beneficiaries must be undergraduate students.",
+    "url": "https://umdsgafinance.weebly.com/faqs.html"
+   },
+   {
+    "value": "Needs SGA recognition first",
+    "quote": "Gaining SGA recognition allows your org to gain access to SGA funding.",
+    "url": "https://umdsgafinance.weebly.com/"
+   },
+   {
+    "value": "Once SORC and SGA approve the group it can apply for the rest of the school year",
+    "quote": "your group is now eligible to apply for funds for the rest of the current school year.",
+    "url": "https://umdsgafinance.weebly.com/"
+   }
+  ],
+  "takes_equity": {
+   "value": "not stated",
+   "terms": "Student Activities Fee allocations to student groups; equity is never mentioned",
+   "quote": "not stated",
+   "url": "https://umdsgafinance.weebly.com/"
+  },
+  "pays_for": [
+   {
+    "value": "Programs of recognized student orgs funded from the Student Activities Fee (SAF)",
+    "quote": "We oversee all SGA funding processes, including the distribution of the Student Activities Fee (SAF)",
+    "url": "https://umdsgafinance.weebly.com/"
+   },
+   {
+    "value": "Emergency funding for an unexpected expense on an already-funded program (must be requested at least 15 days ahead)",
+    "quote": "Emergency Funding may be used when an already-funded program incurs an unexpected expense",
+    "url": "https://umdsgafinance.weebly.com/faqs.html"
+   },
+   {
+    "value": "Food, only when essential to the org's mission",
+    "quote": "Food is funded only when it is essential to the organization’s mission and purpose.",
+    "url": "https://umdsgafinance.weebly.com/faqs.html"
+   },
+   {
+    "value": "Spending must support undergraduates",
+    "quote": "must go toward creating a supportive campus environment for the undergraduate student who contribute to the funding.",
+    "url": "https://umdsgafinance.weebly.com/policy-on-the-disbursement-of-the-student-activities-fee.html"
+   }
+  ],
+  "excludes": [
+   {
+    "value": "Reimbursements",
+    "quote": "No. SGA funding cannot be used for reimbursements.",
+    "url": "https://umdsgafinance.weebly.com/faqs.html"
+   },
+   {
+    "value": "Food served just for being served",
+    "quote": "Simply serving food at a meeting or program does not, by itself, make the expense eligible for funding.",
+    "url": "https://umdsgafinance.weebly.com/faqs.html"
+   },
+   {
+    "value": "Storing purchased items at a private residence",
+    "quote": "A private residence is not an acceptable storage location.",
+    "url": "https://umdsgafinance.weebly.com/faqs.html"
+   }
+  ],
+  "conflicts": [
+   {
+    "topic": "SORC Finance page year: heading says Fall 2026 but closure dates are 2025-26",
+    "a": {
+     "value": "Section heading says Fall 2026",
+     "quote": "Fall 2026 End-of-Semester Updates",
+     "url": "https://stamp.umd.edu/get_involved/student_org_resource_center_sorc/sorc_finance"
+    },
+    "b": {
+     "value": "Same section lists requests not processed December 24, 2025 through January 1, 2026 (the dates are in the listing next to this sentence)",
+     "quote": "While our requests forms will remain open, requests will not be processed at this time.",
+     "url": "https://stamp.umd.edu/get_involved/student_org_resource_center_sorc/sorc_finance"
+    }
+   },
+   {
+    "topic": "Funding window naming on the SGA calendar: 'Spring 3' labels both March and April; no 'Spring 2' appears",
+    "a": {
+     "value": "March window",
+     "quote": "Spring 3: Funding application open",
+     "url": "https://calendar.google.com/calendar/htmlembed?src=sgafinancecommittee%40umd.edu&ctz=America/New_York&mode=AGENDA&dates=20270301/20270401"
+    },
+    "b": {
+     "value": "April window",
+     "quote": "Spring 3 & Beginning FY28",
+     "url": "https://calendar.google.com/calendar/htmlembed?src=sgafinancecommittee%40umd.edu&ctz=America/New_York&mode=AGENDA&dates=20270401/20270501"
+    }
+   }
+  ]
+ },
+ {
+  "key": "F13",
+  "pages": [
+   {
+    "url": "https://www.dormroomfund.com/",
+    "title": "Dorm Room Fund home",
+    "ok": true,
+    "note": "No check size, deadline or terms; footer 2026. 'Apply for funding' button only."
+   },
+   {
+    "url": "https://www.dormroomfund.com/how",
+    "title": "The best time to find us is before the answer is obvious (How)",
+    "ok": true,
+    "note": "Gives check size and 3% equity. No deadline or rolling language. Footer 2026."
+   },
+   {
+    "url": "https://innovate.umd.edu/students",
+    "title": "UMD Innovate: students (funding list)",
+    "ok": true,
+    "note": "Read all 115,518 characters in two calls. Lists Dorm Room Fund as a $40,000 SAFE, which disagrees with the sponsor's own /how page. The second half only mentions DRF recruiting its own student investment team. Also lists other UMD programs that belong to other keys."
+   },
+   {
+    "url": "https://www.dormroomfund.com/apply",
+    "title": "Dorm Room Fund apply (found via search)",
+    "ok": false,
+    "note": "HTTP 404 Not Found"
+   },
+   {
+    "url": "https://dormroomfund.com/apply",
+    "title": "Dorm Room Fund apply, no www (found via search)",
+    "ok": false,
+    "note": "HTTP 404 Not Found"
+   }
+  ],
+  "open_now": {
+   "value": "not stated",
+   "quote": "Apply for funding",
+   "url": "https://www.dormroomfund.com/how"
+  },
+  "next_deadline": {
+   "value": "not stated",
+   "quote": "not stated",
+   "url": "https://www.dormroomfund.com/how"
+  },
+  "amount": {
+   "min": 90000,
+   "max": 500000,
+   "per": "per investment (check size) in a company, in exchange for 3% equity; the UMD Innovate page instead states a $40,000 SAFE, see conflicts",
+   "quote": "Check sizes range from $90K to $500K, and we are often the first money in.",
+   "url": "https://www.dormroomfund.com/how"
+  },
+  "who_can_apply": [
+   {
+    "value": "Current students and recent alumni, generally up to two years after graduating",
+    "quote": "We invest in current students and recent alumni, generally up to two years post-graduation.",
+    "url": "https://www.dormroomfund.com/how"
+   },
+   {
+    "value": "Undergraduates, grad students, MBAs and PhDs all count",
+    "quote": "That includes undergraduates, graduate students, MBAs, and PhDs.",
+    "url": "https://www.dormroomfund.com/how"
+   },
+   {
+    "value": "Pre-product founders welcome",
+    "quote": "If you are pre-product, show us why you are the right person to solve this problem.",
+    "url": "https://www.dormroomfund.com/how"
+   },
+   {
+    "value": "Founders still in school or just out",
+    "quote": "We write the first check for founders still in school or just out.",
+    "url": "https://www.dormroomfund.com/"
+   },
+   {
+    "value": "UMD page: student-run companies incorporated in the US (the /how page does not say whether a company is required)",
+    "quote": "Dorm Room Fund invests in student-run companies incorporated in the US.",
+    "url": "https://innovate.umd.edu/students"
+   },
+   {
+    "value": "UMD page: no need to be raising a round",
+    "quote": "We do not require you to be raising a round.",
+    "url": "https://innovate.umd.edu/students"
+   }
+  ],
+  "takes_equity": {
+   "value": "yes",
+   "terms": "3% of the company per dormroomfund.com/how; the UMD Innovate page describes the instrument as a SAFE ($40,000). Instrument and valuation cap on /how: 'Standard terms, no surprises.'",
+   "quote": "We invest for 3% of your company, less than half of what most accelerators and early-stage programs take.",
+   "url": "https://www.dormroomfund.com/how"
+  },
+  "pays_for": [
+   {
+    "value": "not stated",
+    "quote": "not stated",
+    "url": "https://www.dormroomfund.com/how"
+   },
+   {
+    "value": "Perk, not a use of funds: partner credits",
+    "quote": "Hundreds of thousands of dollars in credits from partners like Anthropic, OpenAI, and AWS",
+    "url": "https://www.dormroomfund.com/how"
+   }
+  ],
+  "excludes": [
+   {
+    "value": "not stated",
+    "quote": "not stated",
+    "url": "https://www.dormroomfund.com/how"
+   }
+  ],
+  "conflicts": [
+   {
+    "topic": "Investment size and terms",
+    "a": {
+     "value": "UMD Innovate says standard investment is a $40,000 SAFE",
+     "quote": "Our standard investment is a $40,000 SAFE",
+     "url": "https://innovate.umd.edu/students"
+    },
+    "b": {
+     "value": "Sponsor's own page says $90K to $500K checks for 3% equity",
+     "quote": "Check sizes range from $90K to $500K, and we are often the first money in.",
+     "url": "https://www.dormroomfund.com/how"
+    }
+   }
+  ]
+ },
+ {
+  "key": "F18",
+  "pages": [
+   {
+    "url": "https://honors.umd.edu/current-students/grants-awards/",
+    "title": "Grants & Awards (Honors College)",
+    "ok": true,
+    "note": "Deadlines listed as 'October 1 (Fall)' and 'February 26 (Spring)' with no year. Also lists unrelated awards (Goff Scholarship due December 1, 2026, etc.)."
+   },
+   {
+    "url": "https://honors.umd.edu/2026/09/apply-for-an-honors-research-grant/",
+    "title": "Apply for an Honors Research Grant (post dated September 15, 2026)",
+    "ok": true,
+    "note": "Gives the year for the spring deadline via 'Post expires...February 26, 2027'. The page never uses the word 'open'; open status here is derived from today's date (2026-12-05) falling after the fall deadline and before the spring one. Apply link: https://forms.gle/J77s2HEC2gdVUood6"
+   },
+   {
+    "url": "https://honors.umd.edu/current-awards.html",
+    "title": "Grants & Awards (current-awards.html, found via search)",
+    "ok": true,
+    "note": "Same facts as the main page; copyright year 2026; deadline years not stated."
+   }
+  ],
+  "open_now": {
+   "value": "open until 2027-02-26 (spring cycle; the October 1 fall deadline has passed)",
+   "quote": "Post expires at 11:59 pm on Friday, February 26, 2027.",
+   "url": "https://honors.umd.edu/2026/09/apply-for-an-honors-research-grant/"
+  },
+  "next_deadline": {
+   "value": "2027-02-26",
+   "quote": "Post expires at 11:59 pm on Friday, February 26, 2027.",
+   "url": "https://honors.umd.edu/2026/09/apply-for-an-honors-research-grant/"
+  },
+  "amount": {
+   "min": null,
+   "max": 500,
+   "per": "per grant, each semester; 'A limited number' are given and a student may receive it once",
+   "quote": "A limited number of grants of up to $500 are available to Honors students each semester.",
+   "url": "https://honors.umd.edu/2026/09/apply-for-an-honors-research-grant/"
+  },
+  "who_can_apply": [
+   {
+    "value": "Students admitted to a college or departmental Honors program",
+    "quote": "To qualify, students must be admitted to a college or departmental Honors program.",
+    "url": "https://honors.umd.edu/2026/09/apply-for-an-honors-research-grant/"
+   },
+   {
+    "value": "Must be doing research leading to an individual Honors thesis",
+    "quote": "They must be actively engaged in a research project that leads to an individual Honors thesis.",
+    "url": "https://honors.umd.edu/2026/09/apply-for-an-honors-research-grant/"
+   }
+  ],
+  "takes_equity": {
+   "value": "not stated",
+   "terms": "grant; equity not mentioned",
+   "quote": "not stated",
+   "url": "https://honors.umd.edu/2026/09/apply-for-an-honors-research-grant/"
+  },
+  "pays_for": [
+   {
+    "value": "Research expenses such as conference travel or equipment specific to the project",
+    "quote": "can be used for expenses such as travel to conferences or equipment unique to the student’s project.",
+    "url": "https://honors.umd.edu/2026/09/apply-for-an-honors-research-grant/"
+   },
+   {
+    "value": "General purpose",
+    "quote": "Grant money is used to support the research efforts of students",
+    "url": "https://honors.umd.edu/current-students/grants-awards/"
+   }
+  ],
+  "excludes": [
+   {
+    "value": "Lifetime limit of one award per student",
+    "quote": "A student may receive the award once.",
+    "url": "https://honors.umd.edu/2026/09/apply-for-an-honors-research-grant/"
+   },
+   {
+    "value": "No other exclusions listed",
+    "quote": "not stated",
+    "url": "https://honors.umd.edu/current-students/grants-awards/"
+   }
+  ],
+  "conflicts": []
+ },
+ {
+  "key": "F25",
+  "pages": [
+   {
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program",
+    "title": "NSF GRFP (program page)",
+    "ok": true,
+    "note": "Publication date August 25, 2026; Last updated October 2, 2026. Shows solicitation NSF 26-526. No open/closed label and no deadlines in page text; sends readers to the solicitation."
+   },
+   {
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation",
+    "title": "NSF 26-526 solicitation (FY 2027 competition)",
+    "ok": true,
+    "note": "Current version, replaces NSF 25-547. Field deadlines October 19-23, 2026, 8:00 pm ET, all passed as of 2026-12-05. Says nothing about when the FY 2028 competition opens."
+   },
+   {
+    "url": "https://www.nsf.gov/funding/information/faq-additional-faq-nsf-graduate-research-fellowship-program",
+    "title": "GRFP additional FAQ (found via search)",
+    "ok": true,
+    "note": "Published February 27, 2026; Last updated November 17, 2026. Covers FY 2027 and 2026 competitions. No deadlines or stipend."
+   }
+  ],
+  "open_now": {
+   "value": "closed until the next annual competition (FY 2028); opening date not stated",
+   "quote": "This solicitation covers the Fiscal Year (FY) 2027 competition",
+   "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation"
+  },
+  "next_deadline": {
+   "value": "not stated",
+   "quote": "not stated",
+   "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation"
+  },
+  "amount": {
+   "min": 37000,
+   "max": 37000,
+   "per": "stipend per Fellow per 12-month tenure year; a separate $16,000 cost-of-education allowance goes to the institution; three years of support within a five-year period",
+   "quote": "The Graduate Research Fellowship stipend is $37,000",
+   "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation"
+  },
+  "who_can_apply": [
+   {
+    "value": "U.S. citizens, nationals or permanent residents",
+    "quote": "Applicants must be U.S. citizens, nationals, or permanent residents",
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation"
+   },
+   {
+    "value": "Intending to enroll in, or enrolled in, an eligible research-based thesis master's or doctoral program",
+    "quote": "Applicants must intend to enroll or be enrolled in an eligible",
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation"
+   },
+   {
+    "value": "Undergraduates not yet in grad school can apply repeatedly",
+    "quote": "can apply unlimited times before enrolling in a graduate degree program.",
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation"
+   },
+   {
+    "value": "Second-year grad students cannot apply",
+    "quote": "Second-year graduate students are not eligible to apply",
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation"
+   },
+   {
+    "value": "One application per competition",
+    "quote": "An eligible applicant may submit only one application per annual competition.",
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation"
+   }
+  ],
+  "takes_equity": {
+   "value": "not stated",
+   "terms": "equity not mentioned; page says no cost, service or payback requirement for the Fellow",
+   "quote": "There is no cost to the Fellow, no service or payback requirement",
+   "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation"
+  },
+  "pays_for": [
+   {
+    "value": "Stipend to the Fellow",
+    "quote": "The Graduate Research Fellowship stipend is $37,000",
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation"
+   },
+   {
+    "value": "Cost-of-education allowance to the institution (in lieu of tuition and mandatory fees)",
+    "quote": "The Cost of Education allowance provides $16,000 to the institution",
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation"
+   },
+   {
+    "value": "Three years of support within a five-year Fellowship period",
+    "quote": "Each Fellowship provides three years of support over a five-year Fellowship period.",
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation"
+   }
+  ],
+  "excludes": [
+   {
+    "value": "Professional degree programs and course-based graduate programs without a thesis",
+    "quote": "Professional degree programs and graduate programs that are primarily course-based without a thesis are ineligible",
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation"
+   },
+   {
+    "value": "Public health, global health, clinical practice, counseling and similar areas",
+    "quote": "Ineligible areas of graduate study include public health, global health, clinical practice, counseling",
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation"
+   },
+   {
+    "value": "Population-based research / medical intervention trials",
+    "quote": "Population-based research including medical intervention trials is also ineligible.",
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation"
+   },
+   {
+    "value": "Research aimed at influencing or advocating for specific policies",
+    "quote": "Research with the expressed intent to influence",
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation"
+   },
+   {
+    "value": "Cannot hold it alongside another federal graduate fellowship",
+    "quote": "An individual may not accept the Graduate Research Fellowship if the individual accepts or is supported by another federal graduate fellowship.",
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation"
+   }
+  ],
+  "conflicts": []
+ },
+ {
+  "key": "F07",
+  "pages": [
+   {
+    "url": "https://www.awesomefoundation.org/en/chapters/dc",
+    "title": "Awesome Foundation Washington, DC chapter",
+    "ok": true,
+    "note": "Next deadline is Sunday 2026-12-06, one day after today (2026-12-05); time of day and time zone not stated. Latest listed funded project is dated November 2026."
+   },
+   {
+    "url": "https://docs.google.com/document/d/e/2PACX-1vRGVSnAIF1oTII-w-Ew04jPd0Q6Wq5tGyfbBFiqHGQvo-qYNUoOCzhOoOButib8HQ/pub",
+    "title": "Awesome DC Model Application (published by The Awesome Foundation DC on Google Docs)",
+    "ok": true,
+    "note": "Found via search. Chapter-published example application from a May 2020 winner, not on awesomefoundation.org; used only for the DC-only rule, treat as secondary."
+   }
+  ],
+  "open_now": {
+   "value": "open (monthly cycle; current deadline is 2026-12-06)",
+   "quote": "Next grant deadline: Sunday, December 6, 2026",
+   "url": "https://www.awesomefoundation.org/en/chapters/dc"
+  },
+  "next_deadline": {
+   "value": "2026-12-06",
+   "quote": "Next grant deadline: Sunday, December 6, 2026",
+   "url": "https://www.awesomefoundation.org/en/chapters/dc"
+  },
+  "amount": {
+   "min": 1000,
+   "max": 1000,
+   "per": "per grant, awarded monthly",
+   "quote": "apply for a $1,000 grant",
+   "url": "https://www.awesomefoundation.org/en/chapters/dc"
+  },
+  "who_can_apply": [
+   {
+    "value": "Individuals and small groups; no residency, student or incorporation requirement stated",
+    "quote": "individuals and small groups",
+    "url": "https://www.awesomefoundation.org/en/chapters/dc"
+   },
+   {
+    "value": "Project must directly benefit the city of Washington DC",
+    "quote": "Does it directly benefit the city of Washington DC?",
+    "url": "https://www.awesomefoundation.org/en/chapters/dc"
+   },
+   {
+    "value": "Chapter-published example application: only DC-focused projects, not Maryland",
+    "quote": "we only fund projects that are focused on the city of Washington, DC; not North Virginia, or Maryland, or Baltimore.",
+    "url": "https://docs.google.com/document/d/e/2PACX-1vRGVSnAIF1oTII-w-Ew04jPd0Q6Wq5tGyfbBFiqHGQvo-qYNUoOCzhOoOButib8HQ/pub"
+   }
+  ],
+  "takes_equity": {
+   "value": "not stated",
+   "terms": "page calls the grants 'no strings attached' but never mentions ownership or equity",
+   "quote": "no strings attached",
+   "url": "https://www.awesomefoundation.org/en/chapters/dc"
+  },
+  "pays_for": [
+   {
+    "value": "Arts, culture and community projects",
+    "quote": "help fund a wide spectrum of amazing arts, culture, and community experiences",
+    "url": "https://www.awesomefoundation.org/en/chapters/dc"
+   },
+   {
+    "value": "Monthly $1,000 microgrants",
+    "quote": "distributes monthly $1,000 microgrants",
+    "url": "https://www.awesomefoundation.org/en/chapters/dc"
+   }
+  ],
+  "excludes": [
+   {
+    "value": "Projects not benefiting DC (including Maryland and Baltimore projects, per the chapter's example doc)",
+    "quote": "we only fund projects that are focused on the city of Washington, DC; not North Virginia, or Maryland, or Baltimore.",
+    "url": "https://docs.google.com/document/d/e/2PACX-1vRGVSnAIF1oTII-w-Ew04jPd0Q6Wq5tGyfbBFiqHGQvo-qYNUoOCzhOoOButib8HQ/pub"
+   },
+   {
+    "value": "Soft limit: too many similar events",
+    "quote": "We try to not fund too many of any of the same type of event",
+    "url": "https://www.awesomefoundation.org/en/chapters/dc"
+   },
+   {
+    "value": "Soft preference: projects soon, not a year out",
+    "quote": "we heavily prefer projects that are a month or two away",
+    "url": "https://www.awesomefoundation.org/en/chapters/dc"
+   }
+  ],
+  "conflicts": []
+ },
+ {
+  "key": "F24",
+  "pages": [
+   {
+    "url": "https://mips.umd.edu/",
+    "title": "MIPS: Matching R&D Funding (home)",
+    "ok": true,
+    "note": "Shows 'Next proposal deadline' as October 15, 2026, which is already past as of 2026-12-05; no later date shown. Webinars listed Jan 5, Feb 9, Mar 9 with no year."
+   },
+   {
+    "url": "https://www.mips.umd.edu/mips-apply",
+    "title": "MIPS apply page (linked from home as /mips-apply)",
+    "ok": true,
+    "note": "Round 78 timeline: MIPStrack accounts Sept 2, 2026; proposals due Oct 15, 2026; Evaluation Board selections Dec 10, 2026; company agreements Jan 8, 2027; projects start Feb 1, 2027. Cost-share appears only in a table (large/medium 50% cash + 25% in-kind; small 20% + 30%; start-up 10% + 35%)."
+   },
+   {
+    "url": "https://mips.umd.edu/schedule",
+    "title": "MIPS schedule (found via search)",
+    "ok": false,
+    "note": "HTTP 404 Not Found; www.mips.umd.edu/schedule also 404"
+   },
+   {
+    "url": "https://mips.umd.edu/applying",
+    "title": "MIPS applying (found via search)",
+    "ok": false,
+    "note": "HTTP 404 Not Found"
+   },
+   {
+    "url": "https://mips.umd.edu/overview",
+    "title": "MIPS overview (found via search)",
+    "ok": false,
+    "note": "HTTP 404 Not Found"
+   },
+   {
+    "url": "https://mips.umd.edu/faq",
+    "title": "MIPS FAQ (found via search)",
+    "ok": false,
+    "note": "HTTP 404 Not Found"
+   }
+  ],
+  "open_now": {
+   "value": "closed until the next round; date not stated (Round 78 proposal deadline October 15, 2026 has passed)",
+   "quote": "Proposal submission deadline in MIPStrack",
+   "url": "https://www.mips.umd.edu/mips-apply"
+  },
+  "next_deadline": {
+   "value": "not stated",
+   "quote": "not stated",
+   "url": "https://mips.umd.edu/"
+  },
+  "amount": {
+   "min": null,
+   "max": 100000,
+   "per": "per project phase, MIPS share only; $90,000 per phase for start-ups; no cap on overall project size; paid to the university side, matched by the company",
+   "quote": "MIPS contributes up to $100,000 per phase ($90,000 for start-ups); no cap on overall project size",
+   "url": "https://mips.umd.edu/"
+  },
+  "who_can_apply": [
+   {
+    "value": "A company in good standing in Maryland (out-of-state companies need a letter of intent for Maryland operations)",
+    "quote": "Company in good standing in the State of Maryland",
+    "url": "https://www.mips.umd.edu/mips-apply"
+   },
+   {
+    "value": "Out-of-state company route",
+    "quote": "Enclose a letter of intent describing the planned Maryland facilities and workforce.",
+    "url": "https://www.mips.umd.edu/mips-apply"
+   },
+   {
+    "value": "Faculty from participating institutions; a UMD student cannot apply alone",
+    "quote": "MIPS faculty come from any of the 14 participating institutions.",
+    "url": "https://www.mips.umd.edu/mips-apply"
+   },
+   {
+    "value": "Company and faculty member file one joint proposal",
+    "quote": "The company and faculty member file one proposal together in the online application system.",
+    "url": "https://mips.umd.edu/"
+   },
+   {
+    "value": "Students are project staff, not applicants; page does not say students can apply",
+    "quote": "Support for the graduate students who work on funded projects.",
+    "url": "https://mips.umd.edu/"
+   }
+  ],
+  "takes_equity": {
+   "value": "not stated",
+   "terms": "no equity mentioned; company must match funds and gets first option to negotiate a license to project IP",
+   "quote": "The company has the first option to negotiate an exclusive or non-exclusive commercial license to all project IP",
+   "url": "https://www.mips.umd.edu/mips-apply"
+  },
+  "pays_for": [
+   {
+    "value": "The university side of a company-faculty R&D project (includes graduate student support)",
+    "quote": "MIPS provides the funding for the university side, matched by the participating company.",
+    "url": "https://mips.umd.edu/"
+   },
+   {
+    "value": "Matching rule",
+    "quote": "Matching is based on the University Budget for the project: MIPS and the company both contribute cash, and together they equal the University Budget.",
+    "url": "https://www.mips.umd.edu/mips-apply"
+   }
+  ],
+  "excludes": [
+   {
+    "value": "MIPS money never goes to the company",
+    "quote": "MIPS funds never flow to the company.",
+    "url": "https://www.mips.umd.edu/mips-apply"
+   }
+  ],
+  "conflicts": []
+ }
+]

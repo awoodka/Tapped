@@ -1,0 +1,81 @@
+[
+ {
+  "key": "F10",
+  "name": "Do Good Accelerator Fellows",
+  "office": "Do Good Institute",
+  "urls": [
+   "https://dogood.umd.edu/research-impact/projects/accelerator-fellows"
+  ]
+ },
+ {
+  "key": "F11",
+  "name": "Do Good Challenge",
+  "office": "Do Good Institute",
+  "urls": [
+   "https://dogood.umd.edu/research-impact/projects/do-good-challenge",
+   "https://innovate.umd.edu/fund-it"
+  ]
+ },
+ {
+  "key": "F12",
+  "name": "Do Good Mini-Grant",
+  "office": "Do Good Institute",
+  "urls": [
+   "https://dogood.umd.edu/research-impact/projects/mini-grants",
+   "https://dogood.umd.edu/contact-dgi"
+  ]
+ },
+ {
+  "key": "F42",
+  "name": "xFoundry Horizons Challenge",
+  "office": "xFoundry",
+  "urls": [
+   "https://www.xfoundry.org/horizons-challenge"
+  ]
+ },
+ {
+  "key": "F43",
+  "name": "xFoundry Xperience",
+  "office": "xFoundry",
+  "urls": [
+   "https://www.xfoundry.org/xperience",
+   "https://www.xfoundry.org/xcelerate",
+   "https://www.xfoundry.org/partners/university-of-maryland",
+   "https://dbknews.com/2025/09/12/umd-defenx-school-shootings-ai-toold/"
+  ]
+ },
+ {
+  "key": "F19",
+  "name": "NASA Human Lander Challenge",
+  "office": "NASA Human Lander Challenge (National Institute of Aerospace)",
+  "urls": [
+   "https://hulc.nianet.org/",
+   "https://hulc.nianet.org/wp-content/uploads/2027-Human-Lander-Challenge-Phase-1-Guidelines.pdf"
+  ]
+ },
+ {
+  "key": "F37",
+  "name": "Solo Grant",
+  "office": "Solo Grants, a Solo Founders program",
+  "urls": [
+   "https://sologrants.com/guide/solo-grant",
+   "https://sologrants.com/"
+  ]
+ },
+ {
+  "key": "F08",
+  "name": "Chesapeake Bay Seed Capital Fund",
+  "office": "Chesapeake Bay Seed Capital Fund",
+  "urls": [
+   "https://cbscf.umd.edu/"
+  ]
+ },
+ {
+  "key": "F26",
+  "name": "SPIRE summer research award",
+  "office": "Office of Undergraduate Research",
+  "urls": [
+   "https://our.umd.edu/spire"
+  ]
+ }
+]
