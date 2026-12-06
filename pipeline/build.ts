@@ -2,6 +2,7 @@ import { readdirSync, readFileSync, writeFileSync, existsSync, mkdirSync } from 
 import { join } from "node:path";
 import type { Office } from "../schema/types.ts";
 import type { Fragment } from "./lib/author.ts";
+import { calendarLabel, quoteStates, resolve, unconfirmedText } from "./lib/recurring.ts";
 import { DATA, ROOT } from "./lib/paths.ts";
 
 const FUNDS_DIR = join(ROOT, "pipeline", "funds");
@@ -32,9 +33,24 @@ for (const x of fragments.flatMap((f) => f.extras ?? [])) {
   if (!fund) throw new Error(`extras name unknown fund ${x.fund_id}`);
   fund.strings_attached = [...(fund.strings_attached ?? []), ...x.strings_attached];
 }
+const calendar = fragments.flatMap((f) => f.calendar ?? []);
+const recurring = fragments.flatMap((f) => f.recurring ?? []).map((d) => {
+  const isoDay = /^\d{4}-\d{2}-\d{2}$/;
+  if (!isoDay.test(d.checked_on) || (d.page_updated && (!isoDay.test(d.page_updated.on) || d.page_updated.on > d.checked_on))) throw new Error(`recurring ${d.id}: dates must be YYYY-MM-DD, page_updated no later than checked_on`);
+  if (!quoteStates(d.quote.text, d.recurs)) throw new Error(`recurring ${d.id}: the quote does not state the recurring date`);
+  const resolution = resolve(d);
+  if (resolution.status === "current") calendar.push({ id: d.id, fund_ids: d.fund_ids, kind: d.kind, label: calendarLabel(d, resolution), date: resolution.date, quote: d.quote });
+  else for (const id of d.fund_ids) {
+    const fund = fundById.get(id);
+    if (!fund) throw new Error(`recurring ${d.id} names unknown fund ${id}`);
+    fund.strings_attached = [...(fund.strings_attached ?? []), { text: unconfirmedText(d, resolution), quote: d.quote }];
+  }
+  return { ...d, resolution };
+});
 write("funds.json", funds);
 write("rules.json", fragments.flatMap((f) => f.rules ?? []));
-write("calendar.json", fragments.flatMap((f) => f.calendar ?? []));
+write("calendar.json", calendar);
+write("recurring.json", recurring);
 write("discrepancies.json", fragments.flatMap((f) => f.discrepancies ?? []));
 write("evidence.json", fragments.flatMap((f) => f.evidence ?? []));
 write("tests/rule_cases.json", fragments.flatMap((f) => f.cases ?? []));

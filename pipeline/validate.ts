@@ -6,6 +6,7 @@ import type { CalendarEntry, Category, Discrepancy, Fund, Office, Quote, Rule, R
 import type { Evidence, EvidenceField } from "./lib/author.ts";
 import { mentionsAmount, mentionsDay } from "./lib/mentions.ts";
 import { DATA, ROOT } from "./lib/paths.ts";
+import { quoteStates, resolve, type RecurringDate, type Resolution } from "./lib/recurring.ts";
 import { fires, judge, leadTimeFrom, missingInput } from "./lib/verdict.ts";
 
 const problems: string[] = [];
@@ -44,6 +45,8 @@ const offices = load<Office>("offices.json");
 const funds = load<Fund>("funds.json");
 const rules = load<Rule>("rules.json");
 const calendar = load<CalendarEntry>("calendar.json");
+const recurringFile = join(DATA, "recurring.json");
+const recurringById = new Map<string, RecurringDate & { resolution: Resolution }>(existsSync(recurringFile) ? JSON.parse(readFileSync(recurringFile, "utf8")).map((r: RecurringDate & { resolution: Resolution }) => [r.id, r]) : []);
 const discrepancies = load<Discrepancy>("discrepancies.json");
 const cases = load<RuleCase>("tests/rule_cases.json");
 
@@ -128,10 +131,22 @@ for (const e of calendar) {
   checkDate(where, "end", e.end, range);
   if (e.start && e.end && e.start > e.end) fail(where, "start is after end");
   checkQuote(where, e.quote);
+  if (recurringById.has(e.id)) continue;
   for (const k of ["date", "start", "end"] as const) {
     const day = e[k];
     if (isDate(day) && !mentionsDay(e.quote.text, day!)) fail(where, `quote does not state the ${k} ${day}`);
   }
+}
+
+for (const r of recurringById.values()) {
+  const where = `recurring ${r.id}`;
+  checkQuote(where, r.quote);
+  for (const id of r.fund_ids) if (!fundById.has(id)) fail(where, `fund_ids names unknown fund ${id}`);
+  if (!quoteStates(r.quote.text, r.recurs)) fail(where, "quote does not state the recurring date");
+  if (JSON.stringify(resolve(r)) !== JSON.stringify(r.resolution)) fail(where, "stored resolution differs from a fresh resolve; run pipeline/build");
+  const entry = calendar.find((c) => c.id === r.id);
+  if (r.resolution.status === "current" && entry?.date !== r.resolution.date) fail(where, `resolved to ${r.resolution.date} but calendar.json has ${entry?.date ?? "no entry"}`);
+  if (r.resolution.status === "unconfirmed" && entry) fail(where, "unconfirmed, so it must not be on the calendar");
 }
 
 const AMOUNT_FIELDS: readonly EvidenceField[] = ["amount_min", "amount_max"];

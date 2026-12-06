@@ -1,4 +1,5 @@
 import type { CalendarEntry, CostLine, Discrepancy, Fund, Office, Quote, Rule, RuleCase } from "../../schema/types.ts";
+import type { RecurringDate } from "./recurring.ts";
 
 export type EvidenceField = "amount_min" | "amount_max";
 
@@ -24,6 +25,7 @@ export interface Fragment {
   discrepancies?: Discrepancy[];
   cases?: RuleCase[];
   evidence?: Evidence[];
+  recurring?: RecurringDate[];
 }
 
 export const page =

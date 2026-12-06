@@ -18,7 +18,6 @@ const SUSTAINABILITY = page("https://innovate.umd.edu/resources/sustainability-f
 const SUSTAINABILITY_NOW = page("https://innovate.umd.edu/resources/sustainability-fund", "Sustainability Fund | University of Maryland Innovation Gateway", NOW);
 const SBIR_APPLY = page("https://www.sbir.gov/apply", "Apply | SBIR", ON);
 const SBIR_ABOUT = page("https://www.sbir.gov/about", "About | SBIR", ON);
-const SUSTAINABILITY_GRANTS = page("https://sustainability.umd.edu/about/grants", "Sustainability Fund Grant | SustainableUMD", ON);
 const SBIR_HOME = page("https://www.sbir.gov/", "| SBIR", ON);
 const HULC_NEWS = page(
   "https://www.nasa.gov/directorates/esdmd/artemis-campaign-development-division/human-landing-system-program/nasa-opens-2027-human-lander-challenge-for-lunar-communications/",
@@ -669,8 +668,6 @@ export default {
       date: "2027-03-04",
       quote: HULC_NEWS("Proposal packages, including a five to seven-page proposal and a two-minute video, are due March 4, 2027."),
     },
-    { id: "sustainability_priority_2026_10_15", fund_ids: ["umd_sustainability_fund"], kind: "deadline", label: "University Sustainability Fund priority deadline (October 15 each academic year)", date: "2026-10-15", quote: SUSTAINABILITY_GRANTS("There are two deadlines for applying to the Sustainability Fund each academic year: October 15th (priority deadline) and January 15th (final deadline).") },
-    { id: "sustainability_final_2027_01_15", fund_ids: ["umd_sustainability_fund"], kind: "deadline", label: "University Sustainability Fund final deadline (January 15 each academic year)", date: "2027-01-15", quote: SUSTAINABILITY_GRANTS("There are two deadlines for applying to the Sustainability Fund each academic year: October 15th (priority deadline) and January 15th (final deadline).") },
     { id: "see_winter_opens_2026_11_09", fund_ids: ["see_collaborations_fund"], kind: "window_opens", label: "SEE Collaborations Fund winter cycle applications open (events from February to May 2027)", date: "2026-11-09", quote: SEE("Winter Cycle: For events hosted in February, March, April and May 2027, applications open on November 9th, 2026 and close on November 29th, 2026.") },
     { id: "see_winter_closes_2026_11_29", fund_ids: ["see_collaborations_fund"], kind: "deadline", label: "SEE Collaborations Fund winter cycle applications close (events from February to May 2027)", date: "2026-11-29", quote: SEE("Winter Cycle: For events hosted in February, March, April and May 2027, applications open on November 9th, 2026 and close on November 29th, 2026.") },
     { id: "mips_deadline_2026_10_15", fund_ids: ["mips"], kind: "deadline", label: "MIPS proposal deadline (the most recent posted)", date: "2026-10-15", quote: MIPS("Next proposal deadline October 15, 2026") },

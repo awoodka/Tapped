@@ -1,0 +1,282 @@
+[
+  {
+    "id": "honors_research_grant_fall_deadline",
+    "fund_ids": [
+      "honors_research_grant"
+    ],
+    "kind": "deadline",
+    "label": "Honors Research Grant fall application deadline",
+    "recurs": {
+      "month": 10,
+      "day": 1
+    },
+    "quote": {
+      "text": "Application Deadlines: October 1 (Fall) February 26 (Spring)",
+      "url": "https://honors.umd.edu/current-students/grants-awards/",
+      "page_title": "Grants & Awards - University of Maryland Honors College",
+      "verified_on": "2026-12-06"
+    },
+    "page_updated": {
+      "on": "2026-11-02",
+      "how": "article:modified_time and JSON-LD dateModified, 2026-11-02T19:34:08+00:00"
+    },
+    "checked_on": "2026-12-06",
+    "resolution": {
+      "status": "current",
+      "date": "2027-10-01",
+      "previous": "2026-10-01"
+    }
+  },
+  {
+    "id": "sustainability_priority_deadline",
+    "fund_ids": [
+      "umd_sustainability_fund"
+    ],
+    "kind": "deadline",
+    "label": "University Sustainability Fund priority deadline",
+    "recurs": {
+      "month": 10,
+      "day": 15
+    },
+    "quote": {
+      "text": "There are two deadlines for applying to the Sustainability Fund each academic year: October 15th (priority deadline) and January 15th (final deadline).",
+      "url": "https://sustainability.umd.edu/about/grants",
+      "page_title": "Sustainability Fund Grant | SustainableUMD",
+      "verified_on": "2026-12-06"
+    },
+    "page_updated": null,
+    "checked_on": "2026-12-06",
+    "resolution": {
+      "status": "unconfirmed",
+      "next": "2027-10-15",
+      "previous": "2026-10-15"
+    }
+  },
+  {
+    "id": "sustainability_final_deadline",
+    "fund_ids": [
+      "umd_sustainability_fund"
+    ],
+    "kind": "deadline",
+    "label": "University Sustainability Fund final deadline",
+    "recurs": {
+      "month": 1,
+      "day": 15
+    },
+    "quote": {
+      "text": "There are two deadlines for applying to the Sustainability Fund each academic year: October 15th (priority deadline) and January 15th (final deadline).",
+      "url": "https://sustainability.umd.edu/about/grants",
+      "page_title": "Sustainability Fund Grant | SustainableUMD",
+      "verified_on": "2026-12-06"
+    },
+    "page_updated": null,
+    "checked_on": "2026-12-06",
+    "resolution": {
+      "status": "unconfirmed",
+      "next": "2027-01-15",
+      "previous": "2026-01-15"
+    }
+  },
+  {
+    "id": "bsos_experience_fall_review_1",
+    "fund_ids": [
+      "bsos_experience_funds"
+    ],
+    "kind": "deadline",
+    "label": "BSOS Experience Funds fall applications are reviewed after this date",
+    "recurs": {
+      "month": 9,
+      "day": 15
+    },
+    "quote": {
+      "text": "Students may apply for Student Experience Awards on a rolling basis, however, the majority of awards will be considered and awarded during the following periods: during the Fall semester, applications will be reviewed after September 15 and October 15. For Spring semester awards, applications will be reviewed after January 15 and February 15. For Summer experience applications, please submit your application by April 15 for consideration.",
+      "url": "https://bsos.umd.edu/undergraduate/bsos-undergraduate-experience-funds",
+      "page_title": "BSOS Undergraduate Experience Funds, BSOS",
+      "verified_on": "2026-12-06"
+    },
+    "page_updated": null,
+    "checked_on": "2026-12-06",
+    "resolution": {
+      "status": "unconfirmed",
+      "next": "2027-09-15",
+      "previous": "2026-09-15"
+    }
+  },
+  {
+    "id": "bsos_experience_fall_review_2",
+    "fund_ids": [
+      "bsos_experience_funds"
+    ],
+    "kind": "deadline",
+    "label": "BSOS Experience Funds second fall review",
+    "recurs": {
+      "month": 10,
+      "day": 15
+    },
+    "quote": {
+      "text": "Students may apply for Student Experience Awards on a rolling basis, however, the majority of awards will be considered and awarded during the following periods: during the Fall semester, applications will be reviewed after September 15 and October 15. For Spring semester awards, applications will be reviewed after January 15 and February 15. For Summer experience applications, please submit your application by April 15 for consideration.",
+      "url": "https://bsos.umd.edu/undergraduate/bsos-undergraduate-experience-funds",
+      "page_title": "BSOS Undergraduate Experience Funds, BSOS",
+      "verified_on": "2026-12-06"
+    },
+    "page_updated": null,
+    "checked_on": "2026-12-06",
+    "resolution": {
+      "status": "unconfirmed",
+      "next": "2027-10-15",
+      "previous": "2026-10-15"
+    }
+  },
+  {
+    "id": "bsos_experience_spring_review_1",
+    "fund_ids": [
+      "bsos_experience_funds"
+    ],
+    "kind": "deadline",
+    "label": "BSOS Experience Funds spring applications are reviewed after this date",
+    "recurs": {
+      "month": 1,
+      "day": 15
+    },
+    "quote": {
+      "text": "Students may apply for Student Experience Awards on a rolling basis, however, the majority of awards will be considered and awarded during the following periods: during the Fall semester, applications will be reviewed after September 15 and October 15. For Spring semester awards, applications will be reviewed after January 15 and February 15. For Summer experience applications, please submit your application by April 15 for consideration.",
+      "url": "https://bsos.umd.edu/undergraduate/bsos-undergraduate-experience-funds",
+      "page_title": "BSOS Undergraduate Experience Funds, BSOS",
+      "verified_on": "2026-12-06"
+    },
+    "page_updated": null,
+    "checked_on": "2026-12-06",
+    "resolution": {
+      "status": "unconfirmed",
+      "next": "2027-01-15",
+      "previous": "2026-01-15"
+    }
+  },
+  {
+    "id": "bsos_experience_spring_review_2",
+    "fund_ids": [
+      "bsos_experience_funds"
+    ],
+    "kind": "deadline",
+    "label": "BSOS Experience Funds second spring review",
+    "recurs": {
+      "month": 2,
+      "day": 15
+    },
+    "quote": {
+      "text": "Students may apply for Student Experience Awards on a rolling basis, however, the majority of awards will be considered and awarded during the following periods: during the Fall semester, applications will be reviewed after September 15 and October 15. For Spring semester awards, applications will be reviewed after January 15 and February 15. For Summer experience applications, please submit your application by April 15 for consideration.",
+      "url": "https://bsos.umd.edu/undergraduate/bsos-undergraduate-experience-funds",
+      "page_title": "BSOS Undergraduate Experience Funds, BSOS",
+      "verified_on": "2026-12-06"
+    },
+    "page_updated": null,
+    "checked_on": "2026-12-06",
+    "resolution": {
+      "status": "unconfirmed",
+      "next": "2027-02-15",
+      "previous": "2026-02-15"
+    }
+  },
+  {
+    "id": "bsos_experience_summer_deadline",
+    "fund_ids": [
+      "bsos_experience_funds"
+    ],
+    "kind": "deadline",
+    "label": "BSOS Experience Funds summer experience applications due",
+    "recurs": {
+      "month": 4,
+      "day": 15
+    },
+    "quote": {
+      "text": "Students may apply for Student Experience Awards on a rolling basis, however, the majority of awards will be considered and awarded during the following periods: during the Fall semester, applications will be reviewed after September 15 and October 15. For Spring semester awards, applications will be reviewed after January 15 and February 15. For Summer experience applications, please submit your application by April 15 for consideration.",
+      "url": "https://bsos.umd.edu/undergraduate/bsos-undergraduate-experience-funds",
+      "page_title": "BSOS Undergraduate Experience Funds, BSOS",
+      "verified_on": "2026-12-06"
+    },
+    "page_updated": null,
+    "checked_on": "2026-12-06",
+    "resolution": {
+      "status": "unconfirmed",
+      "next": "2027-04-15",
+      "previous": "2026-04-15"
+    }
+  },
+  {
+    "id": "fulbright_umd_campus_deadline",
+    "fund_ids": [
+      "fulbright_us_student"
+    ],
+    "kind": "deadline",
+    "label": "Fulbright UMD campus deadline, including the three letters of recommendation",
+    "recurs": {
+      "month": 9,
+      "day": 1
+    },
+    "quote": {
+      "text": "UMCP Campus Deadline: September 1 – All University of Maryland applicants (currently enrolled students and alumni) for the Fulbright competition should submit their complete applications on-line by this date. This includes the three letters of recommendation.",
+      "url": "https://scholarships.umd.edu/fulbright-us-student-program",
+      "page_title": "Fulbright US Student Program | UMD National Scholarships Office",
+      "verified_on": "2026-12-06"
+    },
+    "page_updated": null,
+    "checked_on": "2026-12-06",
+    "resolution": {
+      "status": "unconfirmed",
+      "next": "2027-09-01",
+      "previous": "2026-09-01"
+    }
+  },
+  {
+    "id": "goldwater_application_opens",
+    "fund_ids": [
+      "goldwater_scholarship"
+    ],
+    "kind": "window_opens",
+    "label": "Goldwater Scholarship application opens",
+    "recurs": {
+      "month": 9,
+      "weekday": 2,
+      "nth": 1
+    },
+    "quote": {
+      "text": "Application opens First Tuesday in September",
+      "url": "https://goldwaterscholarship.gov/",
+      "page_title": "Barry Goldwater Scholarship & Excellence in Education Foundation",
+      "verified_on": "2026-12-06"
+    },
+    "page_updated": null,
+    "checked_on": "2026-12-06",
+    "resolution": {
+      "status": "unconfirmed",
+      "next": "2027-09-07",
+      "previous": "2026-09-01"
+    }
+  },
+  {
+    "id": "goldwater_nomination_deadline",
+    "fund_ids": [
+      "goldwater_scholarship"
+    ],
+    "kind": "deadline",
+    "label": "Goldwater Scholarship nomination deadline, 5:00 p.m. Central Time",
+    "recurs": {
+      "month": 1,
+      "weekday": 5,
+      "nth": "last"
+    },
+    "quote": {
+      "text": "Nomination deadline Last Friday in January · 5:00 p.m. Central Time",
+      "url": "https://goldwaterscholarship.gov/",
+      "page_title": "Barry Goldwater Scholarship & Excellence in Education Foundation",
+      "verified_on": "2026-12-06"
+    },
+    "page_updated": null,
+    "checked_on": "2026-12-06",
+    "resolution": {
+      "status": "unconfirmed",
+      "next": "2027-01-29",
+      "previous": "2026-01-30"
+    }
+  }
+]
