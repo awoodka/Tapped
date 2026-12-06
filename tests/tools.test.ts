@@ -327,7 +327,7 @@ test("Alex's robot-arm cart: servos covered, 3D printing points to free campus p
   assert.deepEqual([r.structuredContent!.total_covered, r.structuredContent!.free_covered, r.structuredContent!.total], [80, 35, 180]);
   assert.match(r.content[0].text!, /^Funding path as of .*\$80 of \$180 covered\.$/m);
   assert.match(r.content[0].text!, /^\$35 of the covered amount is free on campus/m);
-  assert.match(r.content[0].text!, /^No fund Tapped judges pays \[c3\], \[c4\]\. Tapped also lists 50 funds it does not judge\. If the user asked what else could pay, call lookup_funds now/m);
+  assert.match(r.content[0].text!, /^No fund Tapped judges pays \[c3\], \[c4\]\. Tapped also lists 50 funds it does not judge\. If the user asked what else could pay, call lookup_funds now for the index\. Shortlist up to five funds whose name or summary fits what the project is for/m);
   assert.match(r.content[0].text!, /\[c3\] Raspberry Pi 5 to run the camera and arm \(\$80\): possible, not decided \(SGA student group funding\)/);
 });
 

@@ -77,7 +77,7 @@ function widgetMeta(ctx: ServerContext, teamFacts: TeamFact[], costs: CostLine[]
 function restText(p: PathContent): string {
   const rest = p.lines.filter((l) => l.verdict !== "pass" && l.free_on_campus.length === 0);
   if (!rest.length) return "";
-  return `No fund Tapped judges pays ${rest.map((l) => `[${l.cost_id}]`).join(", ")}. Tapped also lists ${p.not_encoded_count} funds it does not judge. If the user asked what else could pay, call lookup_funds now, then name at most two of those funds whose records fit the project and these costs. Quote each record, give its verified date and any timing in it, and say Tapped has not judged it.`;
+  return `No fund Tapped judges pays ${rest.map((l) => `[${l.cost_id}]`).join(", ")}. Tapped also lists ${p.not_encoded_count} funds it does not judge. If the user asked what else could pay, call lookup_funds now for the index. Shortlist up to five funds whose name or summary fits what the project is for, not only what it buys, and call lookup_funds again with their ids. Then name at most two whose full records fit this team and these costs. Quote each record, give its verified date and any timing in it, and say Tapped has not judged it.`;
 }
 
 function pathText(p: PathContent): string {
