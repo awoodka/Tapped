@@ -32,6 +32,10 @@ export interface Resolution {
   policy: ResolutionPolicy;
   why: string;
   overruled: { value: string; quote: Quote; why: string }[];
+  // A second condition when the truth rests on two quotes (both claims hold at once).
+  also?: { text: string; quote: Quote }[];
+  // Where Tapped already states the truth (a rule, a field, a calendar entry), so the build adds no condition.
+  stated_in?: string;
 }
 
 // Conditions for a fund defined in another fragment, appended to its strings_attached by the build.

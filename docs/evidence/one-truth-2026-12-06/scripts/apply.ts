@@ -37,16 +37,27 @@ async function quote(text: string, url: string, use: string): Promise<Quote> {
   return { text, url, page_title: titles.get(url)!, verified_on: READ_ON };
 }
 
+// The data agent's review of the resolution files: a truth reworded to say only what its quote says, a second quoted
+// condition when the truth rests on two claims, or where Tapped already states the truth.
+type QuoteRef = { claim: number } | { quote: { text: string; url: string } };
+interface ResolutionReview { truth?: string; winner?: QuoteRef; also?: ({ text: string } & QuoteRef)[]; stated_in?: string; note?: string }
+const resolutionReview = json<Record<string, ResolutionReview>>(join(HERE, "resolutions-review.json"));
 const resolutions: Resolution[] = [];
 const skipped: string[] = [];
 for (const file of files("resolutions")) {
   const r = json<ResolutionFile>(join(HERE, "resolutions", file));
   const d = discrepancyById.get(r.discrepancy_id);
   if (!d) { skipped.push(`${r.discrepancy_id} (no discrepancy with this id; applied by hand as a data change)`); continue; }
-  const winner = Number.isInteger(r.winner.claim) ? d.claims[r.winner.claim!].quote : await quote(r.winner.quote!.text, r.winner.quote!.url, `resolution ${d.id}`);
-  const overruled = r.overruled.filter((o) => Number.isInteger(o.claim)).map((o) => ({ value: d.claims[o.claim!].value, quote: d.claims[o.claim!].quote, why: o.why }));
-  resolutions.push({ discrepancy_id: d.id, truth: r.truth, quote: winner, policy: r.policy, why: r.why, overruled });
+  const rv = resolutionReview[d.id] ?? {};
+  const resolveRef = (ref: QuoteRef) => ("claim" in ref ? d.claims[ref.claim].quote : quote(ref.quote.text, ref.quote.url, `resolution ${d.id}`));
+  const winnerRef: QuoteRef = rv.winner ?? (Number.isInteger(r.winner.claim) ? { claim: r.winner.claim! } : { quote: r.winner.quote! });
+  const used = new Set([winnerRef, ...(rv.also ?? [])].flatMap((x) => ("claim" in x ? [x.claim] : [])));
+  const overruled = r.overruled.filter((o) => Number.isInteger(o.claim) && !used.has(o.claim!)).map((o) => ({ value: d.claims[o.claim!].value, quote: d.claims[o.claim!].quote, why: o.why }));
+  const also = [];
+  for (const a of rv.also ?? []) also.push({ text: a.text, quote: await resolveRef(a) });
+  resolutions.push({ discrepancy_id: d.id, truth: rv.truth ?? r.truth, quote: await resolveRef(winnerRef), policy: r.policy, why: r.why, overruled, ...(also.length ? { also } : {}), ...(rv.stated_in ? { stated_in: rv.stated_in } : {}) });
 }
+for (const id of Object.keys(resolutionReview)) if (id !== "_about" && !resolutions.some((r) => r.discrepancy_id === id)) throw new Error(`resolutions-review.json names ${id}, which has no resolution`);
 
 // The data agent reviews every resource file: resources-review.json drops a resource, rewrites its summary or a fact
 // whose text says more than its quote, drops a fact, or adds one. A resource the review doesn't mention is refused.

@@ -29,11 +29,11 @@ A wrong answer costs a student money or a deadline, so a resolution has to hold 
 ```json
 {
   "discrepancy_id": "sorc_transfer_time",
-  "truth": "A campus department's transfer can take up to a month to reach your account; plan on a month.",
-  "winner": { "claim": 0 },
-  "policy": "conservative",
-  "why": "The SORC Finance Manual (2026-27) says a week and the SGR page (undated) says a month. Neither defers to the other, so the longer wait is the safer plan.",
-  "overruled": [{ "claim": 1, "why": "shorter wait; planning on it risks a missed purchase" }],
+  "truth": "A campus department's transfer can take up to a week to reach your group's Workday account, per SORC's 2026-27 Finance Manual.",
+  "winner": { "claim": 1 },
+  "policy": "governing_document",
+  "why": "The SORC Finance Manual 2026-2027 governs SORC accounts this cycle and says up to a week. The undated SGR page says a month and itself defers to the manual.",
+  "overruled": [{ "claim": 0, "why": "undated summary that defers to the manual" }],
   "data_changes": []
 }
 ```

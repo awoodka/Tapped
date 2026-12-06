@@ -138,6 +138,11 @@ for (const e of calendar) {
   }
 }
 
+// One truth (Alex, 2026-12-06): Tapped settles every disagreement between sources before ChatGPT sees it. A conflict
+// is resolved in a fragment's `resolutions` (policy: docs/evidence/one-truth-2026-12-06/scripts/RESOLVE.md).
+for (const d of discrepancies) fail(`discrepancy ${d.id}`, "unresolved: add a resolution that states one truth");
+for (const r of rules) if (r.confidence !== "confirmed") fail(`rule ${r.id}`, `confidence is ${r.confidence}; settle the sources and make it confirmed`);
+
 const loadOptional = <T>(file: string): T[] => (existsSync(join(DATA, file)) ? JSON.parse(readFileSync(join(DATA, file), "utf8")) : []);
 const PRICES = new Set(["free", "free_allowance", "paid", "not_stated"]);
 for (const r of loadOptional<Resource>("resources.json")) {
@@ -151,6 +156,7 @@ for (const r of loadOptional<SourceResolution & { topic: string }>("resolutions.
   const where = `resolution ${r.discrepancy_id}`;
   checkQuote(where, r.quote);
   r.overruled.forEach((o, i) => checkQuote(`${where} overruled ${i + 1}`, o.quote));
+  (r.also ?? []).forEach((a, i) => checkQuote(`${where} also ${i + 1}`, a.quote));
   if (!r.truth || /\.\.\.|…/.test(r.truth)) fail(where, "truth is missing or has an ellipsis");
 }
 
