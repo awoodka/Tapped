@@ -45,15 +45,9 @@ export default {
       listed_reason: "Its program page is offline and no 2027 cohort is posted.",
       amount_max: 5000,
       takes_equity: false,
-      summary: "An eight-week summer program from the Dingman-Lamone Center that pays accepted UMD student entrepreneurs a stipend of up to $5,000 to work on their business.",
+      summary: "An eight-week summer program from the Dingman-Lamone Center that pays each accepted UMD student venture team a stipend of up to $5,000 to work on its business.",
       url: "https://innovate.umd.edu/resources/terpstartupaccelerator",
       strings_attached: [
-        {
-          text: "No equity. UMD describes this funding as non-dilutive.",
-          quote: STUDENTS(
-            "Currently enrolled and matriculating student entrepreneurs are eligible to participate in the Dingman-Lamone Center's Terp Startup Accelerator, where student entrepreneurs can receive a stipend of up to $5,000 to work on their business for eight weeks over the summer. Additionally, student entrepreneurs who advance in our Pitch Dingman Competition may compete for a share of $150,000 in total funding. All funding is non-dilutive.",
-          ),
-        },
         { text: "You have to apply and be accepted. Not every applicant gets in.", quote: ACCEPTED_SENTENCE },
         { text: "Runs for eight weeks in the summer, in lieu of an internship.", quote: SUMMER_SENTENCE },
         {

@@ -1,0 +1,49 @@
+{
+  "discrepancy_id": "builder_xfoundry_safe_amount",
+  "truth": "In xFoundry's Before You Share Xperience, one qualifying winning team can get a proposed, conditional SAFE investment of up to $1M from Xponential Venture Fund. It is not a cash prize or guaranteed funding.",
+  "winner": {
+    "quote": {
+      "text": "Proposed investment of up to $1M* A SAFE investment from Xponential Venture Fund for one qualifying winning team’s company. *This is a proposed, conditional investment. Not a cash prize or guaranteed funding. It requires completion of the six-month Xcelerate program, a signed fund commitment, diligence, incorporation, sufficient IP rights, and executed investment documents. Amount and funding terms are subject to diligence. If no team qualifies, no winner is named.",
+      "url": "https://www.xfoundry.org/before-you-share",
+      "page_title": "Before You Share | xFoundry Xperience competition",
+      "verified_on": "2026-12-06"
+    }
+  },
+  "policy": "specific",
+  "why": "The Xperience and Before You Share pages both say \"Official Rules govern\", but none of the Xperience, Before You Share or UMD partner pages links a rules document, so the competition's own page is the most specific source. It gives up to $1M, proposed and conditional, for this competition, with registration open Oct 20, 2026 to Feb 28, 2027. The Xperience page's \"Up to $2M\" is a ceiling for the program in general. $250K was the prize of the 2025 School Safety Xperience, an earlier competition.",
+  "overruled": [
+    {
+      "claim": 0,
+      "why": "program-wide ceiling, not this competition's amount"
+    },
+    {
+      "claim": 1,
+      "why": "agrees on $1M; the competition's own page wins because it adds the conditions"
+    },
+    {
+      "claim": 2,
+      "why": "the 2025 School Safety Xperience prize, a past competition"
+    },
+    {
+      "claim": 3,
+      "why": "news report of the same 2025 prize"
+    }
+  ],
+  "data_changes": [
+    {
+      "file": "data/funds.json",
+      "source": "pipeline/funds/research_builder.ts",
+      "id": "xfoundry_xperience",
+      "field": "summary",
+      "action": "set",
+      "new_value": "A 12 to 18 month competition run by xFoundry, a University of Maryland program, in which student teams build an MVP; in Before You Share Xperience one qualifying winning team can get a proposed, conditional SAFE investment of up to $1M.",
+      "quote": {
+        "text": "Proposed investment of up to $1M* A SAFE investment from Xponential Venture Fund for one qualifying winning team’s company. *This is a proposed, conditional investment. Not a cash prize or guaranteed funding. It requires completion of the six-month Xcelerate program, a signed fund commitment, diligence, incorporation, sufficient IP rights, and executed investment documents. Amount and funding terms are subject to diligence. If no team qualifies, no winner is named.",
+        "url": "https://www.xfoundry.org/before-you-share",
+        "page_title": "Before You Share | xFoundry Xperience competition",
+        "verified_on": "2026-12-06"
+      },
+      "why": "The current summary passes the conflict on: \"one xFoundry page sizes at up to $2M and another at up to $1M\"."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "discrepancy_id": "tsa_eligibility_wording",
+  "truth": "Currently enrolled, matriculating UMD students can apply to the Terp Startup Accelerator; if you have not completed Dingman Jumpstart or New Venture Practicum, you must have done initial customer discovery.",
+  "winner": {
+    "claim": 0
+  },
+  "policy": "both_true",
+  "why": "The resources page says who is eligible (\"Currently enrolled and matriculating student entrepreneurs\"). The Innovation Gateway page adds a requirement for applicants who skipped the Center's earlier programs (\"These students must have conducted initial customer discovery\"). Neither contradicts the other, so both hold. The program's own page returns HTTP 403, so there is no governing source to defer to. Tapped already carries the customer-discovery condition as a string attached, so nothing changes.",
+  "overruled": [],
+  "data_changes": []
+}

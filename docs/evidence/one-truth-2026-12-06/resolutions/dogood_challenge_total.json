@@ -1,0 +1,20 @@
+{
+  "discrepancy_id": "dogood_challenge_total",
+  "truth": "The Do Good Institute, which runs the Challenge, says a total of $40,000 will be awarded at the 2027 Do Good Challenge.",
+  "winner": {
+    "claim": 2
+  },
+  "policy": "specific",
+  "why": "The Do Good Institute runs the Challenge, so its page beats Innovate UMD's. On that page the FAQ answer is the statement about this cycle (\"This year\", on a page whose Finals are April 27, 2027), while \"nearly $40,000\" is the general program description. The two agree closely: \"Each of the three finalist teams in each track compete for a $10,000 first place prize, a $5,000 second place award, and a $2,500 third place prize.\" across two tracks makes $35,000, plus lightning-pitch prizes of \"a $1,000 or $750 prize chosen by the audience\" and Audience Choice awards of unstated size.",
+  "overruled": [
+    {
+      "claim": 0,
+      "why": "Third-party Innovate UMD page; the office that runs the Challenge states $40,000 for this year."
+    },
+    {
+      "claim": 1,
+      "why": "General program description with a rounded 'nearly'; the FAQ gives this year's total."
+    }
+  ],
+  "data_changes": []
+}

@@ -1,0 +1,16 @@
+{
+  "discrepancy_id": "sga_food_cap",
+  "truth": "SGA funds food only when it is essential to your group's mission and program, and caps it at $10 per UMD undergraduate student (SGA Funding Process manual, revised August 2026).",
+  "winner": {
+    "claim": 0
+  },
+  "policy": "governing_document",
+  "why": "SGA Finance's Funding Process page (https://umdsgafinance.weebly.com/funding-process.html) says of the Manual for the Funding Process: \"The manual includes all Discretionary Guidelines and funding caps the Committee utilizes to make decisions on what they are able to fund.\" That manual is marked \"Revised: August 2026\" and its cap table sets food at $10 per UMD undergraduate student. The Finance Manual Support Document is undated and built on the old spend categories (\"Miscellaneous Supplies\", \"Wearing Apparel\"), which the August 2026 manual's glossary says were renamed: \"Other Supplies and Materials: General supplies not fitting in other categories. Previously was Miscellaneous Materials and decorations.\"",
+  "overruled": [
+    {
+      "claim": 1,
+      "why": "Undated support document that predates the August 2026 manual, which now governs SGA's caps."
+    }
+  ],
+  "data_changes": []
+}

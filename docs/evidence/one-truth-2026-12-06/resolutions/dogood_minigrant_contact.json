@@ -1,0 +1,11 @@
+{
+  "discrepancy_id": "dogood_minigrant_contact",
+  "truth": "Catherine Curtis (ccurtis5@umd.edu), the Do Good Institute's Program Coordinator, manages Mini-Grants. For help setting up how your team receives the money, the Mini-Grants page names Juliana White (jwhite41@umd.edu).",
+  "winner": {
+    "claim": 1
+  },
+  "policy": "both_true",
+  "why": "Both are current Do Good Institute staff with different roles. The DGI directory (https://dogood.umd.edu/people) lists \"Catherine Curtis Program Coordinator, DGI\" and \"Juliana White Program Associate, DGI\", and the Do Good Challenge page says of Curtis: \"She is responsible for managing Impact Interns, Mini-Grants and the Do Good Challenge competition.\" The Mini-Grants page names White only for disbursement setup, in the answer about teams that need a state-issued check, and its staff card says \"Juliana White is a program associate for the Do Good Institute, supporting the Do Good Campus with outreach, partnership development and administration for the Campus Fund\". Its \"Program Coordinator\" label for White disagrees with her directory title.",
+  "overruled": [],
+  "data_changes": []
+}

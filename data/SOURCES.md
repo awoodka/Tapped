@@ -315,6 +315,13 @@ Conflicts between official sources settled into one answer, per Alex: "I need th
 
 | Date read | Page | What it gave | Notes |
 | --- | --- | --- | --- |
+| 2026-12-06 | [Before You Share \| xFoundry Xperience competition](https://www.xfoundry.org/before-you-share) | resolution builder_xfoundry_safe_amount | Read with `pipeline/read`. |
+| 2026-12-06 | [Sustainability Grants \| SustainableUMD](https://sustainability.umd.edu/grants) | resolution listed_sustainability_fund_annual_amount | Read with `pipeline/read`. |
+| 2026-12-06 | [https://docs.google.com/document/d/1E2z03IsUgcIByBC9382CDTJfECMy4igJukQ-B0vqlPU/export?format=txt](https://docs.google.com/document/d/1E2z03IsUgcIByBC9382CDTJfECMy4igJukQ-B0vqlPU/export?format=txt) | resolution listed_sustainability_grant_boundary | Read with `pipeline/read`. |
+| 2026-12-06 | [Pitch Dingman Competition \| Robert H. Smith School of Business](https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition) | resolution pitch_dingman_total_prize_pool | Read with `pipeline/read`. |
+| 2026-12-06 | [Schedule of Classes](https://app.testudo.umd.edu/soc/202608/BMGT/BMGT468R) | resolution sweep_fearless_founders_practicum_term | Read with `pipeline/read`. |
+| 2026-12-06 | [SORC Finance Manual 2026-2027](https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub) | resolution sweep_sga_paying_members | Read with `pipeline/read`. |
+| 2026-12-06 | [https://docs.google.com/document/d/1xPOQilNZZn7FlIgzECHsjdt0qFs-Zrak6vJy3fSm9yg/export?format=txt](https://docs.google.com/document/d/1xPOQilNZZn7FlIgzECHsjdt0qFs-Zrak6vJy3fSm9yg/export?format=txt) | resolution sweep_sustainability_minimum | Read with `pipeline/read`. |
 | 2026-12-06 | [John and Stella Graves Makerspace \| University of Maryland Libraries](https://www.lib.umd.edu/visit/tech/makerspace) | resource jsg_makerspace | Read with `pipeline/read`. |
 | 2026-12-06 | [What is the charge for using McKeldin's 3D printer? When is it available? - Ask Us! Home](https://umd.libanswers.com/faq/66468) | resource jsg_makerspace; resource jsg_makerspace; resource jsg_makerspace | Read with `pipeline/read`. |
 | 2026-12-06 | [Makerspace Policies \| University of Maryland Libraries](https://www.lib.umd.edu/visit/tech/makerspace/makerspace-policies) | resource jsg_makerspace; resource jsg_makerspace; resource jsg_makerspace; resource jsg_makerspace; resource jsg_makerspace; resource jsg_makerspace | Read with `pipeline/read`. |

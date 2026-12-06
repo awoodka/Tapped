@@ -367,76 +367,22 @@
     "expected": "unknown"
   },
   {
-    "id": "pitch_sf_travel",
-    "rule_id": "pitch_prize_pool_conflicting",
+    "id": "efund_raspberry_pi",
+    "rule_id": "efund_covers_listed_uses",
     "as_of": "2026-12-05",
     "cost": {
       "id": "c1",
-      "item": "Summer in SF",
-      "amount": 2400,
-      "category": "travel",
+      "item": "Raspberry Pi 5",
+      "amount": 80,
+      "category": "data_device",
       "vendor_country": "US",
       "bought": false,
-      "needed_by": "2027-06-01"
-    },
-    "team": {
-      "enrolled_umd": true
-    },
-    "expected": "unknown"
-  },
-  {
-    "id": "pitch_sf_stipend",
-    "rule_id": "pitch_prize_pool_conflicting",
-    "as_of": "2026-12-05",
-    "cost": {
-      "id": "c1",
-      "item": "Summer in SF",
-      "amount": 2400,
-      "category": "living_stipend",
-      "vendor_country": "US",
-      "bought": false,
-      "needed_by": "2027-06-01"
-    },
-    "team": {
-      "enrolled_umd": true
-    },
-    "expected": "unknown"
-  },
-  {
-    "id": "pitch_pool_already_bought",
-    "rule_id": "pitch_prize_pool_conflicting",
-    "as_of": "2026-12-05",
-    "cost": {
-      "id": "c1",
-      "item": "Laptop",
-      "amount": 1200,
-      "category": "equipment",
-      "vendor_country": "US",
-      "bought": true,
       "needed_by": "2027-04-15"
     },
     "team": {
-      "enrolled_umd": true
+      "startup": true
     },
-    "expected": "unknown"
-  },
-  {
-    "id": "pitch_pool_not_enrolled",
-    "rule_id": "pitch_prize_pool_conflicting",
-    "as_of": "2026-12-05",
-    "cost": {
-      "id": "c1",
-      "item": "Summer in SF",
-      "amount": 2400,
-      "category": "travel",
-      "vendor_country": "US",
-      "bought": false,
-      "needed_by": "2027-06-01"
-    },
-    "team": {
-      "enrolled_umd": false
-    },
-    "expected": "fail"
+    "expected": "pass"
   },
   {
     "id": "pitch_student_not_enrolled",
@@ -871,24 +817,6 @@
     "expected": "pass"
   },
   {
-    "id": "sga_covers_not_hosting",
-    "rule_id": "sga_covers_supplies",
-    "as_of": "2026-12-05",
-    "cost": {
-      "id": "c1",
-      "item": "Hosting, 6 months",
-      "amount": 360,
-      "category": "hosting_cloud",
-      "vendor_country": "US",
-      "bought": false,
-      "needed_by": "2027-04-15"
-    },
-    "team": {
-      "club_route": true
-    },
-    "expected": "unknown"
-  },
-  {
     "id": "sga_covers_no_category",
     "rule_id": "sga_covers_supplies",
     "as_of": "2026-12-05",
@@ -1087,14 +1015,32 @@
     "expected": "unknown"
   },
   {
-    "id": "sga_computer_note_headset",
-    "rule_id": "sga_note_computers",
+    "id": "sga_no_computers_laptop",
+    "rule_id": "sga_no_computers",
     "as_of": "2026-12-05",
     "cost": {
       "id": "c1",
-      "item": "VR headsets x3",
-      "amount": 1497,
+      "item": "Laptop for the robot",
+      "amount": 900,
       "category": "computer_device",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "club_route": true
+    },
+    "expected": "fail"
+  },
+  {
+    "id": "sga_no_computers_pi",
+    "rule_id": "sga_no_computers",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Raspberry Pi 5",
+      "amount": 80,
+      "category": "data_device",
       "vendor_country": "US",
       "bought": false,
       "needed_by": "2027-04-15"
@@ -1105,8 +1051,80 @@
     "expected": "unknown"
   },
   {
+    "id": "sga_data_device_note_pi",
+    "rule_id": "sga_note_data_devices",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Raspberry Pi 5",
+      "amount": 80,
+      "category": "data_device",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "club_route": true
+    },
+    "expected": "unknown"
+  },
+  {
+    "id": "sga_data_device_note_headset",
+    "rule_id": "sga_note_data_devices",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "VR headsets x3",
+      "amount": 1497,
+      "category": "data_device",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "club_route": true
+    },
+    "expected": "unknown"
+  },
+  {
+    "id": "sga_covers_not_pi",
+    "rule_id": "sga_covers_supplies",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Raspberry Pi 5",
+      "amount": 80,
+      "category": "data_device",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "club_route": true
+    },
+    "expected": "unknown"
+  },
+  {
+    "id": "sga_cloud_excluded",
+    "rule_id": "sga_no_online_software",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "OpenAI API credits, 4 months",
+      "amount": 80,
+      "category": "hosting_cloud",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {
+      "club_route": true
+    },
+    "expected": "fail"
+  },
+  {
     "id": "sga_computer_note_tools",
-    "rule_id": "sga_note_computers",
+    "rule_id": "sga_no_computers",
     "as_of": "2026-12-05",
     "cost": {
       "id": "c1",

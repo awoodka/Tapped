@@ -1,0 +1,16 @@
+{
+  "discrepancy_id": "listed_dorm_room_fund_check",
+  "truth": "Dorm Room Fund invests for 3% of your company, with check sizes from $90K to $500K.",
+  "winner": {
+    "claim": 1
+  },
+  "policy": "own_office",
+  "why": "Dorm Room Fund runs the money, and its own How We Work page, footer dated 2026, gives 3% for $90K to $500K. The $40,000 SAFE appears only on UMD's Innovation Gateway, a third-party directory. That line is written in Dorm Room Fund's first person, so it is likely copied from older Dorm Room Fund text (inferred). Neither page defers to another or names a cycle.",
+  "overruled": [
+    {
+      "claim": 0,
+      "why": "third-party UMD summary; Dorm Room Fund's own page offers no $40,000 SAFE"
+    }
+  ],
+  "data_changes": []
+}

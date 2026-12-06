@@ -1,0 +1,40 @@
+{
+  "discrepancy_id": "hatchery_tech_only",
+  "truth": "The Hatchery funds only tech startups, under a broad definition of tech.",
+  "winner": {
+    "claim": 0
+  },
+  "policy": "specific",
+  "why": "The FAQ answers this exact question (\"Do you only fund tech startups? Yes\"). The apply page's \"Preference will be given to technology companies\" is a general selection line that does not say a non-tech team can be funded. Both are undated Hatchery pages, so the specific answer wins, and the conservative test agrees (stricter eligibility). All five 2026-2027 teams build software or hardware technology.",
+  "overruled": [
+    {
+      "claim": 1,
+      "why": "general preference line; the FAQ answers the exact question"
+    }
+  ],
+  "data_changes": [
+    {
+      "file": "data/funds.json",
+      "source": "pipeline/funds/sweep_2026_12_06.json (beside hatchery's other strings)",
+      "id": "hatchery",
+      "field": "strings_attached",
+      "action": "add",
+      "new_value": {
+        "text": "The Hatchery funds only tech startups, under a broad definition of tech.",
+        "quote": {
+          "text": "Do you only fund tech startups? Yes, but we have a broad definition of “tech.”",
+          "url": "https://www.hatchery.umd.edu/faqs",
+          "page_title": "Community — Hatchery UMD",
+          "verified_on": "2026-12-06"
+        }
+      },
+      "quote": {
+        "text": "Do you only fund tech startups? Yes, but we have a broad definition of “tech.”",
+        "url": "https://www.hatchery.umd.edu/faqs",
+        "page_title": "Community — Hatchery UMD",
+        "verified_on": "2026-12-06"
+      },
+      "why": "The record says nothing about tech, so a non-tech team would not learn it is ineligible."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "discrepancy_id": "campus_winter_closure_end",
+  "truth": "UMD is closed from Friday, December 25, 2026 through Friday, January 1, 2027. The weekend follows, so campus offices reopen Monday, January 4, 2027.",
+  "winner": {
+    "claim": 0
+  },
+  "policy": "both_true",
+  "why": "Claims 0 and 2 describe the same closure. UMD Human Resources' holiday calendar (https://uhr.umd.edu/employee-resources/holiday-calendar) lists December 25, 28, 29, 30 and 31, 2026 as observed holidays and \"New Year's Day January 1, 2027 January 1, 2027\", so Friday, January 1 is the last closed weekday. January 2 and 3, 2027 are a Saturday and Sunday, so ResLife's \"closed from Friday, December 25, 2026–Sunday, January 3, 2027\" ends at the same point, and offices reopen Monday, January 4. The registrar page's \"End Date: 01-03-2026\" falls before its own start date of 12-25-2026 under a \"Winter 2027\" heading, so its year is a typo for 2027.",
+  "overruled": [
+    {
+      "claim": 1,
+      "why": "End year printed as 2026, before the start date. A typo; its December 25 to January 3 span otherwise matches ResLife."
+    }
+  ],
+  "data_changes": []
+}

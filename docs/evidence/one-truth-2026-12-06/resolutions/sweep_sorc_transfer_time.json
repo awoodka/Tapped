@@ -1,0 +1,16 @@
+{
+  "discrepancy_id": "sweep_sorc_transfer_time",
+  "truth": "A campus department's transfer can take up to a week to reach your group's Workday account, per SORC's 2026-27 Finance Manual.",
+  "winner": {
+    "claim": 1
+  },
+  "policy": "governing_document",
+  "why": "The SORC Finance Manual 2026-2027 is the dated document that governs SORC accounts for this cycle, and it says up to a week. The Self-Generated Revenue page is an undated summary that itself says SGR follows the processes \"as outlined in the training and SORC Finance Manual\". Its speed-up advice also looks older than the manual's: the page says to email sorc@umd.edu with a journal number (\"To expedite access to those funds, the university department can email SORC (sorc@umd.edu) notifying them that the transfer has been initiated.\"), while the manual says to email sorcfinance@umd.edu with \"A copy of the official Workday transfer form from the department’s business office\".",
+  "overruled": [
+    {
+      "claim": 0,
+      "why": "Undated summary page; its speed-up instructions differ from the 2026-27 manual's, a sign it predates it."
+    }
+  ],
+  "data_changes": []
+}

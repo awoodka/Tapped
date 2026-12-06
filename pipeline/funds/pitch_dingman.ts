@@ -57,7 +57,6 @@ export default {
         ),
       },
       strings_attached: [
-        { text: "No equity. UMD describes Pitch Dingman funding as non-dilutive.", quote: POOL_150K },
         {
           text: "Open to all current UMD College Park and Shady Grove students, undergraduate or graduate. Students who graduated in the most recent winter semester also qualify.",
           quote: PITCH_NOW("All current University of Maryland – College Park (UMD-CP) and UMD-CP at Shady Grove students are encouraged to apply. This includes all current undergraduate or graduate students, as well as students who graduated during the most recent winter semester."),
@@ -83,15 +82,6 @@ export default {
     },
   ],
   rules: [
-    {
-      id: "pitch_prize_pool_conflicting",
-      fund_id: "pitch_dingman",
-      effect: "covers",
-      condition: { type: "team_fact", fact: "enrolled_umd", equals: true },
-      message: "UMD pages disagree on Pitch Dingman's total prize pool, from $30,000 to over $170,000. Prize money only comes if you win.",
-      confidence: "conflicting",
-      quote: POOL_100K,
-    },
     {
       id: "pitch_requires_current_student",
       fund_id: "pitch_dingman",
@@ -142,10 +132,6 @@ export default {
     },
   ],
   cases: [
-    { id: "pitch_sf_travel", rule_id: "pitch_prize_pool_conflicting", as_of: AS_OF, cost: summerInSF("c1", "travel"), team: ENROLLED, expected: "unknown" },
-    { id: "pitch_sf_stipend", rule_id: "pitch_prize_pool_conflicting", as_of: AS_OF, cost: summerInSF("c1", "living_stipend"), team: ENROLLED, expected: "unknown" },
-    { id: "pitch_pool_already_bought", rule_id: "pitch_prize_pool_conflicting", as_of: AS_OF, cost: costLine("c1", "Laptop", { amount: 1200, category: "equipment", bought: true }), team: ENROLLED, expected: "unknown" },
-    { id: "pitch_pool_not_enrolled", rule_id: "pitch_prize_pool_conflicting", as_of: AS_OF, cost: summerInSF("c1", "travel"), team: { enrolled_umd: false }, expected: "fail" },
 
     { id: "pitch_student_not_enrolled", rule_id: "pitch_requires_current_student", as_of: AS_OF, cost: costLine("c1", "Hosting, 6 months", { amount: 360, category: "hosting_cloud" }), team: { enrolled_umd: false }, expected: "fail" },
     { id: "pitch_student_enrolled", rule_id: "pitch_requires_current_student", as_of: AS_OF, cost: costLine("c1", "Hosting, 6 months", { amount: 360, category: "hosting_cloud" }), team: ENROLLED, expected: "unknown" },

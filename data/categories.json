@@ -34,13 +34,24 @@
   },
   {
     "id": "computer_device",
-    "label": "Computers and devices that store data",
-    "description": "Computers and computer-like devices that store data: laptops, desktops, tablets, phones, standalone VR headsets.",
+    "label": "Computers: laptops, desktops and tablets",
+    "description": "Laptops, desktops, tablets and other full computers. A single-board computer such as a Raspberry Pi, a phone or a VR headset is data_device.",
     "examples": [
       "laptop",
-      "VR headset",
+      "desktop computer",
       "tablet",
-      "desktop computer"
+      "Chromebook"
+    ]
+  },
+  {
+    "id": "data_device",
+    "label": "Single-board computers, phones and other data devices",
+    "description": "Devices with a processor that are not laptops, desktops or tablets: single-board computers such as a Raspberry Pi or NVIDIA Jetson, phones, standalone VR headsets, smart cameras. Microcontroller boards such as an Arduino are hardware_parts.",
+    "examples": [
+      "Raspberry Pi 5",
+      "NVIDIA Jetson Nano",
+      "VR headset",
+      "smartphone"
     ]
   },
   {
