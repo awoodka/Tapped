@@ -37,7 +37,7 @@
   {"js": "{ const i = document.querySelector('.qf-reveal input'); i.value = 'cn'; document.querySelector('[data-act=qf-ok]').click() }"},
   {"expect": "document.querySelector('.qf-q').innerText === 'What kind of cost is Soldering station?'"},
   {"expect": "document.querySelector('.qf-head').innerText === '3 quick answers can decide 2 more lines'"},
-  {"expect": "[...document.querySelectorAll('.qf .chip')].map(b => b.innerText).join() === 'Not sure' && document.querySelectorAll('.qf-reveal select option').length === 20 && fits()"},
+  {"expect": "[...document.querySelectorAll('.qf .chip')].map(b => b.innerText).join() === 'Not sure' && document.querySelectorAll('.qf-reveal select option').length === 21 && fits()"},
   {"expect": "document.querySelector('.qf-reveal select').getBoundingClientRect().height >= 44 && document.querySelector('[data-act=qf-ok]').getBoundingClientRect().height >= 44"},
   {"shot": "qf-blanks-category"},
   {"js": "document.querySelector('[data-act=qf-ok]').click()"},

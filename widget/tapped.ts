@@ -65,12 +65,12 @@ const layout = (): "inline" | "wide" | "narrow" => (display.mode !== "fullscreen
 
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
-// How a line looks. The engine's verdict decides it, except that a line a campus service does for free looks green, and a
+// How a line looks. The engine's verdict decides it, except that a line a free option covers looks green, and a
 // line whose fund says it may pay with approval looks orange. Each look has its own word and glyph, so color is never the only cue.
 type Look = Verdict | "free" | "possible";
 const LOOK: Record<Look, { label: string; icon: string; glyph: string }> = {
   pass: { label: "Covered", icon: "check", glyph: `<path d="M5.5 10.5l3 3 6-6.5"/>` },
-  free: { label: "Free on campus", icon: "check", glyph: `<path d="M5.5 10.5l3 3 6-6.5"/>` },
+  free: { label: "Free option", icon: "check", glyph: `<path d="M5.5 10.5l3 3 6-6.5"/>` },
   possible: { label: "Possible", icon: "wave", glyph: `<path d="M5 10.8c1.7-2.2 3.3-2.2 5 0s3.3 2.2 5 0"/>` },
   fail: { label: "Not covered", icon: "cross", glyph: `<path d="M6.5 6.5l7 7M13.5 6.5l-7 7"/>` },
   unknown: { label: "Unknown", icon: "question", glyph: `<path d="M7.6 7.9a2.5 2.5 0 1 1 3.6 2.2c-.8.4-1.2.9-1.2 1.7"/><path d="M10 14.6v.01"/>` },
@@ -519,9 +519,9 @@ function totalAndBar(p: PathContent): string {
   const free = p.free_covered;
   const [possible, red, grey] = [sum("possible"), sum("fail"), sum("unknown")];
   const outside = p.outside_covered > 0 ? `, ${money(p.outside_covered)} from outside UMD` : "";
-  const freeNote = free > 0 ? `, ${money(free)} of it free on campus` : "";
+  const freeNote = free > 0 ? `, ${money(free)} of it free` : "";
   return `<div class="total"><strong>${money(p.total_covered)} of ${money(p.total)}</strong> covered so far${outside}${freeNote}${p.takes_equity ? "" : ", no equity"}</div>
-    <div class="cov" role="img" aria-label="${money(p.total_covered - free)} paid by funds, ${money(free)} free on campus, ${money(possible)} possible, ${money(red)} not covered, ${money(grey)} unknown, of ${money(p.total)}"><i class="g" style="width:${share(
+    <div class="cov" role="img" aria-label="${money(p.total_covered - free)} paid by funds, ${money(free)} free, ${money(possible)} possible, ${money(red)} not covered, ${money(grey)} unknown, of ${money(p.total)}"><i class="g" style="width:${share(
       p.total_covered - free,
     )}%"></i><i class="f" style="width:${share(free)}%"></i><i class="o" style="width:${share(possible)}%"></i><i class="r" style="width:${share(red)}%"></i><i class="u" style="width:${share(grey)}%"></i></div>`;
 }

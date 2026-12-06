@@ -312,9 +312,9 @@ function costNote(ds: Dataset, fund_id: string, cost: CostLine, team: Team, as_o
     .sort((a, b) => breadth(a) - breadth(b))[0];
 }
 
-// Only a category that names one service matches a campus service by category alone. "equipment" covers aprons and
-// power supplies alike, and a free license replaces only the product it licenses.
-const SERVICE_CATEGORIES = new Set(["three_d_printing"]);
+// Only a category that names one service matches a free service by category alone. "equipment" covers aprons and
+// power supplies alike, and a free license replaces only the product it licenses. A free option's summary states any switch it needs.
+const SERVICE_CATEGORIES = new Set(["three_d_printing", "ai_api"]);
 const FREE_ORDER = { free: 0, free_allowance: 1 } as const;
 
 // Campus services that cost nothing, for a line no fund pays. A paid service, or one whose price no source states, is never offered as free.

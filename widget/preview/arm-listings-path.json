@@ -136,7 +136,20 @@
     "office_id": "sga_cofa",
     "discrepancy_ids": [],
     "outside_umd": false,
-    "free_on_campus": [],
+    "free_on_campus": [
+     {
+      "id": "gemini_api_free_tier",
+      "name": "Gemini API free tier (Google AI Studio)",
+      "price": "free",
+      "summary": "A no-cost Gemini API key from Google AI Studio for learning and coding experiments, within Google's free-tier limits. It replaces paid API credits only if your code calls Gemini instead of another model.",
+      "url": "https://ai-resources.umd.edu/coding-resources.html",
+      "quote": {
+       "text": "Google AI Studio offers a no-cost tier for learning and coding experiments.",
+       "url": "https://ai-resources.umd.edu/coding-resources.html",
+       "verified_on": "2026-12-06"
+      }
+     }
+    ],
     "possible": false
    }
   ],
@@ -145,8 +158,8 @@
    "date": "2027-02-10"
   },
   "total": 180,
-  "total_covered": 80,
-  "free_covered": 35,
+  "total_covered": 100,
+  "free_covered": 55,
   "include_outside": false,
   "outside_covered": 0,
   "takes_equity": false,
@@ -277,7 +290,7 @@
     "id": "c4",
     "item": "OpenAI API credits, $20 a month",
     "amount": 20,
-    "category": "software_subscription",
+    "category": "ai_api",
     "vendor_country": "US",
     "bought": false,
     "needed_by": "2027-04-20"
@@ -316,6 +329,10 @@
    {
     "id": "hosting_cloud",
     "label": "Hosting and cloud services"
+   },
+   {
+    "id": "ai_api",
+    "label": "AI model API credits"
    },
    {
     "id": "domain",
@@ -878,8 +895,8 @@
   },
   "proof": {
    "rules": 26,
-   "rule_cases": 70,
-   "rule_cases_passing": 70,
+   "rule_cases": 71,
+   "rule_cases_passing": 71,
    "funds_encoded": 4,
    "funds_listed": 50
   }

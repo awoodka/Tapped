@@ -93,7 +93,7 @@ export interface PlanLine {
   possible: boolean;
 }
 
-// A campus service that costs the student nothing, offered on a line no fund pays.
+// A service that costs the student nothing, offered on a line no fund pays.
 export interface FreeOption {
   id: string;
   name: string;
@@ -131,7 +131,7 @@ export interface PlanResult {
   lines: PlanLine[];
   do_this_first: { step: string; date: string | null } | null;
   total: number;
-  // What the student won't pay: lines a fund pays, plus lines a campus service does for free.
+  // What the student won't pay: lines a fund pays, plus lines a free option covers.
   total_covered: number;
   free_covered: number;
   include_outside: boolean;

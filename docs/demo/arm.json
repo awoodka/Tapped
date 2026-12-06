@@ -1,0 +1,44 @@
+{
+ "team": {
+  "club_route": true,
+  "enrolled_umd": true
+ },
+ "costs": [
+  {
+   "id": "c1",
+   "item": "4 servo motors and a driver board",
+   "amount": 45,
+   "category": "hardware_parts",
+   "vendor_country": "US",
+   "bought": false,
+   "needed_by": null
+  },
+  {
+   "id": "c2",
+   "item": "Arm parts 3D printed at a print shop",
+   "amount": 35,
+   "category": "three_d_printing",
+   "vendor_country": "US",
+   "bought": false,
+   "needed_by": null
+  },
+  {
+   "id": "c3",
+   "item": "Raspberry Pi 5 to run the camera and arm",
+   "amount": 80,
+   "category": "data_device",
+   "vendor_country": "US",
+   "bought": false,
+   "needed_by": null
+  },
+  {
+   "id": "c4",
+   "item": "OpenAI API credits, $20 a month",
+   "amount": 20,
+   "category": "ai_api",
+   "vendor_country": "US",
+   "bought": false,
+   "needed_by": null
+  }
+ ]
+}

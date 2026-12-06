@@ -323,10 +323,10 @@ test("Alex's robot-arm cart: servos covered, 3D printing points to free campus p
   assert.deepEqual([servos.possible, printing.possible, credits.possible], [false, false, false]);
   assert.match(pi.message, /^Subject to SORC approval/);
   assert.deepEqual([credits.verdict, credits.free_on_campus], ["fail", []]);
-  assert.match(r.content[0].text!, /Free on campus instead: John and Stella Graves Makerspace/);
+  assert.match(r.content[0].text!, /Free instead: John and Stella Graves Makerspace/);
   assert.deepEqual([r.structuredContent!.total_covered, r.structuredContent!.free_covered, r.structuredContent!.total], [80, 35, 180]);
   assert.match(r.content[0].text!, /^Funding path as of .*\$80 of \$180 covered\.$/m);
-  assert.match(r.content[0].text!, /^\$35 of the covered amount is free on campus/m);
+  assert.match(r.content[0].text!, /^\$35 of the covered amount is free: a free option does the job/m);
   assert.match(r.content[0].text!, /^No fund Tapped judges pays \[c3\], \[c4\]\. Tapped also lists 50 funds it does not judge\. If the user asked what else could pay, call lookup_funds now for the index\. Shortlist up to five funds whose name or summary fits what the project is for/m);
   assert.match(r.content[0].text!, /\[c3\] Raspberry Pi 5 to run the camera and arm \(\$80\): possible, not decided \(SGA student group funding\)/);
 });
@@ -388,4 +388,18 @@ test("a date already past on a cost not yet bought is asked for, never read as t
   assert.ok(p.ignored.some((i) => /^c1 needed_by 2026-04-20: that date has passed.*call plan_funding again with 2027-04-20/.test(i)));
   assert.ok(!p.ignored.some((i) => i.startsWith("c2 needed_by")), "a bought cost keeps its past date");
   assert.equal((r._meta as { costs: { needed_by: string | null }[] }).costs[0].needed_by, null);
+});
+
+test("API credits filed as ai_api go green on the free Gemini tier, with its condition in ChatGPT's text", async () => {
+  const costs = [
+    { id: "c1", item: "4 servo motors and a driver board", amount: 45, category: "hardware_parts", vendor_country: "US", bought: false, needed_by: "2027-04-20" },
+    { id: "c4", item: "OpenAI API credits, $20 a month", amount: 20, category: "ai_api", vendor_country: "US", bought: false, needed_by: "2027-04-20" },
+  ];
+  const r = await call("plan_funding", { costs, team: { club_route: true, enrolled_umd: true, startup: false } });
+  const p = r.structuredContent as unknown as PathContent;
+  const credits = p.lines[1];
+  assert.deepEqual([credits.verdict, credits.fund_id, credits.free_on_campus.map((o) => o.id)], ["fail", "sga_funding", ["gemini_api_free_tier"]]);
+  assert.deepEqual([p.total_covered, p.free_covered], [65, 20]);
+  assert.match(r.content[0].text!, /\[c4\].*Free instead: Gemini API free tier \(Google AI Studio\), free\. .*only if your code calls Gemini instead of another model/);
+  assert.ok(!/No fund Tapped judges pays/.test(r.content[0].text!), "a line a free option covers is not sent to lookup_funds");
 });

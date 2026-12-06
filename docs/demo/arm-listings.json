@@ -36,7 +36,7 @@
    "id": "c4",
    "item": "OpenAI API credits, $20 a month",
    "amount": 20,
-   "category": "software_subscription",
+   "category": "ai_api",
    "vendor_country": "US",
    "bought": false,
    "needed_by": "2027-04-20"
