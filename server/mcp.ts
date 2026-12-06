@@ -126,7 +126,7 @@ export function createMcpServer(ctx: ServerContext): McpServer {
       },
     },
     async ({ costs, listings, team, as_of, include_outside }) => {
-      const cleanCosts = normalizeCosts(costs);
+      const cleanCosts = normalizeCosts(costs, ctx.today());
       const cleanListings = normalizeListings(listings, cleanCosts.value);
       const cleanTeam = normalizeTeam(teamFacts, team);
       const input = { costs: cleanCosts.value, team: cleanTeam.value, as_of: as_of ?? ctx.today(), include_outside: include_outside === true };

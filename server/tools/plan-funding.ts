@@ -73,7 +73,16 @@ export interface Normalized<T> {
   ignored: string[];
 }
 
-export function normalizeCosts(raw: PlanInputArgs["costs"]): Normalized<CostLine[]> {
+// "April 20" with no year can come back as a date already past. That is a reading error, not a deadline the student missed,
+// so the date is dropped and the widget asks for it, instead of a red "Needed too soon".
+function nextSameDay(date: string, today: string): string | null {
+  if (date.slice(5) === "02-29") return null;
+  let year = Number(date.slice(0, 4));
+  while (`${year}${date.slice(4)}` < today) year++;
+  return `${year}${date.slice(4)}`;
+}
+
+export function normalizeCosts(raw: PlanInputArgs["costs"], today: string): Normalized<CostLine[]> {
   const ignored: string[] = [];
   const seen = new Set<string>();
   const value = raw.map((c, i): CostLine => {
@@ -83,6 +92,13 @@ export function normalizeCosts(raw: PlanInputArgs["costs"]): Normalized<CostLine
     const country = c.vendor_country?.trim().toUpperCase();
     const validCountry = country !== undefined && /^[A-Z]{2}$/.test(country);
     if (c.vendor_country?.trim() && !validCountry) ignored.push(`${id} vendor_country "${c.vendor_country.trim()}": not a two-letter country code`);
+    const past = !!c.needed_by && c.bought !== true && c.needed_by < today;
+    if (past) {
+      const next = nextSameDay(c.needed_by!, today);
+      ignored.push(
+        `${id} needed_by ${c.needed_by}: that date has passed, so the widget asks for it.${next ? ` If the user gave this date without a year, call plan_funding again with ${next}.` : ""}`,
+      );
+    }
     const line: CostLine = {
       id,
       item: c.item.trim(),
@@ -90,7 +106,7 @@ export function normalizeCosts(raw: PlanInputArgs["costs"]): Normalized<CostLine
       category: c.category ?? null,
       vendor_country: validCountry ? country : null,
       bought: c.bought ?? null,
-      needed_by: c.needed_by ?? null,
+      needed_by: past ? null : (c.needed_by ?? null),
     };
     if (c.vendor?.trim()) line.vendor = c.vendor.trim();
     if (c.bought_on) line.bought_on = c.bought_on;

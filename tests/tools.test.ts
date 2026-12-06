@@ -375,3 +375,17 @@ test("store listings are judged in place of their cost, and bad ones are named, 
   assert.ok(p.ignored.some((i) => /no cost has id c9/.test(i)));
   assert.match(r.content[0].text!, /^Listing for \[c1\]: MG996R servo 4-pack with PCA9685 driver from AliExpress \(\$19\): not covered \(SGA student group funding\)\. SGA only pays U\.S\.-based vendors/m);
 });
+
+test("a date already past on a cost not yet bought is asked for, never read as too soon", async () => {
+  const costs = [
+    { id: "c1", item: "4 servo motors and a driver board", amount: 45, category: "hardware_parts", vendor_country: "US", bought: false, needed_by: "2026-04-20" },
+    { id: "c2", item: "Motor driver boards x4", amount: 212, category: "hardware_parts", vendor_country: "US", bought: true, bought_on: "2026-10-01", needed_by: "2026-10-15" },
+  ];
+  const r = await call("plan_funding", { costs, team: { club_route: true, enrolled_umd: true, startup: false } });
+  const p = r.structuredContent as unknown as PathContent;
+  assert.equal(p.lines[0].verdict, "unknown");
+  assert.ok(!/Needed too soon/.test(p.lines[0].message));
+  assert.ok(p.ignored.some((i) => /^c1 needed_by 2026-04-20: that date has passed.*call plan_funding again with 2027-04-20/.test(i)));
+  assert.ok(!p.ignored.some((i) => i.startsWith("c2 needed_by")), "a bought cost keeps its past date");
+  assert.equal((r._meta as { costs: { needed_by: string | null }[] }).costs[0].needed_by, null);
+});
