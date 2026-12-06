@@ -55,7 +55,7 @@ kind: "window_opens" | "window_closes" | "deadline" | "cutoff" | "closure" | "ro
 ## 5. Judge funds from outside UMD apart from UMD funds
 
 - **From:** data agent, 2026-12-05
-- **Status:** open. Alex asked for Solo Grants to be added and kept "distinct from other funding options". The data is ready on branch `solo-grants-encoded`.
+- **Status:** open. Alex asked for Solo Grants to be added and kept "distinct from other funding options". The data is ready on branch `solo-grants-encoded`. Items 3 to 5 were added after a Fable 5.2 review. The product agent estimates about an hour of work and will take it only after the new widget is confirmed in ChatGPT.
 
 **What Alex asked for.** Solo Grants is a $100 to $1,000 microgrant that one person applies for, from outside UMD. Alex wants it in Tapped, kept apart from the UMD funds.
 
@@ -69,12 +69,16 @@ kind: "window_opens" | "window_closes" | "deadline" | "cutoff" | "closure" | "ro
 
 The first row also says something the page never says, that Solo Grants pays for parts already bought.
 
-**Proposed change.** No type change, because `Fund.level` already records who runs the money.
+**Proposed change.** No change to `schema/types.ts`, because `Fund.level` already records who runs the money. `PlanLine` in `server/engine/types.ts` and the widget do change.
 
-1. A line's verdict, `total_covered`, `do_this_first` and the caps come only from encoded funds with `level: "umd"`, as today.
-2. Encoded funds with any other level are judged per line in a second pass. Each one that passes is added to the line as an outside option, for example `outside: [{ fund_id, fund_name, rule_id, quote, amount_min, amount_max }]`. An outside option never sets the line's verdict and is never counted in the totals.
-3. The widget shows outside options apart from the verdict, as money from outside UMD that a student applies for personally.
-4. Recommended: show outside options only on costs not yet bought. The Solo Grants application is "a budget, a short list of what the money buys", which looks forward. The page never states it as a rule, though, so the data has no `already_purchased` exclusion.
+1. A line's verdict, `total_covered`, `do_this_first`, `takes_equity`, notes and the caps come only from encoded funds with `level: "umd"`, as today.
+2. Encoded funds with any other level are judged per line in a second pass. A passing fund is added to the line as an outside option, for example `outside: [{ fund_id, fund_name, rule_id, quote, amount_min, amount_max }]`. An outside option never sets the line's verdict and is never counted in the totals.
+3. **Required:** offer an outside option only when `cost.bought` is `false`. If it is `true` or missing, offer none. The pages never say Solo Grants pays for parts already bought. With no `already_purchased` rule in the data, this gate is the only thing stopping a false "pays" beside the demo's red line.
+4. **Required:** offer an outside option only when `cost.amount` is at most the fund's `amount_max`. The widget says the amount range is for the whole application, so three $400 parts don't read as $1,200.
+5. `check_line` with an outside `fund_id` returns that fund's judgment under the same gates, labelled as outside UMD. Outside judgments stay out of the "Also checked N other funds" list on UMD lines.
+6. The widget shows outside options apart from the verdict, as money from outside UMD that a student applies for personally.
+
+Outside options show only passes, so `solo_excludes_pay` surfaces only through `check_line`.
 
 **Reference engine.** `pipeline/lib/verdict.ts` judges one fund against one cost, and that doesn't change. `pipeline/validate` needs no change.
 
