@@ -1,0 +1,23 @@
+[
+  {"width": 720},
+  {"js": "window.row = t => [...document.querySelectorAll('button.line')].find(r => r.innerText.includes(t))"},
+  {"js": "document.querySelector('[data-act=qf-skip-all]').click()"},
+  {"expect": "document.querySelector('.total').innerText.includes('$84 of $256') && !document.querySelector('.total').innerText.includes('outside UMD')"},
+  {"expect": "(() => { const s = document.querySelector('.switch'); return s.innerText.trim() === 'Include funds from outside UMD' && !s.querySelector('input').checked && s.getBoundingClientRect().height >= 44 && s.previousElementSibling.classList.contains('cov'); })()"},
+  {"expect": "row('PCBs').dataset.verdict === 'fail' && row('cases').dataset.verdict === 'unknown'"},
+  {"shot": "outside-off"},
+  {"js": "document.querySelector('.switch input').click()"},
+  {"expect": "document.querySelector('.total').innerText.includes('$192 of $256') && document.querySelector('.total').innerText.includes('$108 from outside UMD')"},
+  {"expect": "document.querySelector('.switch input').checked && row('PCBs').dataset.verdict === 'pass' && row('PCBs').innerText.includes('Solo') && row('PCBs').innerText.includes('outside UMD') && row('cases').dataset.verdict === 'pass'"},
+  {"expect": "row('ESP32').dataset.verdict === 'fail' && row('hosting').dataset.verdict === 'pass' && !row('hosting').innerText.includes('outside UMD')"},
+  {"expect": "!document.querySelector('.qf, .gate')"},
+  {"shot": "outside-on"},
+  {"js": "row('PCBs').click()"},
+  {"expect": "!!document.querySelector('.detail') && document.querySelector('.detail').innerText.includes('from outside UMD. You apply personally.')"},
+  {"shot": "outside-detail"},
+  {"js": "document.querySelector('[data-act=back]')?.click()"},
+  {"expect": "!!document.querySelector('.switch input') && document.querySelector('.switch input').checked"},
+  {"js": "document.querySelector('.switch input').click()"},
+  {"expect": "document.querySelector('.total').innerText.includes('$84 of $256') && !document.querySelector('.switch input').checked && row('PCBs').dataset.verdict === 'fail'"},
+  {"expect": "!document.querySelector('.gate') && !!document.querySelector('.qf-skipped')"}
+]
