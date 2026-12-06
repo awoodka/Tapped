@@ -321,7 +321,7 @@ export function createMcpServer(ctx: ServerContext): McpServer {
           text: await widgetHtml("tapped"),
           _meta: {
             ui: { prefersBorder: true },
-            "openai/widgetDescription": "Lets the builder confirm cost lines, then shows one funding verdict per cost with its quoted rule.",
+            "openai/widgetDescription": "Shows the builder's costs to confirm, then their funding path. Reply in one or two sentences; the widget shows each line, its rule and its quote.",
           },
         },
       ],

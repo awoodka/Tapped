@@ -1,30 +1,57 @@
 import { App } from "@modelcontextprotocol/ext-apps";
-import type { CostLine } from "../schema/types.ts";
+import type { CostLine, Verdict } from "../schema/types.ts";
 import type { PlanLine, Team } from "../server/engine/types.ts";
 import type { ConfirmContent, OfficeDraft, PathContent, WidgetMeta } from "../server/tool-types.ts";
 
 type Draft = { costs: CostLine[]; team: Team; as_of: string };
 type Question = { status: "loading" } | { status: "ready"; draft: OfficeDraft } | { status: "error"; message: string };
+type PathState = {
+  kind: "path";
+  draft: Draft;
+  meta: WidgetMeta;
+  plan: PathContent;
+  busy: boolean;
+  error: string | null;
+  questions: Record<string, Question>;
+  selected: string | null;
+  expanded: string | null;
+};
 type State =
   | { kind: "loading" }
   | { kind: "confirm"; draft: Draft; meta: WidgetMeta; busy: boolean; error: string | null }
-  | {
-      kind: "path";
-      draft: Draft;
-      meta: WidgetMeta;
-      plan: PathContent;
-      busy: boolean;
-      error: string | null;
-      questions: Record<string, Question>;
-    };
+  | PathState;
+type Carry = { draft: Draft; selected: string | null; expanded: string | null };
+
+// What the host lets this widget show. Written only from the host context, from the preview override,
+// and from the host's answer to a fullscreen request. The layout is derived from it, never stored.
+type Display = { mode: "inline" | "fullscreen"; canFullscreen: boolean; width: number; safeBottom: number };
 
 type ToolResult = { structuredContent?: Record<string, unknown>; _meta?: Record<string, unknown>; isError?: boolean; content?: unknown };
 
 const root = document.getElementById("root")!;
-const preview = (window as unknown as { __TAPPED_PREVIEW__?: ToolResult }).__TAPPED_PREVIEW__;
+const win = window as unknown as {
+  __TAPPED_PREVIEW__?: ToolResult;
+  __TAPPED_DISPLAY__?: Partial<Display>;
+  __TAPPED_MCP_URL__?: string;
+};
+const preview = win.__TAPPED_PREVIEW__;
 let state: State = { kind: "loading" };
 
+const WIDE_FROM = 600;
+const INLINE_ROWS = 6;
+const display: Display = { mode: "inline", canFullscreen: true, width: window.innerWidth, safeBottom: 0, ...win.__TAPPED_DISPLAY__ };
+const layout = (): "inline" | "wide" | "narrow" => (display.mode !== "fullscreen" ? "inline" : display.width >= WIDE_FROM ? "wide" : "narrow");
+
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+
+// One entry per verdict: the word, and a glyph whose shape differs, so color is never the only cue.
+const VERDICT: Record<Verdict, { label: string; icon: string; glyph: string }> = {
+  pass: { label: "Covered", icon: "check", glyph: `<path d="M5.5 10.5l3 3 6-6.5"/>` },
+  fail: { label: "Not covered", icon: "cross", glyph: `<path d="M6.5 6.5l7 7M13.5 6.5l-7 7"/>` },
+  unknown: { label: "Unknown", icon: "question", glyph: `<path d="M7.6 7.9a2.5 2.5 0 1 1 3.6 2.2c-.8.4-1.2.9-1.2 1.7"/><path d="M10 14.6v.01"/>` },
+};
+const glyph = (v: Verdict) => `<svg viewBox="0 0 20 20" aria-hidden="true" data-icon="${VERDICT[v].icon}">${VERDICT[v].glyph}</svg>`;
+const CHEVRON = `<svg class="chev" viewBox="0 0 20 20" aria-hidden="true"><path d="M7.5 4.5l5.5 5.5-5.5 5.5"/></svg>`;
 
 const esc = (s: unknown) =>
   String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
@@ -35,6 +62,13 @@ const fmtDate = (d: string | null | undefined) => {
   return `${MONTHS[m - 1]} ${day}, ${y}`;
 };
 const shortDate = (d: string) => fmtDate(d).replace(/, \d{4}$/, "");
+const hostOf = (url: string) => {
+  try {
+    return new URL(url).hostname.replace(/^www\./, "");
+  } catch {
+    return url;
+  }
+};
 
 function addMonths(date: string, delta: number): string {
   const [y, m, d] = date.split("-").map(Number);
@@ -45,12 +79,25 @@ function addMonths(date: string, delta: number): string {
   return `${ny}-${String(nm).padStart(2, "0")}-${String(Math.min(d, last)).padStart(2, "0")}`;
 }
 
+// Pane scroll and keyboard focus survive a re-render, so tapping a row does not jump the list to the top.
+const scrolls = new Map<string, number>();
+function render() {
+  for (const pane of root.querySelectorAll<HTMLElement>("[data-pane]")) scrolls.set(pane.dataset.pane!, pane.scrollTop);
+  const focused = (document.activeElement as HTMLElement | null)?.dataset?.fk;
+  document.body.dataset.layout = state.kind === "path" ? layout() : "flow";
+  if (state.kind === "loading") root.innerHTML = `<div class="muted">Loading your costs…</div>`;
+  else if (state.kind === "confirm") root.innerHTML = renderConfirm(state);
+  else root.innerHTML = renderPath(state);
+  for (const pane of root.querySelectorAll<HTMLElement>("[data-pane]")) pane.scrollTop = scrolls.get(pane.dataset.pane!) ?? 0;
+  if (focused) root.querySelector<HTMLElement>(`[data-fk="${CSS.escape(focused)}"]`)?.focus({ preventScroll: true });
+}
+
 function set(next: State) {
   state = next;
   render();
 }
 
-function fromResult(result: ToolResult, fallback?: Draft): State {
+function fromResult(result: ToolResult, carry?: Carry): State {
   const sc = result.structuredContent as (ConfirmContent | PathContent | undefined);
   const meta = result._meta as WidgetMeta | undefined;
   if (result.isError || !sc || !meta) {
@@ -60,7 +107,18 @@ function fromResult(result: ToolResult, fallback?: Draft): State {
   }
   const draft: Draft = { costs: structuredClone(meta.costs), team: { ...meta.team }, as_of: sc.as_of };
   if (sc.stage === "confirm") return { kind: "confirm", draft, meta, busy: false, error: null };
-  return { kind: "path", draft: fallback ? { ...fallback, as_of: sc.as_of } : draft, meta, plan: sc, busy: false, error: null, questions: {} };
+  const known = (id: string | null | undefined) => (id && sc.lines.some((l) => l.cost_id === id) ? id : null);
+  return {
+    kind: "path",
+    draft: carry ? { ...carry.draft, as_of: sc.as_of } : draft,
+    meta,
+    plan: sc,
+    busy: false,
+    error: null,
+    questions: {},
+    selected: known(carry?.selected),
+    expanded: known(carry?.expanded),
+  };
 }
 
 // A blank field the builder should fill. A bought item needs no need-by date: request 4 decides it without one.
@@ -134,8 +192,14 @@ function renderConfirm(s: Extract<State, { kind: "confirm" }>): string {
     <button class="btn" data-act="confirm"${s.busy ? " disabled" : ""}>${s.busy ? "Checking the rules…" : "Looks right, find the path"}</button>`;
 }
 
-// A grey line that only needs an answer gets the question on the card, so the builder fixes it in place.
-function answerBox(l: PlanLine, s: Extract<State, { kind: "path" }>): string {
+const officeOf = (l: PlanLine, s: PathState) => (l.office_id ? s.meta.offices[l.office_id] : undefined);
+const canDraft = (l: PlanLine, s: PathState) => l.verdict === "unknown" && l.missing.length === 0 && !!officeOf(l, s);
+const firstRed = (p: PathContent) => p.lines.find((l) => l.verdict === "fail");
+// The line the detail pane shows: the one the builder picked, else the first red line, else the first.
+const current = (s: PathState) => s.plan.lines.find((l) => l.cost_id === s.selected) ?? firstRed(s.plan) ?? s.plan.lines[0];
+
+// A grey line that only needs an answer gets the question on its detail, so the builder fixes it in place.
+function answerBox(l: PlanLine, s: PathState, withButton = true): string {
   if (l.verdict !== "unknown" || l.missing.length === 0) return "";
   const field = (m: string): string => {
     if (m === "needed_by") return `<label class="f">Date you need it <input type="date" data-fix="needed_by"></label>`;
@@ -158,21 +222,46 @@ function answerBox(l: PlanLine, s: Extract<State, { kind: "path" }>): string {
   };
   return `<div class="answer" data-line="${esc(l.cost_id)}"><span class="small"><b>Answer to decide this line</b></span>${l.missing
     .map(field)
-    .join("")}<button class="btn ghost" data-act="answer" data-line="${esc(l.cost_id)}"${s.busy ? " disabled" : ""}>Update</button></div>`;
+    .join("")}${withButton ? `<button class="btn ghost" data-act="answer" data-line="${esc(l.cost_id)}"${s.busy ? " disabled" : ""}>Update</button>` : ""}</div>`;
 }
 
-function lineCard(l: PlanLine, s: Extract<State, { kind: "path" }>): string {
-  const cls = l.verdict;
-  const label = l.verdict === "pass" ? "Covered" : l.verdict === "fail" ? "Not covered" : "Unknown";
-  const office = l.office_id ? s.meta.offices[l.office_id] : undefined;
-  const bits: string[] = [];
-  if (l.verdict === "pass" && l.fund_name) {
-    bits.push(esc(l.fund_name));
-    if (l.deadline) bits.push(`apply by ${esc(shortDate(l.deadline.date))}`);
-    else bits.push("rolling, apply any time");
-  } else if (l.fund_name) {
-    bits.push(esc(l.fund_name));
+type Primary = { act: "open" | "answer" | "ask" | "copy"; label: string; attrs: string; disabled: boolean };
+
+// The one action the phone's bottom bar carries for a line. The detail leaves that action out of its body.
+function primaryFor(l: PlanLine, s: PathState): Primary | null {
+  const line = `data-line="${esc(l.cost_id)}"`;
+  const open: Primary | null = l.quote ? { act: "open", label: "Open the source page", attrs: `data-url="${esc(l.quote.url)}"`, disabled: false } : null;
+  if (l.verdict !== "unknown") return open;
+  if (l.missing.length) return { act: "answer", label: "Update", attrs: line, disabled: s.busy };
+  const office = officeOf(l, s);
+  if (office) {
+    const q = s.questions[l.cost_id];
+    if (q?.status === "ready") return { act: "copy", label: "Copy the draft", attrs: line, disabled: false };
+    return { act: "ask", label: `Draft question to ${office.name}`, attrs: line, disabled: q?.status === "loading" };
   }
+  return open;
+}
+
+function askBlock(l: PlanLine, s: PathState, owned: Primary["act"] | null): string {
+  const office = officeOf(l, s);
+  if (!canDraft(l, s) || !office) return "";
+  const q = s.questions[l.cost_id];
+  const line = esc(l.cost_id);
+  const button = owned ? "" : `<div><button class="btn ghost" data-act="ask" data-line="${line}">Draft question to ${esc(office.name)}</button></div>`;
+  if (!q) return button;
+  if (q.status === "loading") return `<div class="small">Drafting…</div>`;
+  if (q.status === "error") return `<div class="err">${esc(q.message)}</div>${button}`;
+  return `<div class="draft"><div class="small"><b>To:</b> ${esc(q.draft.to ?? `${q.draft.office_name} (no email on file)`)}<br><b>Subject:</b> ${esc(q.draft.subject)}</div>
+    <pre id="draft-${line}">${esc(q.draft.body)}</pre>
+    <div>${owned ? "" : `<button class="btn ghost" data-act="copy" data-line="${line}">Copy</button> `}<span class="small muted">Nothing is sent for you.</span></div></div>`;
+}
+
+const fact = (label: string, body: string) => `<div class="fact"><span class="k">${label}</span><div>${body}</div></div>`;
+
+// One detail for every layout: the inline accordion, the wide right pane, and the phone's detail view.
+function detail(l: PlanLine, s: PathState, owned: Primary["act"] | null = null): string {
+  const v = VERDICT[l.verdict];
+  const office = officeOf(l, s);
   const claims = l.discrepancy_ids
     .map((id) => s.meta.discrepancies[id])
     .filter(Boolean)
@@ -185,79 +274,185 @@ function lineCard(l: PlanLine, s: Extract<State, { kind: "path" }>): string {
         .join("")}</div>`,
     )
     .join("");
+  const facts = [fact("Fund", esc(l.fund_name ?? "None encoded"))];
+  if (l.verdict === "pass" || (l.verdict === "unknown" && l.deadline)) {
+    facts.push(
+      fact(
+        "Deadline",
+        l.deadline ? `apply by ${esc(fmtDate(l.deadline.date))}<div class="small muted">${esc(l.deadline.label)}</div>` : "rolling, apply any time",
+      ),
+    );
+  }
+  if (l.verdict === "fail" && l.fix) facts.push(fact("Fix", esc(l.fix)));
+  else if (l.verdict === "pass" && l.prerequisites.length) facts.push(fact("Before it pays", l.prerequisites.map((p) => `<div>${esc(p)}</div>`).join("")));
+  else if (l.verdict === "unknown" && l.missing.length) facts.push(answerBox(l, s, owned !== "answer"));
+  else if (l.verdict === "unknown" && office) facts.push(fact("Ask", esc(office.name)));
   const who = [`<span>Read by GPT</span>`];
   if (l.rule_ids.length) who.push(`<span>Decided by rule ${esc(l.rule_ids.join(", "))}</span>`);
   else if (l.verdict !== "unknown") who.push(`<span>Decided by the calendar</span>`);
   if (l.quote) who.push(`<span>Verified ${esc(shortDate(l.quote.verified_on))}</span>`);
-  const q = s.questions[l.cost_id];
-  let ask = "";
-  if (l.verdict === "unknown" && l.missing.length === 0 && office) {
-    if (!q) ask = `<button class="btn ghost" data-act="ask" data-line="${esc(l.cost_id)}">Draft question to ${esc(office.name)}</button>`;
-    else if (q.status === "loading") ask = `<div class="small">Drafting…</div>`;
-    else if (q.status === "error") ask = `<div class="err">${esc(q.message)}</div>`;
-    else
-      ask = `<div class="draft"><div class="small"><b>To:</b> ${esc(q.draft.to ?? `${q.draft.office_name} (no email on file)`)}<br><b>Subject:</b> ${esc(q.draft.subject)}</div>
-        <pre id="draft-${esc(l.cost_id)}">${esc(q.draft.body)}</pre>
-        <div><button class="btn ghost" data-act="copy" data-line="${esc(l.cost_id)}">Copy</button> <span class="small muted">Nothing is sent for you.</span></div></div>`;
-  }
+  const quote =
+    l.quote && !claims
+      ? `<div class="quote"><blockquote>${esc(l.quote.text)}</blockquote><div class="small muted">${esc(hostOf(l.quote.url))} · verified ${esc(shortDate(l.quote.verified_on))}</div></div>`
+      : "";
+  const open = l.quote && owned !== "open" ? `<div><button class="btn ghost" data-act="open" data-url="${esc(l.quote.url)}">Open the source page</button></div>` : "";
   const others = l.verdict === "pass" ? [] : s.meta.also_checked[l.cost_id] ?? [];
   const also = others.map((a) => `<div title="${esc(a.message)}">${esc(a.fund_name)}: ${esc(a.label)}</div>`).join("");
-  return `<div class="v ${cls}">
-    <div class="top"><span>${esc(l.item)}</span><span class="amt">${money(l.amount)}</span></div>
-    <div class="verdict">${label}${bits.length ? ` · ${bits.join(" · ")}` : ""}</div>
-    <div class="msg">${esc(l.message)}</div>
-    ${l.verdict === "pass" && l.prerequisites.length ? `<div class="small"><b>Before it pays:</b> ${esc(l.prerequisites.join(" · "))}</div>` : ""}
-    ${l.fix && l.verdict === "fail" ? `<div class="small"><b>Fix:</b> ${esc(l.fix)}</div>` : ""}
-    ${l.quote && !claims ? `<blockquote>${esc(l.quote.text)}</blockquote>` : ""}
-    ${claims}
+  return `<div class="detail" data-line="${esc(l.cost_id)}">
+    <div class="dtop"><h2>${esc(l.item)}</h2><span class="amt">${money(l.amount)}</span></div>
+    <div><span class="pill ${l.verdict}">${glyph(l.verdict)}${v.label}</span></div>
+    <div class="dmsg">${esc(l.message)}</div>
+    <div class="fgrid">${facts.join("")}</div>
+    ${quote}${claims}${open}
     <div class="who">${who.join("")}</div>
-    ${l.quote ? `<div><button class="linkbtn" data-act="open" data-url="${esc(l.quote.url)}">Open the source page</button></div>` : ""}
-    ${answerBox(l, s)}
+    ${askBlock(l, s, owned)}
     ${also ? `<details class="also"><summary>Also checked ${others.length} other funds</summary>${also}</details>` : ""}
-    ${ask}
   </div>`;
 }
 
-function renderPath(s: Extract<State, { kind: "path" }>): string {
-  const p = s.plan;
-  const first = p.do_this_first
-    ? `<div class="first"><b>Do this first</b>${esc(p.do_this_first.step)}${p.do_this_first.date ? ` by ${esc(fmtDate(p.do_this_first.date))}` : ""}</div>`
+function lineRow(l: PlanLine, s: PathState, on: boolean): string {
+  const reason =
+    l.verdict === "pass" ? `${l.fund_name ?? "Covered"} · ${l.deadline ? `apply by ${shortDate(l.deadline.date)}` : "rolling"}` : l.message;
+  const accordion = layout() === "inline" && !display.canFullscreen;
+  return `<button class="line${on ? " on" : ""}" data-act="select" data-id="${esc(l.cost_id)}" data-verdict="${l.verdict}" data-fk="row:${esc(l.cost_id)}"${
+    on ? ` aria-current="true"` : ""
+  }${accordion ? ` aria-expanded="${s.expanded === l.cost_id}"` : ""}>
+    <span class="ico ${l.verdict}">${glyph(l.verdict)}</span>
+    <span class="ltxt"><span class="sr">${VERDICT[l.verdict].label}. </span><span class="litem">${esc(l.item)}</span><span class="lsub">${esc(reason)}</span></span>
+    <span class="amt">${money(l.amount)}</span>${CHEVRON}
+  </button>`;
+}
+
+function firstStep(p: PathContent): string {
+  return p.do_this_first
+    ? `<div class="first"><b>Do this first</b><span class="step">${esc(p.do_this_first.step)}</span>${
+        p.do_this_first.date ? `<span class="when">by ${esc(fmtDate(p.do_this_first.date))}</span>` : ""
+      }</div>`
     : "";
-  const notes = p.notes.length
+}
+
+function totalAndBar(p: PathContent): string {
+  const sum = (v: Verdict) => p.lines.filter((l) => l.verdict === v).reduce((n, l) => n + l.amount, 0);
+  const share = (n: number) => (p.total > 0 ? Math.min(100, (n / p.total) * 100).toFixed(2) : "0");
+  const red = sum("fail");
+  const grey = sum("unknown");
+  return `<div class="total"><strong>${money(p.total_covered)} of ${money(p.total)}</strong> covered so far${p.takes_equity ? "" : ", no equity"}</div>
+    <div class="cov" role="img" aria-label="${money(p.total_covered)} covered, ${money(red)} not covered, ${money(grey)} unknown, of ${money(p.total)}"><i class="g" style="width:${share(
+      p.total_covered,
+    )}%"></i><i class="r" style="width:${share(red)}%"></i><i class="u" style="width:${share(grey)}%"></i></div>`;
+}
+
+function dateControl(p: PathContent, s: PathState, labelled: boolean): string {
+  return `<div class="date">${labelled ? `<span class="muted">As of</span>` : ""}
+    <button data-act="month" data-dir="-1" data-fk="month-" aria-label="One month earlier"${s.busy ? " disabled" : ""}>‹</button>
+    <label class="pick"><strong>${esc(fmtDate(p.as_of))}</strong><input type="date" data-act-change="as_of" value="${esc(p.as_of)}" aria-label="Pick a date"${s.busy ? " disabled" : ""}></label>
+    <button data-act="month" data-dir="1" data-fk="month+" aria-label="One month later"${s.busy ? " disabled" : ""}>›</button>
+    ${labelled ? `<span class="small muted">${s.busy ? "Re-checking…" : "Move the date to see the path change."}</span>` : ""}
+  </div>`;
+}
+
+function notes(p: PathContent): string {
+  return p.notes.length
     ? `<div class="notes">${p.notes
         .map((n) => `<div><b>Note:</b> ${esc(n.message)} <button class="linkbtn" data-act="open" data-url="${esc(n.quote.url)}">source</button></div>`)
         .join("")}</div>`
     : "";
+}
+
+function proofFoot(p: PathContent, s: PathState): string {
   const pr = s.meta.proof;
-  return `<div class="wh"><span class="wname">Tapped · Funding path</span><span class="tag">Decided by code, not GPT</span></div>
-    ${first}
-    <div class="total"><strong>${money(p.total_covered)} of ${money(p.total)}</strong> covered so far${p.takes_equity ? "" : ", no equity"}</div>
-    <div class="date"><span class="muted">As of</span>
-      <button data-act="month" data-dir="-1" aria-label="One month earlier"${s.busy ? " disabled" : ""}>‹</button>
-      <label class="pick"><strong>${esc(fmtDate(p.as_of))}</strong><input type="date" data-act-change="as_of" value="${esc(p.as_of)}" aria-label="Pick a date"${s.busy ? " disabled" : ""}></label>
-      <button data-act="month" data-dir="1" aria-label="One month later"${s.busy ? " disabled" : ""}>›</button>
-      <span class="small muted">${s.busy ? "Re-checking…" : "Move the date to see the path change."}</span>
-    </div>
-    ${s.error ? `<div class="err">${esc(s.error)}</div>` : ""}
-    ${p.lines.map((l) => lineCard(l, s)).join("")}
-    ${notes}
-    <div class="foot small muted">
+  return `<div class="foot small muted">
       <div>${p.not_encoded_count} other funds are listed as not yet encoded and are not judged.</div>
       <div>${pr.rules} rules, ${pr.rule_cases_passing} of ${pr.rule_cases} rule tests passing. ${pr.funds_encoded} funds encoded. Tapped sends nothing and stores nothing.</div>
       <div><button class="linkbtn" data-act="edit">Edit costs</button></div>
     </div>`;
 }
 
-function render() {
-  if (state.kind === "loading") root.innerHTML = `<div class="muted">Loading your costs…</div>`;
-  else if (state.kind === "confirm") root.innerHTML = renderConfirm(state);
-  else root.innerHTML = renderPath(state);
+const header = (p: PathContent) =>
+  `<div class="wh"><div><span class="wname">Funding path</span> <span class="muted small">as of ${esc(fmtDate(p.as_of))}</span></div><span class="tag">Decided by code, not GPT</span></div>`;
+const errBox = (s: PathState) => (s.error ? `<div class="err">${esc(s.error)}</div>` : "");
+
+// The compact card in the chat: one job (the answer), no quotes, drafts or answer boxes.
+function inlineCard(s: PathState): string {
+  const p = s.plan;
+  const fullscreen = display.canFullscreen;
+  const shown = fullscreen ? p.lines.slice(0, INLINE_ROWS) : p.lines;
+  const more = p.lines.length - shown.length;
+  const rows = shown
+    .map((l) => lineRow(l, s, false) + (s.expanded === l.cost_id ? `<div class="acc">${detail(l, s)}</div>` : ""))
+    .join("");
+  return `<div class="path inline">
+    ${header(p)}
+    ${firstStep(p)}
+    ${totalAndBar(p)}
+    ${errBox(s)}
+    <div class="lines">${rows}${more > 0 ? `<button class="more" data-act="more">+${more} more</button>` : ""}</div>
+    ${fullscreen ? "" : `${notes(p)}${proofFoot(p, s)}`}
+    <div class="actions">${dateControl(p, s, false)}${
+      fullscreen && p.lines.length ? `<button class="btn" data-act="all" data-fk="all">See all details</button>` : ""
+    }</div>
+  </div>`;
 }
 
-const app = new App({ name: "Tapped", version: "0.2.0" });
+// The left pane: the summary, the date, every line, and what the inline card leaves out.
+function listPane(s: PathState, selectedId: string | null): string {
+  const p = s.plan;
+  return `${header(p)}
+    ${firstStep(p)}
+    ${totalAndBar(p)}
+    ${dateControl(p, s, true)}
+    ${errBox(s)}
+    <div class="lines">${p.lines.map((l) => lineRow(l, s, l.cost_id === selectedId)).join("")}</div>
+    ${notes(p)}${proofFoot(p, s)}`;
+}
+
+function narrowDetail(s: PathState, l: PlanLine): string {
+  const lines = s.plan.lines;
+  const i = lines.findIndex((x) => x.cost_id === l.cost_id);
+  const primary = primaryFor(l, s);
+  return `<div class="path fs narrow dv">
+    <div class="topbar"><button data-act="back" data-fk="back">‹ All costs</button><span class="count muted">${i + 1} of ${lines.length}</span></div>
+    <div class="pane right" data-pane="right:${esc(l.cost_id)}">${errBox(s)}${detail(l, s, primary?.act ?? null)}</div>
+    <div class="actionbar" style="padding-bottom:${display.safeBottom + 12}px">
+      <button class="nav" data-act="prev" data-fk="prev"${i <= 0 ? " disabled" : ""}>‹ Previous</button>
+      ${primary ? `<button class="btn primary" data-act="${primary.act}" ${primary.attrs}${primary.disabled ? " disabled" : ""}>${esc(primary.label)}</button>` : `<span class="grow"></span>`}
+      <button class="nav" data-act="next" data-fk="next"${i >= lines.length - 1 ? " disabled" : ""}>Next ›</button>
+    </div>
+  </div>`;
+}
+
+function renderPath(s: PathState): string {
+  const lay = layout();
+  if (lay === "inline") return inlineCard(s);
+  const cur = current(s);
+  if (lay === "wide") {
+    return `<div class="path fs wide">
+      <div class="pane left" data-pane="left">${listPane(s, cur?.cost_id ?? null)}</div>
+      <div class="pane right" data-pane="right:${esc(cur?.cost_id)}">${cur ? detail(cur, s) : ""}</div>
+    </div>`;
+  }
+  const picked = s.plan.lines.find((l) => l.cost_id === s.selected);
+  if (picked) return narrowDetail(s, picked);
+  return `<div class="path fs narrow"><div class="pane left" data-pane="left">${listPane(s, null)}</div></div>`;
+}
+
+// What the host says it can show. Returns true when the card has to be laid out again.
+function syncDisplay(): boolean {
+  const key = () => [display.mode, display.canFullscreen, display.safeBottom, layout()].join();
+  const before = key();
+  const ctx = preview ? undefined : app.getHostContext();
+  if (ctx?.displayMode) display.mode = ctx.displayMode === "fullscreen" ? "fullscreen" : "inline";
+  if (ctx?.availableDisplayModes) display.canFullscreen &&= ctx.availableDisplayModes.includes("fullscreen");
+  const dims = ctx?.containerDimensions;
+  display.width = dims && "width" in dims ? dims.width : window.innerWidth;
+  if (ctx?.safeAreaInsets) display.safeBottom = ctx.safeAreaInsets.bottom;
+  return key() !== before;
+}
+
+const app = new App({ name: "Tapped", version: "0.3.0" }, { availableDisplayModes: ["inline", "fullscreen"] });
 
 // Test harness only (server/drive.ts): preview mode may call a local server directly.
-const previewMcp = (window as unknown as { __TAPPED_MCP_URL__?: string }).__TAPPED_MCP_URL__;
+const previewMcp = win.__TAPPED_MCP_URL__;
 
 async function callTool(name: string, args: Record<string, unknown>): Promise<ToolResult> {
   if (preview && previewMcp) {
@@ -288,8 +483,18 @@ function pathSummary(p: PathContent): string {
     .join("\n");
 }
 
+// The model reads this on the builder's next chat turn, so "what about this one?" lands on the open line.
+function tellModel(s: PathState) {
+  const l = s.plan.lines.find((x) => x.cost_id === s.selected);
+  const open = l ? `\nThe builder has this line open: ${l.item} ($${l.amount}): ${l.verdict} via ${l.fund_name ?? "none"}. ${l.message}` : "";
+  try {
+    app.updateModelContext({ content: [{ type: "text", text: pathSummary(s.plan) + open }] }).catch(() => {});
+  } catch {}
+}
+
 async function runPlan(draft: Draft) {
   if (state.kind !== "confirm" && state.kind !== "path") return;
+  const carry: Carry = { draft, selected: state.kind === "path" ? state.selected : null, expanded: state.kind === "path" ? state.expanded : null };
   set({ ...state, busy: true, error: null });
   try {
     const result = await callTool("plan_funding", {
@@ -298,14 +503,51 @@ async function runPlan(draft: Draft) {
       as_of: draft.as_of,
       confirm_token: state.meta.confirm_token,
     });
-    const next = fromResult(result, draft);
+    const next = fromResult(result, carry);
     set(next);
-    if (next.kind === "path") {
-      app.updateModelContext({ content: [{ type: "text", text: pathSummary(next.plan) }] }).catch(() => {});
-    }
+    if (next.kind === "path") tellModel(next);
   } catch (error) {
     if (state.kind === "confirm" || state.kind === "path") set({ ...state, busy: false, error: error instanceof Error ? error.message : String(error) });
   }
+}
+
+async function requestFullscreen(): Promise<string> {
+  if (preview) return display.canFullscreen ? "fullscreen" : "inline";
+  return (await app.requestDisplayMode({ mode: "fullscreen" })).mode;
+}
+
+// The host refused fullscreen, so the detail opens under its row instead.
+function expandInline(id: string | null) {
+  display.canFullscreen = false;
+  if (state.kind === "path") state = { ...state, expanded: id !== null && state.expanded !== id ? id : null };
+  render();
+}
+
+// Select a line (or none), then show it: fullscreen when the host allows it, else an accordion under row `expand`.
+// requestDisplayMode runs before anything else in the tap, because hosts require a user gesture.
+function openLine(id: string | null, expand: string | null) {
+  if (state.kind !== "path") return;
+  const asking = display.mode !== "fullscreen" && display.canFullscreen ? requestFullscreen() : null;
+  state = { ...state, selected: id };
+  tellModel(state);
+  if (asking) {
+    asking.then(
+      (mode) => {
+        if (mode !== "fullscreen") return expandInline(expand);
+        display.mode = "fullscreen";
+        render();
+      },
+      () => expandInline(expand),
+    );
+  } else if (display.mode === "fullscreen") render();
+  else expandInline(expand);
+}
+
+function step(delta: number) {
+  if (state.kind !== "path") return;
+  const { selected, plan } = state;
+  const next = plan.lines[plan.lines.findIndex((l) => l.cost_id === selected) + delta];
+  if (next) openLine(next.cost_id, null);
 }
 
 async function askOffice(costId: string) {
@@ -349,7 +591,7 @@ async function copyDraft(costId: string, button: HTMLElement) {
   button.textContent = "Copied";
 }
 
-function applyAnswer(s: Extract<State, { kind: "path" }>, costId: string) {
+function applyAnswer(s: PathState, costId: string) {
   const box = root.querySelector<HTMLElement>(`.answer[data-line="${CSS.escape(costId)}"]`);
   const draft: Draft = { ...s.draft, costs: s.draft.costs.map((c) => ({ ...c })), team: { ...s.draft.team } };
   const cost = draft.costs.find((c) => c.id === costId);
@@ -379,6 +621,17 @@ root.addEventListener("click", (e) => {
   const act = el.dataset.act;
   if (act === "confirm" && state.kind === "confirm") runPlan(state.draft);
   else if (act === "month" && state.kind === "path") runPlan({ ...state.draft, as_of: addMonths(state.plan.as_of, Number(el.dataset.dir)) });
+  else if (act === "select") openLine(el.dataset.id!, el.dataset.id!);
+  else if (act === "all" && state.kind === "path") {
+    const l = firstRed(state.plan) ?? state.plan.lines[0];
+    if (l) openLine(l.cost_id, l.cost_id);
+  } else if (act === "more" && state.kind === "path") {
+    // Wide shows the first red line's detail beside the list, narrow shows the list with nothing selected.
+    const l = display.width >= WIDE_FROM ? firstRed(state.plan) ?? state.plan.lines[0] : undefined;
+    openLine(l?.cost_id ?? null, null);
+  } else if (act === "back" && state.kind === "path") openLine(null, null);
+  else if (act === "prev") step(-1);
+  else if (act === "next") step(1);
   else if (act === "ask") askOffice(el.dataset.line!);
   else if (act === "answer" && state.kind === "path") applyAnswer(state, el.dataset.line!);
   else if (act === "copy") copyDraft(el.dataset.line!, el);
@@ -440,6 +693,10 @@ root.addEventListener("change", (e) => {
   }
 });
 
+window.addEventListener("resize", () => {
+  if (syncDisplay()) render();
+});
+
 if (preview) {
   set(fromResult(preview));
 } else {
@@ -449,10 +706,11 @@ if (preview) {
   };
   app.onhostcontextchanged = (ctx) => {
     if (ctx.theme) document.documentElement.dataset.theme = ctx.theme;
+    if (syncDisplay()) render();
   };
   app.connect().then(() => {
     const theme = app.getHostContext()?.theme;
     if (theme) document.documentElement.dataset.theme = theme;
+    if (syncDisplay()) render();
   });
 }
-
