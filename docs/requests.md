@@ -97,24 +97,41 @@ Outside options show only passes, so `solo_excludes_pay` surfaces only through `
 
 **What it does not change.** `plan_funding`, the widget, the demo carts and every verdict and total. No file under `data/` or `schema/` changes, since `Fund.kind` already exists.
 
-## 7. Show prizes, stipends and outside funds apart from UMD verdicts (after the video)
+## 7. Show prizes, stipends, investors and outside funds apart from UMD verdicts (after the video)
 
 - **From:** data agent, 2026-12-05
-- **Status:** direction agreed by Alex, 2026-12-05, for after the 12:30 PM submission. Not to be built before the video. Alex said prizes and stipends "do not" belong in a cost verdict, "but the user would still benifit from knowing about them". On the prize and stipend toggle, Alex said "Leave it as show and hide for now". On Outside UMD, Alex said it "should go back into the widget and it should affect the total when toggled on/off". Where investment funds go is still open.
+- **Status:** decided by Alex, 2026-12-05, for after the 12:30 PM submission. Not to be built before the video. Alex's words, in chat with the data agent:
+  - Prizes and stipends "do not" belong in a cost verdict, "but the user would still benifit from knowing about them".
+  - On the prize and stipend part: "Leave it as show and hide for now".
+  - On Outside UMD: it "should go back into the widget and it should affect the total when toggled on/off", and "Outside UMD will start on for now, that is always an easy change".
+  - On investors: "Lets add a third show and hide part for now for invesotrs with equity, since that could be useful for someone's QnA".
+  - Alex did not say whether the investors part starts shown or hidden. The data agent set it to hidden, its earlier recommendation, and Alex can change it.
 
-**Why.** A prize pays only if you win, and a stipend pays you for your time, so neither should decide a cost verdict. Pitch Dingman, a prize, judges the demo's "Summer in SF" line today. Money from outside UMD, such as Solo Grants, is real money a student can claim personally, so Alex wants it back in the widget and in the total when the student turns it on.
+**Why.** A prize pays only if you win, and a stipend pays you for your time, so neither should decide a cost verdict. Pitch Dingman, a prize, judges the demo's "Summer in SF" line today. An investor buys part of a company, so it pays for no cost line, but a student building a company should still know it exists. Money from outside UMD, such as Solo Grants, is real money a student can claim personally, so it comes back to the widget and to the total.
 
-**Proposed change.** Decide each fund's part in one function from `level` and `kind`, which every fund already has. No field under `data/` or `schema/` changes.
+**Proposed change.** Decide each fund's part in one function from `takes_equity`, `kind` and `level`, which every fund already has, in this order. No field under `data/` or `schema/` changes.
 
-1. **UMD verdicts.** A line's verdict and the UMD total come only from encoded UMD funds whose `kind` is `grant`, `club_funding` or `in_kind`.
-2. **Prizes and stipends.** One part for the whole project lists each prize and stipend, judged or listed, with its amount, its next date as of `as_of` and any caveat. Its toggle shows or hides it and never changes a total. A judged entry with a grey caveat keeps the "Draft question" button, so golden prompt 5 still starts from Pitch Dingman.
-3. **Outside UMD.** Bring back the per-line outside pass from request 5 (39521e3 to 144d911, removed in 286ea2d), with its gates. The item must not be bought, and its amount must be at most the fund's `amount_max`. With the toggle on, the total adds outside money under these rules.
+| First match | Part |
+| --- | --- |
+| `takes_equity` is true | Investors |
+| `kind` is `prize` or `stipend` | Prizes and stipends |
+| `level` is not `umd` | Outside UMD |
+| Otherwise | UMD verdicts |
+
+1. **UMD verdicts.** A line's verdict and `total_covered` come only from encoded funds in this part. That is today's rule with prizes and stipends taken out.
+2. **Prizes and stipends.** Shown or hidden as a whole, and never counted. It lists each prize and stipend, judged or listed, with its amount, its next date as of `as_of` and any caveat. A judged entry with a grey caveat keeps the "Draft question" button, so golden prompt 5 still starts from Pitch Dingman.
+3. **Investors.** Shown or hidden as a whole, hidden when a plan opens, and never counted. It lists each fund that takes equity, with its amount, its summary and the words "takes equity". All 6 are listed funds today, so none is judged.
+4. **Outside UMD.** On when a plan opens. Bring back the per-line outside pass from request 5 (39521e3 to 144d911, removed in 286ea2d), with its gates. The item must not be bought, and its amount must be at most the fund's `amount_max`. Outside money counts under these rules.
    - A line already covered by a UMD fund adds nothing.
    - Each outside fund counts at most its `amount_max` across all its lines, because the student sends it one application.
    - A line counted from outside UMD is labeled with that fund, so the line and the total agree.
    - The widget shows how much of the total comes from outside UMD.
 
-**Measured.** With the engine at HEAD, and at f95a0a3 for the outside pass, on the data at 11867d3 and the carts in `docs/demo/`. The script and its output are in `docs/evidence/request-7-totals-2026-12-05/`.
+**Suggested shape.** The engine always returns `total_covered`, still UMD money only, and an `outside_covered` beside it. Each toggle is widget state, so turning a part on or off needs no new tool call, and the starting state of each part is one default in the widget. The text for the model gives both totals.
+
+**Tests that change.** `tests/engine.test.ts:405`, "a fund from outside UMD is never judged", compares the whole plan with and without an outside fund. It narrows to the UMD verdicts, `total_covered`, the first step and the notes. The test at `tests/engine.test.ts:423`, that an outside fund uses no UMD cap or ban, still holds. `tests/tools.test.ts:23` pins the demo cart at $548 on 2026-12-05, which Outside UMD leaves at $548.
+
+**Measured.** With the engine at HEAD, and at f95a0a3 for the outside pass, on the data at 11867d3 and the carts in `docs/demo/`. The script and its output are in `docs/evidence/request-7-totals-2026-12-05/`. Its middle column takes prizes, stipends and investments out of verdicts. No investment fund is encoded, so investors change no total.
 
 | Cart and date | Total today | Prizes out of verdicts | Outside UMD on |
 | --- | --- | --- | --- |
@@ -124,8 +141,4 @@ Outside options show only passes, so `solo_excludes_pay` surfaces only through `
 
 With prizes out of verdicts, "Summer in SF" changes from Pitch Dingman's "UMD pages disagree on Pitch Dingman's total prize pool" to "No encoded rule covers this cost yet". That is why item 2 keeps Pitch Dingman visible.
 
-**Data agent's part.** Check `kind` on all 44 funds against their pages before this ships, since `kind` will decide what counts. A desk check of every summary on 2026-12-05 found no wrong kind.
-
-**Open questions for Alex.**
-- Where do the 6 investment funds go? The data agent recommends their own part, hidden by default and never counted.
-- Is the Outside UMD toggle on or off when a plan first opens?
+**Data agent's part.** Check `kind` and `takes_equity` on all 44 funds against their pages before this ships, since they will decide what counts. A desk check of every summary on 2026-12-05 found no wrong kind. The 6 funds that take equity are exactly the 6 of kind `investment`.
