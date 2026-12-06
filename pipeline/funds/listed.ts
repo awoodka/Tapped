@@ -23,6 +23,8 @@ const HULC_NEWS = page(
   "NASA Opens 2027 Human Lander Challenge for Lunar Communications - NASA",
   ON,
 );
+const MESO = page("https://eng.umd.edu/meso", "MESO | A. James Clark School of Engineering, University of Maryland", ON);
+const MRC = page("https://robotics.umd.edu/opportunities/student-teams", "Student Teams | Maryland Robotics Center", ON);
 const DISCOVERY = page("https://innovate.umd.edu/resources/discoveryfund", "Discovery Fund | University of Maryland Innovation Gateway", ON);
 const CBSCF = page("https://cbscf.umd.edu/", "Chesapeake Bay Seed Capital Fund", ON);
 const MIPS = page("https://mips.umd.edu/", "Maryland Industrial Partnerships (MIPS): Home", ON);
@@ -55,8 +57,46 @@ export default {
     { id: "venturewell", name: "VentureWell", url: "https://venturewell.org/", fund_ids: ["venturewell_eteam"] },
     { id: "nasa_hulc", name: "NASA Human Lander Challenge (National Institute of Aerospace)", email: "HuLC@nianet.org", url: "https://hulc.nianet.org/", fund_ids: ["nasa_human_lander_challenge"] },
     { id: "dorm_room_fund", name: "Dorm Room Fund", url: "https://www.dormroomfund.com/", fund_ids: ["dorm_room_fund"] },
+    { id: "meso", name: "Maryland Engineering Student Org (MESO) network, Clark School of Engineering", email: "meso@umd.edu", url: "https://eng.umd.edu/meso", fund_ids: ["meso_grants"] },
+    { id: "mrc", name: "Maryland Robotics Center", email: "robotics@umd.edu", url: "https://robotics.umd.edu/", fund_ids: ["mrc_robotics_team_sponsorship"] },
   ],
   funds: [
+    {
+      id: "meso_grants",
+      name: "MESO Grants",
+      office_id: "meso",
+      level: "umd",
+      kind: "club_funding",
+      status: "listed",
+      listed_reason: "Only for engineering student orgs recognized by MESO, with a worktag and an advisor in Maryland Engineering.",
+      amount_min: 200,
+      amount_max: 10000,
+      takes_equity: false,
+      summary: "Clark School grants of $200 to $10,000 for MESO-recognized engineering student orgs, toward events, conferences, competitions and materials.",
+      url: "https://eng.umd.edu/meso",
+      strings_attached: [
+        { text: "Eligible orgs are current MESO members or STEM affiliates that have a worktag and at least one advisor in Maryland Engineering.", quote: MESO("Student Org Eligibility Recognized as a current MESO Member or STEM Affiliate Has a Worktag (internal UMD finance account): You will need this number to apply At least 1 of your org advisors is within Maryland Engineering") },
+        { text: "Orgs must spend the grant by the cycle's spend date or lose access to it.", quote: MESO("*Orgs must spend their funds by the spend date; otherwise they will no longer have access to this money.") },
+      ],
+      verified_on: ON,
+    },
+    {
+      id: "mrc_robotics_team_sponsorship",
+      name: "Maryland Robotics Center Team Sponsorship",
+      office_id: "mrc",
+      level: "umd",
+      kind: "club_funding",
+      status: "listed",
+      listed_reason: "Only for UMD robotics student teams entering robotics competitions, and no amount is posted.",
+      takes_equity: false,
+      summary: "Sponsorship from the Maryland Robotics Center for UMD robotics student teams in competitions, toward travel, materials and other competition costs.",
+      url: "https://robotics.umd.edu/opportunities/student-teams",
+      strings_attached: [
+        { text: "Request it by emailing robotics@umd.edu a statement describing the team, the competition and how the funds would be used.", quote: MRC("How to Apply: Send a request to robotics@umd.edu with a statement describing the team, the robotics competition, and how MRC funds would be used.") },
+        { text: "Sponsored teams should acknowledge the Maryland Robotics Center in their presentation or competition materials.", quote: MRC("Recipients of MRC Conference Travel Awards and Robotics Team Sponsorships should acknowledge the Maryland Robotics Center where applicable in their presentation and/or competition materials.") },
+      ],
+      verified_on: ON,
+    },
     {
       id: "dingman_spark_fund",
       name: "Dingman Spark Fund",
@@ -340,6 +380,10 @@ export default {
     },
   ],
   calendar: [
+    { id: "meso_spring_a_opens_2027_01_27", fund_ids: ["meso_grants"], kind: "window_opens", label: "MESO Grants spring cycle A opens", date: "2027-01-27", quote: MESO("MESO Grant Cycles: 2026-2027 Academic Year Cycle Apps Open Apps Closed Date Grantees Are Notified Date Grantees Would Receive Funds Spend Grant Fall August 31 September 17 Week of October 5 Mid-October End of December Spring Cycle A January 27 February 16") },
+    { id: "meso_spring_a_closes_2027_02_16", fund_ids: ["meso_grants"], kind: "deadline", label: "MESO Grants spring cycle A closes", date: "2027-02-16", quote: MESO("MESO Grant Cycles: 2026-2027 Academic Year Cycle Apps Open Apps Closed Date Grantees Are Notified Date Grantees Would Receive Funds Spend Grant Fall August 31 September 17 Week of October 5 Mid-October End of December Spring Cycle A January 27 February 16") },
+    { id: "meso_spring_b_opens_2027_03_19", fund_ids: ["meso_grants"], kind: "window_opens", label: "MESO Grants spring cycle B (smaller) opens", date: "2027-03-19", quote: MESO("MESO Grant Cycles: 2026-2027 Academic Year Cycle Apps Open Apps Closed Date Grantees Are Notified Date Grantees Would Receive Funds Spend Grant Fall August 31 September 17 Week of October 5 Mid-October End of December Spring Cycle A January 27 February 16 Week of March 8 Mid-March May 28 Spring Cycle B (smaller cycle) March 19 April 2") },
+    { id: "meso_spring_b_closes_2027_04_02", fund_ids: ["meso_grants"], kind: "deadline", label: "MESO Grants spring cycle B (smaller) closes", date: "2027-04-02", quote: MESO("MESO Grant Cycles: 2026-2027 Academic Year Cycle Apps Open Apps Closed Date Grantees Are Notified Date Grantees Would Receive Funds Spend Grant Fall August 31 September 17 Week of October 5 Mid-October End of December Spring Cycle A January 27 February 16 Week of March 8 Mid-March May 28 Spring Cycle B (smaller cycle) March 19 April 2") },
     { id: "dogood_challenge_opens_2027_01_11", fund_ids: ["dogood_challenge"], kind: "window_opens", label: "Do Good Challenge applications open", date: "2027-01-11", quote: CHALLENGE("January 11, 2027: Applications Open") },
     { id: "dogood_challenge_closes_2027_02_15", fund_ids: ["dogood_challenge"], kind: "deadline", label: "Do Good Challenge applications close", date: "2027-02-15", quote: CHALLENGE("February 15, 2027: Applications Close") },
     { id: "venturewell_spring_opens_2026_11_09", fund_ids: ["venturewell_eteam"], kind: "window_opens", label: "VentureWell E-Team Spring 2027 applications open", date: "2026-11-09", quote: E_TEAM_FAQ("Spring 2027 Applications open: November 9, 2026") },
@@ -405,6 +449,7 @@ export default {
     },
   ],
   evidence: [
+    { fund_id: "meso_grants", fields: ["amount_min", "amount_max"], quote: MESO("Student orgs that are recognized by the Maryland Engineering Student Org (MESO) network are invited to apply for MESO grant funding! Grants ranging from $200-$10,000 are awarded towards org events, conferences, competitions, and materials.") },
     {"fund_id":"dingman_center_angels","fields":["amount_min","amount_max"],"quote":{"text":"Typically, DCA invests between $100,000 and $250,000 in growth seed/early-stage companies and will often participate in syndicates with other local angel groups and VC’s for capital raises up to $2 million.","url":"https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/dingman-center-angels","page_title":"Dingman Center Angels","verified_on":"2026-12-05"}},
     {"fund_id":"stewart_dugal_fellowships","fields":["amount_max"],"quote":{"text":"The Dingman-Lamone Center will offer assistance in identifying companies for internship opportunities, and provide up to a $5,000 stipend in place of a salary offered by the startup.","url":"https://www.rhsmith.umd.edu/centers-initiatives/dingman-center/initiatives-programs/stewart-dugal-fellowships","page_title":"Kathryn Stewart and Dugal Impact Fellowships","verified_on":"2026-12-05"}},
     {"fund_id":"discovery_fund","fields":["amount_max"],"quote":{"text":"Initial investment: Up to $150,000; all-in including follow on investment(s) of up to $300,000","url":"https://innovate.umd.edu/resources/discoveryfund","page_title":"Discovery Fund, UMD Innovation Gateway","verified_on":"2026-12-05"}},

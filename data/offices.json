@@ -122,6 +122,24 @@
     ]
   },
   {
+    "id": "meso",
+    "name": "Maryland Engineering Student Org (MESO) network, Clark School of Engineering",
+    "email": "meso@umd.edu",
+    "url": "https://eng.umd.edu/meso",
+    "fund_ids": [
+      "meso_grants"
+    ]
+  },
+  {
+    "id": "mrc",
+    "name": "Maryland Robotics Center",
+    "email": "robotics@umd.edu",
+    "url": "https://robotics.umd.edu/",
+    "fund_ids": [
+      "mrc_robotics_team_sponsorship"
+    ]
+  },
+  {
     "id": "fund_1517",
     "name": "1517 Fund",
     "email": "info@1517fund.com",

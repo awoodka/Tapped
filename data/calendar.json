@@ -56,6 +56,66 @@
     }
   },
   {
+    "id": "meso_spring_a_opens_2027_01_27",
+    "fund_ids": [
+      "meso_grants"
+    ],
+    "kind": "window_opens",
+    "label": "MESO Grants spring cycle A opens",
+    "date": "2027-01-27",
+    "quote": {
+      "text": "MESO Grant Cycles: 2026-2027 Academic Year Cycle Apps Open Apps Closed Date Grantees Are Notified Date Grantees Would Receive Funds Spend Grant Fall August 31 September 17 Week of October 5 Mid-October End of December Spring Cycle A January 27 February 16",
+      "url": "https://eng.umd.edu/meso",
+      "page_title": "MESO | A. James Clark School of Engineering, University of Maryland",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "meso_spring_a_closes_2027_02_16",
+    "fund_ids": [
+      "meso_grants"
+    ],
+    "kind": "deadline",
+    "label": "MESO Grants spring cycle A closes",
+    "date": "2027-02-16",
+    "quote": {
+      "text": "MESO Grant Cycles: 2026-2027 Academic Year Cycle Apps Open Apps Closed Date Grantees Are Notified Date Grantees Would Receive Funds Spend Grant Fall August 31 September 17 Week of October 5 Mid-October End of December Spring Cycle A January 27 February 16",
+      "url": "https://eng.umd.edu/meso",
+      "page_title": "MESO | A. James Clark School of Engineering, University of Maryland",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "meso_spring_b_opens_2027_03_19",
+    "fund_ids": [
+      "meso_grants"
+    ],
+    "kind": "window_opens",
+    "label": "MESO Grants spring cycle B (smaller) opens",
+    "date": "2027-03-19",
+    "quote": {
+      "text": "MESO Grant Cycles: 2026-2027 Academic Year Cycle Apps Open Apps Closed Date Grantees Are Notified Date Grantees Would Receive Funds Spend Grant Fall August 31 September 17 Week of October 5 Mid-October End of December Spring Cycle A January 27 February 16 Week of March 8 Mid-March May 28 Spring Cycle B (smaller cycle) March 19 April 2",
+      "url": "https://eng.umd.edu/meso",
+      "page_title": "MESO | A. James Clark School of Engineering, University of Maryland",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "meso_spring_b_closes_2027_04_02",
+    "fund_ids": [
+      "meso_grants"
+    ],
+    "kind": "deadline",
+    "label": "MESO Grants spring cycle B (smaller) closes",
+    "date": "2027-04-02",
+    "quote": {
+      "text": "MESO Grant Cycles: 2026-2027 Academic Year Cycle Apps Open Apps Closed Date Grantees Are Notified Date Grantees Would Receive Funds Spend Grant Fall August 31 September 17 Week of October 5 Mid-October End of December Spring Cycle A January 27 February 16 Week of March 8 Mid-March May 28 Spring Cycle B (smaller cycle) March 19 April 2",
+      "url": "https://eng.umd.edu/meso",
+      "page_title": "MESO | A. James Clark School of Engineering, University of Maryland",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
     "id": "dogood_challenge_opens_2027_01_11",
     "fund_ids": [
       "dogood_challenge"

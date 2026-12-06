@@ -37,6 +37,19 @@
     }
   },
   {
+    "fund_id": "meso_grants",
+    "fields": [
+      "amount_min",
+      "amount_max"
+    ],
+    "quote": {
+      "text": "Student orgs that are recognized by the Maryland Engineering Student Org (MESO) network are invited to apply for MESO grant funding! Grants ranging from $200-$10,000 are awarded towards org events, conferences, competitions, and materials.",
+      "url": "https://eng.umd.edu/meso",
+      "page_title": "MESO | A. James Clark School of Engineering, University of Maryland",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
     "fund_id": "dingman_center_angels",
     "fields": [
       "amount_min",

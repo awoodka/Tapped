@@ -79,6 +79,7 @@
       "type": "category_in",
       "categories": [
         "equipment",
+        "computer_device",
         "hosting_cloud",
         "prototyping_fabrication",
         "incorporation_legal"
@@ -88,6 +89,25 @@
     "confidence": "confirmed",
     "quote": {
       "text": "Funding typically goes towards equipment purchases, website hosting, rapid prototyping, incorporation fees or any other costs that you see a barrier to getting an idea to market.",
+      "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+      "page_title": "Dingman-Lamone Center Resources & Giving | Robert H. Smith School of Business",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "efund_startups_only",
+    "fund_id": "dingman_efund",
+    "effect": "requires",
+    "condition": {
+      "type": "team_fact",
+      "fact": "startup",
+      "equals": true
+    },
+    "message": "The E-Fund is seed money for UMD startups, not for club or class projects.",
+    "fix": "If this is a club cost, ask SGA or your department instead.",
+    "confidence": "confirmed",
+    "quote": {
+      "text": "Through generous gifts from Carly Fiorina and Kevin Plank, the Dingman Center has the ability to provide ad-hoc seed funding for University of Maryland startups.",
       "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
       "page_title": "Dingman-Lamone Center Resources & Giving | Robert H. Smith School of Business",
       "verified_on": "2026-12-05"
@@ -187,6 +207,46 @@
     }
   },
   {
+    "id": "sga_no_hazardous",
+    "fund_id": "sga_funding",
+    "effect": "excludes",
+    "condition": {
+      "type": "category_in",
+      "categories": [
+        "hazardous_material"
+      ]
+    },
+    "message": "SORC, which buys for SGA-funded groups, won't buy hazardous or regulated materials, such as lithium batteries, chemicals or fuel.",
+    "fix": "Ask your sponsoring department. SORC names it as the route for essential hazardous items.",
+    "confidence": "confirmed",
+    "quote": {
+      "text": "Additionally, SORC will not purchase any items that are considered hazardous or regulated materials. If there are any essential items required for your student organization that fall under the aforementioned category, please consult with the sponsoring department for further guidance and potential alternative solutions.",
+      "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub",
+      "page_title": "SORC Finance Manual 2026-2027",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "sga_no_perishables",
+    "fund_id": "sga_funding",
+    "effect": "excludes",
+    "condition": {
+      "type": "category_in",
+      "categories": [
+        "perishable_food"
+      ]
+    },
+    "message": "SORC won't buy perishable food, including anything that needs refrigeration.",
+    "fix": "Swap in shelf-stable items, such as boxed or powdered milk.",
+    "confidence": "confirmed",
+    "quote": {
+      "text": "Perishable items – including food that requires refrigeration",
+      "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub",
+      "page_title": "SORC Finance Manual 2026-2027",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
     "id": "sga_lead_time_30",
     "fund_id": "sga_funding",
     "effect": "requires",
@@ -270,7 +330,8 @@
       "type": "category_in",
       "categories": [
         "hardware_parts",
-        "equipment"
+        "equipment",
+        "computer_device"
       ]
     },
     "message": "Physical items are capped at $80 per undergraduate member of the group on TerpLink.",
@@ -279,6 +340,46 @@
       "text": "Groups buying uncapped, non-single-use (decorations, cutlery), physical items shall be capped at $80 per undergraduate member (on Terplink by the first allocation period submission deadline of the semester)",
       "url": "https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf",
       "page_title": "Finance Manual Support Document",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "sga_note_computers",
+    "fund_id": "sga_funding",
+    "effect": "notes",
+    "condition": {
+      "type": "category_in",
+      "categories": [
+        "computer_device"
+      ]
+    },
+    "message": "SORC's pages disagree on computers. Its 2026-27 manual lists them as prohibited, but its purchase page says devices that store data may be approved with extra time. Ask SORC Finance before you request one.",
+    "confidence": "confirmed",
+    "quote": {
+      "text": "Additionally, certain types of purchases are subject to additional restrictions and may require extra time to be processed by SORC Finance if they are approved: Computers and any device that stores data",
+      "url": "https://stamp.umd.edu/get_involved/student_org_resource_center_sorc/finance_support/purchase_requests",
+      "page_title": "Purchase Requests | Adele H. Stamp Student Union",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "sga_note_purchase_request",
+    "fund_id": "sga_funding",
+    "effect": "notes",
+    "condition": {
+      "type": "category_in",
+      "categories": [
+        "hardware_parts",
+        "equipment",
+        "computer_device"
+      ]
+    },
+    "message": "After SGA approves the money, submit a SORC purchase request at least 10 business days before you need the item.",
+    "confidence": "confirmed",
+    "quote": {
+      "text": "Purchase requests must be submitted no later than ten (10) business days prior to the date of need.",
+      "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub",
+      "page_title": "SORC Finance Manual 2026-2027",
       "verified_on": "2026-12-05"
     }
   },
@@ -325,6 +426,7 @@
       "type": "category_in",
       "categories": [
         "hardware_parts",
+        "hazardous_material",
         "prototyping_fabrication"
       ]
     },

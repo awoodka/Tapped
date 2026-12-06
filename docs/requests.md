@@ -153,3 +153,32 @@ With prizes out of verdicts, "Summer in SF" changes from Pitch Dingman's "UMD pa
 **Proposed change.** In the full record from `lookup_funds`, print each amount's evidence quote under the `Amount:` line in the same `Source: "…" (title, url, verified date)` form the record already uses for payout and strings attached. `data/evidence.json` holds one entry per fund with `fund_id`, `fields` (`amount_min`, `amount_max` or both) and `quote`. Every fund with an amount has one, and `pipeline/validate` fails any amount without one. The index stays as it is.
 
 **What it does not change.** Verdicts, totals, the widget and the index. No file under `data/` or `schema/` changes. SGA's cap itself is now blank with a three-claim discrepancy (drop 11), so this request is about every other amount.
+
+## 9. Call `plan_funding` when ChatGPT has to find the items first
+
+- **From:** Stephen's ChatGPT tests, relayed by Alex, 2026-12-05 (his request 1)
+- **Status:** built by the product agent on branch `chatgpt-calls` (3e223e7). Not live until Alex says so. Not yet re-run in ChatGPT.
+
+**What happened.** In ChatGPT, a Leatherbacks prompt asked it to find parts and prices, then asked which UMD fund pays. ChatGPT searched the web, named MESO and SGA, and never called `plan_funding`. The prompts that listed priced items did call it.
+
+**Change.** The `plan_funding` description now covers items not chosen or priced yet, and questions about which UMD fund pays or what to do before buying.
+
+## 10. Price a subscription at what the club commits to
+
+- **From:** Stephen's ChatGPT tests, relayed by Alex, 2026-12-05 (his request 5)
+- **Status:** built by the product agent on branch `chatgpt-calls` (3e223e7). Not live until Alex says so.
+
+**What happened.** ChatGPT passed Unity Pro at its $210 monthly price, so the cart total missed most of a yearly commitment. The verdict was right either way: SGA excludes subscriptions (rule 2M-ii) and the SORC manual lists them as prohibited.
+
+**Change.** The `costs` input asks for the total committed cost.
+
+## 11. Name the fund with the useful grey on a line no fund pays
+
+- **From:** data agent, 2026-12-06
+- **Status:** proposed. Affects what the widget says on two of Stephen's three carts.
+
+**What happened.** After drop 14, a club's VR headsets read grey on SGA, with a note that SORC's two pages disagree on computers. A club's polycarbonate sheet fails the E-Fund's new startup rule. In both lines the widget instead names Pitch Dingman, grey because its prize-pool pages disagree. `rank()` in `server/engine/plan.ts` puts a `conflicting` fund (2) ahead of a failed team rule (6) and a fund with no covering rule (7). So the student reads about a pitch competition's prize pool next to a headset. Reproduce with `docs/evidence/club-carts-2026-12-06/carts.json`, P1 c5 and P3 c1.
+
+**Proposed change.** Your call on the rule. One option is to rank a `conflicting` judgment whose rule is not about the cost below a failed team rule, and below a no-rule fund that has a note firing on this cost.
+
+**What it does not change.** Verdicts and totals. Only which fund a grey or red line names.

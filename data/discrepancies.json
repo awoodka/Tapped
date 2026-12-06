@@ -387,6 +387,31 @@
     ]
   },
   {
+    "id": "sga_sorc_computers",
+    "topic": "Whether SORC Finance will buy computers for a student group",
+    "fund_id": "sga_funding",
+    "claims": [
+      {
+        "value": "Prohibited",
+        "quote": {
+          "text": "Prohibited items include and are not limited to: Alcohol/Marijuana Tobacco products Gift cards Donations to charitable organizations Hazardous materials Regulated materials Computers",
+          "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub",
+          "page_title": "SORC Finance Manual 2026-2027",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "value": "Allowed with extra restrictions and time, if approved",
+        "quote": {
+          "text": "Additionally, certain types of purchases are subject to additional restrictions and may require extra time to be processed by SORC Finance if they are approved: Computers and any device that stores data",
+          "url": "https://stamp.umd.edu/get_involved/student_org_resource_center_sorc/finance_support/purchase_requests",
+          "page_title": "Purchase Requests | Adele H. Stamp Student Union",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ]
+  },
+  {
     "id": "sga_yearly_cap",
     "topic": "How much one group can receive from SGA in a year",
     "fund_id": "sga_funding",

@@ -3,5 +3,6 @@
   { "id": "incorporated", "type": "boolean", "label": "Company is incorporated", "question": "Has your team formed a company (LLC or corporation) yet?" },
   { "id": "club_route", "type": "boolean", "label": "An SGA-recognized student group can file for you", "question": "Is there an SGA-recognized student group, with you or a teammate as an officer, that could request this for you?" },
   { "id": "international_student", "type": "boolean", "label": "International student on the team", "question": "Is anyone on the team an international student?" },
-  { "id": "visa_type", "type": "enum", "options": ["F-1", "J-1", "none"], "label": "Visa type", "question": "If you are an international student, are you on an F-1 or a J-1 visa?" }
+  { "id": "visa_type", "type": "enum", "options": ["F-1", "J-1", "none"], "label": "Visa type", "question": "If you are an international student, are you on an F-1 or a J-1 visa?" },
+  { "id": "startup", "type": "boolean", "label": "Building a startup", "question": "Are you building a startup, meaning a company or venture you plan to launch?" }
 ]

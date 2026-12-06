@@ -183,6 +183,74 @@
     "verified_on": "2026-12-05"
   },
   {
+    "id": "meso_grants",
+    "name": "MESO Grants",
+    "office_id": "meso",
+    "level": "umd",
+    "kind": "club_funding",
+    "status": "listed",
+    "listed_reason": "Only for engineering student orgs recognized by MESO, with a worktag and an advisor in Maryland Engineering.",
+    "amount_min": 200,
+    "amount_max": 10000,
+    "takes_equity": false,
+    "summary": "Clark School grants of $200 to $10,000 for MESO-recognized engineering student orgs, toward events, conferences, competitions and materials.",
+    "url": "https://eng.umd.edu/meso",
+    "strings_attached": [
+      {
+        "text": "Eligible orgs are current MESO members or STEM affiliates that have a worktag and at least one advisor in Maryland Engineering.",
+        "quote": {
+          "text": "Student Org Eligibility Recognized as a current MESO Member or STEM Affiliate Has a Worktag (internal UMD finance account): You will need this number to apply At least 1 of your org advisors is within Maryland Engineering",
+          "url": "https://eng.umd.edu/meso",
+          "page_title": "MESO | A. James Clark School of Engineering, University of Maryland",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "Orgs must spend the grant by the cycle's spend date or lose access to it.",
+        "quote": {
+          "text": "*Orgs must spend their funds by the spend date; otherwise they will no longer have access to this money.",
+          "url": "https://eng.umd.edu/meso",
+          "page_title": "MESO | A. James Clark School of Engineering, University of Maryland",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ],
+    "verified_on": "2026-12-05"
+  },
+  {
+    "id": "mrc_robotics_team_sponsorship",
+    "name": "Maryland Robotics Center Team Sponsorship",
+    "office_id": "mrc",
+    "level": "umd",
+    "kind": "club_funding",
+    "status": "listed",
+    "listed_reason": "Only for UMD robotics student teams entering robotics competitions, and no amount is posted.",
+    "takes_equity": false,
+    "summary": "Sponsorship from the Maryland Robotics Center for UMD robotics student teams in competitions, toward travel, materials and other competition costs.",
+    "url": "https://robotics.umd.edu/opportunities/student-teams",
+    "strings_attached": [
+      {
+        "text": "Request it by emailing robotics@umd.edu a statement describing the team, the competition and how the funds would be used.",
+        "quote": {
+          "text": "How to Apply: Send a request to robotics@umd.edu with a statement describing the team, the robotics competition, and how MRC funds would be used.",
+          "url": "https://robotics.umd.edu/opportunities/student-teams",
+          "page_title": "Student Teams | Maryland Robotics Center",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "Sponsored teams should acknowledge the Maryland Robotics Center in their presentation or competition materials.",
+        "quote": {
+          "text": "Recipients of MRC Conference Travel Awards and Robotics Team Sponsorships should acknowledge the Maryland Robotics Center where applicable in their presentation and/or competition materials.",
+          "url": "https://robotics.umd.edu/opportunities/student-teams",
+          "page_title": "Student Teams | Maryland Robotics Center",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ],
+    "verified_on": "2026-12-05"
+  },
+  {
     "id": "dingman_spark_fund",
     "name": "Dingman Spark Fund",
     "office_id": "dingman",

@@ -20,7 +20,7 @@ Run these in ChatGPT after reconnecting the Tapped app (the widget address is no
 > - 3D-printed cases, $60, not bought yet
 > - One year of app hosting, $84, not bought yet
 
-Source of the numbers: `docs/demo/sprout.json`. On 2026-12-05 the expected widget has the boards red (already bought), the PCBs red (SGA only pays U.S.-based vendors), the cases grey (needs a date), and hosting green on the Dingman E-Fund.
+Source of the numbers: `docs/demo/sprout.json`. On 2026-12-05 the expected widget has the boards red (already bought), the PCBs red (SGA only pays U.S.-based vendors), the cases grey (needs a date), and hosting green on the Dingman E-Fund. From drop 14 the hosting line is green only when the team answers yes to "Are you building a startup" (`startup: true` in `sprout.json`); unanswered it is grey with that question, and a club that answers no is told the E-Fund is for startups.
 
 ## What to check on each run
 
