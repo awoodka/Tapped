@@ -1,0 +1,23 @@
+[
+  ["Who gives money to individual students, not teams?", ["solo_grants", "medici_project", "inflection_grants", "awesome_foundation_dc"]],
+  ["I'm working alone on a side project. Where can I get a small grant?", ["solo_grants", "medici_project", "inflection_grants", "awesome_foundation_dc"]],
+  ["Are there microgrants for solo builders?", ["solo_grants"]],
+  ["I paint and want to put on an exhibition. Any funding?", ["artsamp_student_grants", "vital_signs_mini_grants", "sadat_arts_justice_peace"]],
+  ["Funding for a dance or theater performance", ["artsamp_student_grants"]],
+  ["Is there money for digital humanities work?", ["aadhum_microgrants"]],
+  ["Travel grant to present at an international conference", ["icssa", "goldhaber_travel_grant"]],
+  ["How do I pay for summer research as a science major?", ["cmns_summer_award", "spire"]],
+  ["Grad school fellowship that pays a stipend", ["nsf_grfp", "gs_summer_research_fellowship"]],
+  ["Can I do research at a national lab?", ["doe_scgsr"]],
+  ["Scholarships for studying in another country", ["fulbright_us_student"]],
+  ["Money for a sustainability project on campus", ["umd_sustainability_fund"]],
+  ["I'm under 25 with an unusual idea", ["inflection_grants"]],
+  ["Are there investors at UMD for my startup?", ["dingman_center_angels", "chesapeake_bay_seed_capital_fund", "mtech_impact_seed_fund"]],
+  ["Grants for a social impact project", ["dogood_challenge", "stewart_dugal_fellowships", "dogood_minigrant"]],
+  ["Does SGA reimburse parts I already bought?", ["sga_funding"]],
+  ["When is the SGA funding deadline?", ["sga_funding"]],
+  ["Will the Dingman E-Fund pay for website hosting?", ["dingman_efund"]],
+  ["How big is the Pitch Dingman prize?", ["pitch_dingman"]],
+  ["Does Solo Grants take equity?", ["solo_grants"]],
+  ["Can an F-1 international student accept prize money?", ["global"]]
+]

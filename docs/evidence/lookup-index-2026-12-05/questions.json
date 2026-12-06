@@ -1,0 +1,18 @@
+[
+  ["Is there money for an art project I'm working on?", ["vital_signs_mini_grants", "aadhum_microgrants", "artsamp_student_grants", "sadat_arts_justice_peace"]],
+  ["I'm a musician, are there grants for students in the arts?", ["artsamp_student_grants", "vital_signs_mini_grants", "sadat_arts_justice_peace"]],
+  ["Can I get funding for a creative project about Black life?", ["vital_signs_mini_grants", "aadhum_microgrants"]],
+  ["I'm a grad student presenting a paper at a conference. Can I get travel money?", ["goldhaber_travel_grant", "icssa", "arhu_grad_travel_award"]],
+  ["Can I get a grant just for myself, not through a club or a company?", ["solo_grants", "medici_project", "inflection_grants", "awesome_foundation_dc"]],
+  ["I'm building a hardware prototype on my own. Who will pay for parts?", ["solo_grants", "medici_project", "inflection_grants"]],
+  ["Is there funding for undergraduate research?", ["spire", "honors_research_grant", "aspire", "cmns_summer_award"]],
+  ["I want to do research over the summer. Is there a stipend?", ["spire", "aspire", "cmns_summer_award", "gs_summer_research_fellowship"]],
+  ["What fellowships can a PhD student apply for?", ["nsf_grfp", "gs_summer_research_fellowship", "doe_scgsr"]],
+  ["I want to study or do research abroad. Is there a scholarship?", ["fulbright_us_student"]],
+  ["Are there grants for a project that helps Washington DC?", ["awesome_foundation_dc"]],
+  ["I'm an engineering major. Is there research money for me?", ["aspire"]],
+  ["I'm in the honors college writing a thesis. Can I get money for it?", ["honors_research_grant"]],
+  ["Which programs take equity in my startup?", ["z_fellows", "xfoundry_xperience", "xfoundry_horizons_challenge", "dingman_center_angels"]],
+  ["Is there a pitch competition with prize money?", ["pitch_dingman", "dogood_challenge", "xfoundry_horizons_challenge"]],
+  ["Any national science scholarship for undergrads?", ["goldwater_scholarship", "nsf_grfp"]]
+]

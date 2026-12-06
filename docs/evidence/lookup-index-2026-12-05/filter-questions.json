@@ -1,0 +1,10 @@
+[
+  ["What prizes or competitions can a UMD student win?", "prize"],
+  ["Only UMD money, no competitions or investors. What could fund my project?", "umd_not_prize_or_investment"],
+  ["Are there stipends that pay me for my time over the summer?", "stipend"],
+  ["Which UMD programs pay students a stipend?", "umd_stipend"],
+  ["List funding from outside UMD that doesn't take equity.", "outside_no_equity"],
+  ["I want UMD grants and prizes, but no investments.", "umd_grant_or_prize"],
+  ["Show me only the investment funds.", "investment"],
+  ["Grants only, not prizes or investments, for a hardware project.", "grant_or_club"]
+]

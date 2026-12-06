@@ -83,3 +83,16 @@ Outside options show only passes, so `solo_excludes_pay` surfaces only through `
 **Reference engine.** `pipeline/lib/verdict.ts` judges one fund against one cost, and that doesn't change. `pipeline/validate` needs no change.
 
 **Until then.** Solo Grants is `listed` on main, so it is shown and never judged. Merging `solo-grants-encoded` before this engine change would turn the demo's red line green.
+
+## 6. Add each fund's kind to the `lookup_funds` index
+
+- **From:** data agent, 2026-12-05
+- **Status:** proposed, waiting on Alex. Alex asked for a way to look at all funds, only UMD funds, or UMD funds plus prizes and stipends. This request does that in chat. The alternative, sections and a filter in the plan widget, is Alex's call because it brings back the Outside UMD section that `docs/plans/two-tools.md` removed.
+
+**What Alex asked for.** Prizes and stipends kept apart from other money, with a filter for all, just UMD, or UMD plus prizes and stipends.
+
+**The live index already does most of it.** The `lookup_funds` index has a level column, so a student who says "only UMD money" or "just prizes" gets a filtered answer from GPT. Measured with a stand-in model on 8 such questions, 59 of 62 picks fit the student's limits (`docs/evidence/lookup-index-2026-12-05/`). The misses came from the kind of money, which the index does not show. The stand-in called xFoundry Xperience a prize, though it is an equity competition, and found 4 of the 6 investment funds.
+
+**Proposed change.** In `server/tools/lookup.ts`, add `kind` to each index line after the level, and to the header: `id | name | level | kind | amount | status | summary`. Write `club_funding` as "club funding". The existing summary cut keeps the index under 8 KB. With the column, 62 of 63 picks fit, and all 6 investment funds were found.
+
+**What it does not change.** `plan_funding`, the widget, the demo carts and every verdict and total. No file under `data/` or `schema/` changes, since `Fund.kind` already exists.
