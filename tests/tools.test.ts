@@ -5,6 +5,7 @@ import { fileURLToPath } from "node:url";
 import { loadDataset } from "../server/data/load.ts";
 import { connectInMemory } from "../server/in-memory.ts";
 import type { ServerContext } from "../server/mcp.ts";
+import type { PathContent } from "../server/tool-types.ts";
 import { proofFor } from "../server/proof.ts";
 
 const dataDir = fileURLToPath(new URL("../data/", import.meta.url));
@@ -288,4 +289,16 @@ test("a full record gives the quote behind every amount, and an amount Tapped do
   const sga = (await call("lookup_funds", { fund_ids: ["sga_funding"] })).content[0].text!;
   assert.match(sga, /Amount: amount not stated\./);
   assert.ok(!sga.includes("Amount source"));
+});
+
+test("a grey line never asks a question whose answer couldn't let its fund pay for that cost", async () => {
+  const noTeam = JSON.parse(readFileSync(new URL("../docs/demo/cart-noteam.json", import.meta.url), "utf8"));
+  const r = await call("plan_funding", { costs: noTeam.costs, team: {} });
+  const lines = (r.structuredContent as unknown as PathContent).lines;
+  const summer = lines.find((l) => l.item === "Summer in SF")!;
+  assert.equal(summer.fund_id, "pitch_dingman");
+  assert.deepEqual(summer.missing, ["enrolled_umd"]);
+  const hosting = lines.find((l) => l.item.startsWith("Hosting"))!;
+  assert.equal(hosting.fund_id, "dingman_efund");
+  assert.deepEqual(hosting.missing, ["startup"]);
 });

@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-05",
-  "team": { "enrolled_umd": true, "club_route": true, "international_student": false },
+  "team": { "startup": true, "enrolled_umd": true, "club_route": true, "international_student": false },
   "costs": [
     { "id": "c1", "item": "Sensor kit", "amount": 90, "category": "hardware_parts", "vendor": "Adafruit", "vendor_country": "US", "bought": false, "needed_by": "2027-04-04" },
     { "id": "c2", "item": "3D-printed cases", "amount": 60, "category": "hardware_parts", "vendor_country": "US", "bought": false },

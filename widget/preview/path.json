@@ -112,7 +112,7 @@
   "total": 3160,
   "total_covered": 548,
   "takes_equity": false,
-  "not_encoded_count": 40,
+  "not_encoded_count": 44,
   "notes": [
    {
     "rule_id": "global_note_nra_prize_withholding",
@@ -138,6 +138,15 @@
     "quote": {
      "text": "Groups buying uncapped, non-single-use (decorations, cutlery), physical items shall be capped at $80 per undergraduate member (on Terplink by the first allocation period submission deadline of the semester)",
      "url": "https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf",
+     "verified_on": "2026-12-05"
+    }
+   },
+   {
+    "rule_id": "sga_note_purchase_request",
+    "message": "After SGA approves the money, submit a SORC purchase request at least 10 business days before you need the item.",
+    "quote": {
+     "text": "Purchase requests must be submitted no later than ten (10) business days prior to the date of need.",
+     "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub",
      "verified_on": "2026-12-05"
     }
    },
@@ -207,7 +216,8 @@
    "enrolled_umd": true,
    "club_route": true,
    "international_student": true,
-   "visa_type": "F-1"
+   "visa_type": "F-1",
+   "startup": true
   },
   "categories": [
    {
@@ -215,8 +225,16 @@
     "label": "Hardware parts and electronics"
    },
    {
+    "id": "hazardous_material",
+    "label": "Batteries, chemicals and other hazardous items"
+   },
+   {
     "id": "equipment",
     "label": "Equipment and tools"
+   },
+   {
+    "id": "computer_device",
+    "label": "Computers and devices that store data"
    },
    {
     "id": "software_subscription",
@@ -249,6 +267,10 @@
    {
     "id": "food",
     "label": "Food"
+   },
+   {
+    "id": "perishable_food",
+    "label": "Perishable groceries"
    },
    {
     "id": "event_costs",
@@ -296,6 +318,12 @@
     ],
     "label": "Visa type",
     "question": "If you are an international student, are you on an F-1 or a J-1 visa?"
+   },
+   {
+    "id": "startup",
+    "type": "boolean",
+    "label": "Building a startup",
+    "question": "Are you building a startup, meaning a company or venture you plan to launch?"
    }
   ],
   "funds": {
@@ -313,6 +341,16 @@
     "name": "Mokhtarzada Hatchery",
     "url": "https://www.hatchery.umd.edu/apply",
     "office_id": "hatchery"
+   },
+   "meso_grants": {
+    "name": "MESO Grants",
+    "url": "https://eng.umd.edu/meso",
+    "office_id": "meso"
+   },
+   "mrc_robotics_team_sponsorship": {
+    "name": "Maryland Robotics Center Team Sponsorship",
+    "url": "https://robotics.umd.edu/opportunities/student-teams",
+    "office_id": "mrc"
    },
    "dingman_spark_fund": {
     "name": "Dingman Spark Fund",
@@ -444,6 +482,16 @@
     "url": "https://aspire.umd.edu/",
     "office_id": "clark_aspire"
    },
+   "bsos_summer_research_initiative": {
+    "name": "BSOS Summer Research Initiative",
+    "url": "https://bsos.umd.edu/diversity/summer-research-initiative",
+    "office_id": "bsos_sri"
+   },
+   "clark_lsurf_urp": {
+    "name": "LSURF Undergraduate Research Program (summer)",
+    "url": "https://eng.umd.edu/cmse/student-programs/lsamp/research",
+    "office_id": "clark_lsurf"
+   },
    "arhu_grad_travel_award": {
     "name": "ARHU Graduate Student Travel Award",
     "url": "https://arhu.umd.edu/academics/graduate-studies/fellowships-grants-awards",
@@ -573,6 +621,14 @@
     "name": "Dorm Room Fund",
     "email": null
    },
+   "meso": {
+    "name": "Maryland Engineering Student Org (MESO) network, Clark School of Engineering",
+    "email": "meso@umd.edu"
+   },
+   "mrc": {
+    "name": "Maryland Robotics Center",
+    "email": "robotics@umd.edu"
+   },
    "fund_1517": {
     "name": "1517 Fund",
     "email": "info@1517fund.com"
@@ -612,6 +668,14 @@
    "umd_nso": {
     "name": "UMD National Scholarships Office",
     "email": "scholarships@umd.edu"
+   },
+   "bsos_sri": {
+    "name": "BSOS Summer Research Initiative, College of Behavioral and Social Sciences",
+    "email": "brobins7@umd.edu"
+   },
+   "clark_lsurf": {
+    "name": "LSURF Undergraduate Research Program, A. James Clark School of Engineering",
+    "email": "lsamp@umd.edu"
    },
    "vital_signs": {
     "name": "Vital Signs Mini-Grants, The Clarice Smith Performing Arts Center",
@@ -830,6 +894,38 @@
      }
     ]
    },
+   "listed_sbir_phase1_ceiling": {
+    "topic": "The largest SBIR or STTR Phase I award",
+    "claims": [
+     {
+      "value": "$50,000 to $275,000, per the SBIR home page",
+      "quote": {
+       "text": "Phase I. Proof of Concept 6-12 months $50,000 - $275,000",
+       "url": "https://www.sbir.gov/",
+       "page_title": "| SBIR",
+       "verified_on": "2026-12-05"
+      }
+     },
+     {
+      "value": "$50,000 to $323,000, per the SBIR Apply page",
+      "quote": {
+       "text": "Award Amounts: $50,000-$323,000",
+       "url": "https://www.sbir.gov/apply",
+       "page_title": "Apply | SBIR",
+       "verified_on": "2026-12-05"
+      }
+     },
+     {
+      "value": "Up to $335,937 without SBA approval as of October 16, 2026, per the SBIR About page",
+      "quote": {
+       "text": "As of October 16, 2026, agencies may issue a Phase I award (including modifications) up to $335,937 and a Phase II award (including modifications) up to $2,239,578 without seeking SBA approval.",
+       "url": "https://www.sbir.gov/about",
+       "page_title": "About | SBIR",
+       "verified_on": "2026-12-05"
+      }
+     }
+    ]
+   },
    "listed_dorm_room_fund_check": {
     "topic": "What a Dorm Room Fund investment looks like",
     "claims": [
@@ -976,6 +1072,61 @@
        "text": "Spring 2027 To be confirmed To be confirmed Last day of classes",
        "url": "https://aspire.umd.edu/",
        "page_title": "ASPIRE Program",
+       "verified_on": "2026-12-05"
+      }
+     }
+    ]
+   },
+   "sga_sorc_computers": {
+    "topic": "Whether SORC Finance will buy computers for a student group",
+    "claims": [
+     {
+      "value": "Prohibited",
+      "quote": {
+       "text": "Prohibited items include and are not limited to: Alcohol/Marijuana Tobacco products Gift cards Donations to charitable organizations Hazardous materials Regulated materials Computers",
+       "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub",
+       "page_title": "SORC Finance Manual 2026-2027",
+       "verified_on": "2026-12-05"
+      }
+     },
+     {
+      "value": "Allowed with extra restrictions and time, if approved",
+      "quote": {
+       "text": "Additionally, certain types of purchases are subject to additional restrictions and may require extra time to be processed by SORC Finance if they are approved: Computers and any device that stores data",
+       "url": "https://stamp.umd.edu/get_involved/student_org_resource_center_sorc/finance_support/purchase_requests",
+       "page_title": "Purchase Requests | Adele H. Stamp Student Union",
+       "verified_on": "2026-12-05"
+      }
+     }
+    ]
+   },
+   "sga_yearly_cap": {
+    "topic": "How much one group can receive from SGA in a year",
+    "claims": [
+     {
+      "value": "$60,000 per academic year, per the Finance Manual Support Document",
+      "quote": {
+       "text": "Groups are Capped at receiving $60,000 per academic year.",
+       "url": "https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf",
+       "page_title": "Finance Manual Support Document",
+       "verified_on": "2026-12-05"
+      }
+     },
+     {
+      "value": "$60,000 per academic year, per the text of the SGA Funding Process manual revised August 2026",
+      "quote": {
+       "text": "Groups are Capped at receiving $60,000 per academic year.",
+       "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/mobilebasic",
+       "page_title": "Manual: SGA Funding Process",
+       "verified_on": "2026-12-05"
+      }
+     },
+     {
+      "value": "$50,000 per organization per year, per the cap table in the same August 2026 manual",
+      "quote": {
+       "text": "Total Funding for Year per Org To ensure funding does not run out prior to the end of the year, this cap needs to be in place $50,000.00",
+       "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/mobilebasic",
+       "page_title": "Manual: SGA Funding Process",
        "verified_on": "2026-12-05"
       }
      }
@@ -1133,11 +1284,11 @@
    ]
   },
   "proof": {
-   "rules": 19,
-   "rule_cases": 50,
-   "rule_cases_passing": 50,
+   "rules": 24,
+   "rule_cases": 63,
+   "rule_cases_passing": 63,
    "funds_encoded": 4,
-   "funds_listed": 40
+   "funds_listed": 44
   }
  }
 }

@@ -75,12 +75,13 @@ function banningRule(ds: Dataset, fund_id: string, used: ReadonlySet<string>): R
 
 // Which fund's story a line tells when no fund pays: a quoted stop for this cost first,
 // then the closest thing to a yes. See docs/evidence/engine-plan.md, "One verdict per line".
-function rank(j: Judgment, coversThisCost: boolean): number {
+// A question goes last when no answer could let that fund pay for this cost: the E-Fund asking about a startup on a travel cost.
+function rank(j: Judgment, fit: Fit): number {
   switch (j.reason) {
     case "rule":
       return specOf(j.rule.condition).about === "cost" ? 0 : 6;
     case "missing_input":
-      return coversThisCost ? 1 : 5;
+      return fit === "covers" ? 1 : fit === "maybe" ? 5 : 7.5;
     case "conflicting":
       return 2;
     case "no_window":
@@ -96,17 +97,17 @@ function rank(j: Judgment, coversThisCost: boolean): number {
   }
 }
 
-// True when one of the fund's covers rules is about the cost and holds for it, as SGA's supplies rule does for parts.
-function coversThisCost(ds: Dataset, fund_id: string, cost: CostLine, team: Team, as_of: string): boolean {
+// How a fund's covers rules meet this cost. "covers": one is about the cost and holds, as SGA's supplies rule does for parts.
+// "maybe": one is about the team or can't be checked yet. "never": no answer to any question could make one hold.
+type Fit = "covers" | "maybe" | "never";
+function fitFor(ds: Dataset, fund_id: string, cost: CostLine, team: Team, as_of: string): Fit {
   const ctx = conditionContext(ds, ds.funds.find((f) => f.id === fund_id) ?? null, cost, team, as_of);
-  return ds.rules.some(
-    (r) =>
-      r.fund_id === fund_id &&
-      r.effect === "covers" &&
-      specOf(r.condition).about === "cost" &&
-      missingInputs(r.condition, ctx).length === 0 &&
-      holds(r.condition, ctx),
-  );
+  const covers = ds.rules.filter((r) => r.fund_id === fund_id && r.effect === "covers");
+  const aboutCost = (r: Rule) => specOf(r.condition).about === "cost";
+  const checkable = (r: Rule) => missingInputs(r.condition, ctx).length === 0;
+  if (covers.some((r) => aboutCost(r) && checkable(r) && holds(r.condition, ctx))) return "covers";
+  if (covers.some((r) => !aboutCost(r) || !checkable(r))) return "maybe";
+  return "never";
 }
 
 function missingLabel(ds: Dataset, name: string): string {
@@ -241,8 +242,7 @@ export function plan(ds: Dataset, input: PlanInput): PlanOutput {
   const lines = costs.map((cost, ci): PlanLine => {
     const a = assigned[ci];
     if (a) return lineFor(ds, cost, judgments[ci][a.fi], a.deadline);
-    const score = (j: Judgment) =>
-      rank(j, j.reason === "missing_input" && coversThisCost(ds, j.fund_id, cost, team, as_of));
+    const score = (j: Judgment) => rank(j, j.reason === "missing_input" ? fitFor(ds, j.fund_id, cost, team, as_of) : "maybe");
     let pick: Judgment | null = null;
     for (const j of judgments[ci]) if (pick === null || score(j) < score(pick)) pick = j;
     return pick ? lineFor(ds, cost, pick, null) : unjudgedLine(cost);

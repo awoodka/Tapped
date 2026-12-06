@@ -56,6 +56,8 @@ input:focus,select:focus{outline:2px solid var(--purple-line);outline-offset:1px
 .row input.amount{text-align:right;font-variant-numeric:tabular-nums}
 label.f{display:flex;align-items:center;gap:5px;font-size:12.5px;color:var(--muted)}
 label.f select,label.f input{font-size:13px;color:var(--ink)}
+label.f{min-width:0;max-width:100%}
+label.f select{min-width:0;max-width:100%;text-overflow:ellipsis}
 .x{background:none;border:0;color:var(--muted);font-size:13px;margin-left:auto}
 .facts{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:6px 14px;border-top:1px solid var(--hair);padding-top:10px}
 .facts label{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px}
