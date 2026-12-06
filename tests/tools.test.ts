@@ -319,10 +319,13 @@ test("Alex's robot-arm cart: servos covered, 3D printing points to free campus p
   assert.deepEqual([printing.verdict, printing.fund_id], ["fail", "sga_funding"]);
   assert.equal(printing.free_on_campus[0]?.id, "jsg_makerspace");
   assert.ok(printing.free_on_campus.every((o) => o.price === "free" || o.price === "free_allowance"));
-  assert.deepEqual([pi.verdict, pi.fund_id, pi.rule_ids], ["unknown", "sga_funding", ["sga_note_data_devices"]]);
+  assert.deepEqual([pi.verdict, pi.fund_id, pi.rule_ids, pi.possible], ["unknown", "sga_funding", ["sga_note_data_devices"], true]);
+  assert.deepEqual([servos.possible, printing.possible, credits.possible], [false, false, false]);
   assert.match(pi.message, /^Subject to SORC approval/);
   assert.deepEqual([credits.verdict, credits.free_on_campus], ["fail", []]);
   assert.match(r.content[0].text!, /Free on campus instead: John and Stella Graves Makerspace/);
+  assert.match(r.content[0].text!, /^Another \$35 is free on campus\.$/m);
+  assert.match(r.content[0].text!, /\[c3\] Raspberry Pi 5 to run the camera and arm \(\$80\): possible, not decided \(SGA student group funding\)/);
 });
 
 test("a grey line never asks a question whose answer couldn't let its fund pay for that cost", async () => {

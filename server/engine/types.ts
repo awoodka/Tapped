@@ -89,6 +89,8 @@ export interface PlanLine {
   discrepancy_ids: string[];
   outside_umd: boolean;
   free_on_campus: FreeOption[];
+  // No rule decides this line, but the fund's own note about this kind of cost says how it might pay, such as "subject to SORC approval".
+  possible: boolean;
 }
 
 // A campus service that costs the student nothing, offered on a line no fund pays.

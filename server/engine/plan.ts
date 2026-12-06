@@ -138,6 +138,7 @@ function lineFor(ds: Dataset, cost: CostLine, j: Judgment, deadline: Deadline): 
       j.reason === "conflicting" ? ds.discrepancies.filter((d) => d.fund_id === fund.id).map((d) => d.id) : [],
     outside_umd: fund.level !== "umd",
     free_on_campus: [],
+    possible: false,
   };
   switch (j.reason) {
     case "covered":
@@ -191,6 +192,7 @@ function unjudgedLine(cost: CostLine): PlanLine {
     discrepancy_ids: [],
     outside_umd: false,
     free_on_campus: [],
+    possible: false,
   };
 }
 
@@ -264,7 +266,7 @@ export function plan(ds: Dataset, input: PlanInput): PlanOutput {
     const note = pick?.reason === "no_rule" ? costNote(ds, pick.fund_id, cost, team, as_of) : undefined;
     return {
       ...line,
-      ...(note && { message: note.message, rule_ids: [note.id], quote: quoteRef(note.quote) }),
+      ...(note && { message: note.message, rule_ids: [note.id], quote: quoteRef(note.quote), possible: true }),
       free_on_campus: freeFor(ds, cost),
     };
   });

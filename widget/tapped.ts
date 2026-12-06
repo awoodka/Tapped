@@ -1,7 +1,7 @@
 import { App } from "@modelcontextprotocol/ext-apps";
 import type { CostLine, TeamFact, Verdict } from "../schema/types.ts";
 import type { PlanLine, Team } from "../server/engine/types.ts";
-import { lineText, outsideText } from "../server/line-text.ts";
+import { freeTotal, freeText, lineText, outsideText } from "../server/line-text.ts";
 import type { OfficeDraft, PathContent, WidgetMeta } from "../server/tool-types.ts";
 
 type Draft = { costs: CostLine[]; team: Team; as_of: string; include_outside: boolean };
@@ -65,13 +65,18 @@ const layout = (): "inline" | "wide" | "narrow" => (display.mode !== "fullscreen
 
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
-// One entry per verdict: the word, and a glyph whose shape differs, so color is never the only cue.
-const VERDICT: Record<Verdict, { label: string; icon: string; glyph: string }> = {
+// How a line looks. The engine's verdict decides it, except that a line a campus service does for free looks green, and a
+// line whose fund says it may pay with approval looks orange. Each look has its own word and glyph, so color is never the only cue.
+type Look = Verdict | "free" | "possible";
+const LOOK: Record<Look, { label: string; icon: string; glyph: string }> = {
   pass: { label: "Covered", icon: "check", glyph: `<path d="M5.5 10.5l3 3 6-6.5"/>` },
+  free: { label: "Free on campus", icon: "check", glyph: `<path d="M5.5 10.5l3 3 6-6.5"/>` },
+  possible: { label: "Possible", icon: "wave", glyph: `<path d="M5 10.8c1.7-2.2 3.3-2.2 5 0s3.3 2.2 5 0"/>` },
   fail: { label: "Not covered", icon: "cross", glyph: `<path d="M6.5 6.5l7 7M13.5 6.5l-7 7"/>` },
   unknown: { label: "Unknown", icon: "question", glyph: `<path d="M7.6 7.9a2.5 2.5 0 1 1 3.6 2.2c-.8.4-1.2.9-1.2 1.7"/><path d="M10 14.6v.01"/>` },
 };
-const glyph = (v: Verdict) => `<svg viewBox="0 0 20 20" aria-hidden="true" data-icon="${VERDICT[v].icon}">${VERDICT[v].glyph}</svg>`;
+const lookOf = (l: PlanLine): Look => (l.verdict !== "pass" && l.free_on_campus.length ? "free" : l.verdict === "unknown" && l.possible ? "possible" : l.verdict);
+const glyph = (k: Look) => `<svg viewBox="0 0 20 20" aria-hidden="true" data-icon="${LOOK[k].icon}">${LOOK[k].glyph}</svg>`;
 const CHEVRON = `<svg class="chev" viewBox="0 0 20 20" aria-hidden="true"><path d="M7.5 4.5l5.5 5.5-5.5 5.5"/></svg>`;
 
 const esc = (s: unknown) =>
@@ -333,7 +338,7 @@ function renderEdit(s: EditState): string {
 
 const officeOf = (l: PlanLine, s: PathState) => (l.office_id ? s.meta.offices[l.office_id] : undefined);
 const canDraft = (l: PlanLine, s: PathState) => l.verdict === "unknown" && l.missing.length === 0 && !!officeOf(l, s);
-const firstRed = (p: PathContent) => p.lines.find((l) => l.verdict === "fail");
+const firstRed = (p: PathContent) => p.lines.find((l) => lookOf(l) === "fail");
 // The line the detail pane shows: the one the builder picked, else the first red line, else the first.
 const current = (s: PathState) => s.plan.lines.find((l) => l.cost_id === s.selected) ?? firstRed(s.plan) ?? s.plan.lines[0];
 
@@ -399,7 +404,8 @@ const fact = (label: string, body: string) => `<div class="fact"><span class="k"
 
 // One detail for every layout: the inline accordion, the wide right pane, and the phone's detail view.
 function detail(l: PlanLine, s: PathState, owned: Primary["act"] | null = null): string {
-  const v = VERDICT[l.verdict];
+  const look = lookOf(l);
+  const v = LOOK[look];
   const office = officeOf(l, s);
   const claims = l.discrepancy_ids
     .map((id) => s.meta.discrepancies[id])
@@ -439,11 +445,11 @@ function detail(l: PlanLine, s: PathState, owned: Primary["act"] | null = null):
   const also = others.map((a) => `<div title="${esc(a.message)}">${esc(a.fund_name)}: ${esc(a.label)}</div>`).join("");
   return `<div class="detail" data-line="${esc(l.cost_id)}">
     <div class="dtop"><h2>${esc(l.item)}</h2><span class="amt">${money(l.amount)}</span></div>
-    <div><span class="pill ${l.verdict}">${glyph(l.verdict)}${v.label}</span></div>
+    <div><span class="pill ${look}">${glyph(look)}${v.label}</span></div>
+    ${look === "free" ? freeBlock(l) : ""}
     <div class="dmsg">${esc(l.message)}</div>
     <div class="fgrid">${facts.join("")}</div>
     ${quote}${claims}${open}
-    ${freeBlock(l)}
     ${who.length ? `<div class="who">${who.join("")}</div>` : ""}
     ${askBlock(l, s, owned)}
     ${also ? `<details class="also"><summary>Also checked ${plural(others.length, "other fund", "other funds")}</summary>${also}</details>` : ""}
@@ -452,7 +458,7 @@ function detail(l: PlanLine, s: PathState, owned: Primary["act"] | null = null):
 
 function freeBlock(l: PlanLine): string {
   return l.free_on_campus.length
-    ? `<div class="free"><b>Free on campus</b>${l.free_on_campus
+    ? `<div class="freeblock">${l.free_on_campus
         .map(
           (o) => `<div class="freeopt"><strong>${esc(o.name)}</strong>${o.price === "free_allowance" ? ` <span class="small muted">free within an allowance</span>` : ""}
           <div class="small">${esc(o.summary)}</div><blockquote>${esc(o.quote.text)}</blockquote>
@@ -463,32 +469,36 @@ function freeBlock(l: PlanLine): string {
 }
 
 function lineRow(l: PlanLine, s: PathState, on: boolean): string {
+  const look = lookOf(l);
   const reason =
     l.verdict === "pass"
       ? `${l.fund_name ?? "Covered"} · ${l.outside_umd ? "outside UMD · " : ""}${l.deadline ? `apply by ${shortDate(l.deadline.date)}` : "rolling"}`
-      : l.message;
+      : look === "free"
+        ? `${l.free_on_campus[0].name}${l.free_on_campus.length > 1 ? ` and ${plural(l.free_on_campus.length - 1, "other", "others")}` : ""}`
+        : l.message;
   const accordion = layout() === "inline" && !display.canFullscreen;
-  return `<button class="line${on ? " on" : ""}" data-act="select" data-id="${esc(l.cost_id)}" data-verdict="${l.verdict}" data-fk="row:${esc(l.cost_id)}"${
+  return `<button class="line${on ? " on" : ""}" data-act="select" data-id="${esc(l.cost_id)}" data-verdict="${l.verdict}" data-look="${look}" data-fk="row:${esc(l.cost_id)}"${
     on ? ` aria-current="true"` : ""
   }${accordion ? ` aria-expanded="${s.expanded === l.cost_id}"` : ""}>
-    <span class="ico ${l.verdict}">${glyph(l.verdict)}</span>
-    <span class="ltxt"><span class="sr">${VERDICT[l.verdict].label}. </span><span class="litem">${esc(l.item)}</span><span class="lsub">${esc(reason)}</span>${
-      l.free_on_campus[0] ? `<span class="lsub lfree">Free on campus: ${esc(l.free_on_campus[0].name)}</span>` : ""
+    <span class="ico ${look}">${glyph(look)}</span>
+    <span class="ltxt"><span class="sr">${LOOK[look].label}. </span><span class="litem">${esc(l.item)}</span><span class="lsub">${esc(reason)}</span>${
+      look === "free" ? `<span class="lsub">${esc(l.message)}</span>` : ""
     }</span>
     <span class="amt">${money(l.amount)}</span>${CHEVRON}
   </button>`;
 }
 
 function totalAndBar(p: PathContent): string {
-  const sum = (v: Verdict) => p.lines.filter((l) => l.verdict === v).reduce((n, l) => n + l.amount, 0);
+  const sum = (k: Look) => p.lines.filter((l) => lookOf(l) === k).reduce((n, l) => n + l.amount, 0);
   const share = (n: number) => (p.total > 0 ? Math.min(100, (n / p.total) * 100).toFixed(2) : "0");
-  const red = sum("fail");
-  const grey = sum("unknown");
+  const free = freeTotal(p);
+  const [possible, red, grey] = [sum("possible"), sum("fail"), sum("unknown")];
   const outside = p.outside_covered > 0 ? `, ${money(p.outside_covered)} from outside UMD` : "";
-  return `<div class="total"><strong>${money(p.total_covered)} of ${money(p.total)}</strong> covered so far${outside}${p.takes_equity ? "" : ", no equity"}</div>
-    <div class="cov" role="img" aria-label="${money(p.total_covered)} covered, ${money(red)} not covered, ${money(grey)} unknown, of ${money(p.total)}"><i class="g" style="width:${share(
+  const freeNote = free > 0 ? `, ${money(free)} free on campus` : "";
+  return `<div class="total"><strong>${money(p.total_covered)} of ${money(p.total)}</strong> covered so far${outside}${freeNote}${p.takes_equity ? "" : ", no equity"}</div>
+    <div class="cov" role="img" aria-label="${money(p.total_covered)} covered, ${money(free)} free on campus, ${money(possible)} possible, ${money(red)} not covered, ${money(grey)} unknown, of ${money(p.total)}"><i class="g" style="width:${share(
       p.total_covered,
-    )}%"></i><i class="r" style="width:${share(red)}%"></i><i class="u" style="width:${share(grey)}%"></i></div>`;
+    )}%"></i><i class="f" style="width:${share(free)}%"></i><i class="o" style="width:${share(possible)}%"></i><i class="r" style="width:${share(red)}%"></i><i class="u" style="width:${share(grey)}%"></i></div>`;
 }
 
 const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
@@ -725,6 +735,7 @@ function pathSummary(p: PathContent): string {
     `Tapped funding path as of ${p.as_of}, decided by Tapped's rules. Explain only from this; do not change any verdict, and do not rewrite it as your own plan, table or totals. If the user sends costs again or changes any, call plan_funding again.`,
     `Covered ${p.total_covered} of ${p.total}.`,
     outsideText(p),
+    freeText(p),
     p.do_this_first ? `Do this first: ${p.do_this_first.step}${p.do_this_first.date ? ` by ${p.do_this_first.date}` : ""}.` : "",
     ...lines,
   ]

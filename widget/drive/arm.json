@@ -12,13 +12,15 @@
   {"shot": "arm-q2"},
   {"js": "if (document.querySelector('.qf-q')) answer()"},
   {"expect": "!document.querySelector('.gate') && document.querySelector('.total').innerText.includes('$45 of $180')"},
-  {"expect": "row('servo').dataset.verdict === 'pass' && row('3D').dataset.verdict === 'fail' && row('3D').innerText.includes('Free on campus: John and Stella Graves Makerspace') && row('Raspberry').dataset.verdict === 'unknown' && row('Raspberry').innerText.includes('Subject to SORC approval') && row('OpenAI').dataset.verdict === 'fail' && !row('OpenAI').innerText.includes('Free on campus')"},
+  {"expect": "row('servo').dataset.verdict === 'pass' && row('3D').dataset.verdict === 'fail' && row('3D').innerText.includes('John and Stella Graves Makerspace') && row('Raspberry').dataset.verdict === 'unknown' && row('Raspberry').innerText.includes('Subject to SORC approval') && row('OpenAI').dataset.verdict === 'fail' && !row('OpenAI').innerText.includes('Free on campus')"},
+  {"expect": "row('servo').dataset.look === 'pass' && row('3D').dataset.look === 'free' && row('3D').querySelector('.ico.free') && row('3D').innerText.includes('John and Stella Graves Makerspace (UMD Libraries) and 1 other') && row('Raspberry').dataset.look === 'possible' && row('Raspberry').querySelector('.ico.possible') && row('OpenAI').dataset.look === 'fail'"},
+  {"expect": "document.querySelector('.total').innerText.includes('$45 of $180') && document.querySelector('.total').innerText.includes('$35 free on campus') && parseFloat(document.querySelector('.cov .f').style.width) > 0 && parseFloat(document.querySelector('.cov .o').style.width) > 0"},
   {"shot": "arm-list"},
   {"width": 1180},
   {"js": "row('3D').click()"},
-  {"expect": "!!document.querySelector('.detail .free') && document.querySelector('.detail .free').innerText.includes('The Makerspace is entirely cost-free.')"},
+  {"expect": "!!document.querySelector('.detail .freeblock') && document.querySelector('.detail .freeblock').innerText.includes('The Makerspace is entirely cost-free.') && document.querySelector('.detail .pill').innerText.trim() === 'Free on campus'"},
   {"shot": "arm-3d-detail"},
   {"js": "row('Raspberry').click()"},
-  {"expect": "document.querySelector('.detail').innerText.includes('Subject to SORC approval') && !!document.querySelector('.detail [data-act=ask]')"},
+  {"expect": "document.querySelector('.detail').innerText.includes('Subject to SORC approval') && !!document.querySelector('.detail [data-act=ask]') && document.querySelector('.detail .pill').innerText.trim() === 'Possible'"},
   {"shot": "arm-pi-detail"}
 ]
