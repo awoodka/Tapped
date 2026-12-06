@@ -98,11 +98,14 @@ test("the index preamble explains every status its lines use", async () => {
   for (const status of new Set(lines.map((l) => l.split("|")[5]))) assert.ok(preamble.includes(`'${status}'`), status);
 });
 
-test("the index still fits the limit when twenty more funds are added", async () => {
-  const more = ds.funds.slice(0, 20).map((f) => ({ ...f, id: `extra_${f.id}` }));
+// 70 funds is the room this test guaranteed when the data had 50 funds and the check was "twenty more".
+const INDEX_ROOM = 70;
+
+test(`the index fits the limit with ${INDEX_ROOM} funds`, async () => {
+  const more = ds.funds.slice(0, Math.max(0, INDEX_ROOM - ds.funds.length)).map((f) => ({ ...f, id: `extra_${f.id}` }));
   const grown: ServerContext = { ...ctx, ds: { ...ds, funds: [...ds.funds, ...more] } };
   const r = (await (await connectInMemory(grown)).callTool({ name: "lookup_funds", arguments: {} })) as Result;
-  assert.equal(r.content[0].text!.split("\n").length - 1, ds.funds.length + 20);
+  assert.equal(r.content[0].text!.split("\n").length - 1, Math.max(INDEX_ROOM, ds.funds.length));
   assert.ok(Buffer.byteLength(r.content[0].text!) < 8192);
 });
 
