@@ -1,0 +1,206 @@
+{
+  "fund_id": "bsos_experience_funds",
+  "facts": [
+    {
+      "field": "selection",
+      "statement": "Preference goes to activities where money problems would likely stop you from taking part.",
+      "quote": {
+        "text": "Preference in selecting awardees will be given for activities where financial obstacles would likely prevent a student from participating.",
+        "url": "https://bsos.umd.edu/undergraduate/bsos-undergraduate-experience-funds"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "selection",
+      "statement": "Unpaid experiences at not-for-profit, government or educational organizations are preferred over for-profit companies.",
+      "quote": {
+        "text": "Preference will be given for unpaid experiences in not-for-profit, government, or educational organizations, rather than in for-profit companies.",
+        "url": "https://bsos.umd.edu/undergraduate/bsos-undergraduate-experience-funds"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "selection",
+      "statement": "New experiences are preferred over continuing the same internship or position.",
+      "quote": {
+        "text": "Preference will be given for NEW, rather than continuing, experiences (i.e. starting a new internship, as opposed to continuing in a position from a previous semester or summer).",
+        "url": "https://bsos.umd.edu/undergraduate/bsos-undergraduate-experience-funds"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "selection",
+      "statement": "The committee is more likely to fund experiences tied to BSOS fields than extracurriculars or a second major in another college.",
+      "quote": {
+        "text": "The selection committee is more likely to fund experiences related to BSOS fields rather than extracurricular activities or a second major in another college.",
+        "url": "https://docs.google.com/document/d/1s057BMvmGrHZUBXAAzpiJ1MeP3Pbb5U_zpKmQNvoBbg/export?format=txt"
+      },
+      "hidden_in": "google_doc",
+      "source_dated": "Fall 2023"
+    },
+    {
+      "field": "selection",
+      "statement": "Show how the experience ties to your academics and future career plans.",
+      "quote": {
+        "text": "The selection committee wants to see how your experience is meaningfully related to your academics and future career plans.",
+        "url": "https://docs.google.com/document/d/1s057BMvmGrHZUBXAAzpiJ1MeP3Pbb5U_zpKmQNvoBbg/export?format=txt"
+      },
+      "hidden_in": "google_doc",
+      "source_dated": "Fall 2023"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "Give specific, reasonable dollar estimates, and multiply daily or weekly costs by the length of the experience.",
+      "quote": {
+        "text": "You should calculate and list estimated costs for expenses like metro fees, gas money, parking, etc. by multiplying daily/weekly fees by the total length of your experience.",
+        "url": "https://docs.google.com/document/d/1s057BMvmGrHZUBXAAzpiJ1MeP3Pbb5U_zpKmQNvoBbg/export?format=txt"
+      },
+      "hidden_in": "google_doc",
+      "source_dated": "Fall 2023"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "Be thrifty: the committee appreciates students finding reasonably priced tickets and clothing.",
+      "quote": {
+        "text": "When calculating expenses, be thrifty if possible. The Selection Committee appreciates students’ attempts to find reasonably priced plane tickets, professional clothing items, etc.",
+        "url": "https://docs.google.com/document/d/1s057BMvmGrHZUBXAAzpiJ1MeP3Pbb5U_zpKmQNvoBbg/export?format=txt"
+      },
+      "hidden_in": "google_doc",
+      "source_dated": "Fall 2023"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "Stay near the suggested word counts, and have someone else review your application before submitting.",
+      "quote": {
+        "text": "Adhere to the suggested word counts.",
+        "url": "https://docs.google.com/document/d/1s057BMvmGrHZUBXAAzpiJ1MeP3Pbb5U_zpKmQNvoBbg/export?format=txt"
+      },
+      "hidden_in": "google_doc",
+      "source_dated": "Fall 2023"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "A complete application answers every question and includes a budget for expenses.",
+      "quote": {
+        "text": "Submit a complete application (all questions answered, including a budget for expenses).",
+        "url": "https://bsos.umd.edu/undergraduate/bsos-undergraduate-experience-funds"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "Applications are submitted through Scholarship Universe.",
+      "quote": {
+        "text": "Please visit Scholarship Universe to submit an application.",
+        "url": "https://bsos.umd.edu/undergraduate/bsos-undergraduate-experience-funds"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "obligations",
+      "statement": "You can apply for more than one experience in a cycle but can receive money for only one.",
+      "quote": {
+        "text": "Students may apply for funding for more than one learning experience per application cycle, but may only receive funding for one experience.",
+        "url": "https://bsos.umd.edu/undergraduate/bsos-undergraduate-experience-funds"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "lead_time",
+      "statement": "For a summer experience, submit by April 15.",
+      "quote": {
+        "text": "For Summer experience applications, please submit your application by April 15 for consideration.",
+        "url": "https://bsos.umd.edu/undergraduate/bsos-undergraduate-experience-funds"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "pays_for",
+      "statement": "Priority goes to direct costs such as transportation, materials and conference fees.",
+      "quote": {
+        "text": "Priority will be given to direct costs (transportation, material needs or conference fees/costs).",
+        "url": "https://bsos.umd.edu/undergraduate/bsos-undergraduate-experience-funds"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "pays_for",
+      "statement": "It can cover software or technology and materials that the employer or university does not provide.",
+      "quote": {
+        "text": "software/technology or material needs not provided by employer/University but essential to the experience",
+        "url": "https://bsos.umd.edu/undergraduate/bsos-undergraduate-experience-funds"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "wont_pay_for",
+      "statement": "For research projects or research conference costs, apply for the BSOS Undergraduate Research Award instead, which needs matching funds from a department or advisor.",
+      "quote": {
+        "text": "If you are seeking funds to complete your undergraduate research project or to offset the cost to present your research at a professional research conference, consider submitting an application for a BSOS Undergraduate Research Award. (Note: requires matching funds by your department or advisor).",
+        "url": "https://bsos.umd.edu/undergraduate/bsos-undergraduate-experience-funds"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "contact",
+      "statement": "Questions go to bsos-scholarships@umd.edu.",
+      "quote": {
+        "text": "Questions regarding BSOS Undergraduate Experience Funds or the application process should be directed to bsos-scholarships@umd.edu.",
+        "url": "https://bsos.umd.edu/undergraduate/bsos-undergraduate-experience-funds"
+      },
+      "hidden_in": "fund_page"
+    }
+  ],
+  "silent": [
+    {
+      "field": "tax",
+      "checked": [
+        "https://bsos.umd.edu/undergraduate/bsos-undergraduate-experience-funds",
+        "https://docs.google.com/document/d/1s057BMvmGrHZUBXAAzpiJ1MeP3Pbb5U_zpKmQNvoBbg/export?format=txt"
+      ]
+    },
+    {
+      "field": "how_money_arrives",
+      "checked": [
+        "https://bsos.umd.edu/undergraduate/bsos-undergraduate-experience-funds",
+        "https://docs.google.com/document/d/1s057BMvmGrHZUBXAAzpiJ1MeP3Pbb5U_zpKmQNvoBbg/export?format=txt"
+      ]
+    },
+    {
+      "field": "amount",
+      "checked": [
+        "https://bsos.umd.edu/undergraduate/bsos-undergraduate-experience-funds",
+        "https://docs.google.com/document/d/1s057BMvmGrHZUBXAAzpiJ1MeP3Pbb5U_zpKmQNvoBbg/export?format=txt"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bsos.umd.edu/undergraduate/bsos-undergraduate-experience-funds",
+      "result": "used"
+    },
+    {
+      "url": "https://docs.google.com/document/d/1s057BMvmGrHZUBXAAzpiJ1MeP3Pbb5U_zpKmQNvoBbg/export?format=txt",
+      "result": "used: Google Doc tips, dated Fall 2023 (older than the fund page)"
+    },
+    {
+      "url": "https://fellercenter.umd.edu/bsosesearchfund",
+      "result": "blocked: certificate has expired when read with pipeline/read; WebSearch snippet only, a lead"
+    },
+    {
+      "url": "https://fellercenter.umd.edu/gain-experience/research",
+      "result": "blocked: certificate has expired"
+    }
+  ],
+  "notes": [
+    "Review dates have no year on the page: fall applications \"reviewed after September 15 and October 15\", spring \"after January 15 and February 15\", summer \"submit by April 15\". Already in the Tapped record as rolling.",
+    "No page says how the money is paid."
+  ],
+  "leads": [
+    {
+      "name": "BSOS Undergraduate Research Fund (up to $500)",
+      "url": "https://fellercenter.umd.edu/bsosesearchfund",
+      "why": "Feller Center search result says one-time help up to $500 for research projects or conference presentations with department matching, email bsos-ugdean@umd.edu; could not read it (expired certificate)"
+    }
+  ]
+}

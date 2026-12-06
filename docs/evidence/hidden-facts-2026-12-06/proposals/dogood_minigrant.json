@@ -1,0 +1,307 @@
+{
+ "fund_id": "dogood_minigrant",
+ "facts": [
+  {
+   "field": "selection",
+   "statement": "Reviewers score the proposal's organization, link to a social or environmental issue, likely impact, and planned use of funds.",
+   "quote": {
+    "text": "The review criteria for Mini-Grants are the level of organization demonstrated in the proposal, connection to a social or environmental issue, the likelihood of the proposal to create significant impact and the proposed use of funds.",
+    "url": "https://dogood.umd.edu/research-impact/projects/mini-grants"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "selection",
+   "statement": "In 2024-25 the program got a record 103 applications and funded 55 teams, so roughly half were accepted.",
+   "quote": {
+    "text": "This year, we received a record 103 applications, which was both exciting and incredibly encouraging.",
+    "url": "https://dogood.umd.edu/news/investing-impact-look-inside-2024-2025-mini-grants-program"
+   },
+   "hidden_in": "other_page",
+   "source_dated": "June 2, 2025"
+  },
+  {
+   "field": "selection",
+   "statement": "In 2024-25, 55 teams were accepted.",
+   "quote": {
+    "text": "We were able to accept proposals from 55 teams—those teams include more than 2,100 students from across campus.",
+    "url": "https://dogood.umd.edu/news/investing-impact-look-inside-2024-2025-mini-grants-program"
+   },
+   "hidden_in": "other_page",
+   "source_dated": "June 2, 2025"
+  },
+  {
+   "field": "selection",
+   "statement": "In 2025-26 the program received over 90 applications and supported 55 teams.",
+   "quote": {
+    "text": "This year, we were thrilled to receive over 90 applications, a clear sign of the energy and passion students bring to creating meaningful change. From these applications, 55 teams were supported, representing more than 4,100 student members.",
+    "url": "https://dogood.umd.edu/news/fueling-student-innovation-55-teams-receive-mini-grant-further-change"
+   },
+   "hidden_in": "other_page",
+   "source_dated": "October 22, 2025"
+  },
+  {
+   "field": "selection",
+   "statement": "The coordinator says strong applications show you understand who you serve and how you will measure impact with simple indicators.",
+   "quote": {
+    "text": "We also look for teams who think critically about how they'll measure their impact — not necessarily with big, complex data, but with thoughtful indicators that show whether their efforts are making a difference.",
+    "url": "https://dogood.umd.edu/news/investing-impact-look-inside-2024-2025-mini-grants-program"
+   },
+   "hidden_in": "other_page",
+   "source_dated": "June 2, 2025"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "Mini-Grants fit projects that are ready to carry out. Idea-stage teams are pointed to Impact Bootcamp, and teams already running are pointed to Accelerator Fellows or the Do Good Challenge.",
+   "quote": {
+    "text": "Mini-Grants are best suited for proposals that are in the implementation phase of development.",
+    "url": "https://dogood.umd.edu/research-impact/projects/mini-grants"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "Your team does not have to be a registered student organization.",
+   "quote": {
+    "text": "Proposals can be submitted by an individual or a team/organization, whether newly formed or existing. Applicants are not required to be a registered or an official student organization.",
+    "url": "https://dogood.umd.edu/research-impact/projects/mini-grants"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "There is no cap on how many times a team can win a Mini-Grant, but returning teams should submit new or expanded proposals.",
+   "quote": {
+    "text": "There is no limit on the number of times that a team can receive a Mini-Grant. Returning applicants are encouraged to submit new, innovative, reimagined or expanded proposals each year.",
+    "url": "https://dogood.umd.edu/research-impact/projects/mini-grants"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "A Do Good Challenge team that did not win 1st place can still apply for a Mini-Grant.",
+   "quote": {
+    "text": "Teams who have competed previously in the Do Good Challenge and were not selected as a 1st place winner may reapply.",
+    "url": "https://dogood.umd.edu/research-impact/projects/mini-grants"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "Faculty, staff and outside partners may only advise or mentor, not run the project.",
+   "quote": {
+    "text": "Proposals must be student-led and student-run. Faculty, staff, and external partners are encouraged to serve strictly as advisors or mentors.",
+    "url": "https://dogood.umd.edu/research-impact/projects/mini-grants"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "Apply through the Do Good application portal by 11:59pm on the deadline. The Do Good program coordinator offers 1:1 calls and application feedback.",
+   "quote": {
+    "text": "If you have more specific questions or are interested in application feedback, we encourage you to schedule a 1:1 information call with the Program Coordinator.",
+    "url": "https://dogood.umd.edu/research-impact/projects/mini-grants"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "The team's Lead Applicant is the main contact and must respond to Do Good Institute messages. The page recommends the treasurer or whoever knows the finances, because the Lead is responsible for the grant paperwork.",
+   "quote": {
+    "text": "If you are part of a team, group, or student organization, we recommend that the Lead Applicant be your treasurer or someone who has knowledge of your financials. That is because Lead Applicants are ultimately responsible for ensuring that grant paperwork is submitted.",
+    "url": "https://dogood.umd.edu/research-impact/projects/mini-grants"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "A team with no money account yet must at least have started getting an EIN to be considered. Do Good staff will help set up a state-issued check.",
+   "quote": {
+    "text": "In order for your application to be considered, a team without any existing accounts needs to have started the process by creating an EIN.",
+    "url": "https://dogood.umd.edu/research-impact/projects/mini-grants"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "pays_for",
+   "statement": "Past grantees spent the money on things like event materials, marketing, venue rentals, speaker fees, transportation, food, printing, equipment and research participant incentives.",
+   "quote": {
+    "text": "Common expenses of past grantees include: materials and supplies for events or service projects, marketing and outreach costs, venue rentals, guest speaker or facilitator fees, transportation, food and refreshments, printing, technology or equipment needed for program delivery, and incentives for research participants.",
+    "url": "https://dogood.umd.edu/research-impact/projects/mini-grants"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "Grantees get optional coaching and attend workshops in the first weeks of spring that help them write the final report due in May.",
+   "quote": {
+    "text": "During the first weeks of the spring semester, the Do Good Institute hosts workshops exclusively for Mini-Grant teams that help them submit the best possible grant reports in May. Proposals that are accepted also gain access to optional coaching sessions with Do Good staff.",
+    "url": "https://dogood.umd.edu/research-impact/projects/mini-grants"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "The orientation is mandatory and in person.",
+   "quote": {
+    "text": "October 9, 2026: Mandatory In-Person Grantee Orientation",
+    "url": "https://dogood.umd.edu/research-impact/projects/mini-grants"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "dates",
+   "statement": "Grantee disbursement paperwork was due November 24, 2026 for the fall 2026 cohort. Without the paperwork the money is not sent.",
+   "quote": {
+    "text": "November 24, 2026: Grantee Disbursement Paperwork Due",
+    "url": "https://dogood.umd.edu/research-impact/projects/mini-grants"
+   },
+   "hidden_in": "fund_page",
+   "date": "2026-11-24",
+   "date_kind": "cutoff"
+  },
+  {
+   "field": "dates",
+   "statement": "Fall 2026 applicants were told the result on October 2, 2026 (past window).",
+   "quote": {
+    "text": "October 2, 2026: Applicants Notified",
+    "url": "https://dogood.umd.edu/research-impact/projects/mini-grants"
+   },
+   "hidden_in": "fund_page",
+   "date": "2026-10-02",
+   "date_kind": "decision"
+  },
+  {
+   "field": "dates",
+   "statement": "The fall 2026 application window opened August 24, 2026 (past window). Expect the fall 2027 window to open around late August, but no 2027 dates are posted.",
+   "quote": {
+    "text": "August 24, 2026: Applications Open",
+    "url": "https://dogood.umd.edu/research-impact/projects/mini-grants"
+   },
+   "hidden_in": "fund_page",
+   "date": "2026-08-24",
+   "date_kind": "window_opens"
+  },
+  {
+   "field": "dates",
+   "statement": "The fall 2026 window closed September 14, 2026 at 11:59pm (past window).",
+   "quote": {
+    "text": "Applications must be submitted before 11:59pm on September 14, 2026 to be considered.",
+    "url": "https://dogood.umd.edu/research-impact/projects/mini-grants"
+   },
+   "hidden_in": "fund_page",
+   "date": "2026-09-14",
+   "date_kind": "deadline"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "Mini-Grants are offered only in the fall semester right now, so there is no spring round.",
+   "quote": {
+    "text": "Mini-Grants are currently only offered in the fall semester.",
+    "url": "https://dogood.umd.edu/research-impact/projects/mini-grants"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "how_money_arrives",
+   "statement": "Do Good Institute staff can help you set up a state-issued check. Teams should discuss the sponsoring-office route with the office's business manager first.",
+   "quote": {
+    "text": "You must discuss this option with an advisor and/or the business manager of that office to make sure there is an understanding of how you will manage your Mini-Grant funds through their office.",
+    "url": "https://dogood.umd.edu/research-impact/projects/mini-grants"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "contact",
+   "statement": "The FAQ names Juliana White (jwhite41@umd.edu) as the program coordinator to ask for disbursement help. The Contact page lists Catherine Curtis (ccurtis5@umd.edu) for Mini-Grants.",
+   "quote": {
+    "text": "We encourage you to reach out to Program Coordinator, Juliana White (jwhite41@umd.edu) to request support or consult the Disbursement 101 Guide.",
+    "url": "https://dogood.umd.edu/research-impact/projects/mini-grants"
+   },
+   "hidden_in": "fund_page",
+   "conflicts_with": "Who to contact about Mini-Grants (Contact page lists Catherine Curtis, ccurtis5@umd.edu)"
+  }
+ ],
+ "silent": [
+  {
+   "field": "tax",
+   "checked": [
+    "https://dogood.umd.edu/research-impact/projects/mini-grants",
+    "https://dogood.umd.edu/contact-dgi",
+    "https://webportalapp.com/sp/umdminigrants",
+    "https://dogood.umd.edu/news/investing-impact-look-inside-2024-2025-mini-grants-program"
+   ]
+  },
+  {
+   "field": "typical_award",
+   "checked": [
+    "https://dogood.umd.edu/research-impact/projects/mini-grants",
+    "https://dogood.umd.edu/contact-dgi",
+    "https://webportalapp.com/sp/umdminigrants",
+    "https://dogood.umd.edu/news/investing-impact-look-inside-2024-2025-mini-grants-program"
+   ]
+  },
+  {
+   "field": "lead_time",
+   "checked": [
+    "https://dogood.umd.edu/research-impact/projects/mini-grants",
+    "https://dogood.umd.edu/news/fueling-student-innovation-55-teams-receive-mini-grant-further-change"
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
+   "result": "used"
+  },
+  {
+   "url": "https://dogood.umd.edu/contact-dgi",
+   "result": "used"
+  },
+  {
+   "url": "https://dogood.umd.edu/news/investing-impact-look-inside-2024-2025-mini-grants-program",
+   "result": "used"
+  },
+  {
+   "url": "https://dogood.umd.edu/news/fueling-student-innovation-55-teams-receive-mini-grant-further-change",
+   "result": "used"
+  },
+  {
+   "url": "https://webportalapp.com/sp/umdminigrants",
+   "result": "blocked: needs sign-in, login page only"
+  },
+  {
+   "url": "https://canva.link/p5vg7a3pbmvisg1",
+   "result": "blocked: Canva design, text needs JavaScript"
+  },
+  {
+   "url": "https://forms.gle/rCs5RoiX4mA5kTy67",
+   "result": "blocked: form text empty without JavaScript"
+  },
+  {
+   "url": "https://go.umd.edu/minigrantapp",
+   "result": "blocked: forms.gle/hgzj3ZnU3rGL5Sav9, text empty without JavaScript"
+  },
+  {
+   "url": "https://drive.google.com/file/d/1lEr37J-qC2BN6aerXaSXILi0pjd2f1zu/view?usp=sharing",
+   "result": "blocked: 107 MB mp4 info session video, Drive virus-scan page, no text"
+  }
+ ],
+ "notes": [
+  "No fall 2027 dates are posted anywhere. The page says the program runs in the fall only. The fall 2026 window ran Aug 24 to Sep 14, 2026, notification Oct 2, orientation Oct 9, paperwork Nov 24. Workshop Week is 'February 1-5, 2027' (a range, so no calendar entry). Final impact reports May 11, 2027 are already recorded.",
+  "Interest form (https://docs.google.com/forms/d/e/1FAIpQLSfu7BNmJ4iy38D79i0uZgb20wIJF6LVluqyTrHqwXSag4_pqA/viewform) is where students sign up to be told when applications open; it needs an email and a Google sign-in to save.",
+  "The 2026-27 Mini-Grants info session video and Disbursement 101 Guide could not be read, so disbursement details beyond the FAQ remain unquoted."
+ ],
+ "leads": [
+  {
+   "name": "Do Good Campus Fund",
+   "url": "https://dogood.umd.edu/research-impact/projects/do-good-campus-fund",
+   "why": "$5,000 for student groups, already a lead in Tapped's logs"
+  },
+  {
+   "name": "Impact Bootcamp",
+   "url": "https://dogood.umd.edu/research-impact/projects/impact-bootcamp",
+   "why": "Free 6-week program, Spring 2027 registration deadline February 15, 2027; the page sends idea-stage teams here before Mini-Grants"
+  }
+ ]
+}

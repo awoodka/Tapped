@@ -1,0 +1,385 @@
+{
+  "fund_id": "sadat_arts_justice_peace",
+  "facts": [
+    {
+      "field": "who_can_apply",
+      "statement": "A fifth category, Chamber Music Performance, is open to undergraduate and graduate students enrolled in a UMD School of Music degree program, who submit a recorded performance of an existing piece for 2 to 6 musicians.",
+      "quote": {
+        "text": "Be an undergraduate or graduate student currently enrolled in a degree program in the UMD School of Music. Submit a performance of an existing composition written for 2-6 musicians that addresses the year’s given theme.",
+        "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "amount",
+      "statement": "Visual art prizes are $2,500, $1,000, $750 for first to third place, plus a $250 honorable mention.",
+      "quote": {
+        "text": "1st Place Prize of $2,500 2nd Place Prize of $1,000 3rd Place Prize of $750 Honorable Mention Prize of $250",
+        "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "amount",
+      "statement": "Poetry, film, music composition and chamber music prizes are $1,500 for first, $750 for second and $250 for an honorable mention.",
+      "quote": {
+        "text": "1st Place Prize of $1,500 2nd Place Prize of $750 Honorable Mention: $250",
+        "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "dates",
+      "statement": "Applications opened September 3, 2026 (a past window).",
+      "quote": {
+        "text": "Sept 3, 2026 Application opens",
+        "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition"
+      },
+      "hidden_in": "fund_page",
+      "date": "2026-09-03",
+      "date_kind": "window_opens"
+    },
+    {
+      "field": "dates",
+      "statement": "Winners are selected March 15, 2027.",
+      "quote": {
+        "text": "Mar 15, 2027 Winners selected",
+        "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition"
+      },
+      "hidden_in": "fund_page",
+      "date": "2027-03-15",
+      "date_kind": "decision"
+    },
+    {
+      "field": "dates",
+      "statement": "Winners are recognized at a showcase on April 19, 2027 from 5 to 8 PM at the Clarice.",
+      "quote": {
+        "text": "The top three finalists will be required to attend the Winners Showcase on April 19, 2027 from 5-8 PM at The Clarice Smith Performing Arts Center.",
+        "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition"
+      },
+      "hidden_in": "fund_page",
+      "date": "2027-04-19",
+      "date_kind": "program_end"
+    },
+    {
+      "field": "who_can_apply",
+      "statement": "Visual art is open to students in a Studio Arts or Immersive Media Design major, or taking an Art Department course.",
+      "quote": {
+        "text": "Be an undergraduate or graduate student that is a declared Studio Arts or Immersive Media Design major OR currently enrolled in a Department of Arts course.",
+        "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "who_can_apply",
+      "statement": "The Intent to Submit form lets minors in Studio Art or Immersive Media Design, and anyone taking a studio art course in 2026-27, qualify for visual art, which is wider than the page's wording on majors.",
+      "quote": {
+        "text": "Studio Art Major/Minor Immersive Media Design Major/Minor Enrolled in a studio art course in academic year 2026-27",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLSeMqqAsBSIcjQD-eKGvrd1ADTARX0-LxItWhybUrT5Zpm37nA/viewform"
+      },
+      "hidden_in": "form",
+      "conflicts_with": "Be an undergraduate or graduate student that is a declared Studio Arts or Immersive Media Design major OR currently enrolled in a Department of Arts course."
+    },
+    {
+      "field": "who_can_apply",
+      "statement": "Film entrants qualify through the Merrill College of Journalism, Communication, Cinema and Media Studies, Immersive Media Design, TDPS, the Maryland Filmmakers Club or Veritas Short Films.",
+      "quote": {
+        "text": "Cinema and Media Studies program The Department of Communication The Philip Merrill College of Journalism Immersive Media Design program The School of Theater, Dance, and Performance Studies The Maryland Filmmakers Club Veritas Short Films",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLSchecgWcN1ZmSQmrntmcLmzbVOMzheUdZucMXfgh-HBVy2R7Q/viewform"
+      },
+      "hidden_in": "form"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "Visual art is a three-step process: an intent form, then an artwork detail form with artist statement and photo, then you deliver the physical piece to the gallery.",
+      "quote": {
+        "text": "Step 3: Once the Artwork Detail Submission Form has been received, our staff will reach out to schedule a drop-off time/date for the artwork.",
+        "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "Visual art can be any medium, 2D or 3D, and does not need a frame but must be ready to hang or display.",
+      "quote": {
+        "text": "It is not necessary that pieces be framed but they must be ready for installation and display.",
+        "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "Poetry entries are one unpublished poem of at most two pages.",
+      "quote": {
+        "text": "Submit a single unpublished poem that responds to the theme as expressed in the above quote. The poem should not be longer than two pages.",
+        "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "Poetry must be a PDF with no name in the file or file name, or it is disqualified.",
+      "quote": {
+        "text": "Submissions may not include the student’s name within the document or in the document name; submissions with identifying information within the PDF will be disqualified.",
+        "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "Poems in other languages are accepted with an English translation.",
+      "quote": {
+        "text": "Poems in other languages are welcome if they are accompanied by an English translation.",
+        "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "Films are about 3 minutes, as .mp4 or .mov, and any style (fiction, documentary, animation, experimental) is allowed.",
+      "quote": {
+        "text": "Materials must be submitted as either an .mp4 or .mov. Films must be approximately 3 minutes in length",
+        "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "After the film form, staff reply within 24 hours with a secure upload link and a film release form.",
+      "quote": {
+        "text": "Thank you for applying! Our team will follow up within 24 hours with a secure link for uploading your film and release form.",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLSchecgWcN1ZmSQmrntmcLmzbVOMzheUdZucMXfgh-HBVy2R7Q/viewform"
+      },
+      "hidden_in": "form"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "The film form asks for an artist statement of up to 500 words.",
+      "quote": {
+        "text": "Artist Statement (500 words max.) *",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLSchecgWcN1ZmSQmrntmcLmzbVOMzheUdZucMXfgh-HBVy2R7Q/viewform"
+      },
+      "hidden_in": "form"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "Music composition needs a complete original score for 2 to 6 musicians, an mp3 recording of up to 8 minutes (MIDI is fine), and a one-page double-spaced PDF statement.",
+      "quote": {
+        "text": "A MIDI or acoustic recording no more than 8 minutes long (ideally about 3-5 minutes in length). Recordings must be submitted as an .mp3 file.",
+        "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "Music entrants must consult a professor or private teacher on the composition.",
+      "quote": {
+        "text": "Consult with a professor or private teacher on the composition.",
+        "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "Chamber music entrants must consult a studio teacher or chamber music coach on the recorded submission.",
+      "quote": {
+        "text": "Consult with a studio teacher or chamber music coach on the recorded submission.",
+        "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "The 2027 entry must respond to the theme The American Dream, using an Amanda Gorman quote as the starting point.",
+      "quote": {
+        "text": "Students' artwork should reflect on and interpret this quote as inspiration for their submission.",
+        "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "tax",
+      "statement": "The film form asks whether you are a U.S. citizen, resident alien or non-resident alien, because the university needs it to process the prize for tax purposes.",
+      "quote": {
+        "text": "*The request for your resident status is required solely for tax purposes and to ensure the University of Maryland's system can properly process your award.",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLSchecgWcN1ZmSQmrntmcLmzbVOMzheUdZucMXfgh-HBVy2R7Q/viewform"
+      },
+      "hidden_in": "form"
+    },
+    {
+      "field": "obligations",
+      "statement": "Visual artists must transport their own artwork to the gallery at their scheduled drop-off time.",
+      "quote": {
+        "text": "Students must transport their artwork to the Herman Maril Gallery in late February 2027 at their scheduled drop-off time to fully complete their submission process.",
+        "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "obligations",
+      "statement": "Second and third place visual artists must pick up their work after the April 19 showcase.",
+      "quote": {
+        "text": "Second and third place prize winners will be responsible for collecting their work at the conclusion of the showcase event.",
+        "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "obligations",
+      "statement": "Visual artists who do not place must collect their piece from the gallery after the March 2027 exhibition.",
+      "quote": {
+        "text": "If the submitted piece is not selected for first, second or third place, the artist is responsible for collecting the piece from the Herman Maril Gallery after the Sadat Art for Justice and Peace Exhibition in March 2027.",
+        "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "obligations",
+      "statement": "The top two music composition finalists must perform their pieces live at the showcase.",
+      "quote": {
+        "text": "The top two finalists will be required to perform their compositions live and attend the Winners Showcase on April 19, 2027 from 5-8 PM at The Clarice Smith Performing Arts Center.",
+        "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "obligations",
+      "statement": "Winning films are added to the permanent collection and posted on the Sadat Chair and Arts for All websites, and filmmakers keep ownership.",
+      "quote": {
+        "text": "The filmmakers shall retain ownership and rights to use and reproduce their films.",
+        "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "obligations",
+      "statement": "Finalists agree to credit the Sadat prize in future showings and publications of their film.",
+      "quote": {
+        "text": "Filmmakers will be asked to acknowledge the Sadat Music for Justice and Peace Prize in future viewings and publications.",
+        "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "obligations",
+      "statement": "Visual artists keep the right to use and reproduce their artwork, even though the first-place piece stays with the Sadat Chair.",
+      "quote": {
+        "text": "The artist shall also retain the rights to use and reproduce the artwork.",
+        "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "obligations",
+      "statement": "By submitting the intent form you agree the work is your own and that you will collect your artwork after the exhibition.",
+      "quote": {
+        "text": "By submitting this form, you agree that the work you submitted for the 2027 Sadat Art for Justice and Peace is your own and that you will collect your artwork after the exhibition.*",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLSeMqqAsBSIcjQD-eKGvrd1ADTARX0-LxItWhybUrT5Zpm37nA/viewform"
+      },
+      "hidden_in": "form"
+    },
+    {
+      "field": "selection",
+      "statement": "Films are judged on how they address, evoke, or engage with the theme.",
+      "quote": {
+        "text": "will be judged according to how they address, evoke, or otherwise engage with the competition theme.",
+        "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "selection",
+      "statement": "A judging committee reviews the physical visual artwork.",
+      "quote": {
+        "text": "Because students will need to submit the physical artwork for the judging committee to review, the visual art category requires a three-step submission process:",
+        "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "contact",
+      "statement": "Questions go to arts@umd.edu.",
+      "quote": {
+        "text": "Please reach out to arts@umd.edu if you have any questions about the competition!",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLSeMqqAsBSIcjQD-eKGvrd1ADTARX0-LxItWhybUrT5Zpm37nA/viewform"
+      },
+      "hidden_in": "form"
+    }
+  ],
+  "silent": [
+    {
+      "field": "how_money_arrives",
+      "checked": [
+        "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition",
+        "https://docs.google.com/forms/d/e/1FAIpQLSeMqqAsBSIcjQD-eKGvrd1ADTARX0-LxItWhybUrT5Zpm37nA/viewform",
+        "https://docs.google.com/forms/d/e/1FAIpQLSchecgWcN1ZmSQmrntmcLmzbVOMzheUdZucMXfgh-HBVy2R7Q/viewform",
+        "https://arts.umd.edu/2025-award-winners-sadat-arts-justice-and-peace-competition"
+      ]
+    },
+    {
+      "field": "lead_time",
+      "checked": [
+        "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition",
+        "https://docs.google.com/forms/d/e/1FAIpQLSeMqqAsBSIcjQD-eKGvrd1ADTARX0-LxItWhybUrT5Zpm37nA/viewform",
+        "https://docs.google.com/forms/d/e/1FAIpQLSchecgWcN1ZmSQmrntmcLmzbVOMzheUdZucMXfgh-HBVy2R7Q/viewform"
+      ]
+    },
+    {
+      "field": "typical_award",
+      "checked": [
+        "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition",
+        "https://arts.umd.edu/2025-award-winners-sadat-arts-justice-and-peace-competition"
+      ]
+    },
+    {
+      "field": "wont_pay_for",
+      "checked": [
+        "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition",
+        "https://docs.google.com/forms/d/e/1FAIpQLSeMqqAsBSIcjQD-eKGvrd1ADTARX0-LxItWhybUrT5Zpm37nA/viewform",
+        "https://docs.google.com/forms/d/e/1FAIpQLSchecgWcN1ZmSQmrntmcLmzbVOMzheUdZucMXfgh-HBVy2R7Q/viewform"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition",
+      "result": "used"
+    },
+    {
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeMqqAsBSIcjQD-eKGvrd1ADTARX0-LxItWhybUrT5Zpm37nA/viewform",
+      "result": "used"
+    },
+    {
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSchecgWcN1ZmSQmrntmcLmzbVOMzheUdZucMXfgh-HBVy2R7Q/viewform",
+      "result": "used"
+    },
+    {
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdoaWErtc7ipRawOBRovv3ttU0wfiCHp-aECL6bXuHyJXLfMA/viewform",
+      "result": "blocked: HTTP 401, needs sign-in (Artwork Detail Submission Form)"
+    },
+    {
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeQDQzovW8Or0Mu7MTZGezXxHLwlFBhXRRyzatqbLzrZdkazQ/viewform",
+      "result": "blocked: HTTP 401, needs sign-in (Poetry form)"
+    },
+    {
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScjwLIg_S0YCHOTLom0fSi-scd1yxP3tKv8-pmZJ9a4VZwz4g/viewform",
+      "result": "blocked: HTTP 401, needs sign-in (Music Composition form)"
+    },
+    {
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeyY4pFBqcEJiLAKPSgh1KcDZigvbU1iSr487wlvQggZp0rzw/viewform",
+      "result": "blocked: HTTP 401, needs sign-in (Chamber Music form)"
+    },
+    {
+      "url": "https://arts.umd.edu/2025-award-winners-sadat-arts-justice-and-peace-competition",
+      "result": "read; winners only, no rules"
+    }
+  ],
+  "notes": [
+    "Tapped's recorded conditions list four categories. The page lists five: Chamber Music Performance is a separate category with its own form.",
+    "Visual art drop-off is 'late February 2027' with no day, so it is not a dated fact.",
+    "The page says the Sadat prize permanent collection is named 'Music for Justice and Peace' in the film and music sections and 'Art for Justice and Peace' elsewhere; likely copy-paste, not a rule.",
+    "The page says first-place visual art is kept, but poetry and film winners are added to a permanent collection while keeping ownership.",
+    "Past winners include both undergraduates and graduate students (a 2025 third place went to an MFA student)."
+  ],
+  "leads": []
+}

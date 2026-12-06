@@ -1,0 +1,224 @@
+{
+ "fund_id": "stewart_dugal_fellowships",
+ "facts": [
+  {
+   "field": "who_can_apply",
+   "statement": "Open to current UMD undergraduates only.",
+   "quote": {
+    "text": "Open to current UMD undergraduate students.",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-center/initiatives-programs/stewart-dugal-fellowships"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "You need a strong interest in entrepreneurship and past entrepreneurship classes or events.",
+   "quote": {
+    "text": "Student has participated in entrepreneurial-focused classes or events.",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-center/initiatives-programs/stewart-dugal-fellowships"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "You must be able to work full-time, 40 hours a week, for an 8-week internship.",
+   "quote": {
+    "text": "Student can commit to work full-time (40 hours/week) for the duration of an 8-week internship.",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-center/initiatives-programs/stewart-dugal-fellowships"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "Students who live in the DC-Maryland-Virginia area are preferred, but the startup decides.",
+   "quote": {
+    "text": "Student is preferably DMV-based during the internship, but the final decision is at the discretion of the startup.",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-center/initiatives-programs/stewart-dugal-fellowships"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "Vacation days during the 8 weeks must be made up as hours owed to the company.",
+   "quote": {
+    "text": "Please be aware that any vacation days taken during the 8-week period will require the intern to make up the missed hours for the company.",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-center/initiatives-programs/stewart-dugal-fellowships"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "Fellows check in regularly with the Dingman team.",
+   "quote": {
+    "text": "Once designated a Stewart or Dugal Impact fellow, students are expected have regular check-ins with Dingman team.",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-center/initiatives-programs/stewart-dugal-fellowships"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "Fellows must complete an Entrepreneurship Audit presentation.",
+   "quote": {
+    "text": "Completion of Entrepreneurship Audit presentation.",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-center/initiatives-programs/stewart-dugal-fellowships"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "Students must attend a mandatory onboarding and social in the spring.",
+   "quote": {
+    "text": "Student attends a mandatory onboarding and social in the Spring semester.",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-center/initiatives-programs/stewart-dugal-fellowships"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "Apply through an online form, then find an internship offer yourself or through the Center's network.",
+   "quote": {
+    "text": "If accepted, students work independently to secure an internship offer or interview with and possibly secure an internship offer with the Dingman Center’s network of companies.",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-center/initiatives-programs/stewart-dugal-fellowships"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "The application form is at form.fillout.com/t/poWQmjHFiGus.",
+   "quote": {
+    "text": "Students apply at form.fillout.com/t/poWQmjHFiGus.",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-center/initiatives-programs/stewart-dugal-fellowships"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "The startup must be less than five years old and have raised angel or VC money or $500,000 in grants (Stewart), or be revenue-generating with 5+ full-time employees (Dugal).",
+   "quote": {
+    "text": "Firm must either have already raised some Angel or VC funding or have received grant funding of $500,000 or more.",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-center/initiatives-programs/stewart-dugal-fellowships"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "Under Dugal, the company must be revenue-generating with at least 5 full-time employees.",
+   "quote": {
+    "text": "The company must be revenue-generating and have 5+ full-time employees.",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-center/initiatives-programs/stewart-dugal-fellowships"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "Stewart startups must be under five years old; nonprofit startups also qualify.",
+   "quote": {
+    "text": "Must be recent startups: less than five years since inception (or since initial external capital, in the case of \"ramp-ups\" or \"speed-ups\").",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-center/initiatives-programs/stewart-dugal-fellowships"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "how_money_arrives",
+   "statement": "The stipend replaces the salary the startup would pay, so the startup does not pay you.",
+   "quote": {
+    "text": "provide up to a $5,000 stipend in place of a salary offered by the startup.",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-center/initiatives-programs/stewart-dugal-fellowships"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "amount",
+   "statement": "The Stewart and the Dugal fellowships each carry a $5,000 stipend.",
+   "quote": {
+    "text": "The Dingman-Lamone Center is able to offer students a $5,000 stipend for the Kathryn Stewart Fellowship thanks to the generous contribution of Kathryn Stewart.",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-center/initiatives-programs/stewart-dugal-fellowships"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "contact",
+   "statement": "Companies verify eligibility by emailing Sadia Alao at salao@umd.edu.",
+   "quote": {
+    "text": "Verify eligibility with the Dingman Center by emailing Sadia Alao at salao@umd.edu.",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-center/initiatives-programs/stewart-dugal-fellowships"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "how_money_arrives",
+   "statement": "The Center describes the fellowships as matching funds toward the startup internship.",
+   "quote": {
+    "text": "while receiving matching funds from the Dingman-Lamone Center",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs"
+   },
+   "hidden_in": "other_page",
+   "notes": "Wording differs from the stipend-in-place-of-salary language on the fellowship page."
+  }
+ ],
+ "silent": [
+  {
+   "field": "wont_pay_for",
+   "checked": [
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-center/initiatives-programs/stewart-dugal-fellowships",
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs",
+    "https://form.fillout.com/t/poWQmjHFiGus"
+   ]
+  },
+  {
+   "field": "lead_time",
+   "checked": [
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-center/initiatives-programs/stewart-dugal-fellowships",
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs",
+    "https://form.fillout.com/t/poWQmjHFiGus"
+   ]
+  },
+  {
+   "field": "tax",
+   "checked": [
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-center/initiatives-programs/stewart-dugal-fellowships",
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs",
+    "https://form.fillout.com/t/poWQmjHFiGus"
+   ]
+  },
+  {
+   "field": "selection",
+   "checked": [
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-center/initiatives-programs/stewart-dugal-fellowships",
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs",
+    "https://form.fillout.com/t/poWQmjHFiGus"
+   ]
+  },
+  {
+   "field": "typical_award",
+   "checked": [
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-center/initiatives-programs/stewart-dugal-fellowships",
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs",
+    "https://form.fillout.com/t/poWQmjHFiGus"
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-center/initiatives-programs/stewart-dugal-fellowships",
+   "result": "used"
+  },
+  {
+   "url": "https://form.fillout.com/t/poWQmjHFiGus",
+   "result": "partly blocked: a JavaScript page that shows only \"Application opens November 17th, 2025\"; raw HTML lists field names (cover letter, entrepreneurial class or event participation, dream project, industry interest) but no rules"
+  },
+  {
+   "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs",
+   "result": "used"
+  },
+  {
+   "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/stewart-dugal-fellowships",
+   "result": "blocked: HTTP 404"
+  }
+ ],
+ "notes": [
+  "The Fillout application form page title read \"Application opens November 17th, 2025\" when fetched, so the last window opened 2025-11-17; no later date published (not quotable by the checker).",
+  "The application needs a cover letter upload (field names in the form HTML, not a quotable sentence).",
+  "Page says \"Application opens November 17th, 2025\" in the form title only; no closing date or 2027 date is published."
+ ]
+}

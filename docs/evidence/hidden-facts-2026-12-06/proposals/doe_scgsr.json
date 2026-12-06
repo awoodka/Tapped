@@ -1,0 +1,542 @@
+{
+ "fund_id": "doe_scgsr",
+ "facts": [
+  {
+   "field": "dates",
+   "statement": "The 2026 Solicitation 2 application system opened August 12, 2026 (a past window).",
+   "quote": {
+    "text": "On-line Application Opens February 11, 2026 August 12, 2026 February, 2027",
+    "url": "https://science.osti.gov/wdts/scgsr/Key-Dates"
+   },
+   "hidden_in": "other_page",
+   "date": "2026-08-12",
+   "date_kind": "window_opens"
+  },
+  {
+   "field": "dates",
+   "statement": "The 2026 Solicitation 2 deadline was November 4, 2026 at 5:00 PM Eastern (a past window).",
+   "quote": {
+    "text": "Applications Due May 6, 2026 November 4, 2026 May, 2027",
+    "url": "https://science.osti.gov/wdts/scgsr/Key-Dates"
+   },
+   "hidden_in": "other_page",
+   "date": "2026-11-04",
+   "date_kind": "deadline"
+  },
+  {
+   "field": "dates",
+   "statement": "Offers for Solicitation 2 go out around April 1 to 16, 2027.",
+   "quote": {
+    "text": "Offer Notification Period Begins on or around September 8 – 21, 2026 April 1 - 16, 2027 September, 2027",
+    "url": "https://science.osti.gov/wdts/scgsr/Key-Dates"
+   },
+   "hidden_in": "other_page",
+   "date": "2027-04-01",
+   "date_kind": "decision"
+  },
+  {
+   "field": "dates",
+   "statement": "Projects from Solicitation 2 can start no earlier than June 7, 2027.",
+   "quote": {
+    "text": "Earliest* Start Date for Proposed Project Periods November 2, 2026 June 7, 2027 November, 2027",
+    "url": "https://science.osti.gov/wdts/scgsr/Key-Dates"
+   },
+   "hidden_in": "other_page",
+   "date": "2027-06-07",
+   "date_kind": "program_start"
+  },
+  {
+   "field": "dates",
+   "statement": "Projects from Solicitation 2 must start by October 4, 2027.",
+   "quote": {
+    "text": "Latest** Start Date for Proposed Project Periods March 1, 2027 October 4, 2027 March, 2028",
+    "url": "https://science.osti.gov/wdts/scgsr/Key-Dates"
+   },
+   "hidden_in": "other_page",
+   "date": "2027-10-04",
+   "date_kind": "cutoff"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "The application system closes at 5:00 PM Eastern on the deadline, and nothing is accepted after.",
+   "quote": {
+    "text": "At the submission deadline (shown in red), the online application system will close after which no additional materials will be accepted. The online application system closes at 5:00 PM Eastern Time, so please plan accordingly.",
+    "url": "https://science.osti.gov/wdts/scgsr/Key-Dates"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "You must be a full-time PhD student who has already reached candidacy with a defined thesis project and advisor.",
+   "quote": {
+    "text": "At the time of application, applicants must have obtained the Ph.D. candidacy at their home institution, and must have established a defined graduate thesis project and graduate thesis advisor.",
+    "url": "https://science.osti.gov/wdts/scgsr/Eligibility"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "Master's-only students, students with no thesis requirement, and students seeking a second PhD cannot apply.",
+   "quote": {
+    "text": "Applicant is in a Master’s degree program, with a Master’s as the terminal degree. Applicant is in a Master’s degree program with no thesis research requirement and program is not a pathway to Ph.D. degree. Applicant is seeking to pursue a second Ph.D. degree.",
+    "url": "https://science.osti.gov/wdts/scgsr/Eligibility"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "Joint BS/MS, DVM, MBA, MD, MD/PhD, JD and JD/PhD programs are not eligible, and neither are social science programs.",
+   "quote": {
+    "text": "Graduate programs not eligible include: joint BS/MS degree programs, DVM, MBA, MD, joint MD/PhD, JD, or joint JD/PhD degree programs. Graduate programs in the social sciences are also not eligible.",
+    "url": "https://science.osti.gov/wdts/scgsr/Eligibility"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "Medical research, or biology on model systems to understand disease or pathogens, is not eligible.",
+   "quote": {
+    "text": "Medical research, or biological research on model systems for the purpose of understanding disease or pathogens, is not eligible.",
+    "url": "https://science.osti.gov/wdts/scgsr/Eligibility"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "You can apply only once per cycle, and you cannot re-submit a proposal with the same scope as one already awarded.",
+   "quote": {
+    "text": "Applicants are eligible to submit only one application per award cycle. An application whose SCGSR research proposal has the same scope as that of a previously awarded SCGSR application will not be considered.",
+    "url": "https://science.osti.gov/wdts/scgsr/Eligibility"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "You can win more than once as long as all your SCGSR award periods add up to no more than 12 months.",
+   "quote": {
+    "text": "Individuals who meet all other eligibility requirements are eligible to receive more than one SCGSR award during the graduate education provided that the cumulative total of the award periods for all SCGSR awards do not exceed 12 months.",
+    "url": "https://science.osti.gov/wdts/scgsr/Eligibility"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "You cannot apply to work at a DOE lab where you are already doing research, but you can apply to a different one.",
+   "quote": {
+    "text": "Graduate students who are currently conducting research at a DOE laboratory/facility are not eligible to apply to conduct research at the same DOE laboratory/facility, but may apply to conduct their graduate thesis research at a different DOE laboratory/facility.",
+    "url": "https://science.osti.gov/wdts/scgsr/Eligibility"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "A past stay at the lab under 3 months long does not block you from applying to that lab.",
+   "quote": {
+    "text": "Graduate students who have had a past research collaboration with a DOE laboratory scientist may apply for a SCGSR award to conduct part of their graduate research at that DOE laboratory/facility provided that their past collaborative research experience at the laboratory/facility was less than 3 months in duration.",
+    "url": "https://science.osti.gov/wdts/scgsr/Eligibility"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "If your advisor's DOE grant already pays for students to spend extended time at a DOE lab, you may not be eligible.",
+   "quote": {
+    "text": "Graduate students whose thesis advisors are currently funded by The Office of Science may not be eligible to apply if their current research grant specifically includes funding for extended travel for graduate students to do their thesis research at a DOE laboratory/facility.",
+    "url": "https://science.osti.gov/wdts/scgsr/Eligibility"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "If you accept a separate paid job or internship at the host DOE lab before the award, you become ineligible.",
+   "quote": {
+    "text": "No. You are not eligible for an SCGSR award if you have previously accepted a separate non-SCGSR appointment from the host DOE laboratory/facility to work or conduct research, such as an hourly paid intern, full time or temporary position.",
+    "url": "https://science.osti.gov/wdts/scgsr/Frequently-Asked-Questions"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "Having another graduate fellowship does not rule you out if you meet the other requirements.",
+   "quote": {
+    "text": "Yes, you are eligible to apply to the DOE SCGSR, provided you meet all of the other eligibility requirements.",
+    "url": "https://science.osti.gov/wdts/scgsr/Frequently-Asked-Questions"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "Green-card holders should contact the lab early, because offers can change if the lab does not approve site access before your start date.",
+   "quote": {
+    "text": "Offers for the program are subject to change based on the host DOE National Laboratory/facility approval to access their site prior to the planned start date.",
+    "url": "https://science.osti.gov/wdts/scgsr/Eligibility"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "Part-time graduate students are not eligible.",
+   "quote": {
+    "text": "No. You must be enrolled in a qualified graduate program as a full-time graduate student at an accredited college or university in the United States or its territories at the time of application.",
+    "url": "https://science.osti.gov/wdts/scgsr/Frequently-Asked-Questions"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "amount",
+   "statement": "The stipend you get may be below $3,600 depending on your situation, though normally you get the maximum.",
+   "quote": {
+    "text": "The actual monthly stipend amount will be based on an assessment of the individual’s situation, with factors under consideration including, but not limited to: duration of proposed research, location of home residence, and concurrent federal funding (Under normal circumstances, awardees will receive the maximum monthly stipend).",
+    "url": "https://science.osti.gov/wdts/scgsr/Benefits"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "typical_award",
+   "statement": "Under normal circumstances awardees receive the maximum monthly stipend of up to $3,600.",
+   "quote": {
+    "text": "(Under normal circumstances, awardees will receive the maximum monthly stipend).",
+    "url": "https://science.osti.gov/wdts/scgsr/Benefits"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "pays_for",
+   "statement": "After you get the award you can apply for more funding for a research visit abroad of up to 6 weeks.",
+   "quote": {
+    "text": "Awardees have the option to apply for further funding to conduct a brief (6 weeks maximum) research visit to select research institutions abroad. Applications for this funding can be submitted only after receiving the SCGSR award.",
+    "url": "https://science.osti.gov/wdts/scgsr/Benefits"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "wont_pay_for",
+   "statement": "No money for supplies, materials, or travel while you are working at the lab.",
+   "quote": {
+    "text": "The SCGSR program does not provide additional support for supplies, materials, or travel while conducting the SCGSR research project at the host DOE laboratory/facility during the award period.",
+    "url": "https://science.osti.gov/wdts/scgsr/Benefits"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "wont_pay_for",
+   "statement": "You and your advisor still owe your university's tuition and fees to stay enrolled.",
+   "quote": {
+    "text": "The awardee and their primary graduate thesis advisor are responsible for any tuition or fees that are required by the graduate institution for the awardee to remain enrolled in the graduate program during the award term.",
+    "url": "https://science.osti.gov/wdts/scgsr/Participant-Obligations"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "wont_pay_for",
+   "statement": "You arrange and pay for your own lodging at the host lab.",
+   "quote": {
+    "text": "Awardees are responsible for arranging their own lodging accommodations and for their own housing costs during their award term at the host DOE laboratory/facility.",
+    "url": "https://science.osti.gov/wdts/scgsr/Frequently-Asked-Questions"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "wont_pay_for",
+   "statement": "Travel is reimbursed only if the lab is more than 50 miles from your university, and relocation costs are not covered.",
+   "quote": {
+    "text": "Awardees are eligible for travel reimbursement only if the host DOE national laboratory/facility is greater than 50 miles from their home graduate institution. The reimbursement applies to transportation costs only (i.e. not other relocation costs) and is limited to a total travel benefit of up to $3,000 per award.",
+    "url": "https://science.osti.gov/wdts/scgsr/Benefits"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "lead_time",
+   "statement": "Finding a lab scientist and writing the proposal is the slowest part, so start as early as possible.",
+   "quote": {
+    "text": "Identifying a collaborating DOE National Laboratory scientist and developing a SCGSR research proposal that is a logical extension of the applicant’s thesis research are the most time consuming aspects of the application process and should be initiated as early as possible.",
+    "url": "https://science.osti.gov/wdts/scgsr/Eligibility"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "lead_time",
+   "statement": "You get about a week to accept an offer.",
+   "quote": {
+    "text": "You will be given about a week to decide if you accept the offer of an award.",
+    "url": "https://science.osti.gov/wdts/scgsr/Frequently-Asked-Questions"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "lead_time",
+   "statement": "A change to your start or end date must be requested at least 20 business days ahead, with letters of consent from your advisor and lab scientist.",
+   "quote": {
+    "text": "The request of change must be submitted to SCGSR Program Manager at least 20 business days in advance of the expected change, including the signed letters of consent from both Collaborating DOE Laboratory Scientist and Primary Graduate Thesis Advisor.",
+    "url": "https://science.osti.gov/wdts/scgsr/Frequently-Asked-Questions"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "how_money_arrives",
+   "statement": "The stipend is paid monthly by direct deposit to your bank account, with payment instructions from ORISE after you accept.",
+   "quote": {
+    "text": "Stipends for awardees are paid on a monthly basis and will be set up as a direct deposit to the awardee’s bank account. Once an awardee has accepted an offer of award from DOE Office of Science, instructions will be provided by ORISE regarding the stipend payment.",
+    "url": "https://science.osti.gov/wdts/scgsr/Frequently-Asked-Questions"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "how_money_arrives",
+   "statement": "Travel is reimbursed for actual expenses under standard DOE travel policy, not paid up front.",
+   "quote": {
+    "text": "Reimbursements are made for actual travel expenses, according to the standard DOE travel policy.",
+    "url": "https://science.osti.gov/wdts/scgsr/Frequently-Asked-Questions"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "tax",
+   "statement": "The stipend may be taxable in full or in part, and DOE/ORISE does not withhold taxes, so you handle your own tax payments.",
+   "quote": {
+    "text": "Stipend payments may be taxable to the awardee in full or in part. DOE/ORISE does not withhold taxes from these payments. Each awardee is personally responsible for his/her individual tax preparation and payment.",
+    "url": "https://science.osti.gov/wdts/scgsr/Frequently-Asked-Questions"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "contact",
+   "statement": "The program email is sc.scgsr@doe.gov.",
+   "quote": {
+    "text": "Email Send us a message sc.scgsr@doe.gov",
+    "url": "https://science.osti.gov/wdts/scgsr/Benefits"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "An application needs the online form, a research proposal, official transcripts with proof of PhD candidacy, and two letters of support.",
+   "quote": {
+    "text": "The SCGSR Program Application Requirements Include: Required Fields of the Online Application System SCGSR Research Proposal Official Graduate Transcripts and Proof of Ph.D. Candidacy Two Letters of Support",
+    "url": "https://science.osti.gov/wdts/scgsr/How-to-Apply"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "Candidacy proof must be a signed letter from the Registrar or your DGS or department chair certifying completed coursework and a committee-approved thesis topic with its approval date; staff-signed letters are rejected.",
+   "quote": {
+    "text": "The acceptable official forms of proof for Ph.D. candidacy are: 1) an official, signed letter from the applicant’s university/college Registrar’s office; or 2) an official, signed letter from the Chair or Head or Director of Graduate Studies of the applicant’s academic department. In either case, this letter must certify that at the time of the application in addition to any department-specific milestone the applicant has already: Completed all the required coursework of their PhD program A PhD thesis research topic approved by their official PhD thesis committee (the date of official approval must be included in the letter) Letters signed by administrative staff will not be accepted.",
+    "url": "https://science.osti.gov/wdts/scgsr/Eligibility"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "Transcripts with a Social Security number or date of birth showing make your application non-compliant and it will not be considered.",
+   "quote": {
+    "text": "Any applications found to contain PII in the form of Social Security numbers and/or dates of birth will be deemed non-compliant and will not be considered.",
+    "url": "https://science.osti.gov/wdts/scgsr/How-to-Apply"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "Two letters are required, one from your advisor and one from the DOE lab scientist, and both must come through the online system before the deadline.",
+   "quote": {
+    "text": "Letters of Support are due before the application closing date and cannot be submitted outside the online application system.",
+    "url": "https://science.osti.gov/wdts/scgsr/How-to-Apply"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "Both letter writers must confirm they have read and approved your research proposal.",
+   "quote": {
+    "text": "The letter of support form that is completed by the primary graduate thesis advisor and DOE collaborating scientist requires that these individuals confirm that they have reviewed and approved the applicant’s SCGSR research proposal",
+    "url": "https://science.osti.gov/wdts/scgsr/How-to-Apply/Letters-of-Support"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "Incomplete applications are not reviewed.",
+   "quote": {
+    "text": "Only complete applications submitted by the deadline will be considered for review.",
+    "url": "https://science.osti.gov/wdts/scgsr/How-to-Apply"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "selection",
+   "statement": "Reviewers score the scientific and technical merit of your lab project and how much it helps your thesis and training.",
+   "quote": {
+    "text": "Does the proposed research have the potential to make a significant contribution to the applicant’s (graduate student’s) thesis research project?",
+    "url": "https://science.osti.gov/wdts/scgsr/How-to-Apply/Application-Evaluation-and-Selection"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "selection",
+   "statement": "Applications get an eligibility and compliance check, then outside expert review, and only the application materials count.",
+   "quote": {
+    "text": "Applications will first be subject to an eligibility and compliance review. All eligible and compliant applications will then be reviewed externally by experts in the field of the proposed research.",
+    "url": "https://science.osti.gov/wdts/scgsr/How-to-Apply/Application-Evaluation-and-Selection"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "selection",
+   "statement": "DOE does not publish odds because they depend on how many apply and the available funds.",
+   "quote": {
+    "text": "The chances of being selected depend on many factors: the total number of applications submitted, the availability of funds, merit review results, etc.",
+    "url": "https://science.osti.gov/wdts/scgsr/Frequently-Asked-Questions"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "selection",
+   "statement": "If you are not selected you must reapply with a new application.",
+   "quote": {
+    "text": "You must reapply and submit a new application to the current solicitation.",
+    "url": "https://science.osti.gov/wdts/scgsr/Frequently-Asked-Questions"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "Awards last at least 3 and at most 12 consecutive months.",
+   "quote": {
+    "text": "The proposed project term, and subsequent award term, must be at least 3 consecutive months and not longer than 12 consecutive months.",
+    "url": "https://science.osti.gov/wdts/scgsr/Frequently-Asked-Questions"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "You must work full time at the host lab on normal business hours, and regular trips back to campus violate the terms.",
+   "quote": {
+    "text": "Awardees are expected to conduct their research and maintain a full-time schedule at their host DOE laboratory/facility throughout the duration of the SCGSR award term.",
+    "url": "https://science.osti.gov/wdts/scgsr/Frequently-Asked-Questions"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "You must stay enrolled full time in good academic standing; DOE checks enrollment before the award and each term.",
+   "quote": {
+    "text": "Awardees must also remain in good academic standing.",
+    "url": "https://science.osti.gov/wdts/scgsr/Participant-Obligations"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "You submit an end-of-award report, plus a mid-term report if the award is longer than 6 months.",
+   "quote": {
+    "text": "For research awards greater than 6 months in duration, a mid-term progress report will be required in addition to the end-of-award report.",
+    "url": "https://science.osti.gov/wdts/scgsr/Participant-Obligations"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "You go through a routine background review by the host lab to get site access.",
+   "quote": {
+    "text": "Awardees are subject to a background review to be conducted by their host DOE laboratory/facility in order to be granted the access to enter the site during their award term.",
+    "url": "https://science.osti.gov/wdts/scgsr/Participant-Obligations"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "You must disclose other graduate funding when you apply and report actual expenses during the award, and the award is not meant to double-pay you.",
+   "quote": {
+    "text": "Applicants are required to disclose current sources and levels of graduate student support at the time of applying; awardees will be required to update this information at the time of the awards.",
+    "url": "https://science.osti.gov/wdts/scgsr/Participant-Obligations"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "You are not an employee; you remain a graduate student and serve as a guest scientist at the lab.",
+   "quote": {
+    "text": "No. You remain a full time graduate student at your graduate institution, and are considered an SCGSR program participant and a guest scientist at the DOE national laboratory/facility.",
+    "url": "https://science.osti.gov/wdts/scgsr/Frequently-Asked-Questions"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "Publications and presentations from the award must carry a DOE SCGSR acknowledgment.",
+   "quote": {
+    "text": "all published reports, journal articles, or professional presentations that are based on the research conducted during the award period should carry an acknowledgment such as the following",
+    "url": "https://science.osti.gov/wdts/scgsr/Frequently-Asked-Questions"
+   },
+   "hidden_in": "other_page"
+  }
+ ],
+ "silent": [],
+ "pages": [
+  {
+   "url": "https://science.osti.gov/wdts/scgsr",
+   "result": "used"
+  },
+  {
+   "url": "https://science.osti.gov/wdts/scgsr/Key-Dates",
+   "result": "used"
+  },
+  {
+   "url": "https://science.osti.gov/wdts/scgsr/Eligibility",
+   "result": "used"
+  },
+  {
+   "url": "https://science.osti.gov/wdts/scgsr/Benefits",
+   "result": "used"
+  },
+  {
+   "url": "https://science.osti.gov/wdts/scgsr/Participant-Obligations",
+   "result": "used"
+  },
+  {
+   "url": "https://science.osti.gov/wdts/scgsr/Frequently-Asked-Questions",
+   "result": "used"
+  },
+  {
+   "url": "https://science.osti.gov/wdts/scgsr/How-to-Apply",
+   "result": "used"
+  },
+  {
+   "url": "https://science.osti.gov/wdts/scgsr/How-to-Apply/Letters-of-Support",
+   "result": "used"
+  },
+  {
+   "url": "https://science.osti.gov/wdts/scgsr/How-to-Apply/Application-Evaluation-and-Selection",
+   "result": "used"
+  },
+  {
+   "url": "https://science.osti.gov/wdts/scgsr/How-to-Apply/Graduate-Transcripts",
+   "result": "used"
+  },
+  {
+   "url": "https://science.osti.gov/wdts/scgsr/How-to-Apply/Priority-SC-Research-Areas",
+   "result": "used"
+  },
+  {
+   "url": "https://science.osti.gov/wdts/scgsr/How-to-Apply/DOE-Lab-POCs",
+   "result": "used"
+  }
+ ],
+ "notes": [
+  "2027 Solicitation 1: applications open 'February, 2027' and are due 'May, 2027' with offers in September 2027; the page marks all dates tentative and gives no day, so no dated fact was recorded.",
+  "Contact: the Benefits page footer prints sc.scgsr@doe.gov as the program email; a search snippet suggested sc.scgsr@science.doe.gov, which was not confirmed on the site.",
+  "The Eligibility page names 'the 2026 SCGSR Solicitation 2' priority research areas, so the priority list will likely change for 2027 Solicitation 1."
+ ],
+ "leads": [
+  {
+   "name": "SCGSR priority research areas",
+   "url": "https://science.osti.gov/wdts/scgsr/How-to-Apply/Priority-SC-Research-Areas",
+   "why": "decides whether your thesis topic qualifies; read once, 138 KB, not mined for facts here"
+  },
+  {
+   "name": "DOE lab points of contact for SCGSR",
+   "url": "https://science.osti.gov/wdts/scgsr/How-to-Apply/DOE-Lab-POCs",
+   "why": "who to email at each lab"
+  }
+ ]
+}

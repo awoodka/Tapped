@@ -1,0 +1,136 @@
+{
+  "fund_id": "honors_research_grant",
+  "facts": [
+    {
+      "field": "selection",
+      "statement": "Selection is based on academic merit, quality of supporting materials and financial need.",
+      "quote": {
+        "text": "Selection is based on academic merit, quality of supporting materials and financial need.",
+        "url": "https://honors.umd.edu/current-students/grants-awards/"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "amount",
+      "statement": "Only a limited number of grants are given each semester.",
+      "quote": {
+        "text": "A limited number of grants of up to $500 are available to Honors students each semester.",
+        "url": "https://honors.umd.edu/current-students/grants-awards/"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "pays_for",
+      "statement": "The money can pay for travel to conferences or equipment unique to your project.",
+      "quote": {
+        "text": "Grant money is used to support the research efforts of students and can be used for expenses such as travel to conferences or equipment unique to the student’s project.",
+        "url": "https://honors.umd.edu/current-students/grants-awards/"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "who_can_apply",
+      "statement": "You must be admitted to a college or departmental Honors program.",
+      "quote": {
+        "text": "To qualify, students must be admitted to a college or departmental Honors program.",
+        "url": "https://honors.umd.edu/current-students/grants-awards/"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "dates",
+      "statement": "The fall 2026 application closed October 1, 2026 and the form is now closed (past window; spring deadline is February 26).",
+      "quote": {
+        "text": "The form Honors Research Grant Fall 2026: Due Oct. 1 is no longer accepting responses.",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLScQeeTdtJugJ6seFgcbsUt275TTZUrr3h7KQuCvLvEfyO45cg/closedform"
+      },
+      "hidden_in": "form",
+      "date": "2026-10-01",
+      "date_kind": "deadline"
+    },
+    {
+      "field": "contact",
+      "statement": "The Honors College office is honors@umd.edu or (301) 405-6771.",
+      "quote": {
+        "text": "Phone: (301) 405-6771 Email: honors@umd.edu",
+        "url": "https://honors.umd.edu/current-students/grants-awards/"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "obligations",
+      "statement": "You must give the Honors College a final copy of your thesis.",
+      "quote": {
+        "text": "Students who are awarded the Honors research grant agree to submit a final copy of their thesis to the Honors College, and to have their name, thesis title and abstract posted on the Honors website.",
+        "url": "https://honors.umd.edu/current-students/grants-awards/"
+      },
+      "hidden_in": "fund_page"
+    }
+  ],
+  "silent": [
+    {
+      "field": "tax",
+      "checked": [
+        "https://honors.umd.edu/current-students/grants-awards/",
+        "https://honors.umd.edu/faqs/",
+        "https://honors.umd.edu/2026/09/apply-for-an-honors-research-grant/"
+      ]
+    },
+    {
+      "field": "how_money_arrives",
+      "checked": [
+        "https://honors.umd.edu/current-students/grants-awards/",
+        "https://honors.umd.edu/faqs/"
+      ]
+    },
+    {
+      "field": "lead_time",
+      "checked": [
+        "https://honors.umd.edu/current-students/grants-awards/"
+      ]
+    },
+    {
+      "field": "typical_award",
+      "checked": [
+        "https://honors.umd.edu/current-students/grants-awards/"
+      ]
+    },
+    {
+      "field": "wont_pay_for",
+      "checked": [
+        "https://honors.umd.edu/current-students/grants-awards/"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://honors.umd.edu/current-students/grants-awards/",
+      "result": "used"
+    },
+    {
+      "url": "https://honors.umd.edu/2026/09/apply-for-an-honors-research-grant/",
+      "result": "read, repeats the grants page"
+    },
+    {
+      "url": "https://forms.gle/J77s2HEC2gdVUood6",
+      "result": "blocked: redirects to a closed Google Form, so the questions are not visible"
+    },
+    {
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScQeeTdtJugJ6seFgcbsUt275TTZUrr3h7KQuCvLvEfyO45cg/closedform",
+      "result": "used: closed Fall 2026 form"
+    },
+    {
+      "url": "https://honors.umd.edu/faqs/",
+      "result": "read, nothing on the research grant"
+    },
+    {
+      "url": "http://forms.gle/Fz9vSBTLkYdHmYc89",
+      "result": "not read: Winston awards form, different award"
+    }
+  ],
+  "notes": [
+    "Spring deadline \"February 26\" has no year on the page; the 2026 post gave \"October 1 (Fall) February 26 (Spring)\". Existing record uses 2027-02-26.",
+    "No official page says whether a faculty recommendation or thesis advisor letter is needed; the form is closed so questions could not be read."
+  ],
+  "leads": []
+}

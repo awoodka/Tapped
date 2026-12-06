@@ -1,0 +1,166 @@
+{
+  "facts": [
+    {
+      "field": "who_can_apply",
+      "statement": "Undergrads, grad students, MBAs and PhDs count, and so do alumni of the Dorm Room Fund community.",
+      "quote": {
+        "text": "That includes undergraduates, graduate students, MBAs, and PhDs. We also back alumni of the Dorm Room Fund community, including former members of our student investment team and operators at our portfolio companies.",
+        "url": "https://www.dormroomfund.com/how"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "who_can_apply",
+      "statement": "You do not need a working product to apply.",
+      "quote": {
+        "text": "No. We invest at the earliest stages.",
+        "url": "https://www.dormroomfund.com/how"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "You meet two student investment partners first, then pitch your regional team.",
+      "quote": {
+        "text": "You will meet with two of our student investment partners first, then pitch your regional team.",
+        "url": "https://www.dormroomfund.com/how"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "obligations",
+      "statement": "The deal is called standard terms, and the fund says it will walk you through them when you get there. No document is posted.",
+      "quote": {
+        "text": "Standard terms, no surprises. We will walk you through everything when we get there.",
+        "url": "https://www.dormroomfund.com/how"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "pays_for",
+      "statement": "Besides the check, founders get partner credits and a founder portal.",
+      "quote": {
+        "text": "Hundreds of thousands of dollars in credits from partners like Anthropic, OpenAI, and AWS, plus 50+ resources in our founder portal covering everything from compute to cap tables to hiring.",
+        "url": "https://www.dormroomfund.com/how"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "You can reapply if you have made meaningful progress since your last application.",
+      "quote": {
+        "text": "If you have made meaningful progress since your last application, we want to hear about it.",
+        "url": "https://www.dormroomfund.com/how"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "obligations",
+      "statement": "After investing, the full-time team works with you on hiring, product, customer intros and fundraising.",
+      "quote": {
+        "text": "Once you are in the portfolio, our full-time team takes the lead and works side by side with you on hiring, product, customer intros, and fundraising strategy.",
+        "url": "https://www.dormroomfund.com/how"
+      },
+      "hidden_in": "fund_page"
+    }
+  ],
+  "silent": [
+    {
+      "field": "dates",
+      "checked": [
+        "https://www.dormroomfund.com/how",
+        "https://www.dormroomfund.com/",
+        "https://www.dormroomfund.com/legal",
+        "https://airtable.com/appP6NRnqNGp9XyEH/shrIkIQTZqkdcS05v"
+      ]
+    },
+    {
+      "field": "typical_award",
+      "checked": [
+        "https://www.dormroomfund.com/how",
+        "https://www.dormroomfund.com/",
+        "https://www.dormroomfund.com/legal",
+        "https://airtable.com/appP6NRnqNGp9XyEH/shrIkIQTZqkdcS05v"
+      ]
+    },
+    {
+      "field": "wont_pay_for",
+      "checked": [
+        "https://www.dormroomfund.com/how",
+        "https://www.dormroomfund.com/",
+        "https://www.dormroomfund.com/legal",
+        "https://airtable.com/appP6NRnqNGp9XyEH/shrIkIQTZqkdcS05v"
+      ]
+    },
+    {
+      "field": "lead_time",
+      "checked": [
+        "https://www.dormroomfund.com/how",
+        "https://www.dormroomfund.com/",
+        "https://www.dormroomfund.com/legal",
+        "https://airtable.com/appP6NRnqNGp9XyEH/shrIkIQTZqkdcS05v"
+      ]
+    },
+    {
+      "field": "how_money_arrives",
+      "checked": [
+        "https://www.dormroomfund.com/how",
+        "https://www.dormroomfund.com/",
+        "https://www.dormroomfund.com/legal",
+        "https://airtable.com/appP6NRnqNGp9XyEH/shrIkIQTZqkdcS05v"
+      ]
+    },
+    {
+      "field": "tax",
+      "checked": [
+        "https://www.dormroomfund.com/how",
+        "https://www.dormroomfund.com/",
+        "https://www.dormroomfund.com/legal",
+        "https://airtable.com/appP6NRnqNGp9XyEH/shrIkIQTZqkdcS05v"
+      ]
+    },
+    {
+      "field": "selection",
+      "checked": [
+        "https://www.dormroomfund.com/how",
+        "https://www.dormroomfund.com/",
+        "https://www.dormroomfund.com/legal",
+        "https://airtable.com/appP6NRnqNGp9XyEH/shrIkIQTZqkdcS05v"
+      ]
+    },
+    {
+      "field": "contact",
+      "checked": [
+        "https://www.dormroomfund.com/how",
+        "https://www.dormroomfund.com/",
+        "https://www.dormroomfund.com/legal",
+        "https://airtable.com/appP6NRnqNGp9XyEH/shrIkIQTZqkdcS05v"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://www.dormroomfund.com/how",
+      "result": "used"
+    },
+    {
+      "url": "https://www.dormroomfund.com/",
+      "result": "used, nothing new"
+    },
+    {
+      "url": "https://www.dormroomfund.com/legal",
+      "result": "read, website terms and privacy policy only, no investment terms"
+    },
+    {
+      "url": "https://airtable.com/appP6NRnqNGp9XyEH/shrIkIQTZqkdcS05v",
+      "result": "blocked: Airtable form renders with JavaScript, text empty"
+    }
+  ],
+  "notes": [
+    "No page names the instrument (SAFE, note or priced), pro rata or board terms.",
+    "The only email on the site is info@dormroomfund.com in the privacy policy, for data requests. Not recorded as an application contact.",
+    "Maryland is not confirmed as a covered campus. The page mentions regional teams without a list."
+  ],
+  "leads": [],
+  "fund_id": "dorm_room_fund"
+}

@@ -1,0 +1,482 @@
+{
+ "fund_id": "venturewell_eteam",
+ "facts": [
+  {
+   "field": "who_can_apply",
+   "statement": "Anyone currently enrolled at a U.S.-based institution can apply, and teams can include international students.",
+   "quote": {
+    "text": "The E-Team Program is open to all applicants who are currently enrolled at a U.S.-based institution.",
+    "url": "https://venturewell.org/e-team-program/"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "Grants go only to U.S. colleges, but U.S.-based teams with international student members are funded.",
+   "quote": {
+    "text": "VentureWell awards grants to U.S.-based colleges and universities only, but we do fund U.S.-based teams serving international markets and U.S.-based teams with international student members.",
+    "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "New teams must start at Pioneer ($5,000); only teams that finished Pioneer can apply to Propel ($20,000).",
+   "quote": {
+    "text": "Student teams who are new to the program enter at Pioneer, the first stage of the program; there are no exceptions.",
+    "url": "https://venturewell.org/student-grants/e-team-guidelines/"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "You need at least two enrolled students, a Principal Investigator, and university and department sign-off.",
+   "quote": {
+    "text": "A student-led team of at least two active and enrolled students at a college or university who are committed to development/commercialization of the technology",
+    "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "A single student or independent inventor does not qualify; you need a team.",
+   "quote": {
+    "text": "If you are a student with an innovation, you need a team, consisting of other students, a Principal Investigator, advisors, mentors, etc., in order to qualify for the E-Team Program. Individuals do not qualify.",
+    "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "Students must still be enrolled when the university releases the funds, so graduating seniors should check with their school.",
+   "quote": {
+    "text": "Students need to be actively enrolled in school at the beginning of the grant period (when their university disburses the funds).",
+    "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "Two students from different universities can team up, but all sign-offs must come from the one university that will disburse the money.",
+   "quote": {
+    "text": "Yes, two students from different universities are permitted to form a team and submit a joint application.",
+    "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "Your team does not need to own the invention if the university intends to commercialize it and students play meaningful roles.",
+   "quote": {
+    "text": "Yes, teams working on technologies invented by faculty (or other students) may apply for the program if the intent of the university is to further develop the product for commercialization AND if the current student team members are playing meaningful roles in the process.",
+    "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "The invention must be science or engineering based and different from competing technologies.",
+   "quote": {
+    "text": "Science- and Engineering-Based Inventions: An innovation that is different from other competing technologies.",
+    "url": "https://venturewell.org/e-team-program/"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "wont_pay_for",
+   "statement": "VentureWell does not fund apps without strong innovation, therapeutics or drugs, faculty-driven projects, pure research, or one-off projects.",
+   "quote": {
+    "text": "What we don’t fund Web or mobile apps without strong innovation or impact Projects with no student involvement Faculty-driven projects where students don’t lead or control IP Pure research with no clear application or market path Therapeutics or drugs (due to long development timelines)",
+    "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "pays_for",
+   "statement": "Funded topics include medical devices, diagnostics, clean tech, green chemistry and low-resource technologies.",
+   "quote": {
+    "text": "What we fund Biomedical devices, health diagnostics, and global health tech Clean tech: renewable energy, energy storage, agriculture, or water Green chemistry and sustainable materials",
+    "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "amount",
+   "statement": "Propel adds $20,000 and three months of training for teams that finished Pioneer.",
+   "quote": {
+    "text": "Propel offers an additional $20,000 in non-dilutive funding and three months of training focused on supporting you as you build your business model canvas and make plans for testing your business hypotheses.",
+    "url": "https://venturewell.org/e-team-program/"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "amount",
+   "statement": "Pioneer is $5,000 plus a training workshop.",
+   "quote": {
+    "text": "You’ll start your entrepreneurship journey with Pioneer, the first stage of the E-Team Program. Through $5,000 in non-dilutive funding and an entrepreneurship training workshop designed to help you discover the best market for your invention, we help you outline the possible pathways toward commercialization.",
+    "url": "https://venturewell.org/e-team-program/"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "typical_award",
+   "statement": "About 50 Pioneer teams and 20 Propel teams are funded each year.",
+   "quote": {
+    "text": "Each year, VentureWell funds approximately 50 Stage 1 teams and 20 Stage 2 teams.",
+    "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "pays_for",
+   "statement": "Part of the Pioneer grant must cover workshop costs; leftover money can develop the product.",
+   "quote": {
+    "text": "A portion of the grant funds is intended to cover expenses related to your team’s participation in the required program workshops. Stage 1 does not require a budget in advance. Any remaining funds after the required Stage 1 workshop expenses are covered can be used to further develop your product.",
+    "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "pays_for",
+   "statement": "The workshop has no fee, and teams are encouraged to use the grant for travel, hotel and meals.",
+   "quote": {
+    "text": "Is there a fee to attend the E-Team Program workshops? There is no registration fee for the required E-Team Program workshops. Teams are encouraged to use their Stage 1 or Stage 2 grants to offset the costs associated with travel during the three-day workshop (transportation, hotel, meals, etc.).",
+    "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "wont_pay_for",
+   "statement": "No overhead may be taken out of the grant.",
+   "quote": {
+    "text": "VentureWell does not allow overhead to be taken from grants funds.",
+    "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "how_money_arrives",
+   "statement": "The money goes to the university's sponsored programs office, and your team gets it through reimbursement or access arranged with your administrative contact.",
+   "quote": {
+    "text": "If you are accepted into the E-Team Program, you and your team will be working with your administrative point of contact on reimbursement for expenses/access to the grant funding.",
+    "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "how_money_arrives",
+   "statement": "Grant funds are administered by your school's office of sponsored programs or an equivalent.",
+   "quote": {
+    "text": "Grant funds are administered by an institution’s office of sponsored programs or an equivalent entity.",
+    "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "selection",
+   "statement": "Pioneer and Propel use the same main criteria; Propel weighs commercialization, scalability and work plan more heavily.",
+   "quote": {
+    "text": "Stage 1 and Stage 2 proposals are reviewed using the same main criteria, but commercialization potential, scalability, and the proposed work plan are weighted a bit more heavily for Stage 2 proposals.",
+    "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "selection",
+   "statement": "Reviewers are VentureWell staff plus outside experts in technology, venture development and entrepreneurship.",
+   "quote": {
+    "text": "E-Team Program proposals are reviewed by VentureWell staff and external experts in technology, venture development, commercialization, and entrepreneurship.",
+    "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "lead_time",
+   "statement": "VentureWell emails every team within 60 days of the deadline.",
+   "quote": {
+    "text": "All teams will be notified of their status via email within 60 days of the deadline date.",
+    "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "lead_time",
+   "statement": "The application call usually opens 6 to 8 weeks before the deadline.",
+   "quote": {
+    "text": "Typically, VentureWell opens the call for applications about 6-8 weeks before the deadline.",
+    "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "Applications must be in by 11:59 p.m. Eastern on the deadline day.",
+   "quote": {
+    "text": "Applications must be submitted by 11:59 p.m. ET on the day of the grant deadline in order to be considered.",
+    "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "The application is a 5-page narrative, 1 to 3 support letters, up to four resumes, and online sign-off from your PI, an administrative contact and your department chair.",
+   "quote": {
+    "text": "5-page narrative At least one letter of support (up to 3 may be submitted) Team member resumes (up to 4, 2-pages each, maximum) Online verification of support from your PI, an Administrative Contact (most often from the Office of Sponsored Programs) and your Department Chair",
+    "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "Propel applicants must also submit a budget for the $20,000.",
+   "quote": {
+    "text": "Teams applying to Stage 2 will also be required to submit a budget that describes how the team intends to use their $20,000 award.",
+    "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "AI tools are allowed if the ideas are yours and you disclose how you used AI; false disclosure can disqualify you.",
+   "quote": {
+    "text": "You may use AI tools to help prepare your E-Team Program application, as long as the ideas, evidence, and plan are your team’s own and you tell us how you used AI.",
+    "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "Your proposal is seen only by reviewers and staff, but protect IP before submitting.",
+   "quote": {
+    "text": "Although your proposal is not accessible to anyone other than reviewers and VentureWell staff, we recommend that before submitting you take appropriate steps to protect your intellectual property.",
+    "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "Funded teams must attend the workshop for their cycle, with no guests allowed.",
+   "quote": {
+    "text": "Funded teams are required to attend the program for which they are funded. Ensure you are available for the workshop dates corresponding with your application timeline.",
+    "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "Your PI files a final report on milestones, impact and how funds were used, and students help write it.",
+   "quote": {
+    "text": "At the end of the grant period your Principal Investigator will be prompted to complete a final report describing the status of the project, milestones, impact, and how the funds were used. Student team members are expected to contribute to the report.",
+    "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "Only team members listed in the application may attend the workshop.",
+   "quote": {
+    "text": "No, we do not allow guests or observers; only team members listed in the application may attend.",
+    "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "The Spring 2027 Pioneer workshop is April 21-22, 2027 in San Diego.",
+   "quote": {
+    "text": "Pioneer Workshop: April 21-22, 2027, San Diego, CA",
+    "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/"
+   },
+   "hidden_in": "other_page",
+   "date": "2027-04-21",
+   "date_kind": "program_start"
+  },
+  {
+   "field": "obligations",
+   "statement": "The Spring 2027 Propel workshop is May 12-13, 2027 in San Francisco.",
+   "quote": {
+    "text": "Propel Workshop: May 12-13, 2027, San Francisco, CA",
+    "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/"
+   },
+   "hidden_in": "other_page",
+   "date": "2027-05-12",
+   "date_kind": "program_start"
+  },
+  {
+   "field": "dates",
+   "statement": "Summer 2027 round opens February 22, 2027.",
+   "quote": {
+    "text": "Summer 2027 Applications open: February 22, 2027",
+    "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/"
+   },
+   "hidden_in": "other_page",
+   "date": "2027-02-22",
+   "date_kind": "window_opens"
+  },
+  {
+   "field": "dates",
+   "statement": "Summer 2027 round deadline is April 25, 2027.",
+   "quote": {
+    "text": "Deadline to apply: April 25, 2027",
+    "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/"
+   },
+   "hidden_in": "other_page",
+   "date": "2027-04-25",
+   "date_kind": "deadline"
+  },
+  {
+   "field": "dates",
+   "statement": "Summer 2027 Pioneer workshop is July 21-22, 2027.",
+   "quote": {
+    "text": "Pioneer workshop dates: July 21-22, 2027",
+    "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/"
+   },
+   "hidden_in": "other_page",
+   "date": "2027-07-21",
+   "date_kind": "program_start"
+  },
+  {
+   "field": "dates",
+   "statement": "Summer 2027 Propel workshop is August 4-5, 2027.",
+   "quote": {
+    "text": "Propel workshop dates: August 4-5, 2027",
+    "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/"
+   },
+   "hidden_in": "other_page",
+   "date": "2027-08-04",
+   "date_kind": "program_start"
+  },
+  {
+   "field": "dates",
+   "statement": "Winter 2028 round opens July 26, 2027.",
+   "quote": {
+    "text": "Winter 2028 Applications open: July 26, 2027",
+    "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/"
+   },
+   "hidden_in": "other_page",
+   "date": "2027-07-26",
+   "date_kind": "window_opens"
+  },
+  {
+   "field": "dates",
+   "statement": "Winter 2028 round deadline is September 26, 2027.",
+   "quote": {
+    "text": "Deadline to apply: September 26, 2027",
+    "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/"
+   },
+   "hidden_in": "other_page",
+   "date": "2027-09-26",
+   "date_kind": "deadline"
+  },
+  {
+   "field": "dates",
+   "statement": "Winter 2028 Pioneer workshop is January 12-13, 2028.",
+   "quote": {
+    "text": "Pioneer workshop dates: January 12-13, 2028",
+    "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/"
+   },
+   "hidden_in": "other_page",
+   "date": "2028-01-12",
+   "date_kind": "program_start"
+  },
+  {
+   "field": "dates",
+   "statement": "Winter 2028 Propel workshop is February 2-3, 2028.",
+   "quote": {
+    "text": "Propel workshop dates: February 2-3, 2028",
+    "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/"
+   },
+   "hidden_in": "other_page",
+   "date": "2028-02-02",
+   "date_kind": "program_start"
+  },
+  {
+   "field": "lead_time",
+   "statement": "The FAQ says there are three cycles a year with deadlines in September, January/February and May, which does not match the January, April and September deadlines on the program page.",
+   "quote": {
+    "text": "There are three E-Team Program application cycles per year—with deadlines in September, January/February, and May.",
+    "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/"
+   },
+   "hidden_in": "other_page",
+   "conflicts_with": "Summer 2027 round deadline is April 25, 2027."
+  },
+  {
+   "field": "contact",
+   "statement": "Email the grants team with application questions.",
+   "quote": {
+    "text": "Still have questions about applying? That’s okay! Reach out to us at grants@venturewell.org for assistance—we’re happy to help!",
+    "url": "https://venturewell.org/student-grants/e-team-guidelines/"
+   },
+   "hidden_in": "other_page"
+  }
+ ],
+ "silent": [
+  {
+   "field": "tax",
+   "checked": [
+    "https://venturewell.org/e-team-program/",
+    "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/",
+    "https://venturewell.org/student-grants/e-team-guidelines/"
+   ]
+  },
+  {
+   "field": "typical_award",
+   "checked": [
+    "https://venturewell.org/e-team-program/",
+    "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/"
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://venturewell.org/e-team-program/",
+   "result": "used"
+  },
+  {
+   "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/",
+   "result": "used"
+  },
+  {
+   "url": "https://venturewell.org/student-grants/e-team-guidelines/",
+   "result": "used"
+  },
+  {
+   "url": "https://venturewell.org/wp-content/uploads/E-Team_Program_AI_Use_Policy_Applicants.pdf",
+   "result": "read, nothing beyond the FAQ"
+  },
+  {
+   "url": "https://go.venturewell.org/pioneer-guidelines-download",
+   "result": "blocked: Pioneer guidelines PDF is behind a name-and-email form, not submitted"
+  },
+  {
+   "url": "https://go.venturewell.org/propel-guidelines-download",
+   "result": "blocked: Propel guidelines PDF is behind a name-and-email form, not submitted"
+  },
+  {
+   "url": "https://oms.aws.venturewell.org/go/pioneer-spring-2027",
+   "result": "not opened: application portal needs sign-in"
+  },
+  {
+   "url": "https://venturewell.org/e-team-grantees/",
+   "result": "read, grantee list only"
+  }
+ ],
+ "notes": [
+  "The program page footnote says '*All dates subject to change.' Info sessions: 'Info Session 1: December 2, 2026, 3:00-4:00 p.m. ET', 'Principal Investigator and Faculty Info Session: December 4, 2026, 12:00-1:00 p.m. ET', 'Info Session 2: January 6, 2027, 12:00-1:00 p.m. ET' on the guidelines page. Not a deadline kind in the schema.",
+  "The FAQ says the Pioneer workshop is three days; the dates posted are two days (April 21-22, 2027). Treat the FAQ as generic.",
+  "The Pioneer and Propel guideline PDFs, which hold the 'minimum requirements for eligible teams' the FAQ points to, are behind a form. Older 2019 guidelines mention that the school must be a VentureWell member and cap stipends, but are not current official text, so nothing from them is proposed.",
+  "Faculty advisor: the program page says a team is 'two or more students and a faculty advisor'; the FAQ says a Principal Investigator who supports and oversees the project."
+ ],
+ "leads": [
+  {
+   "name": "VentureWell Aspire",
+   "url": "https://venturewell.org/aspire/",
+   "why": "FAQ calls Aspire the next program after E-Team, focused on investor engagement. Not read."
+  },
+  {
+   "name": "VentureWell DEBUT, Ascend, GIST",
+   "url": "https://venturewell.org/debut/",
+   "why": "Other VentureWell funding and accelerator programs in the site navigation (also /ascend/, /gist/). Not read."
+  }
+ ]
+}

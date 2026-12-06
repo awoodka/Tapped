@@ -1,0 +1,205 @@
+{
+  "facts": [
+    {
+      "field": "who_can_apply",
+      "statement": "You must be enrolled at sophomore standing or above (grad students count) at a US or Canadian university, or graduated within the past 24 months.",
+      "quote": {
+        "text": "Enrolled at sophomore standing or above, including graduate study, at a US or Canadian university, or graduated from one within the past 24 months.",
+        "url": "https://www.xfoundry.org/before-you-share"
+      },
+      "hidden_in": "other_page"
+    },
+    {
+      "field": "who_can_apply",
+      "statement": "You must be 18 or older when you register.",
+      "quote": {
+        "text": "18+At registration",
+        "url": "https://www.xfoundry.org/before-you-share"
+      },
+      "hidden_in": "other_page"
+    },
+    {
+      "field": "who_can_apply",
+      "statement": "Teams need 3 to 6 people from at least three academic disciplines.",
+      "quote": {
+        "text": "Teams of 3–6 people across at least 3 academic disciplines.",
+        "url": "https://www.xfoundry.org/before-you-share"
+      },
+      "hidden_in": "other_page"
+    },
+    {
+      "field": "obligations",
+      "statement": "The SAFE is a proposed, conditional investment, not a cash prize. It requires finishing the six-month Xcelerate program, a signed fund commitment, diligence, incorporation and enough IP rights.",
+      "quote": {
+        "text": "This is a proposed, conditional investment. Not a cash prize or guaranteed funding. It requires completion of the six-month Xcelerate program, a signed fund commitment, diligence, incorporation, sufficient IP rights, and executed investment documents. Amount and funding terms are subject to diligence. If no team qualifies, no winner is named.",
+        "url": "https://www.xfoundry.org/before-you-share"
+      },
+      "hidden_in": "other_page"
+    },
+    {
+      "field": "amount",
+      "statement": "The Before You Share competition says up to $1M, while the main Xperience page says up to $2M.",
+      "quote": {
+        "text": "Up to $1M Conditional SAFE investment",
+        "url": "https://www.xfoundry.org/before-you-share"
+      },
+      "hidden_in": "other_page",
+      "conflicts_with": "Up to $2M SAFE investment"
+    },
+    {
+      "field": "obligations",
+      "statement": "Plan on 20 to 40 hours a week of team work, heavier before sprints and gates.",
+      "quote": {
+        "text": "Collectively, the team should expect to spend 20–40 hours per week on the project.",
+        "url": "https://www.xfoundry.org/xperience"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "selection",
+      "statement": "Entries are scored on product-market fit (30%), context quality (20%), source discipline (20%), commercial path (15%), safety and privacy (10%), media relevance (3%) and founder readiness (2%). Teams must also meet milestones, retention and paid-demand standards.",
+      "quote": {
+        "text": "Teams must also meet all required milestones, retention and paid-demand standards, and product safeguards. Official Rules govern.",
+        "url": "https://www.xfoundry.org/before-you-share"
+      },
+      "hidden_in": "other_page"
+    },
+    {
+      "field": "selection",
+      "statement": "Only one qualifying winner is named, and none if no team qualifies.",
+      "quote": {
+        "text": "If no team qualifies, no winner is named.",
+        "url": "https://www.xfoundry.org/before-you-share"
+      },
+      "hidden_in": "other_page"
+    },
+    {
+      "field": "pays_for",
+      "statement": "The winning team gets up to six months of executive mentors, legal help with company formation and founder equity, technical review and pitch coaching.",
+      "quote": {
+        "text": "The winning team receives up to six months of executive, legal, technical, and pitch support to strengthen investment readiness.",
+        "url": "https://www.xfoundry.org/xperience"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "You register through the ConneXions portal, which also helps you form a team.",
+      "quote": {
+        "text": "Register for programs, form teams, and access exclusive resources",
+        "url": "https://www.xfoundry.org/xperience"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "who_can_apply",
+      "statement": "You can join an existing team or start your own, and no business or technical background is needed.",
+      "quote": {
+        "text": "No. You can join an already existing team, or you can create your team.",
+        "url": "https://www.xfoundry.org/xperience"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "selection",
+      "statement": "In Xcelerate, an investor panel decides independently on each team after investment-readiness standards are met.",
+      "quote": {
+        "text": "Xponential independently evaluates each opportunity and makes all investment decisions.",
+        "url": "https://www.xfoundry.org/xcelerate"
+      },
+      "hidden_in": "other_page"
+    },
+    {
+      "field": "contact",
+      "statement": "Email info@xfoundry.org.",
+      "quote": {
+        "text": "info@xfoundry.org",
+        "url": "https://www.xfoundry.org/xperience"
+      },
+      "hidden_in": "fund_page"
+    }
+  ],
+  "silent": [
+    {
+      "field": "tax",
+      "checked": [
+        "https://www.xfoundry.org/xperience",
+        "https://www.xfoundry.org/before-you-share",
+        "https://www.xfoundry.org/xcelerate",
+        "https://www.xfoundry.org/horizons-challenge",
+        "https://www.xfoundry.org/privacy-policy"
+      ]
+    },
+    {
+      "field": "how_money_arrives",
+      "checked": [
+        "https://www.xfoundry.org/xperience",
+        "https://www.xfoundry.org/before-you-share",
+        "https://www.xfoundry.org/xcelerate",
+        "https://www.xfoundry.org/horizons-challenge",
+        "https://www.xfoundry.org/privacy-policy"
+      ]
+    },
+    {
+      "field": "lead_time",
+      "checked": [
+        "https://www.xfoundry.org/xperience",
+        "https://www.xfoundry.org/before-you-share",
+        "https://www.xfoundry.org/xcelerate",
+        "https://www.xfoundry.org/horizons-challenge",
+        "https://www.xfoundry.org/privacy-policy"
+      ]
+    },
+    {
+      "field": "wont_pay_for",
+      "checked": [
+        "https://www.xfoundry.org/xperience",
+        "https://www.xfoundry.org/before-you-share",
+        "https://www.xfoundry.org/xcelerate",
+        "https://www.xfoundry.org/horizons-challenge",
+        "https://www.xfoundry.org/privacy-policy"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://www.xfoundry.org/xperience",
+      "result": "used"
+    },
+    {
+      "url": "https://www.xfoundry.org/before-you-share",
+      "result": "used"
+    },
+    {
+      "url": "https://www.xfoundry.org/xcelerate",
+      "result": "used"
+    },
+    {
+      "url": "https://go.xfoundry.org/xreg-BYSX",
+      "result": "blocked: ConneXions needs school-email sign-in"
+    },
+    {
+      "url": "https://go.xfoundry.org/signup-xp",
+      "result": "blocked: ConneXions sign-in"
+    },
+    {
+      "url": "https://go.xfoundry.org/9zGuNNU",
+      "result": "blocked: partner form renders with JavaScript"
+    }
+  ],
+  "notes": [
+    "Before You Share: finalists announced 'Spring 2028' and live finals 'Apr 2028, NEXPLORE Summit', with no day. Registration Oct 20, 2026 to Feb 28, 2027 and submissions Mar 17, 2027 are already recorded.",
+    "Mental Health Xperience: registration closed, live finals Apr 2027 at NEXPLORE Summit (no day).",
+    "Official Rules are named on the pages but no link to them was found.",
+    "Xcelerate page notes the earlier winner, Team DefenX, entered Xcelerate but did not complete it, so a past win did not lead to a closed SAFE.",
+    "The Xperience competition page FAQ lists 'Registration Closed' for Mental Health Xperience. No fee is stated for Xperience."
+  ],
+  "leads": [
+    {
+      "name": "Mental Health Xperience (xFoundry)",
+      "url": "https://www.xfoundry.org/mental-health-xperience",
+      "why": "current Xperience competition, registration closed, 281 students on 62 teams per the Horizons page"
+    }
+  ],
+  "fund_id": "xfoundry_xperience"
+}

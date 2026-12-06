@@ -1,0 +1,353 @@
+{
+  "fund_id": "spire",
+  "facts": [
+    {
+      "field": "who_can_apply",
+      "statement": "Non-US citizens can apply, as long as their visa lets them receive the award money.",
+      "quote": {
+        "text": "You do not need to be a US citizen or permanent resident to apply. However, if you are a non-US citizen, your visa status must permit you to receive the SPIRE award funds.",
+        "url": "https://our.umd.edu/spire"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "who_can_apply",
+      "statement": "You can apply even if you graduate in December of the award year, as long as you will still be an undergraduate at UMD (or in an approved study abroad program) the next fall.",
+      "quote": {
+        "text": "Yes. You may apply as long as you will be enrolled at UMD (or in an approved study abroad program) as an undergraduate in the fall semester after your SPIRE research takes place.",
+        "url": "https://our.umd.edu/spire"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "who_can_apply",
+      "statement": "Once you hold your UMD undergraduate degree you are no longer eligible, even if you return for a graduate degree.",
+      "quote": {
+        "text": "No. Once you have received your undergraduate degree, you are no longer eligible to participate in SPIRE.",
+        "url": "https://our.umd.edu/spire"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "who_can_apply",
+      "statement": "Past SPIRE winners can apply again, but first-time applicants may get priority.",
+      "quote": {
+        "text": "You are eligible to apply, but the selection committee may choose to give priority to students who are seeking their first award.",
+        "url": "https://our.umd.edu/spire"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "who_can_apply",
+      "statement": "Your mentor cannot be from another university.",
+      "quote": {
+        "text": "No. Your SPIRE mentor must be a faculty member (or an individual holding a position of comparable expertise/responsibility) from the University of Maryland.",
+        "url": "https://our.umd.edu/spire"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "who_can_apply",
+      "statement": "A FIRE faculty leader cannot be your SPIRE mentor because they are committed to the IRIE summer program.",
+      "quote": {
+        "text": "No. FIRE Faculty Leaders are committed full-time to OUR's IRIE program during the summer.",
+        "url": "https://our.umd.edu/spire"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "wont_pay_for",
+      "statement": "SPIRE cannot pay for a study abroad program, even one that includes research.",
+      "quote": {
+        "text": "No, SPIRE cannot be used to pay for a study abroad program.",
+        "url": "https://our.umd.edu/spire"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "wont_pay_for",
+      "statement": "SPIRE cannot fund a research program (REU) whose project you did not propose yourself.",
+      "quote": {
+        "text": "SPIRE cannot be used to pay for participation in an REU that is not based on a student-driven research proposal or consists primarily of research activities not proposed by the student.",
+        "url": "https://our.umd.edu/spire"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "wont_pay_for",
+      "statement": "SPIRE only supports research done inside the United States.",
+      "quote": {
+        "text": "At this time, SPIRE can only support research projects conducted within the United States.",
+        "url": "https://our.umd.edu/spire"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "wont_pay_for",
+      "statement": "SPIRE does not provide housing.",
+      "quote": {
+        "text": "We are not able to provide housing.",
+        "url": "https://our.umd.edu/spire"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "obligations",
+      "statement": "You are expected to give about 20 hours a week to your project and program events.",
+      "quote": {
+        "text": "Students are expected to spend 20 hours per week on their projects and program activities.",
+        "url": "https://our.umd.edu/spire"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "obligations",
+      "statement": "You must present at the Summer Undergraduate Research Conference.",
+      "quote": {
+        "text": "Students are required to present at the Summer Undergraduate Research Conference (SURC).",
+        "url": "https://our.umd.edu/spire"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "obligations",
+      "statement": "You can hold a part-time job only if you can still give about 20 hours a week to the project.",
+      "quote": {
+        "text": "Yes, as long as you can devote approximately 20 hours a week to your project during the duration of SPIRE.",
+        "url": "https://our.umd.edu/spire"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "obligations",
+      "statement": "Research with human subjects needs IRB approval, which your mentor verifies.",
+      "quote": {
+        "text": "Yes. If your proposed summer research project involves human subject research, you must have Institutional Review Board (IRB) approval to pursue research through SPIRE.",
+        "url": "https://our.umd.edu/spire"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "obligations",
+      "statement": "Accepted students must confirm within one week of the acceptance.",
+      "quote": {
+        "text": "Accepted students will be asked to confirm their participation in the program within one week of receiving their acceptance.",
+        "url": "https://our.umd.edu/spire"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "obligations",
+      "statement": "Work from outside College Park must be justified, and you must propose ways to build community with students on campus.",
+      "quote": {
+        "text": "If you are proposing to conduct research at a location that is not in or near College Park, MD, for your SPIRE project, your statement should include a discussion of strategies or approaches that you think could be successfully leveraged to develop a sense of community between SPIRE researchers based in the area and SPIRE researchers based elsewhere.",
+        "url": "https://our.umd.edu/spire"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "dates",
+      "statement": "You pick any eight-week window from June 1 to August 13, 2027 for the research (program start).",
+      "quote": {
+        "text": "Students will work during any eight-week period between June 1 and August 13, 2027.",
+        "url": "https://our.umd.edu/spire"
+      },
+      "hidden_in": "fund_page",
+      "date": "2027-06-01",
+      "date_kind": "program_start"
+    },
+    {
+      "field": "dates",
+      "statement": "The summer 2027 research must finish by August 13, 2027 (program end).",
+      "quote": {
+        "text": "Students will work during any eight-week period between June 1 and August 13, 2027.",
+        "url": "https://our.umd.edu/spire"
+      },
+      "hidden_in": "fund_page",
+      "date": "2027-08-13",
+      "date_kind": "program_end"
+    },
+    {
+      "field": "selection",
+      "statement": "OUR reviews the application only after the mentor submits their review, so a student application is not complete until then.",
+      "quote": {
+        "text": "After the mentor submits the Mentor Review, the student’s application will be considered complete and reviewed by OUR.",
+        "url": "https://our.umd.edu/spire"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "selection",
+      "statement": "Mentors rate the project description and timeline from Excellent to Weak using a published rubric.",
+      "quote": {
+        "text": "Mentors will be asked to rate their students’ responses in the \"Project Description\" and \"Project Timeline\" sections of the application on a scale of “Excellent” to “Weak” using this rubric.",
+        "url": "https://our.umd.edu/spire"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "selection",
+      "statement": "The rubric scores each answer Excellent (3 points), Good (2), Fair (1) or Weak (0).",
+      "quote": {
+        "text": "SPIRE Student Proposal Evaluation Rubric Good (2 points) Fair (1 point)",
+        "url": "https://drive.google.com/uc?export=download&id=12L4EAcXQUt1lSx0YJMDQu3cs1xVPc2kj"
+      },
+      "hidden_in": "google_doc"
+    },
+    {
+      "field": "selection",
+      "statement": "If a mentor backs several students, they are asked how strongly they would prioritize each one.",
+      "quote": {
+        "text": "If multiple students have submitted a SPIRE Proposal with a single individual listed as their mentor, the mentor will be asked to indicate the degree to which they would prioritize funding each student's proposal.",
+        "url": "https://our.umd.edu/spire"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "selection",
+      "statement": "Reviewers are usually not experts in your field, so write the proposal for a general reader.",
+      "quote": {
+        "text": "Bearing in mind that the reviewers of their application will most likely not be experts in their areas of interest, the applicant should explain how their project contributes to the field(s) in which it will be conducted.",
+        "url": "https://our.umd.edu/spire"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "selection",
+      "statement": "The committee expects the process to be very competitive.",
+      "quote": {
+        "text": "We expect that the application process for SPIRE will be very competitive.",
+        "url": "https://our.umd.edu/spire"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "selection",
+      "statement": "The project description has five scored essay questions plus a week-by-week timeline.",
+      "quote": {
+        "text": "This section presents short essay questions on five topics. Character limits apply to each response.",
+        "url": "https://our.umd.edu/spire"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "Applying is a four-step process: pre-proposal, mentor agreement, student proposal, then mentor review.",
+      "quote": {
+        "text": "Applying to SPIRE is a four-step process.",
+        "url": "https://our.umd.edu/spire"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "The pre-proposal only confirms you have a mentor, and its project description is not used in decisions.",
+      "quote": {
+        "text": "The primary purpose of the Student Pre-Proposal is to confirm that the student has found a mentor for their project; the project description provided in this section of the form will not be used in admission decisions.",
+        "url": "https://our.umd.edu/spire"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "Your mentor gets an email invitation to confirm they will supervise you before you can write the full proposal.",
+      "quote": {
+        "text": "Students whose mentors have confirmed their willingness to supervise their projects in the Mentor Agreement will receive an email inviting them to complete the Student Proposal.",
+        "url": "https://our.umd.edu/spire"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "The proposal includes a week-by-week plan for the eight weeks, at most 1,000 characters per week.",
+      "quote": {
+        "text": "The entry for each week should be no longer than 1,000 characters.",
+        "url": "https://our.umd.edu/spire"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "contact",
+      "statement": "Questions go to the Office of Undergraduate Research at our-office@umd.edu.",
+      "quote": {
+        "text": "our-office@umd.edu",
+        "url": "https://our.umd.edu/spire"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "contact",
+      "statement": "OUR holds office hours where students can talk through finding a mentor.",
+      "quote": {
+        "text": "OUR does not match students interested in the program with mentors, but you are welcome to come by our office hours to discuss strategies for getting connected to mentors.",
+        "url": "https://our.umd.edu/spire"
+      },
+      "hidden_in": "fund_page"
+    }
+  ],
+  "silent": [
+    {
+      "field": "tax",
+      "checked": [
+        "https://our.umd.edu/spire",
+        "https://our.umd.edu/faqs",
+        "https://drive.google.com/uc?export=download&id=12L4EAcXQUt1lSx0YJMDQu3cs1xVPc2kj",
+        "https://our.umd.edu/post/upcoming-spire-pre-proposal-deadline"
+      ]
+    },
+    {
+      "field": "how_money_arrives",
+      "checked": [
+        "https://our.umd.edu/spire",
+        "https://our.umd.edu/faqs",
+        "https://drive.google.com/uc?export=download&id=12L4EAcXQUt1lSx0YJMDQu3cs1xVPc2kj",
+        "https://our.umd.edu/post/upcoming-spire-pre-proposal-deadline"
+      ]
+    },
+    {
+      "field": "typical_award",
+      "checked": [
+        "https://our.umd.edu/spire",
+        "https://our.umd.edu/faqs"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://our.umd.edu/spire",
+      "result": "used"
+    },
+    {
+      "url": "https://our.umd.edu/faqs",
+      "result": "used: general research FAQ, nothing on SPIRE money"
+    },
+    {
+      "url": "https://drive.google.com/uc?export=download&id=12L4EAcXQUt1lSx0YJMDQu3cs1xVPc2kj",
+      "result": "used: rubric PDF"
+    },
+    {
+      "url": "https://our.umd.edu/surc",
+      "result": "read, SURC FAQ, no SPIRE money facts"
+    },
+    {
+      "url": "https://our.umd.edu/post/upcoming-spire-pre-proposal-deadline",
+      "result": "read, dated Jan 24, 2025, stale; confirms \"Program participants receive a stipend.\""
+    },
+    {
+      "url": "https://policies.umd.edu/research/university-of-maryland-intellectual-property-policy",
+      "result": "not read, general IP policy"
+    }
+  ],
+  "notes": [
+    "Dates with no day: \"Applications Open - November 2026\"; Student Pre-Proposal and Mentor Agreement \"February 2027\"; Student Proposal and Mentor Review \"March 2027\"; decisions \"April 2027\". No day-level deadline is posted on the SPIRE page for 2027. The 2025 news post gave a pre-proposal deadline of Thursday, January 30 (2025) at 11:59 pm, so 2027 deadlines are likely exact days in February.",
+    "Rubric: the page says mentors rate Project Description and Project Timeline; the rubric PDF also lists Student Initiative and Impact on Student Development rows. Points are Excellent 3, Good 2, Fair 1, Weak 0.",
+    "The award is described as a \"stipend\" in a 2025 OUR news post; no official page says how or when it is paid or whether it is taxed."
+  ],
+  "leads": [
+    {
+      "name": "Honors College SPIRE announcement",
+      "url": "https://honors.umd.edu/2026/01/apply-for-the-summer-2026-student-proposed-innovation-research-experience-spire/",
+      "why": "Summer 2026 cycle post, may state exact deadlines pattern; not read"
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+ "fund_id": "chesapeake_bay_seed_capital_fund",
+ "facts": [
+  {
+   "field": "how_to_apply",
+   "statement": "Applications go through the fund's Gust public profile, on a rolling basis.",
+   "quote": {
+    "text": "Applications are accepted on a rolling basis. Applications are submitted through Gust.",
+    "url": "https://cbscf.umd.edu/cbscf-apply"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "The Gust profile holds the actual application.",
+   "quote": {
+    "text": "The fund's application lives on its Gust public profile.",
+    "url": "https://cbscf.umd.edu/cbscf-apply"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "No deadline: applications are accepted all year.",
+   "quote": {
+    "text": "Applications are accepted on a rolling basis. Questions? cbscf@umd.edu",
+    "url": "https://cbscf.umd.edu/"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "contact",
+   "statement": "Questions go to cbscf@umd.edu.",
+   "quote": {
+    "text": "For questions, please contact cbscf@umd.edu.",
+    "url": "https://cbscf.umd.edu/cbscf-apply"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "selection",
+   "statement": "Mtech and Maryland DNR staff choose investments together.",
+   "quote": {
+    "text": "Investments are jointly selected by investment staff at the Maryland Technology Enterprise Institute (Mtech) and technical staff at the Maryland Department of Natural Resources (DNR).",
+    "url": "https://cbscf.umd.edu/"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "selection",
+   "statement": "The company must show economic benefit to Maryland, including green jobs.",
+   "quote": {
+    "text": "Economic benefit to Maryland (incl. green job creation)",
+    "url": "https://cbscf.umd.edu/"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "selection",
+   "statement": "The company needs potential to generate market returns.",
+   "quote": {
+    "text": "Potential to generate market returns",
+    "url": "https://cbscf.umd.edu/"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "selection",
+   "statement": "The company needs clear milestones it can reasonably reach, including funding.",
+   "quote": {
+    "text": "Clear milestones with reasonable chance to achieve (including funding)",
+    "url": "https://cbscf.umd.edu/"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "pays_for",
+   "statement": "The fund backs technology that improves air and water quality in the Bay watershed.",
+   "quote": {
+    "text": "The Chesapeake Bay Seed Capital Fund invests in companies with innovative solutions that can help improve air and water quality in the Chesapeake Bay watershed.",
+    "url": "https://cbscf.umd.edu/"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "pays_for",
+   "statement": "Qualifying work includes cutting greenhouse gas emissions from energy, transportation and agriculture, not only water cleanup.",
+   "quote": {
+    "text": "Mitigate climate change impacts by reducing atmospheric greenhouse gas emissions from the energy, transportation, and agricultural sectors",
+    "url": "https://cbscf.umd.edu/"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "pays_for",
+   "statement": "Technology that provides climate adaptation or resilience benefits also qualifies.",
+   "quote": {
+    "text": "Provide climate adaptation or resilience benefits",
+    "url": "https://cbscf.umd.edu/"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "pays_for",
+   "statement": "Interest areas include batteries, agritech, aquatech, renewables, EVs, stormwater, air emissions and natural filters, but the list is not exhaustive.",
+   "quote": {
+    "text": "Please note that this list is not all-inclusive. If you think that your company might fit the criteria for the fund, please apply.",
+    "url": "https://cbscf.umd.edu/"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "amount",
+   "statement": "Money comes as preferred equity, convertible debt or SAFE notes.",
+   "quote": {
+    "text": "Investment Type Preferred equity Convertible debt SAFE notes",
+    "url": "https://cbscf.umd.edu/"
+   },
+   "hidden_in": "fund_page"
+  }
+ ],
+ "silent": [
+  {
+   "field": "how_money_arrives",
+   "checked": [
+    "https://cbscf.umd.edu/",
+    "https://cbscf.umd.edu/cbscf-apply",
+    "https://cbscf.umd.edu/cbscf-impact"
+   ]
+  },
+  {
+   "field": "tax",
+   "checked": [
+    "https://cbscf.umd.edu/",
+    "https://cbscf.umd.edu/cbscf-apply"
+   ]
+  },
+  {
+   "field": "lead_time",
+   "checked": [
+    "https://cbscf.umd.edu/",
+    "https://cbscf.umd.edu/cbscf-apply"
+   ]
+  },
+  {
+   "field": "obligations",
+   "checked": [
+    "https://cbscf.umd.edu/",
+    "https://cbscf.umd.edu/cbscf-apply"
+   ]
+  },
+  {
+   "field": "typical_award",
+   "checked": [
+    "https://cbscf.umd.edu/",
+    "https://cbscf.umd.edu/cbscf-impact"
+   ]
+  },
+  {
+   "field": "wont_pay_for",
+   "checked": [
+    "https://cbscf.umd.edu/",
+    "https://cbscf.umd.edu/cbscf-apply"
+   ]
+  },
+  {
+   "field": "dates",
+   "checked": [
+    "https://cbscf.umd.edu/",
+    "https://cbscf.umd.edu/cbscf-apply"
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://cbscf.umd.edu/",
+   "result": "used"
+  },
+  {
+   "url": "https://cbscf.umd.edu/cbscf-apply",
+   "result": "used"
+  },
+  {
+   "url": "https://cbscf.umd.edu/cbscf-impact",
+   "result": "read, impact numbers and portfolio only"
+  },
+  {
+   "url": "https://gust.com/",
+   "result": "not opened: the Gust application needs an account (exact profile URL not exposed in the page text)"
+  }
+ ],
+ "notes": [
+  "The page shows 'Initial Investment Up to $150,000' and 'All-in with Follow-on Up to $300,000', both already recorded.",
+  "The fund's own headline uses a six-item criteria list; Tapped had three of them. The other three are in facts."
+ ],
+ "leads": [
+  {
+   "name": "Mtech Ventures",
+   "url": "https://cbscf.umd.edu/cbscf-impact",
+   "why": "The impact page tags portfolio companies with programs 'CBSCF, Mtech Ventures, MIPS', suggesting a related Mtech investment program not described here."
+  }
+ ]
+}

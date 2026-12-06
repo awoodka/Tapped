@@ -1,0 +1,124 @@
+{
+  "facts": [
+    {
+      "field": "how_money_arrives",
+      "statement": "The grant is paid by Venmo.",
+      "quote": {
+        "text": "It’s a Venmo payment.",
+        "url": "https://1517fund.com/medici"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "selection",
+      "statement": "A 1517 team member reviews each submission and replies within two weeks.",
+      "quote": {
+        "text": "a team member will review your submission and be in touch within two weeks.",
+        "url": "https://1517fund.com/medici"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "Email any 1517 partner a five-minute Loom video covering who you are, why you want to work on the project, and how a grant would help.",
+      "quote": {
+        "text": "We’d love to know who you are (how you got interested in your topic area, unique hobbies); why you want to eat, drink, and breathe your project; and how a grant would help further your future.",
+        "url": "https://1517fund.com/medici"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "pays_for",
+      "statement": "You can spend it as you see fit, but 1517 hopes it goes toward moving the project forward.",
+      "quote": {
+        "text": "We trust you to spend this money as you see fit, but of course these monies are best spent on moving your project forward and we greatly appreciate makers maximizing on the opportunity by being creatively scrappy.",
+        "url": "https://1517fund.com/medici"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "who_can_apply",
+      "statement": "The contact form asks whether you have no undergraduate degree, are in high school or undergrad, or are a deep tech scientist, so all three groups are reviewed.",
+      "quote": {
+        "text": "I DO NOT have an undergraduate degree I am CURRENTLY in High School or Undergrad studies I am a deep tech scientist",
+        "url": "https://1517fund.com/medici"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "obligations",
+      "statement": "The grant is not an award for past work. It is a stipend for future potential, with no reporting or ownership stated.",
+      "quote": {
+        "text": "This isn’t money for what you’ve done, it’s not an award, it’s a stipend towards your future potential.",
+        "url": "https://1517fund.com/medici"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "obligations",
+      "statement": "1517 offers mentors, teammates, other funding sources and a peer community, and may invest more if the project becomes a startup, but a startup is not required.",
+      "quote": {
+        "text": "Projects do not have to be a startup, but should it turn into one, 1517 can invest with further capital and venture scalable thinking.",
+        "url": "https://1517fund.com/medici"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "contact",
+      "statement": "Write to info@1517fund.com, or to any partner at firstname@1517fund.com.",
+      "quote": {
+        "text": "If you continue to receive this error, please email info@1517fund.com",
+        "url": "https://1517fund.com/medici"
+      },
+      "hidden_in": "fund_page"
+    }
+  ],
+  "silent": [
+    {
+      "field": "dates",
+      "checked": [
+        "https://1517fund.com/medici"
+      ]
+    },
+    {
+      "field": "lead_time",
+      "checked": [
+        "https://1517fund.com/medici"
+      ]
+    },
+    {
+      "field": "tax",
+      "checked": [
+        "https://1517fund.com/medici"
+      ]
+    },
+    {
+      "field": "typical_award",
+      "checked": [
+        "https://1517fund.com/medici"
+      ]
+    },
+    {
+      "field": "wont_pay_for",
+      "checked": [
+        "https://1517fund.com/medici"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://1517fund.com/medici",
+      "result": "used"
+    },
+    {
+      "url": "https://1517fund.com/",
+      "result": "read, nothing about the grant beyond the nav"
+    }
+  ],
+  "notes": [
+    "No deadline, application window or maximum award is stated. The page says 'minimum $1K'.",
+    "Tax treatment is not stated."
+  ],
+  "leads": [],
+  "fund_id": "medici_project"
+}

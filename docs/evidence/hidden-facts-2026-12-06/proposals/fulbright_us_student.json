@@ -1,0 +1,486 @@
+{
+ "fund_id": "fulbright_us_student",
+ "facts": [
+  {
+   "field": "who_can_apply",
+   "statement": "Only U.S. citizens or nationals can apply; permanent residents are not eligible, so international students and green card holders cannot.",
+   "quote": {
+    "text": "Applicants must be citizens or nationals of the United States of America at the time of the application deadline. Permanent residents are not eligible.",
+    "url": "https://us.fulbrightonline.org/about/eligibility"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "You need a bachelor's degree conferred before the grant starts; seniors can apply if they will graduate by then.",
+   "quote": {
+    "text": "Applicants must have a conferred bachelor's degree or equivalent before the start of the grant period.",
+    "url": "https://us.fulbrightonline.org/about/eligibility"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "Anyone who holds or will hold a Ph.D. by the national deadline cannot apply.",
+   "quote": {
+    "text": "Applicants who currently hold or will hold a doctoral degree (Ph.D.) by the national application deadline.",
+    "url": "https://us.fulbrightonline.org/about/eligibility"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "You are ineligible if you lived abroad five or more of the last six years; nine months in a calendar year counts as a year abroad.",
+   "quote": {
+    "text": "Anyone who has resided abroad for five or more years in the six-year period preceding the national application deadline.",
+    "url": "https://us.fulbrightonline.org/about/eligibility"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "Fulbright will not fund enrollment in a medical degree program abroad.",
+   "quote": {
+    "text": "Applicants seeking enrollment in a medical degree program abroad.",
+    "url": "https://us.fulbrightonline.org/about/eligibility"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "Past Fulbright grantees from the last four cycles can apply but are at a competitive disadvantage.",
+   "quote": {
+    "text": "For the 2027-2028 competition, 2026-2027, 2025-2026, and 2024-2025 participants will be at a competitive disadvantage, but are still eligible to apply, provided they continue to meet all other eligibility requirements of the program and their chosen award.",
+    "url": "https://us.fulbrightonline.org/about/eligibility"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "You may apply for only one Fulbright U.S. Student grant per cycle.",
+   "quote": {
+    "text": "Candidates may not apply for more than one Fulbright U.S. Student grant in each competition cycle.",
+    "url": "https://us.fulbrightonline.org/about/eligibility"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "ETA applicants can apply to only one country.",
+   "quote": {
+    "text": "Applicants for ETA Programs can apply to only one country.",
+    "url": "https://us.fulbrightonline.org/applicants/types-of-awards/english-teaching-assistant-awards"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "Currently enrolled students are strongly encouraged to apply through their school.",
+   "quote": {
+    "text": "If you are currently enrolled in an undergraduate or graduate program at a U.S. college or university, you are strongly encouraged to apply through that institution.",
+    "url": "https://us.fulbrightonline.org/applicants/getting-started"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "Alumni can apply through their last U.S. school only if that school accepts alumni applicants; otherwise they apply At-Large.",
+   "quote": {
+    "text": "If you are not currently enrolled, you may apply through your most recent U.S.-based institution that has a Fulbright Program Adviser (FPA), provided that the institution is willing and able to accommodate alumni applications.",
+    "url": "https://us.fulbrightonline.org/applicants/getting-started"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "State Department and USAID employees, paid or unpaid, are not eligible.",
+   "quote": {
+    "text": "Employees of the U.S. Department of State or the U.S. Agency for International Development.",
+    "url": "https://us.fulbrightonline.org/about/eligibility"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "Applicants must be in good health and grantees must submit a physician's medical certificate.",
+   "quote": {
+    "text": "IMPORTANT: Applicants should be in good health. Grantees will be required to submit a satisfactory Medical Certificate of Health from a physician.",
+    "url": "https://scholarships.umd.edu/fulbright-us-student-program"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "lead_time",
+   "statement": "The campus deadline is typically 4 to 6 weeks before the national October deadline.",
+   "quote": {
+    "text": "The Fulbright Program Adviser (FPA) will set a campus application deadline for the institution’s students, which is typically 4-6 weeks earlier than the final October deadline.",
+    "url": "https://us.fulbrightonline.org/applicants/getting-started"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "After you finish, UMD's adviser schedules a campus interview, and you can revise before the national deadline.",
+   "quote": {
+    "text": "Once your application has been completed and marked ready for institutional review, the Fulbright Program Adviser will schedule a campus interview for you.",
+    "url": "https://us.fulbrightonline.org/applicants/getting-started"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "You must submit your own application before the national deadline; the adviser cannot do it, and submissions are final.",
+   "quote": {
+    "text": "You are responsible for submitting your own application before the National Deadline; your Fulbright Program Adviser cannot do this on your behalf.",
+    "url": "https://us.fulbrightonline.org/applicants/getting-started"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "Applications cannot be unsubmitted.",
+   "quote": {
+    "text": "Application submissions are final. Applications cannot be unsubmitted for any reason.",
+    "url": "https://us.fulbrightonline.org/applicants/getting-started"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "The Statement of Grant Purpose for study/research is capped at 6,000 characters.",
+   "quote": {
+    "text": "The Statement of Grant Purpose is limited to 6,000 characters in length including spaces and punctuation.",
+    "url": "https://us.fulbrightonline.org/applicants/application-components/academic"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "The ETA Statement of Grant Purpose is capped at 3,000 characters, and there are three short answers.",
+   "quote": {
+    "text": "The Statement of Grant Purpose is limited to 3,000 characters in length including spaces and punctuation.",
+    "url": "https://us.fulbrightonline.org/applicants/application-components/eta"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "Study/research applicants need a host-country affiliation; some awards require a signed affiliation letter at the deadline and late letters are not accepted.",
+   "quote": {
+    "text": "Failure to submit a letter of affiliation for an award which requires one at the national deadline may result in an application being deemed ineligible. Late affiliation letters are not accepted.",
+    "url": "https://us.fulbrightonline.org/applicants/application-components/academic"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "If an award requires a language, you must register a language evaluator and the system will not let you submit without it.",
+   "quote": {
+    "text": "The application system will not allow the submission of an application if a required Foreign Language Evaluation form is not registered.",
+    "url": "https://us.fulbrightonline.org/applicants/application-components/eta"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "Including a link or URL in your statement can make your application ineligible.",
+   "quote": {
+    "text": "Do not include links to websites or external files/materials. Adding any URLs to external websites may result in your application being deemed ineligible for consideration.",
+    "url": "https://us.fulbrightonline.org/applicants/application-components/eta"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "pays_for",
+   "statement": "Every grant includes health benefits, a 24/7 support line, 12 months of federal hiring eligibility and a cost-of-living stipend.",
+   "quote": {
+    "text": "Accident & Sickness Health Benefits 24/7 support line for urgent and non-urgent situations 12 months of non-competitive eligibility (NCE) hiring status within the federal government",
+    "url": "https://us.fulbrightonline.org/about/award-benefits"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "pays_for",
+   "statement": "The stipend is based on host-country living costs and can cover room, board and incidentals.",
+   "quote": {
+    "text": "A stipend broadly based on the cost of living in the host country. These funds may be used by the grantee to cover to room, board, and incidental costs during the grant period.",
+    "url": "https://us.fulbrightonline.org/about/award-benefits"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "pays_for",
+   "statement": "Round-trip travel and orientation are listed benefits for Post countries; Commission countries differ.",
+   "quote": {
+    "text": "Additional grant benefits for Fulbright U.S. Student grants to Post countries: Round-trip transportation to the host country Pre-departure and/or in-country orientations",
+    "url": "https://us.fulbrightonline.org/about/award-benefits"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "pays_for",
+   "statement": "In Commission countries, benefits can differ a lot, so check that country's Fulbright Commission website.",
+   "quote": {
+    "text": "Please review the website of the appropriate Fulbright Commission as benefits may differ significantly.",
+    "url": "https://us.fulbrightonline.org/about/award-benefits"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "pays_for",
+   "statement": "English Teaching Assistants also get a 60-hour online TESOL course unless already certified.",
+   "quote": {
+    "text": "All English Teaching Assistants (ETAs) receive an additional grant benefit: 60-hour online TESOL Fundamentals Course",
+    "url": "https://us.fulbrightonline.org/about/award-benefits"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "wont_pay_for",
+   "statement": "Projects needing heavy research support, local travel or equipment should seek other funding too.",
+   "quote": {
+    "text": "Grantees with projects that require extensive research support, in-country travel, study materials, or equipment should explore additional funding from other sources to supplement the Fulbright funding.",
+    "url": "https://us.fulbrightonline.org/about/award-benefits"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "wont_pay_for",
+   "statement": "Benefits can be reduced if another grant covers the same thing.",
+   "quote": {
+    "text": "Fulbright grant benefits may be reduced if they are duplicated by another grant.",
+    "url": "https://us.fulbrightonline.org/about/award-benefits"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "amount",
+   "statement": "Funding depends on federal appropriations, and the State Department can change awards and allowances without notice.",
+   "quote": {
+    "text": "Funding Level: The Fulbright U.S. Student Program grant numbers are subject to the availability of federally-appropriated funds. The U.S. Department of State reserves the right to alter, without notice, participating countries, numbers of awards, terms of agreement, and allowances.",
+    "url": "https://us.fulbrightonline.org/about/award-benefits"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "tax",
+   "statement": "Fulbright grants are taxable but no 1099 or W-2 is issued and nothing is withheld, so you must track and report them yourself.",
+   "quote": {
+    "text": "Fulbright grants are subject to U.S. income taxes. However, neither the Institute of International Education, Fulbright Commissions, nor the Department of State are required to issue a 1099 or W2, nor to withhold taxes from grant payments.",
+    "url": "https://us.fulbrightonline.org/current-fulbrighters/tax-information"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "selection",
+   "statement": "Reviewers screen on project quality and feasibility, your qualifications and your contribution to the Fulbright mission.",
+   "quote": {
+    "text": "Quality and feasibility of the proposal as described in the Statement of Grant Purpose.",
+    "url": "https://us.fulbrightonline.org/about/competition-selection"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "selection",
+   "statement": "Fulbright gives no reasons for non-selection.",
+   "quote": {
+    "text": "It is the policy of the Fulbright Foreign Scholarship Board that reasons for non-recommendation and non-selection of applications are not given.",
+    "url": "https://us.fulbrightonline.org/about/competition-selection"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "selection",
+   "statement": "Being recommended is not a guarantee; not every recommended applicant gets a grant.",
+   "quote": {
+    "text": "Not all applications that were recommended in the National Screening Committee process will be selected for grants.",
+    "url": "https://us.fulbrightonline.org/about/competition-selection"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "selection",
+   "statement": "U.S. military veterans get a preference when qualifications are similar.",
+   "quote": {
+    "text": "Candidates who have served in the Armed Forces of the United States will be given preference, provided their qualifications are approximately equivalent to those of other candidates.",
+    "url": "https://us.fulbrightonline.org/about/eligibility"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "selection",
+   "statement": "Applicants whose college education was mainly at U.S. schools are preferred.",
+   "quote": {
+    "text": "Preference will be given to applicants whose higher education was undertaken primarily at educational institutions in the United States.",
+    "url": "https://us.fulbrightonline.org/about/eligibility"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "selection",
+   "statement": "Candidates who lived or studied in the host country for over six months (not counting undergrad study abroad) are less preferred.",
+   "quote": {
+    "text": "Candidates who have not resided or studied in the country to which they are applying for more than six months (not counting undergraduate study abroad) are preferred.",
+    "url": "https://us.fulbrightonline.org/about/eligibility"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "selection",
+   "statement": "For teaching grants, prior tutoring, coaching, teaching or camp counseling experience is very helpful.",
+   "quote": {
+    "text": "For teaching grants, evidence of prior experience in tutoring, team-leading, coaching, teaching, camp counseling or other similar activities is very helpful.",
+    "url": "https://scholarships.umd.edu/fulbright-us-student-program"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "A finalist offer depends on funding, placement, host-country research clearance, medical clearance, a visa and all grant paperwork.",
+   "quote": {
+    "text": "Principal/Finalist: A candidate who has been offered a Fulbright U.S. Student award, contingent upon several factors. Among these are availability of funding, a suitable placement at an institution in your host country, official research clearance from the host country (where applicable), satisfactory medical clearance, a visa (if required), and submission of all required grant documents.",
+    "url": "https://us.fulbrightonline.org/about/competition-selection"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "obligations",
+   "statement": "ETAs must finish the TESOL course before orientation.",
+   "quote": {
+    "text": "This course must be completed prior to the pre-departure orientation in the United States for participants in Post countries or the in-country arrival orientation for participants in Commission countries.",
+    "url": "https://us.fulbrightonline.org/about/award-benefits"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "obligations",
+   "statement": "Grants must start by June 1, 2028 for the 2027-2028 cycle.",
+   "quote": {
+    "text": "For the 2027-2028 academic year, grants must begin no later than June 1, 2028.",
+    "url": "https://us.fulbrightonline.org/about/competition-selection"
+   },
+   "hidden_in": "other_site",
+   "date": "2028-06-01",
+   "date_kind": "program_start"
+  },
+  {
+   "field": "dates",
+   "statement": "The 2027-2028 national application closed October 6, 2026 (campus deadlines came earlier).",
+   "quote": {
+    "text": "2027–2028 Award Cycle Application: Closed October 6, 2026",
+    "url": "https://us.fulbrightonline.org/"
+   },
+   "hidden_in": "other_site",
+   "date": "2026-10-06",
+   "date_kind": "deadline"
+  },
+  {
+   "field": "dates",
+   "statement": "Semi-finalists hear by the end of January 2027.",
+   "quote": {
+    "text": "Semi-Finalist Notification: By end of January 2027",
+    "url": "https://us.fulbrightonline.org/"
+   },
+   "hidden_in": "other_site",
+   "date": "2027-01-31",
+   "date_kind": "decision"
+  },
+  {
+   "field": "contact",
+   "statement": "Eligibility questions go to the national program office at IIE.",
+   "quote": {
+    "text": "For any eligibility questions or concerns not answered in the sections below, please reach out to fbstudent@iie.org for guidance.",
+    "url": "https://us.fulbrightonline.org/about/eligibility"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "how_money_arrives",
+   "statement": "Taxes are due on amounts issued in each calendar year, January 1 to December 31.",
+   "quote": {
+    "text": "Remember, you only need to declare the amount issued during the calendar year, January 1 to December 31.",
+    "url": "https://us.fulbrightonline.org/current-fulbrighters/tax-information"
+   },
+   "hidden_in": "other_site"
+  }
+ ],
+ "silent": [
+  {
+   "field": "typical_award",
+   "checked": [
+    "https://scholarships.umd.edu/fulbright-us-student-program",
+    "https://us.fulbrightonline.org/about/award-benefits",
+    "https://us.fulbrightonline.org/applicants/types-of-awards/study-research"
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://scholarships.umd.edu/fulbright-us-student-program",
+   "result": "used"
+  },
+  {
+   "url": "https://us.fulbrightonline.org/",
+   "result": "used"
+  },
+  {
+   "url": "https://us.fulbrightonline.org/about/eligibility",
+   "result": "used"
+  },
+  {
+   "url": "https://us.fulbrightonline.org/about/competition-selection",
+   "result": "used"
+  },
+  {
+   "url": "https://us.fulbrightonline.org/about/award-benefits",
+   "result": "used"
+  },
+  {
+   "url": "https://us.fulbrightonline.org/applicants/getting-started",
+   "result": "used"
+  },
+  {
+   "url": "https://us.fulbrightonline.org/applicants/application-components/academic",
+   "result": "used"
+  },
+  {
+   "url": "https://us.fulbrightonline.org/applicants/application-components/eta",
+   "result": "used"
+  },
+  {
+   "url": "https://us.fulbrightonline.org/current-fulbrighters/tax-information",
+   "result": "used"
+  },
+  {
+   "url": "https://us.fulbrightonline.org/applicants/types-of-awards/study-research",
+   "result": "read; per-country award terms not mined"
+  },
+  {
+   "url": "https://us.fulbrightonline.org/applicants/types-of-awards/english-teaching-assistant-awards",
+   "result": "read; per-country tables not mined"
+  },
+  {
+   "url": "https://apply.iie.org/fulbrightusstudent",
+   "result": "not opened: application portal needs sign-in"
+  }
+ ],
+ "notes": [
+  "UMD campus deadline is 'September 1' on the UMD page with no year (and no month-year anywhere else on NSO pages). The Fulbright national site says the FPA sets the campus deadline 4-6 weeks before the national October deadline, and the 2027-2028 national deadline was October 6, 2026, so UMD's September 1 fits the 2026 cycle. No dated 2027 UMD campus deadline for the 2028-2029 cycle is posted.",
+  "National site: '2028–2029 Award Cycle Application: Launching Spring 2027'. No dates yet.",
+  "Selection timeline lines have months but no year: 'October: ... technical review', 'November - December: ... National Screening Committee', 'End of January: ... initial notification', 'January - April: ... host country review', 'March - June: ... final selections released on a rolling basis'.",
+  "Per-country award descriptions (about 140 countries) hold the real award terms, language requirements and country-specific rules. They were not mined here.",
+  "All five Fulbright national pages carry the banner 'The application for the 2027-2028 Competition is now closed.'"
+ ],
+ "leads": [
+  {
+   "name": "Fulbright-Fogarty Fellowships in Public Health",
+   "url": "https://us.fulbrightonline.org/applicants/types-of-awards/fulbright-fogarty-fellowships-in-public-health",
+   "why": "A Fulbright award type listed on the national site; not checked for UMD relevance."
+  },
+  {
+   "name": "Fulbright-National Geographic Award Program",
+   "url": "https://us.fulbrightonline.org/applicants/types-of-awards/fulbright-national-geographic-award-program",
+   "why": "A separate Fulbright award type listed in the navigation."
+  }
+ ]
+}

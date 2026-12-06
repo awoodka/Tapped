@@ -1,0 +1,293 @@
+{
+  "fund_id": "aspire",
+  "facts": [
+    {
+      "field": "who_can_apply",
+      "statement": "You apply once per term, even if you are continuing a project.",
+      "quote": {
+        "text": "One application per student per term",
+        "url": "https://aspire.umd.edu/"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "who_can_apply",
+      "statement": "One earlier ASPIRE award is fine, but two earlier awards make you ineligible.",
+      "quote": {
+        "text": "(One prior award is OK; students with two prior awards are ineligible for a third.)",
+        "url": "https://cdn.prod.website-files.com/6aa3a09a3ce07e483fc435d2/6abd28402dbfdf50bcbb5537_StudentAppForm%2009232026.pdf"
+      },
+      "hidden_in": "pdf",
+      "source_dated": "Revised September 23, 2026"
+    },
+    {
+      "field": "who_can_apply",
+      "statement": "The mentor must be Clark School engineering faculty or staff, and you may email any of them directly.",
+      "quote": {
+        "text": "Have, or will find, a project mentor who is Clark School engineering faculty or staff",
+        "url": "https://aspire.umd.edu/"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "wont_pay_for",
+      "statement": "You cannot hold ASPIRE and an REU in the same summer.",
+      "quote": {
+        "text": "No. Summer scholars may not have a major simultaneous time commitment to another program.",
+        "url": "https://aspire.umd.edu/"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "You send three files by email: the student form, the mentor project form and your resume.",
+      "quote": {
+        "text": "What to send: 3 files",
+        "url": "https://aspire.umd.edu/"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "Name each file with your last name first, such as Smith-Application.pdf, Smith-ProjectDescription.pdf and Smith-Resume.pdf.",
+      "quote": {
+        "text": "Name your files with your last name first",
+        "url": "https://aspire.umd.edu/"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "Include honors, awards and publications on your resume.",
+      "quote": {
+        "text": "Include honors, awards, and publications.",
+        "url": "https://aspire.umd.edu/"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "The student form needs a typed sheet on how the project fits your educational goals and its possible industry impact, and a signature.",
+      "quote": {
+        "text": "Student: Please attach a sheet describing the relevance of this project to your educational objectives and your view of the potential industry impact of the project.",
+        "url": "https://cdn.prod.website-files.com/6aa3a09a3ce07e483fc435d2/6abd28402dbfdf50bcbb5537_StudentAppForm%2009232026.pdf"
+      },
+      "hidden_in": "pdf",
+      "source_dated": "Revised September 23, 2026"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "The student form asks for your UID, credits, GPA and whether you are a foreign national.",
+      "quote": {
+        "text": "Are You a Foreign National? (Yes or No): ___________________",
+        "url": "https://cdn.prod.website-files.com/6aa3a09a3ce07e483fc435d2/6abd28402dbfdf50bcbb5537_StudentAppForm%2009232026.pdf"
+      },
+      "hidden_in": "pdf",
+      "source_dated": "Revised September 23, 2026"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "The mentor fills out the Project Description Form and it must be typed.",
+      "quote": {
+        "text": "To be filled out by engineering faculty or staff mentor. Must be Typed. Attachments allowed.",
+        "url": "https://cdn.prod.website-files.com/6aa3a09a3ce07e483fc435d2/6abd2840c9883dfaa2282640_Mentor%20APIRE%20Form_2026.pdf"
+      },
+      "hidden_in": "pdf",
+      "source_dated": "Rev: 07/2026"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "The mentor form needs a department business director signature and the account to charge the match.",
+      "quote": {
+        "text": "Mentor’s Dept. Business Director Name: _____________________________________",
+        "url": "https://cdn.prod.website-files.com/6aa3a09a3ce07e483fc435d2/6abd2840c9883dfaa2282640_Mentor%20APIRE%20Form_2026.pdf"
+      },
+      "hidden_in": "pdf",
+      "source_dated": "Rev: 07/2026"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "Email the forms and resume to Joseph Naft at jnaft@umd.edu.",
+      "quote": {
+        "text": "Submit this Application along with Student Resume and Project Description Form by email to: Joseph Naft, jnaft@umd.edu",
+        "url": "https://cdn.prod.website-files.com/6aa3a09a3ce07e483fc435d2/6abd28402dbfdf50bcbb5537_StudentAppForm%2009232026.pdf"
+      },
+      "hidden_in": "pdf",
+      "source_dated": "Revised September 23, 2026"
+    },
+    {
+      "field": "selection",
+      "statement": "Applications are judged on the project value to you, your qualifications, any related earlier ASPIRE project and the mentor match.",
+      "quote": {
+        "text": "The project's educational value to the student ✓ The student's qualifications ✓ Benefits of a related ASPIRE project, if applicable ✓ The amount of matching funds offered",
+        "url": "https://aspire.umd.edu/"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "selection",
+      "statement": "Matching funds beyond the minimum make an application stronger.",
+      "quote": {
+        "text": "Matching funds beyond the minimum strengthen the application in evaluation.",
+        "url": "https://aspire.umd.edu/"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "selection",
+      "statement": "When the budget covers every application by the deadline, a GPA under 3.0 may be accepted.",
+      "quote": {
+        "text": "Possibly. In terms where the budget is sufficient to fund all applications received by the deadline, a lower GPA may be accepted.",
+        "url": "https://aspire.umd.edu/"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "obligations",
+      "statement": "Mentors are required to put in matching funds, paid to the Idea Factory.",
+      "quote": {
+        "text": "Mentors are required to provide matching funds, transferred to the Idea Factory, which pay part of the scholarship cost and increase the number of awards the program can make:",
+        "url": "https://aspire.umd.edu/"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "obligations",
+      "statement": "The match is a minimum of $300 for fall or spring or $1,000 for a summer.",
+      "quote": {
+        "text": "(minimum required match is $300 for Fall or Spring, or $1,000 for a summer)",
+        "url": "https://cdn.prod.website-files.com/6aa3a09a3ce07e483fc435d2/6abd2840c9883dfaa2282640_Mentor%20APIRE%20Form_2026.pdf"
+      },
+      "hidden_in": "pdf",
+      "source_dated": "Rev: 07/2026"
+    },
+    {
+      "field": "obligations",
+      "statement": "You submit a mentor-approved project report at the end of each term.",
+      "quote": {
+        "text": "At the end of each term, scholars submit a mentor-approved project report, and are encouraged to present a poster at the campus Undergraduate Research Day each April.",
+        "url": "https://aspire.umd.edu/"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "obligations",
+      "statement": "The project report is due the last day of classes (or the end of summer term).",
+      "quote": {
+        "text": "Submit a narrative-approved project report by the last day of classes (or the end of the summer term).",
+        "url": "https://aspire.umd.edu/"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "obligations",
+      "statement": "Scholars who have not graduated are encouraged to present a poster at Undergraduate Research Day in April.",
+      "quote": {
+        "text": "Present a poster at Undergraduate Research Day in April. Encouraged for all scholars who haven't graduated by then.",
+        "url": "https://aspire.umd.edu/"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "obligations",
+      "statement": "Summer scholars must confirm they have no major conflicting obligations before applying.",
+      "quote": {
+        "text": "Summer commitments: Because summer awards require a substantial time commitment, students must confirm they have no major conflicting obligations before applying.",
+        "url": "https://aspire.umd.edu/"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "how_money_arrives",
+      "statement": "The money is paid to your university student account through the financial aid office.",
+      "quote": {
+        "text": "Funds are credited to your university student account through the financial aid office.",
+        "url": "https://aspire.umd.edu/"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "how_money_arrives",
+      "statement": "ASPIRE awards are processed through the Office of Student Financial Aid.",
+      "quote": {
+        "text": "Financial aid: ASPIRE awards are processed through the Office of Student Financial Aid.",
+        "url": "https://aspire.umd.edu/"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "how_money_arrives",
+      "statement": "Continuing a project means a new application each term, so projects are not renewed automatically.",
+      "quote": {
+        "text": "Want to continue the project next term? Submit a new application; continuing projects are not renewed automatically.",
+        "url": "https://aspire.umd.edu/"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "contact",
+      "statement": "Contact Joseph Naft at jnaft@umd.edu or (301) 405-3886 for applications, eligibility and matching-fund transfers.",
+      "quote": {
+        "text": "Joseph Naft jnaft@umd.edu (301) 405-3886 Applications, eligibility, and matching-fund transfers.",
+        "url": "https://aspire.umd.edu/"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "contact",
+      "statement": "Joseph Naft handles questions about matching fund transfers.",
+      "quote": {
+        "text": "Questions about matching fund transfers, contact Joseph Naft.",
+        "url": "https://aspire.umd.edu/"
+      },
+      "hidden_in": "fund_page"
+    }
+  ],
+  "silent": [
+    {
+      "field": "tax",
+      "checked": [
+        "https://aspire.umd.edu/",
+        "https://cdn.prod.website-files.com/6aa3a09a3ce07e483fc435d2/6abd28402dbfdf50bcbb5537_StudentAppForm%2009232026.pdf",
+        "https://cdn.prod.website-files.com/6aa3a09a3ce07e483fc435d2/6abd2840c9883dfaa2282640_Mentor%20APIRE%20Form_2026.pdf"
+      ]
+    },
+    {
+      "field": "lead_time",
+      "checked": [
+        "https://aspire.umd.edu/",
+        "https://cdn.prod.website-files.com/6aa3a09a3ce07e483fc435d2/6abd28402dbfdf50bcbb5537_StudentAppForm%2009232026.pdf",
+        "https://cdn.prod.website-files.com/6aa3a09a3ce07e483fc435d2/6abd2840c9883dfaa2282640_Mentor%20APIRE%20Form_2026.pdf"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://aspire.umd.edu/",
+      "result": "used"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6aa3a09a3ce07e483fc435d2/6abd28402dbfdf50bcbb5537_StudentAppForm%2009232026.pdf",
+      "result": "used"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6aa3a09a3ce07e483fc435d2/6abd2840c9883dfaa2282640_Mentor%20APIRE%20Form_2026.pdf",
+      "result": "used (Rev 07/2026)"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6aa3a09a3ce07e483fc435d2/6aa3a09a3ce07e483fc4365b_ProjDescForm202412.pdf",
+      "result": "read, older Rev 12/2024 version of the mentor form, same $300 and $1,000 match; superseded"
+    },
+    {
+      "url": "https://aspire.umd.edu/forms",
+      "result": "blocked: HTTP 404 (already logged)"
+    }
+  ],
+  "notes": [
+    "Deadlines table: Spring 2027 and Summer 2027 rows say \"To be confirmed\" for deadline and award announcement; only the 4:00 p.m. February 10, 2027 (Spring 2027) deadline is on the submission card, already recorded.",
+    "Page says \"Spring 2027 applications are due 2/10\"; the table calls the same row \"To be confirmed\", a small internal inconsistency on the official page.",
+    "Page says the $1,200 and $4,000 awards; no page gives odds beyond 966 awards since 1998.",
+    "The 966-awards fact is weak as typical_award; consider dropping."
+  ],
+  "leads": []
+}

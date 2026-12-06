@@ -1,0 +1,226 @@
+{
+  "fund_id": "vital_signs_mini_grants",
+  "facts": [
+    {
+      "field": "dates",
+      "statement": "The 2026-27 proposal deadline is Sunday, December 6, 2026 at 11:59 PM ET.",
+      "quote": {
+        "text": "The deadline to submit a project proposal for the 2026-2027 mini-grants is Sunday, December 6, 2026 at 11:59PM ET.",
+        "url": "https://theclarice.umd.edu/vital-signs-mini-grants/creative-arts-for-black-lives"
+      },
+      "hidden_in": "fund_page",
+      "date": "2026-12-06",
+      "date_kind": "deadline"
+    },
+    {
+      "field": "who_can_apply",
+      "statement": "You do not need to belong to a student organization, and any level of artistic experience is welcome.",
+      "quote": {
+        "text": "We encourage students of all backgrounds and levels of artistic experience to apply. Applicants do not need to be affiliated with a student organization.",
+        "url": "https://theclarice.umd.edu/vital-signs-mini-grants/creative-arts-for-black-lives"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "who_can_apply",
+      "statement": "Projects can be just an idea, in progress, or already finished, but ideas and works in progress get priority.",
+      "quote": {
+        "text": "Projects can either be in the ideation phase, already in progress or already completed. All project proposals will be reviewed. Priority will be given to projects in ideation phase or already in progress.",
+        "url": "https://theclarice.umd.edu/vital-signs-mini-grants/creative-arts-for-black-lives"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "who_can_apply",
+      "statement": "Projects must be creative or artistic, such as visual art, music, plays, dance, poetry, podcasts or film.",
+      "quote": {
+        "text": "Projects must be in development during the 2026-2027 academic year and must be creative and artistic in nature. Examples: visual art, music, plays, dance, poetry, podcasts, film, etc.",
+        "url": "https://theclarice.umd.edu/vital-signs-mini-grants/creative-arts-for-black-lives"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "pays_for",
+      "statement": "The money supports the costs of developing the project. The page does not list specific allowed costs.",
+      "quote": {
+        "text": "Mini-grant funds are intended to support costs associated with the development of these projects.",
+        "url": "https://theclarice.umd.edu/vital-signs-mini-grants/creative-arts-for-black-lives"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "wont_pay_for",
+      "statement": "You must handle presenting the project yourself: buying supplies or equipment, booking space, building websites and marketing. The grant does not arrange these.",
+      "quote": {
+        "text": "Grant recipients are responsible for all logistics associated with the presentation of the project (purchase of any supplies or equipment, reserving space or venues, creating websites, marketing, etc.).",
+        "url": "https://theclarice.umd.edu/vital-signs-mini-grants/creative-arts-for-black-lives"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "amount",
+      "statement": "You may be awarded less than you ask for. The application asks for the amount you request on a $500 to $1,000 scale.",
+      "quote": {
+        "text": "Please note that the grant amount awarded may not be the full amount requested.",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLSexsDawFjNtZxMhqQDqmLKBPmnQbtMSSBlj--wDgJb2BgSTRg/viewform"
+      },
+      "hidden_in": "form"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "Apply with a Google Form. It asks for your project stage, how the grant would help, the impact on campus and community, your growth as an artist, and your definition of success.",
+      "quote": {
+        "text": "How would this grant make a significant difference in your ability to complete your project?",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLSexsDawFjNtZxMhqQDqmLKBPmnQbtMSSBlj--wDgJb2BgSTRg/viewform"
+      },
+      "hidden_in": "form"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "Send a work sample if you work in a medium you know, or a 150 to 300 word written piece, a 30 to 60 second video or a mood board if you are trying something new.",
+      "quote": {
+        "text": "If you are working in a medium that you have experience with, we request that you submit work samples.",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLSexsDawFjNtZxMhqQDqmLKBPmnQbtMSSBlj--wDgJb2BgSTRg/viewform"
+      },
+      "hidden_in": "form"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "A written piece is 150 to 300 words.",
+      "quote": {
+        "text": "A 150-300 word written document to describe the concept, themes and genre/form of your project",
+        "url": "https://theclarice.umd.edu/vital-signs-mini-grants/creative-arts-for-black-lives"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "A short video is 30 to 60 seconds.",
+      "quote": {
+        "text": "30-60 second film of yourself and/or other elements representing the concept, themes and genre/form of your project",
+        "url": "https://theclarice.umd.edu/vital-signs-mini-grants/creative-arts-for-black-lives"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "selection",
+      "statement": "Reviewers come from the Clarice, MICA, Belonging and Community at UMD, the Driskell Center, AADHum and the Nyumburu Cultural Center.",
+      "quote": {
+        "text": "Projects will be reviewed by representatives from The Clarice, MICA, Belonging and Community at UMD, David C. Driskell Center, African American Digital and Experimental Humanities and Nyumburu Cultural Center.",
+        "url": "https://theclarice.umd.edu/vital-signs-mini-grants/creative-arts-for-black-lives"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "obligations",
+      "statement": "Recipients are invited to show finished work or works in progress at a showcase.",
+      "quote": {
+        "text": "Grant recipients will be invited to show their completed projects or works-in-progress in a showcase.",
+        "url": "https://theclarice.umd.edu/vital-signs-mini-grants/creative-arts-for-black-lives"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "obligations",
+      "statement": "Each recipient can be paired with a DC, Maryland or Virginia artist advisor, and you must meet at least twice or check in by email.",
+      "quote": {
+        "text": "The grant recipient and Artist Advisor will meet at least two times and/or hold check-ins via email for follow-up questions and feedback as necessary.",
+        "url": "https://theclarice.umd.edu/vital-signs-mini-grants/creative-arts-for-black-lives"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "obligations",
+      "statement": "Projects do not need to be finished by the end of the academic year.",
+      "quote": {
+        "text": "projects are not required to be completed by the end of the academic year.",
+        "url": "https://theclarice.umd.edu/vital-signs-mini-grants/creative-arts-for-black-lives"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "contact",
+      "statement": "Questions go to vitalsigns-theclarice@umd.edu.",
+      "quote": {
+        "text": "For questions about Vital Signs: Creative Arts for Black Lives mini-grants, please contact vitalsigns-theclarice@umd.edu for more information.",
+        "url": "https://theclarice.umd.edu/vital-signs-mini-grants/creative-arts-for-black-lives"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "contact",
+      "statement": "The application form lists a second address, tylerc@umd.edu, for emailing supplemental materials.",
+      "quote": {
+        "text": "Please email your supplemental materials to tylerc@umd.edu",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLSexsDawFjNtZxMhqQDqmLKBPmnQbtMSSBlj--wDgJb2BgSTRg/viewform"
+      },
+      "hidden_in": "form"
+    }
+  ],
+  "silent": [
+    {
+      "field": "how_money_arrives",
+      "checked": [
+        "https://theclarice.umd.edu/vital-signs-mini-grants/creative-arts-for-black-lives",
+        "https://docs.google.com/forms/d/e/1FAIpQLSexsDawFjNtZxMhqQDqmLKBPmnQbtMSSBlj--wDgJb2BgSTRg/viewform",
+        "https://theclarice.umd.edu/vital-signs-mini-grants"
+      ]
+    },
+    {
+      "field": "tax",
+      "checked": [
+        "https://theclarice.umd.edu/vital-signs-mini-grants/creative-arts-for-black-lives",
+        "https://docs.google.com/forms/d/e/1FAIpQLSexsDawFjNtZxMhqQDqmLKBPmnQbtMSSBlj--wDgJb2BgSTRg/viewform",
+        "https://theclarice.umd.edu/terms-and-conditions"
+      ]
+    },
+    {
+      "field": "typical_award",
+      "checked": [
+        "https://theclarice.umd.edu/vital-signs-mini-grants/creative-arts-for-black-lives",
+        "https://docs.google.com/forms/d/e/1FAIpQLSexsDawFjNtZxMhqQDqmLKBPmnQbtMSSBlj--wDgJb2BgSTRg/viewform"
+      ]
+    },
+    {
+      "field": "lead_time",
+      "checked": [
+        "https://theclarice.umd.edu/vital-signs-mini-grants/creative-arts-for-black-lives",
+        "https://docs.google.com/forms/d/e/1FAIpQLSexsDawFjNtZxMhqQDqmLKBPmnQbtMSSBlj--wDgJb2BgSTRg/viewform"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://theclarice.umd.edu/vital-signs-mini-grants/creative-arts-for-black-lives",
+      "result": "used"
+    },
+    {
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSexsDawFjNtZxMhqQDqmLKBPmnQbtMSSBlj--wDgJb2BgSTRg/viewform",
+      "result": "used (form header and questions readable without sign-in)"
+    },
+    {
+      "url": "https://theclarice.umd.edu/vital-signs-mini-grants",
+      "result": "used; shows 2025-26 text and the Anti-Gun Violence sister program"
+    },
+    {
+      "url": "https://docs.google.com/document/d/1ozWk33VoawoiKgRJeDifinMHNyt8B33KbagZknv85VM/edit?usp=sharing",
+      "result": "linked from form; not read (same content as the fund page's media section)"
+    },
+    {
+      "url": "https://theclarice.umd.edu/terms-and-conditions",
+      "result": "not read: site-wide terms"
+    }
+  ],
+  "notes": [
+    "The deadline is Dec 6, 2026, the same day this sweep ran, and may already be closing.",
+    "The fund page says only five grants are made; this is already recorded.",
+    "The parent Vital Signs page still shows 2025-26 wording, so a program page for the next season may appear around fall 2027."
+  ],
+  "leads": [
+    {
+      "name": "Vital Signs Anti-Gun Violence Mini-Grants",
+      "url": "https://theclarice.umd.edu/vital-signs-mini-grants",
+      "why": "Sister Clarice program funding creative works on gun violence prevention; Tapped may not list it."
+    }
+  ]
+}

@@ -1,0 +1,390 @@
+{
+ "fund_id": "umd_sustainability_fund",
+ "facts": [
+  {
+   "field": "amount",
+   "statement": "A Sustainability Fund award runs from $2,001 up to $600,000.",
+   "quote": {
+    "text": "$2,001 - $600,000 per award",
+    "url": "https://sustainability.umd.edu/about/grants"
+   },
+   "hidden_in": "fund_page",
+   "conflicts_with": "Minimum Request - The proposer requests no less than $2,000"
+  },
+  {
+   "field": "amount",
+   "statement": "About $680,000 is available in the Fund this fiscal year.",
+   "quote": {
+    "text": "Approximately $680,000 is available this fiscal year in the Sustainability Fund, so consider any ideas or initiatives you'd like to propose.",
+    "url": "https://sustainability.umd.edu/grants"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "typical_award",
+   "statement": "A 2025-26 golf course rain garden restoration with student scholars got $5,549.46 for one year, the smallest of that year's awards.",
+   "quote": {
+    "text": "ETE Scholars & UMD Golf Course- $5,549.46 (1 year)",
+    "url": "https://sustainability.umd.edu/sustainability-fund/grant-recipients"
+   },
+   "hidden_in": "other_page",
+   "source_dated": "2025-2026 Grant Recipients"
+  },
+  {
+   "field": "typical_award",
+   "statement": "A 2025-26 herb garden bed at STAMP got $8,000 for one year.",
+   "quote": {
+    "text": "STAMP Administration- $8,000.00 (1 year)",
+    "url": "https://sustainability.umd.edu/sustainability-fund/grant-recipients"
+   },
+   "hidden_in": "other_page",
+   "source_dated": "2025-2026 Grant Recipients"
+  },
+  {
+   "field": "amount",
+   "statement": "Since 2011 the Fund has paid out more than $3.5 million to over 185 projects.",
+   "quote": {
+    "text": "Over 185 projects have received more than $3.5 million in Sustainability Fund grants since 2011.",
+    "url": "https://sustainability.umd.edu/grants"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "lead_time",
+   "statement": "Email the Office of Sustainability at least four weeks before the deadline. The administrator may not be able to meet later requests.",
+   "quote": {
+    "text": "Please note that the Sustainability Fund Administrator may not be able to accommodate meeting requests made less than four weeks before the proposal deadline.",
+    "url": "https://sustainability.umd.edu/about/grants"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "selection",
+   "statement": "A student review committee reads proposals first, then the full Sustainability Council makes the final decision.",
+   "quote": {
+    "text": "Project applications are reviewed by the Sustainability Fund Review Committee of the University of Maryland Sustainability Council. The Committee submits its recommendations to the full Sustainability Council, which makes final decisions on which projects to fund.",
+    "url": "https://sustainability.umd.edu/about/grants"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "selection",
+   "statement": "Matching money from your department or others counts in your favor, as do payback period and measurable outcomes.",
+   "quote": {
+    "text": "Matching Funds - The sponsoring department or other entities beyond the Sustainability Fund offer matching financial or in-kind support for the project.",
+    "url": "https://sustainability.umd.edu/about/grants"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "selection",
+   "statement": "Projects that do not match the usual outcomes may still be considered, but contact the Fund administrator first.",
+   "quote": {
+    "text": "Sustainability Fund projects typically meet at least one of the following criteria and ideally meet multiple criteria in this section, however, projects that do not meet these criteria may be considered.",
+    "url": "https://sustainability.umd.edu/about/grants"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "pays_for",
+   "statement": "Money covers materials and skilled labor, and may cover the extra cost of a sustainable option over the conventional one.",
+   "quote": {
+    "text": "The Fund may provide money to cover the cost difference between conventional equipment and/or operations and sustainable alternatives.",
+    "url": "https://sustainability.umd.edu/about/grants"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "pays_for",
+   "statement": "Funds go to materials and skilled labor to carry out the project.",
+   "quote": {
+    "text": "The proposer requests Sustainability Fund money to cover the costs for materials and/or skilled labor to implement the project.",
+    "url": "https://sustainability.umd.edu/about/grants"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "wont_pay_for",
+   "statement": "The Fund does not pay for ongoing costs after the award ends, only one-time costs.",
+   "quote": {
+    "text": "Furthermore, Fund money should cover only one-time costs and not ongoing costs beyond the award end date.",
+    "url": "https://sustainability.umd.edu/about/grants"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "wont_pay_for",
+   "statement": "Routine maintenance, equipment replacement and code-required work are not what the Fund is for.",
+   "quote": {
+    "text": "The project is innovative and does not include routine maintenance/equipment replacement or code-compliant activities.",
+    "url": "https://sustainability.umd.edu/about/grants"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "wont_pay_for",
+   "statement": "Research that supports a dissertation is not funded.",
+   "quote": {
+    "text": "The proposed project does not support a dissertation.",
+    "url": "https://sustainability.umd.edu/about/grants"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "wont_pay_for",
+   "statement": "The 2024 application form said the Fund covers materials and skilled labor and not salaries or stipends.",
+   "quote": {
+    "text": "The proposer requests Sustainability Fund money to cover the costs for materials and/or skilled labor to implement the project and not salaries or stipends.",
+    "url": "https://sustainability.umd.edu/sites/default/files/2024-08/FINAL_University_Sustainability_Fund_project_application_2024%20Bylaw%20updates_7.30.24%20Update.pdf"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "2024 Bylaw updates 7.30.24 Update"
+  },
+  {
+   "field": "pays_for",
+   "statement": "The current page lets you request salaries or stipends for grad assistants, faculty or staff if you attach an extra form. Undergraduate hourly wages and contracted labor do not need it.",
+   "quote": {
+    "text": "This does not apply to undergraduate intern hourly wages nor to contracted, skilled labor.",
+    "url": "https://sustainability.umd.edu/about/grants"
+   },
+   "hidden_in": "fund_page",
+   "conflicts_with": "The proposer requests Sustainability Fund money to cover the costs for materials and/or skilled labor to implement the project and not salaries or stipends."
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "Answer ten questions in no more than 6 pages, attach budget and letters of support, and email it to sustainabilityfund@umd.edu with 'Sustainability Fund Proposal' and the project name in the subject.",
+   "quote": {
+    "text": "Your responses to those 10 questions should not exceed 6 pages (using 11 point font).",
+    "url": "https://sustainability.umd.edu/sites/default/files/2024-08/FINAL_University_Sustainability_Fund_project_application_2024%20Bylaw%20updates_7.30.24%20Update.pdf"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "2024 Bylaw updates 7.30.24 Update"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "Email the full application; you get a receipt within three days.",
+   "quote": {
+    "text": "You will receive confirmation that your materials have been received within three days of your submission.",
+    "url": "https://sustainability.umd.edu/sites/default/files/2024-08/FINAL_University_Sustainability_Fund_project_application_2024%20Bylaw%20updates_7.30.24%20Update.pdf"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "2024 Bylaw updates 7.30.24 Update"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "The application asks you to quantify environmental benefits, for example kilowatt-hours saved or tons of emissions cut.",
+   "quote": {
+    "text": "If the project has environmental benefits, please quantify those benefits in terms of kilowatt-hours saved, tons of greenhouse gas emissions reduced, gallons of stormwater treated, etc.",
+    "url": "https://sustainability.umd.edu/sites/default/files/2024-08/FINAL_University_Sustainability_Fund_project_application_2024%20Bylaw%20updates_7.30.24%20Update.pdf"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "2024 Bylaw updates 7.30.24 Update"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "The application also asks how you got student input, such as a presentation to the SGA Student Sustainability Committee or a student org endorsement.",
+   "quote": {
+    "text": "How has your project sought student input and endorsement? This could include focus groups, presentation to the SGA Student Sustainability Committee, student org endorsement, etc.",
+    "url": "https://sustainability.umd.edu/sites/default/files/2024-08/FINAL_University_Sustainability_Fund_project_application_2024%20Bylaw%20updates_7.30.24%20Update.pdf"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "2024 Bylaw updates 7.30.24 Update"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "You need documented approval from the group that manages the building or site. A green roof needs Facilities sign-off, for example.",
+   "quote": {
+    "text": "Projects cannot be funded if they are not supported by essential stakeholders.",
+    "url": "https://sustainability.umd.edu/about/grants"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "Check the table of safety, environmental and property risks and plan to reduce them before you apply.",
+   "quote": {
+    "text": "Be sure to review the table of Risks to Safety, Environmental Health, and/or University Property and ensure you have a plan to mitigate any risks before applying.",
+    "url": "https://sustainability.umd.edu/about/grants"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "how_money_arrives",
+   "statement": "Money is put into a USource account in Workday that your business manager must approve, and the process can take months.",
+   "quote": {
+    "text": "Please note that all funding for approved projects is provided through Workday. The proposal review process and account creation processes can take time, sometimes months.",
+    "url": "https://sustainability.umd.edu/about/grants"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "how_money_arrives",
+   "statement": "After approval you get an informal email, then the Office asks Business and Financial Services to fund the account, then you receive the official award letter.",
+   "quote": {
+    "text": "Once the account is approved, the Office of Sustainability will ask Business and Financial Services to fund the account, and you will then receive an official award letter from the Director of the Office of Sustainability, signed by the Chair of the Sustainability Council.",
+    "url": "https://sustainability.umd.edu/about/grants"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "how_money_arrives",
+   "statement": "A business manager, usually in your advisor's department, must run the account.",
+   "quote": {
+    "text": "The USource Manager will likely be the existing Business Manager in the sponsoring department and must be able to approve USource accounts in Workday, provide the project leader with account balance updates, and reallocate charges to the account.",
+    "url": "https://sustainability.umd.edu/about/grants"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "selection",
+   "statement": "Itemized budgets help you avoid follow-up questions and partial funding.",
+   "quote": {
+    "text": "Including itemized lists can help project leaders avoid follow up questions and/or receiving partial funding.",
+    "url": "https://sustainability.umd.edu/about/grants"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "amount",
+   "statement": "Multi-year awards of up to three years are possible, paid up front or in annual installments.",
+   "quote": {
+    "text": "Applicants can now request up to three years of funding for projects that require more than one year to execute and/or projects that are ongoing and considered key elements of the campus sustainability program by the Sustainability Fund Review Committee and the Sustainability Council.",
+    "url": "https://sustainability.umd.edu/about/grants"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "Send a final report one year after the award letter or when the project ends.",
+   "quote": {
+    "text": "The report is due one year from the award letter date or at the conclusion of the approved project timeline.",
+    "url": "https://sustainability.umd.edu/about/grants"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "Money not spent within a year goes back to the Fund unless you get an extension.",
+   "quote": {
+    "text": "Any awarded funds not used within a year will be returned to the University Sustainability Fund.",
+    "url": "https://sustainability.umd.edu/about/grants"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "Put the University Sustainability Fund logo on anything you make for the project.",
+   "quote": {
+    "text": "Please include the University Sustainability Fund logo in any promotional items created for your project.",
+    "url": "https://sustainability.umd.edu/about/grants"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "Multi-year projects must send a yearly update and a final report at the end.",
+   "quote": {
+    "text": "For approved multi-year projects, the Office of Sustainability will request a mandatory annual update, and a final report will be due at the conclusion of the entire award timeline.",
+    "url": "https://sustainability.umd.edu/about/grants"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "Research projects must be done on campus or with extensive involvement of UMCP undergraduates, with letters of support from outside experts.",
+   "quote": {
+    "text": "All work related to the grant should be performed on UMCP campus, one of its satellite facilities, and/or with extensive involvement of UMCP undergraduate students.",
+    "url": "https://sustainability.umd.edu/about/grants"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "contact",
+   "statement": "The Sustainability Fund Coordinator in the 2024 application form is Taylor Brinks, sustainabilityfund@umd.edu, 301-405-7068.",
+   "quote": {
+    "text": "Taylor Brinks Sustainability Fund Coordinator Office of Sustainability sustainabilityfund@umd.edu 301-405-7068",
+    "url": "https://sustainability.umd.edu/sites/default/files/2024-08/FINAL_University_Sustainability_Fund_project_application_2024%20Bylaw%20updates_7.30.24%20Update.pdf"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "2024 Bylaw updates 7.30.24 Update"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "Information sessions for the 2025 deadlines were held September 19 and 30, 2025, two later ones were cancelled. No 2026 session is posted.",
+   "quote": {
+    "text": "Friday, September 19th, 12:00-12:30 PM",
+    "url": "https://sustainability.umd.edu/SF_InfoSession"
+   },
+   "hidden_in": "other_page",
+   "source_dated": "September 19, 2025 to November 7, 2025"
+  }
+ ],
+ "silent": [
+  {
+   "field": "tax",
+   "checked": [
+    "https://sustainability.umd.edu/about/grants",
+    "https://sustainability.umd.edu/grants",
+    "https://sustainability.umd.edu/sites/default/files/2024-08/FINAL_University_Sustainability_Fund_project_application_2024%20Bylaw%20updates_7.30.24%20Update.pdf",
+    "https://sustainability.umd.edu/sustainability-grants/other-funding-sources"
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://sustainability.umd.edu/about/grants",
+   "result": "used"
+  },
+  {
+   "url": "https://sustainability.umd.edu/sustainability-fund",
+   "result": "blocked: HTTP 403 with pipeline/read; its content is the same as /about/grants, which loads"
+  },
+  {
+   "url": "https://sustainability.umd.edu/sites/default/files/2024-08/FINAL_University_Sustainability_Fund_project_application_2024%20Bylaw%20updates_7.30.24%20Update.pdf",
+   "result": "used: 2024 PDF application, bylaw update 7.30.24"
+  },
+  {
+   "url": "https://sustainability.umd.edu/grants",
+   "result": "used"
+  },
+  {
+   "url": "https://sustainability.umd.edu/sustainability-fund/grant-recipients",
+   "result": "used"
+  },
+  {
+   "url": "https://sustainability.umd.edu/SF_InfoSession",
+   "result": "used"
+  },
+  {
+   "url": "https://sustainability.umd.edu/sustainability-grants/other-funding-sources",
+   "result": "used"
+  },
+  {
+   "url": "https://sustainability.umd.edu/news/sustainability-fund-grant-workshop",
+   "result": "used: 2022 workshop, stale"
+  }
+ ],
+ "notes": [
+  "Boundary conflict already logged: headline says $2,001 minimum, criteria say 'no less than $2,000', mini-grant says 'no more than $2,000'. A request of exactly $2,000 fits both funds.",
+  "The PDF's contact and 'KFS accounts' wording are from 2024 and may be stale; the page now says USource and Workday.",
+  "The grant-recipients page lists 2025-2026 awards from $5,549.46 to $302,571.75 and notes some research projects got $25,000 from Maryland Energy Impact Partners.",
+  "The PDF says it was last updated 7.30.24 and gives the deadlines as October 15 and January 15 at 11:59 pm, no year."
+ ],
+ "leads": [
+  {
+   "name": "Student Facilities Fund",
+   "url": "https://sustainability.umd.edu/sustainability-grants/other-funding-sources",
+   "why": "Listed under Other Funding Sources: student-supported facilities projects"
+  },
+  {
+   "name": "Pepsi Enhancement Fund",
+   "url": "https://sustainability.umd.edu/sustainability-grants/other-funding-sources",
+   "why": "$50,000 each fall and spring for campus events and programs"
+  },
+  {
+   "name": "Chesapeake Bay Trust community gardens mini grant",
+   "url": "https://sustainability.umd.edu/sustainability-grants/other-funding-sources",
+   "why": "External, Prince George's County programs"
+  }
+ ]
+}

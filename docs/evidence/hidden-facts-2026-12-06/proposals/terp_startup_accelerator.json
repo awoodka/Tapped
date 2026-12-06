@@ -1,0 +1,167 @@
+{
+ "fund_id": "terp_startup_accelerator",
+ "facts": [
+  {
+   "field": "who_can_apply",
+   "statement": "You may apply without finishing Dingman Jumpstart or New Venture Practicum if you have done initial customer discovery.",
+   "quote": {
+    "text": "Students who have not completed Dingman Jumpstart or New Venture Practicum may apply. These students must have conducted initial customer discovery.",
+    "url": "https://innovate.umd.edu/resources/terpstartupaccelerator"
+   },
+   "hidden_in": "other_page",
+   "source_dated": "undated"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "The program targets students who built an MVP and have initial customers.",
+   "quote": {
+    "text": "Student entrepreneurs who have completed milestones from the New Venture Practicum stage by developing an MVP and acquiring initial customers.",
+    "url": "https://innovate.umd.edu/resources/terpstartupaccelerator"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "pays_for",
+   "statement": "Besides the stipend you get venture mentors, workshops and a co-working space.",
+   "quote": {
+    "text": "Students accepted into the Terp Startup Accelerator receive a cash stipend up to $5,000, ongoing advising with venture mentors, access to exclusive workshops, a co-working space and other resources.",
+    "url": "https://innovate.umd.edu/resources/terpstartupaccelerator"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "The goal is to show substantial progress, win customers or partners, and make a go/no-go decision by the end.",
+   "quote": {
+    "text": "At the end of the program, students should make substantial progress on their product of service; secure or increase initial customers and partners; and have the ability to make the \"go/no-go\" decision based on metrics and market indicators.",
+    "url": "https://innovate.umd.edu/resources/terpstartupaccelerator"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "Graduates can apply to continue as a Terp Startup Fellow with more non-dilutive funding during the school year.",
+   "quote": {
+    "text": "The opportunity to apply for a continuation of resources and non-dilutive funding during the academic year as a Terp Startup fellow.",
+    "url": "https://innovate.umd.edu/resources/terpstartupaccelerator"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "contact",
+   "statement": "Phone is (301) 405-9545.",
+   "quote": {
+    "text": "(301) 405-9545",
+    "url": "https://innovate.umd.edu/resources/terpstartupaccelerator"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "selection",
+   "statement": "In 2023, 12 teams were chosen from 35 applicants (about 1 in 3).",
+   "quote": {
+    "text": "The competitive cohort was selected from an applicant pool of 35 University of Maryland student venture teams.",
+    "url": "https://www.rhsmith.umd.edu/news/dingman-center-announces-its-terp-startup-accelerator-2023-cohort"
+   },
+   "hidden_in": "other_page",
+   "source_dated": "2023 (news dated May 15, 2023)",
+   "notes": "Past year; this sentence follows \"accepted 12 University of Maryland student teams\" in the news item."
+  },
+  {
+   "field": "selection",
+   "statement": "The Center draws participants mainly from its year-round programs and Pitch Dingman, but others can apply.",
+   "quote": {
+    "text": "The center draws participants for the accelerator from the other startup programming it offers throughout the academic year, as well as its annual Pitch Dingman Competition.",
+    "url": "https://www.rhsmith.umd.edu/news/terp-startup-accelerator-celebrates-decade-helping-student-entrepreneurs"
+   },
+   "hidden_in": "other_page",
+   "source_dated": "Sept 10, 2024"
+  }
+ ],
+ "silent": [
+  {
+   "field": "dates",
+   "checked": [
+    "https://innovate.umd.edu/resources/terpstartupaccelerator",
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs",
+    "https://www.rhsmith.umd.edu/news/terp-startup-accelerator-celebrates-decade-helping-student-entrepreneurs",
+    "https://www.rhsmith.umd.edu/news/dingman-center-announces-its-terp-startup-accelerator-2023-cohort"
+   ]
+  },
+  {
+   "field": "lead_time",
+   "checked": [
+    "https://innovate.umd.edu/resources/terpstartupaccelerator",
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs",
+    "https://www.rhsmith.umd.edu/news/terp-startup-accelerator-celebrates-decade-helping-student-entrepreneurs",
+    "https://www.rhsmith.umd.edu/news/dingman-center-announces-its-terp-startup-accelerator-2023-cohort"
+   ]
+  },
+  {
+   "field": "how_money_arrives",
+   "checked": [
+    "https://innovate.umd.edu/resources/terpstartupaccelerator",
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs",
+    "https://www.rhsmith.umd.edu/news/terp-startup-accelerator-celebrates-decade-helping-student-entrepreneurs",
+    "https://www.rhsmith.umd.edu/news/dingman-center-announces-its-terp-startup-accelerator-2023-cohort"
+   ]
+  },
+  {
+   "field": "tax",
+   "checked": [
+    "https://innovate.umd.edu/resources/terpstartupaccelerator",
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs",
+    "https://www.rhsmith.umd.edu/news/terp-startup-accelerator-celebrates-decade-helping-student-entrepreneurs",
+    "https://www.rhsmith.umd.edu/news/dingman-center-announces-its-terp-startup-accelerator-2023-cohort"
+   ]
+  },
+  {
+   "field": "how_to_apply",
+   "checked": [
+    "https://innovate.umd.edu/resources/terpstartupaccelerator",
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs",
+    "https://www.rhsmith.umd.edu/news/terp-startup-accelerator-celebrates-decade-helping-student-entrepreneurs",
+    "https://www.rhsmith.umd.edu/news/dingman-center-announces-its-terp-startup-accelerator-2023-cohort"
+   ]
+  },
+  {
+   "field": "wont_pay_for",
+   "checked": [
+    "https://innovate.umd.edu/resources/terpstartupaccelerator",
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs",
+    "https://www.rhsmith.umd.edu/news/terp-startup-accelerator-celebrates-decade-helping-student-entrepreneurs",
+    "https://www.rhsmith.umd.edu/news/dingman-center-announces-its-terp-startup-accelerator-2023-cohort"
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://innovate.umd.edu/resources/terpstartupaccelerator",
+   "result": "used"
+  },
+  {
+   "url": "https://www.rhsmith.umd.edu/centers/dingman-center/initiatives-programs/terp-startup-accelerator",
+   "result": "blocked: HTTP 403 Access denied"
+  },
+  {
+   "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/terp-startup-fellows",
+   "result": "blocked: HTTP 403 / empty"
+  },
+  {
+   "url": "https://go.umd.edu/TerpStartup18",
+   "result": "redirects to a 2018 cohort news story, not read for rules"
+  },
+  {
+   "url": "https://www.rhsmith.umd.edu/news/dingman-center-announces-its-terp-startup-accelerator-2023-cohort",
+   "result": "used"
+  },
+  {
+   "url": "https://www.rhsmith.umd.edu/news/terp-startup-accelerator-celebrates-decade-helping-student-entrepreneurs",
+   "result": "used"
+  }
+ ],
+ "notes": [
+  "Search snippets of the offline Center program page say about 10 student startups per cohort; not quotable because the page is blocked. The 2023 cohort was 12 teams.",
+  "No page states an application window for summer 2027."
+ ]
+}

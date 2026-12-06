@@ -1,0 +1,241 @@
+{
+ "fund_id": "goldhaber_travel_grant",
+ "facts": [
+  {
+   "field": "who_can_apply",
+   "statement": "You must be a registered, degree-seeking graduate student at College Park when you travel. Alumni and non-degree students are not eligible.",
+   "quote": {
+    "text": "Students must be registered, degree‐seeking graduate students at College Park, at the time of travel. Students must secure matching funds before applying. Alumni and non-degree seeking students are not eligible for the Goldhaber Travel Grant.",
+    "url": "https://gradschool.umd.edu/sites/default/files/2025-09/GHB_guidelines%20and%20application_Updated%20Aug%202025_0.pdf"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "Updated August 2025"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "You must be presenting a paper, poster, or other research or creative work at a major scholarly, scientific, or professional conference.",
+   "quote": {
+    "text": "To be eligible, a graduate student must be presenting a paper, poster, or other research or creative material at a major scholarly, scientific, or professional conference.",
+    "url": "https://gradschool.umd.edu/sites/default/files/2025-09/GHB_guidelines%20and%20application_Updated%20Aug%202025_0.pdf"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "Updated August 2025"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "Your matching money can come from an internal or an external source, but you need it secured before you apply.",
+   "quote": {
+    "text": "The Goldhaber Travel Grant is a matching grant and requires that students secure funding from an internal or external source prior to applying.",
+    "url": "https://gradschool.umd.edu/sites/default/files/2025-09/GHB_guidelines%20and%20application_Updated%20Aug%202025_0.pdf"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "Updated August 2025"
+  },
+  {
+   "field": "pays_for",
+   "statement": "It covers travel to meetings, conferences and workshops that have officially published programs, domestic or foreign, when you are presenting.",
+   "quote": {
+    "text": "Goldhaber Travel Grants are made for domestic and foreign travel to meetings, conferences, and workshops that have officially published programs.",
+    "url": "https://gradschool.umd.edu/sites/default/files/2025-09/GHB_guidelines%20and%20application_Updated%20Aug%202025_0.pdf"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "Updated August 2025"
+  },
+  {
+   "field": "wont_pay_for",
+   "statement": "Informal conferences, informal workshops and courses will not be approved.",
+   "quote": {
+    "text": "Requests for participation in informal conferences or workshops or courses will not be approved.",
+    "url": "https://gradschool.umd.edu/sites/default/files/2025-09/GHB_guidelines%20and%20application_Updated%20Aug%202025_0.pdf"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "Updated August 2025"
+  },
+  {
+   "field": "lead_time",
+   "statement": "Submit before the first day of the conference. Late applications are not accepted.",
+   "quote": {
+    "text": "Application Deadline: Students must submit the application before the first day of the conference.",
+    "url": "https://gradschool.umd.edu/sites/default/files/2025-09/GHB_guidelines%20and%20application_Updated%20Aug%202025_0.pdf"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "Updated August 2025"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "The application is a cover sheet signed by you, your advisor and your department, plus your conference invitation, submitted through the Graduate School's online form.",
+   "quote": {
+    "text": "Application Materials: 1) The Goldhaber Application Cover Sheet (signed by the student, the student’s advisor, and department) 2) The Conference Invitation",
+    "url": "https://gradschool.umd.edu/sites/default/files/2025-09/GHB_guidelines%20and%20application_Updated%20Aug%202025_0.pdf"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "Updated August 2025"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "Tell your department's business office that you applied for the travel grant.",
+   "quote": {
+    "text": "Students, please inform your department's business office about your travel grant application.",
+    "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "The department endorsement on the cover sheet can come from the DGS, the chair, the business office or the program coordinator.",
+   "quote": {
+    "text": "(This can be the program’s Director of Graduate Studies, Chair, Business Office, Program Coordinator)",
+    "url": "https://gradschool.umd.edu/sites/default/files/2025-09/GHB_guidelines%20and%20application_Updated%20Aug%202025_0.pdf"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "Updated August 2025"
+  },
+  {
+   "field": "how_money_arrives",
+   "statement": "If you pay your own travel costs, you submit a Concur report and your department pays you the Goldhaber amount, then the department claims it back from the Graduate School.",
+   "quote": {
+    "text": "Students who pay for their travel expenses must submit a Concur Report in order to receive their Goldhaber award. The department will reimburse the student for the amount of the Goldhaber. The Department will then request a reimbursement from the Graduate School.",
+    "url": "https://gradschool.umd.edu/sites/default/files/2025-09/GHB_guidelines%20and%20application_Updated%20Aug%202025_0.pdf"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "Updated August 2025"
+  },
+  {
+   "field": "how_money_arrives",
+   "statement": "The match has to be paid first: a $400 Goldhaber means the paperwork must show at least $800 paid to you.",
+   "quote": {
+    "text": "Because the Goldhaber is a matching grant, under its guidelines the money promised by the department (or other source) must be paid in full first. If the student was awarded a $400 Goldhaber, then the documentation must show a disbursement to the student of at least $800.",
+    "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants/goldhaber-icssa-reimbursement"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "how_money_arrives",
+   "statement": "Even if your match comes only from an outside source, your department still pays the Goldhaber and notes that the outside source paid its share.",
+   "quote": {
+    "text": "If a student is funded only by an external source (by the conference or another university, for example), the department still must pay the Goldhaber and when requesting reimbursement, include a note confirming that the external source has paid the promised share.",
+    "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants/goldhaber-icssa-reimbursement"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "how_money_arrives",
+   "statement": "Departments are asked to request the Graduate School's money within six months after you return from the conference.",
+   "quote": {
+    "text": "We ask department to send requests within six months after the student returns from the conference.",
+    "url": "https://gradschool.umd.edu/node/182"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "Awarded students must complete the Travel Award Acceptance Form.",
+   "quote": {
+    "text": "Awarded students must complete the Travel Award Acceptance Form.",
+    "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "Awarded students must book travel in Concur and keep all receipts.",
+   "quote": {
+    "text": "Awarded students must use Concur for travel arrangements. Please keep all receipts.",
+    "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "The Graduate School's instructions to departments say student receipts are not required for the reimbursement request, only Concur statements.",
+   "quote": {
+    "text": "Student receipts are not required.",
+    "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants/goldhaber-icssa-reimbursement"
+   },
+   "hidden_in": "other_page",
+   "conflicts_with": "Awarded students must book travel in Concur and keep all receipts."
+  },
+  {
+   "field": "contact",
+   "statement": "Questions about the Goldhaber go to gradtravelawards@umd.edu.",
+   "quote": {
+    "text": "Please direct questions about the Goldhaber Travel Grant to gradtravelawards@umd.edu.",
+    "url": "https://gradschool.umd.edu/sites/default/files/2025-09/GHB_guidelines%20and%20application_Updated%20Aug%202025_0.pdf"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "Updated August 2025"
+  }
+ ],
+ "silent": [
+  {
+   "field": "tax",
+   "checked": [
+    "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants",
+    "https://gradschool.umd.edu/sites/default/files/2025-09/GHB_guidelines%20and%20application_Updated%20Aug%202025_0.pdf",
+    "https://gradschool.umd.edu/node/182",
+    "https://docs.google.com/document/d/1kyWVV3JJuF420gK8lZwfzDlApohpVWzVgkdqXbFIpCc/export?format=txt"
+   ]
+  },
+  {
+   "field": "typical_award",
+   "checked": [
+    "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants",
+    "https://gradschool.umd.edu/sites/default/files/2025-09/GHB_guidelines%20and%20application_Updated%20Aug%202025_0.pdf",
+    "https://gradschool.umd.edu/node/182",
+    "https://docs.google.com/document/d/1kyWVV3JJuF420gK8lZwfzDlApohpVWzVgkdqXbFIpCc/export?format=txt"
+   ]
+  },
+  {
+   "field": "selection",
+   "checked": [
+    "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants",
+    "https://gradschool.umd.edu/sites/default/files/2025-09/GHB_guidelines%20and%20application_Updated%20Aug%202025_0.pdf",
+    "https://gradschool.umd.edu/node/182",
+    "https://docs.google.com/document/d/1kyWVV3JJuF420gK8lZwfzDlApohpVWzVgkdqXbFIpCc/export?format=txt"
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants",
+   "result": "used"
+  },
+  {
+   "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants/goldhaber-icssa-reimbursement",
+   "result": "used"
+  },
+  {
+   "url": "https://gradschool.umd.edu/node/182",
+   "result": "used (department reimbursement instructions)"
+  },
+  {
+   "url": "https://docs.google.com/document/d/1kyWVV3JJuF420gK8lZwfzDlApohpVWzVgkdqXbFIpCc/export?format=txt",
+   "result": "read; says only 'Rolling deadline' for both travel grants"
+  },
+  {
+   "url": "https://umdsurvey.umd.edu/jfe/form/SV_bskFW12EuMJZ6EC",
+   "result": "blocked: Qualtrics form renders empty in the reader; not submitted"
+  },
+  {
+   "url": "https://umdsurvey.umd.edu/jfe/form/SV_42C1T4qAZh0ISLI",
+   "result": "blocked: Travel Award Acceptance Form, Qualtrics, renders empty"
+  },
+  {
+   "url": "https://umdsurvey.umd.edu/jfe/form/SV_0SyU7ETCRgRNZWu",
+   "result": "blocked: department reimbursement request form, Qualtrics, renders empty"
+  }
+ ],
+ "notes": [
+  "Region mapping from the Goldhaber PDF (dot leaders prevent a quote): Region 1 U.S. east of the Mississippi River $250; Region 2 U.S. west of the Mississippi, Puerto Rico, Alaska, Hawaii $400; Region 3 International $600.",
+  "The Spring 2027 deadlines Google Doc lists both travel grants as 'Rolling deadline', which has no date to record.",
+  "The 2025 PDF form lists budget lines for Transportation, Lodging and Food, Registration fees and Other, so the match can apparently include any of those, but the guidelines do not say so in a sentence.",
+  "Search results mention an older 2024 version of the guidelines PDF; only the Updated August 2025 version was quoted."
+ ],
+ "leads": [
+  {
+   "name": "Graduate School Travel Award reimbursement request form (departments)",
+   "url": "https://umdsurvey.umd.edu/jfe/form/SV_0SyU7ETCRgRNZWu",
+   "why": "Qualtrics form, unreadable here"
+  }
+ ]
+}

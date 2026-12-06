@@ -1,0 +1,276 @@
+{
+ "fund_id": "hatchery",
+ "facts": [
+  {
+   "field": "how_to_apply",
+   "statement": "The Hatchery usually opens applications about two weeks before the fall semester starts. Expect fall 2027 applications in mid-to-late August 2027, but no date is posted.",
+   "quote": {
+    "text": "Applications for the Hatchery usually open about two weeks before the start of the fall semester.",
+    "url": "https://www.hatchery.umd.edu/apply"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "Apply as one team with one online form covering team, idea, problem, inspiration, solution and why it could be a stand-alone business.",
+   "quote": {
+    "text": "how they believe this solution might support a sustainable, stand-alone business",
+    "url": "https://www.hatchery.umd.edu/apply"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "Teams may already have other funding, and teams that applied before may reapply.",
+   "quote": {
+    "text": "There are no restrictions on whether a team has other funding when joining the Hatchery.",
+    "url": "https://www.hatchery.umd.edu/apply"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "Only one member must be a current degree-seeking UMD student. Others may be students or UMD graduates from the previous spring.",
+   "quote": {
+    "text": "At least one team member must be a current degree-seeking student at the University of Maryland. The other team members can be current students or students who graduated from UMD the spring before the team applies to the Hatchery.",
+    "url": "https://www.hatchery.umd.edu/apply"
+   },
+   "hidden_in": "fund_page",
+   "conflicts_with": "At least one team member must be a Computer Science student at the University of Maryland."
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "The FAQ says at least one team member must be a UMD Computer Science student.",
+   "quote": {
+    "text": "At least one team member must be a Computer Science student at the University of Maryland.",
+    "url": "https://www.hatchery.umd.edu/faqs"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "Teams with non-UMD members are judged on distance from campus, whether the person is a founder, and F-1 visa building-access limits.",
+   "quote": {
+    "text": "If a team consists of members that are not UMD students, multiple variables will be considered during the application process, including but not limited to, proximity to campus, whether the member is a founder, and whether a non-UMD team member is on a F1 Visa (due to building access restrictions).",
+    "url": "https://www.hatchery.umd.edu/faqs"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "Technology companies are preferred.",
+   "quote": {
+    "text": "Preference will be given to technology companies.",
+    "url": "https://www.hatchery.umd.edu/apply"
+   },
+   "hidden_in": "fund_page",
+   "conflicts_with": "Do you only fund tech startups? Yes, but we have a broad definition of “tech.”"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "The team needs technical skills to build the product itself, usually a technical co-founder.",
+   "quote": {
+    "text": "It's important for the founding team to have the skills to build their product themselves, rather than outsourcing it to someone else.",
+    "url": "https://www.hatchery.umd.edu/faqs"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "selection",
+   "statement": "Teams are picked for an idea aimed at an interesting problem with focus and passion. At most four teams are selected each year.",
+   "quote": {
+    "text": "Teams are selected on the basis of an idea that targets interesting problems with focus and passion. A maximum of four teams are selected to join the Hatchery each year.",
+    "url": "https://www.hatchery.umd.edu/about-1"
+   },
+   "hidden_in": "other_page",
+   "conflicts_with": "The University of Maryland’s Department of Computer Science has selected five student teams"
+  },
+  {
+   "field": "selection",
+   "statement": "The 2026-27 cohort has five teams.",
+   "quote": {
+    "text": "The University of Maryland’s Department of Computer Science has selected five student teams, Pinloop, NexFlow, Shelf, Simulace and PulseFi, for the 2026-2027 academic year of the Mokhtarzada Hatchery Program.",
+    "url": "https://www.hatchery.umd.edu/news/umd-cs-announces-hatchery-teams-for-2026-2027"
+   },
+   "hidden_in": "other_page",
+   "source_dated": "Oct 9, 2026"
+  },
+  {
+   "field": "selection",
+   "statement": "Reapplying is welcome, and progress since your last application is a strong signal.",
+   "quote": {
+    "text": "Having made progress since your last application is a strong signal to us.",
+    "url": "https://www.hatchery.umd.edu/faqs"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "selection",
+   "statement": "Having done another accelerator or competition raises the progress they expect.",
+   "quote": {
+    "text": "However, if you've done another accelerator, program or competition already, we may expect that you've reached a higher level of progress.",
+    "url": "https://www.hatchery.umd.edu/faqs"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "The team must be able to work the whole academic year.",
+   "quote": {
+    "text": "We are looking for teams that are able to work for the entire academic year and are prepared to contribute to the community of teams in the Hatchery.",
+    "url": "https://www.hatchery.umd.edu/faqs"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "Teams use the dedicated 24/7 workspace in the Iribe Center and must take part in Hatchery programs and events.",
+   "quote": {
+    "text": "Teams must engage in Hatchery programs and events, as well as actively share and learn with other founders in the program.",
+    "url": "https://www.hatchery.umd.edu/faqs"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "pays_for",
+   "statement": "The money can cover business-related expenses except personnel.",
+   "quote": {
+    "text": "Business-related expenses (not personnel). Funding cannot be used for salary/payroll for yourself.",
+    "url": "https://www.hatchery.umd.edu/faqs"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "Teams may not submit two applications; pick one idea.",
+   "quote": {
+    "text": "We don't recommend it. You should pick your favorite idea and apply with that one.",
+    "url": "https://www.hatchery.umd.edu/faqs"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "selection",
+   "statement": "The Hatchery does not sign NDAs.",
+   "quote": {
+    "text": "No. If you don’t trust us, you probably are not right for the program.",
+    "url": "https://www.hatchery.umd.edu/faqs"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "contact",
+   "statement": "The program director is Maria Johnson. The office is Room 2237 in the Brendan Iribe Center.",
+   "quote": {
+    "text": "Program Director: Maria Johnson",
+    "url": "https://www.hatchery.umd.edu/apply"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "A spring Demo Day shows the year's four student startups to the UMD community.",
+   "quote": {
+    "text": "Demo Day is an opportunity for the UMD community and other stakeholders to get to know the four student startups selected for the current academic year’s cohort of the Mokhtarzada Hatchery program.",
+    "url": "https://www.hatchery.umd.edu/hatchery-events"
+   },
+   "hidden_in": "other_page"
+  }
+ ],
+ "silent": [
+  {
+   "field": "tax",
+   "checked": [
+    "https://www.hatchery.umd.edu/apply",
+    "https://www.hatchery.umd.edu/faqs",
+    "https://www.hatchery.umd.edu/about-1",
+    "https://www.hatchery.umd.edu/hatchery-events",
+    "https://www.hatchery.umd.edu/news/umd-cs-announces-hatchery-teams-for-2026-2027"
+   ]
+  },
+  {
+   "field": "how_money_arrives",
+   "checked": [
+    "https://www.hatchery.umd.edu/apply",
+    "https://www.hatchery.umd.edu/faqs",
+    "https://www.hatchery.umd.edu/about-1",
+    "https://www.hatchery.umd.edu/hatchery-events",
+    "https://www.hatchery.umd.edu/news/umd-cs-announces-hatchery-teams-for-2026-2027"
+   ]
+  },
+  {
+   "field": "lead_time",
+   "checked": [
+    "https://www.hatchery.umd.edu/apply",
+    "https://www.hatchery.umd.edu/faqs",
+    "https://www.hatchery.umd.edu/about-1",
+    "https://www.hatchery.umd.edu/hatchery-events",
+    "https://www.hatchery.umd.edu/news/umd-cs-announces-hatchery-teams-for-2026-2027"
+   ]
+  },
+  {
+   "field": "dates",
+   "checked": [
+    "https://www.hatchery.umd.edu/apply",
+    "https://www.hatchery.umd.edu/faqs",
+    "https://www.hatchery.umd.edu/about-1",
+    "https://www.hatchery.umd.edu/hatchery-events",
+    "https://www.hatchery.umd.edu/news/umd-cs-announces-hatchery-teams-for-2026-2027"
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.hatchery.umd.edu/apply",
+   "result": "used"
+  },
+  {
+   "url": "https://www.hatchery.umd.edu/faqs",
+   "result": "used"
+  },
+  {
+   "url": "https://www.hatchery.umd.edu/about-1",
+   "result": "used"
+  },
+  {
+   "url": "https://www.hatchery.umd.edu/hatchery-events",
+   "result": "used"
+  },
+  {
+   "url": "https://www.hatchery.umd.edu/news/umd-cs-announces-hatchery-teams-for-2026-2027",
+   "result": "used"
+  },
+  {
+   "url": "https://www.hatchery.umd.edu/resources",
+   "result": "used"
+  },
+  {
+   "url": "https://www.hatchery.umd.edu/news",
+   "result": "used"
+  },
+  {
+   "url": "https://innovate.umd.edu/resources/hatchery",
+   "result": "blocked: empty text"
+  },
+  {
+   "url": "https://www.hatchery.umd.edu/student-resources",
+   "result": "blocked: HTTP 404"
+  }
+ ],
+ "notes": [
+  "Next window: the apply page says applications 'usually open about two weeks before the start of the fall semester' and the About page says 'Each fall semester, student teams vie for entry'. No year or date is posted for fall 2027. The About page also says 'Application rounds for 2025-2026 is now closed' (stale). The 2026-27 cohort news is dated Oct 9, 2026.",
+  "The About page says four teams; the 2026-27 announcement says five. The apply page asks for one degree-seeking UMD student; the FAQ asks for a Computer Science student."
+ ],
+ "leads": [
+  {
+   "name": "Maryland Momentum Fund",
+   "url": "https://www.hatchery.umd.edu/resources",
+   "why": "$10 million USM seed fund for startups from students; listed on the Hatchery resources page"
+  },
+  {
+   "name": "Startup Shell",
+   "url": "https://www.hatchery.umd.edu/resources",
+   "why": "Student-run coworking and incubator"
+  }
+ ]
+}

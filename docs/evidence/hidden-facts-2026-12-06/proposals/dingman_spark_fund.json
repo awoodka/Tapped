@@ -1,0 +1,135 @@
+{
+ "fund_id": "dingman_spark_fund",
+ "facts": [],
+ "silent": [
+  {
+   "field": "who_can_apply",
+   "checked": [
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs",
+    "https://dingman.umd.edu/dl/sparkfund",
+    "https://innovate.umd.edu/fund-it"
+   ]
+  },
+  {
+   "field": "amount",
+   "checked": [
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs",
+    "https://dingman.umd.edu/dl/sparkfund",
+    "https://innovate.umd.edu/fund-it"
+   ]
+  },
+  {
+   "field": "typical_award",
+   "checked": [
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs",
+    "https://dingman.umd.edu/dl/sparkfund",
+    "https://innovate.umd.edu/fund-it"
+   ]
+  },
+  {
+   "field": "dates",
+   "checked": [
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs",
+    "https://dingman.umd.edu/dl/sparkfund",
+    "https://innovate.umd.edu/fund-it"
+   ]
+  },
+  {
+   "field": "wont_pay_for",
+   "checked": [
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs",
+    "https://dingman.umd.edu/dl/sparkfund",
+    "https://innovate.umd.edu/fund-it"
+   ]
+  },
+  {
+   "field": "lead_time",
+   "checked": [
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs",
+    "https://dingman.umd.edu/dl/sparkfund",
+    "https://innovate.umd.edu/fund-it"
+   ]
+  },
+  {
+   "field": "how_money_arrives",
+   "checked": [
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs",
+    "https://dingman.umd.edu/dl/sparkfund",
+    "https://innovate.umd.edu/fund-it"
+   ]
+  },
+  {
+   "field": "tax",
+   "checked": [
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs",
+    "https://dingman.umd.edu/dl/sparkfund",
+    "https://innovate.umd.edu/fund-it"
+   ]
+  },
+  {
+   "field": "how_to_apply",
+   "checked": [
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs",
+    "https://dingman.umd.edu/dl/sparkfund",
+    "https://innovate.umd.edu/fund-it"
+   ]
+  },
+  {
+   "field": "selection",
+   "checked": [
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs",
+    "https://dingman.umd.edu/dl/sparkfund",
+    "https://innovate.umd.edu/fund-it"
+   ]
+  },
+  {
+   "field": "obligations",
+   "checked": [
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs",
+    "https://dingman.umd.edu/dl/sparkfund",
+    "https://innovate.umd.edu/fund-it"
+   ]
+  },
+  {
+   "field": "contact",
+   "checked": [
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs",
+    "https://dingman.umd.edu/dl/sparkfund",
+    "https://innovate.umd.edu/fund-it"
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+   "result": "used"
+  },
+  {
+   "url": "https://dingman.umd.edu/dl/sparkfund",
+   "result": "blocked: HTTP 404; Web Archive copy of 2026-02-11 is also a 404 page"
+  },
+  {
+   "url": "https://innovate.umd.edu/fund-it",
+   "result": "read, no Spark Fund details"
+  },
+  {
+   "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs",
+   "result": "read, does not mention the Spark Fund"
+  }
+ ],
+ "notes": [
+  "The \"read the requirements\" text is not linked; the \"application form\" link (dingman.umd.edu/dl/sparkfund) returns 404. No official page states an amount, dates or rules for the Spark Fund. Web searches found no other official page."
+ ]
+}

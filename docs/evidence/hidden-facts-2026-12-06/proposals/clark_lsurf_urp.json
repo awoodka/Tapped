@@ -1,0 +1,212 @@
+{
+  "fund_id": "clark_lsurf_urp",
+  "facts": [
+    {
+      "field": "how_to_apply",
+      "statement": "Applications need a personal essay of up to 500 words on why you should be chosen, your expectations and your goals.",
+      "quote": {
+        "text": "Personal Essay Statement (500 words max.): Why should you be chosen as an LSURF Undergraduate Research Program participant?",
+        "url": "https://eng.umd.edu/cmse/student-programs/lsamp/research"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "Applications also need a research interests statement of up to 500 words.",
+      "quote": {
+        "text": "Research Interests Statement (500 words max.): If you could conduct research in any area or on any topic, what would you choose?",
+        "url": "https://eng.umd.edu/cmse/student-programs/lsamp/research"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "You need two letters of recommendation, each submitted separately by the recommender through an online form.",
+      "quote": {
+        "text": "Two Letters of Recommendation: Each recommendation must be submitted separately from the online application by the recommender using the following link: Recommendation Form",
+        "url": "https://eng.umd.edu/cmse/student-programs/lsamp/research"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "You must upload a resume, an unofficial transcript and proof of citizenship or permanent residency.",
+      "quote": {
+        "text": "Citizenship documentation (one of the following: Copy of US Birth Certificate, US Passport, or US Permanent Residency Card)",
+        "url": "https://eng.umd.edu/cmse/student-programs/lsamp/research"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "Incomplete applications are not considered.",
+      "quote": {
+        "text": "*** Only complete applications will be considered",
+        "url": "https://eng.umd.edu/cmse/student-programs/lsamp/research"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "The recommender uploads a PDF assessment giving a candid opinion of your potential for research and graduate study.",
+      "quote": {
+        "text": "Please give us your candid opinion of the student’s potential to conduct undergraduate research and pursue graduate studies.",
+        "url": "https://futureumdengr.wufoo.com/forms/zd0rg6e1qp0smy/"
+      },
+      "hidden_in": "form"
+    },
+    {
+      "field": "obligations",
+      "statement": "Summer participants should plan on about 25 to 30 hours a week of research.",
+      "quote": {
+        "text": "Devote about 25-30 hours a week to the research project",
+        "url": "https://eng.umd.edu/cmse/student-programs/lsamp/research"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "obligations",
+      "statement": "You must submit a faculty-approved written research report and present at the culminating symposium.",
+      "quote": {
+        "text": "Produce and submit a written research project report, approved by the faculty advisor, at the end of each semester and present research at the culminating symposium",
+        "url": "https://eng.umd.edu/cmse/student-programs/lsamp/research"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "obligations",
+      "statement": "You must take part in all program activities and workshops, and attend department seminars.",
+      "quote": {
+        "text": "Participate in all URP activities and workshops",
+        "url": "https://eng.umd.edu/cmse/student-programs/lsamp/research"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "who_can_apply",
+      "statement": "Your advisor must be a faculty member in CMNS, the Clark School or the College of Agriculture and Natural Resources.",
+      "quote": {
+        "text": "Conduct research with a University of Maryland, College Park faculty member in the College of Computer, Mathematical and Natural Sciences; A. James Clark School of Engineering; or the College of Agriculture and Natural Resources",
+        "url": "https://eng.umd.edu/cmse/student-programs/lsamp/research"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "who_can_apply",
+      "statement": "The summer program also lists students from other Maryland system schools, community colleges and the University of Puerto Rico as eligible, with priority for community college students.",
+      "quote": {
+        "text": "***Priority will be given to Community College students interested in transferring to UMDCP",
+        "url": "https://eng.umd.edu/cmse/student-programs/lsamp/research"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "who_can_apply",
+      "statement": "The summer program requires a minimum cumulative GPA of 2.8, and the academic-year program 3.0.",
+      "quote": {
+        "text": "Minimum cumulative GPA of 2.8",
+        "url": "https://eng.umd.edu/cmse/student-programs/lsamp/research"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "who_can_apply",
+      "statement": "Non-UMD applicants should email the coordinator for a list of faculty advisors.",
+      "quote": {
+        "text": "*** Non-UMD applicants should e-mail the program coordinator for a list of faculty advisors",
+        "url": "https://eng.umd.edu/cmse/student-programs/lsamp/research"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "amount",
+      "statement": "Fall and spring awards are a taxable stipend that varies and is above minimum wage per hour.",
+      "quote": {
+        "text": "Fall & Spring: variable taxable stipend, above minimum wage per hour",
+        "url": "https://eng.umd.edu/cmse/student-programs/lsamp/research"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "contact",
+      "statement": "The coordinator is Kofi Addo at lsamp@umd.edu.",
+      "quote": {
+        "text": "Kofi Addo LSURF Undergraduate Research Program Coordinator Email: lsamp@umd.edu",
+        "url": "https://eng.umd.edu/cmse/student-programs/lsamp/research"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "obligations",
+      "statement": "The program coordinator asks students to meet once a semester.",
+      "quote": {
+        "text": "Students are encouraged to meet with the LSURF-URP coordinator once a semester.",
+        "url": "https://eng.umd.edu/cmse/student-programs/lsamp/research"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "who_can_apply",
+      "statement": "The program does not match you with an advisor but the coordinator can help connect you with professors.",
+      "quote": {
+        "text": "All applicants are expected to identify and secure a research position with a professor. The URP does not match students with research advisors. However, the program coordinator can provide assistance with connecting with professors.",
+        "url": "https://eng.umd.edu/cmse/student-programs/lsamp/research"
+      },
+      "hidden_in": "fund_page"
+    }
+  ],
+  "silent": [
+    {
+      "field": "how_money_arrives",
+      "checked": [
+        "https://eng.umd.edu/cmse/student-programs/lsamp/research",
+        "https://futureumdengr.wufoo.com/forms/zd0rg6e1qp0smy/"
+      ]
+    },
+    {
+      "field": "selection",
+      "checked": [
+        "https://eng.umd.edu/cmse/student-programs/lsamp/research",
+        "https://futureumdengr.wufoo.com/forms/zd0rg6e1qp0smy/"
+      ]
+    },
+    {
+      "field": "lead_time",
+      "checked": [
+        "https://eng.umd.edu/cmse/student-programs/lsamp/research",
+        "https://futureumdengr.wufoo.com/forms/zd0rg6e1qp0smy/"
+      ]
+    },
+    {
+      "field": "wont_pay_for",
+      "checked": [
+        "https://eng.umd.edu/cmse/student-programs/lsamp/research",
+        "https://futureumdengr.wufoo.com/forms/zd0rg6e1qp0smy/"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://eng.umd.edu/cmse/student-programs/lsamp/research",
+      "result": "used (redirects to /cmse/current-students/undergraduate-research-program)"
+    },
+    {
+      "url": "https://futureumdengr.wufoo.com/forms/zd0rg6e1qp0smy/",
+      "result": "used: recommendation form text, labeled Summer 2026"
+    },
+    {
+      "url": "https://futureumdengr.wufoo.com/forms/mequ6a80hnrnji/",
+      "result": "closed: \"Sorry, but this form is no longer accepting submissions.\" (Summer 2026 application)"
+    },
+    {
+      "url": "https://eng.umd.edu/services/exception/faqs",
+      "result": "not read, unrelated academic-policy page"
+    }
+  ],
+  "notes": [
+    "The page says \"Summer Application Opens in March!\" and lists \"Summer 2026 Estimated Courseload List\" among 2027 requirements, an out-of-date item on the same page.",
+    "The Eligibility section for summer lists non-UMD schools and Puerto Rico, but the page notice says 2027 eligibility is restricted to Engineering majors only. The Tapped record already covers the restriction.",
+    "Academic Year URP: \"Spring Enrollment is Closed\". No next fall date posted."
+  ],
+  "leads": []
+}

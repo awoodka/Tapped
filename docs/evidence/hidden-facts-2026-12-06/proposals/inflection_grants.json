@@ -1,0 +1,160 @@
+{
+  "facts": [
+    {
+      "field": "amount",
+      "statement": "The $2,000 comes with community access, regular check-ins, and chances at later Edge City villages and follow-on funding.",
+      "quote": {
+        "text": "Once selected, you'll receive: $2,000 for your project Access to our community including regular check-ins Opportunities to join future Edge City popup villages Follow-on funding possibilities from Edge City grant programs or Long Journey",
+        "url": "https://www.inflectiongrants.com/"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "selection",
+      "statement": "Reviewers look for unusual backgrounds, different thinking and a person who could do a lot with support.",
+      "quote": {
+        "text": "We're looking for people who: Have unusual backgrounds or perspectives Think differently about problems Could make big changes with support See opportunities others miss Are under 25 years old",
+        "url": "https://www.inflectiongrants.com/"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "selection",
+      "statement": "Grants back the person more than a plan, for builders under 25.",
+      "quote": {
+        "text": "We back people, not plans: curious thinkers, builders, and researchers under 25 who are ready to test ideas, gain skills, and find their people.",
+        "url": "https://edgeesmeralda2025.substack.com/p/announcing-our-first-inflection-grantees"
+      },
+      "hidden_in": "other_site",
+      "source_dated": "Jun 26, 2025"
+    },
+    {
+      "field": "selection",
+      "statement": "The first round in 2025 funded five builders, so awards are few and chosen by reviewers.",
+      "quote": {
+        "text": "Thank you to Pranav Berry, Katherine Jones, and Sunir Kishan Manandhar for their thoughtful review and support in the selection process.",
+        "url": "https://edgeesmeralda2025.substack.com/p/announcing-our-first-inflection-grantees"
+      },
+      "hidden_in": "other_site",
+      "source_dated": "Jun 26, 2025"
+    },
+    {
+      "field": "contact",
+      "statement": "Email grants@edgecity.live or follow @JoinEdgeCity on Twitter.",
+      "quote": {
+        "text": "Follow us on Twitter @JoinEdgeCity or email us at grants@edgecity.live",
+        "url": "https://www.inflectiongrants.com/"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "obligations",
+      "statement": "Grantees are connected to past recipients for guidance.",
+      "quote": {
+        "text": "As a grantee, you'll gain access to our global community, the Edge City ecosystem, and receive support from past recipients who can help guide your journey.",
+        "url": "https://www.inflectiongrants.com/"
+      },
+      "hidden_in": "fund_page"
+    }
+  ],
+  "silent": [
+    {
+      "field": "dates",
+      "checked": [
+        "https://www.inflectiongrants.com/",
+        "https://www.inflectiongrants.com/",
+        "https://edgeesmeralda2025.substack.com/p/announcing-our-first-inflection-grantees",
+        "https://airtable.com/appci7xgbOZKP1u37/pagoGa7QCJGmmcEUz/form"
+      ]
+    },
+    {
+      "field": "wont_pay_for",
+      "checked": [
+        "https://www.inflectiongrants.com/",
+        "https://www.inflectiongrants.com/",
+        "https://edgeesmeralda2025.substack.com/p/announcing-our-first-inflection-grantees",
+        "https://airtable.com/appci7xgbOZKP1u37/pagoGa7QCJGmmcEUz/form"
+      ]
+    },
+    {
+      "field": "how_money_arrives",
+      "checked": [
+        "https://www.inflectiongrants.com/",
+        "https://www.inflectiongrants.com/",
+        "https://edgeesmeralda2025.substack.com/p/announcing-our-first-inflection-grantees",
+        "https://airtable.com/appci7xgbOZKP1u37/pagoGa7QCJGmmcEUz/form"
+      ]
+    },
+    {
+      "field": "tax",
+      "checked": [
+        "https://www.inflectiongrants.com/",
+        "https://www.inflectiongrants.com/",
+        "https://edgeesmeralda2025.substack.com/p/announcing-our-first-inflection-grantees",
+        "https://airtable.com/appci7xgbOZKP1u37/pagoGa7QCJGmmcEUz/form"
+      ]
+    },
+    {
+      "field": "lead_time",
+      "checked": [
+        "https://www.inflectiongrants.com/",
+        "https://www.inflectiongrants.com/",
+        "https://edgeesmeralda2025.substack.com/p/announcing-our-first-inflection-grantees",
+        "https://airtable.com/appci7xgbOZKP1u37/pagoGa7QCJGmmcEUz/form"
+      ]
+    },
+    {
+      "field": "typical_award",
+      "checked": [
+        "https://www.inflectiongrants.com/",
+        "https://www.inflectiongrants.com/",
+        "https://edgeesmeralda2025.substack.com/p/announcing-our-first-inflection-grantees",
+        "https://airtable.com/appci7xgbOZKP1u37/pagoGa7QCJGmmcEUz/form"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://www.inflectiongrants.com/",
+      "result": "used"
+    },
+    {
+      "url": "https://edgeesmeralda2025.substack.com/p/announcing-our-first-inflection-grantees",
+      "result": "used"
+    },
+    {
+      "url": "https://edgecity.notion.site/354d45cdfc59804480eecf3ed847633c?pvs=105",
+      "result": "blocked: Notion renders with JavaScript, text empty"
+    },
+    {
+      "url": "https://edgecity.notion.site/Inflection-Grants-187d45cdfc5980779d53dee3fc7fe23e",
+      "result": "blocked: Notion, text empty"
+    },
+    {
+      "url": "https://airtable.com/appci7xgbOZKP1u37/pagoGa7QCJGmmcEUz/form",
+      "result": "blocked: Airtable form (labelled Inflection Grants Mentorship) text empty"
+    },
+    {
+      "url": "https://airtable.com/appHaOk5VRk50CpcF/pag93ybs2R8OfxZXD/form",
+      "result": "blocked: Airtable, Solo Grants form, text empty"
+    }
+  ],
+  "notes": [
+    "A June 26, 2025 post says the next cohort's applications open 'this coming fall' (no year), while the site says rolling review. Treat as a stale conflict, rolling per the live site.",
+    "The linked Apply form is labelled 'Inflection Grants Mentorship' in its page title, which may be the mentor form, so the real student form was not seen.",
+    "The five 2025 grantees included minors (ages 15 to 17), so no age floor appears."
+  ],
+  "leads": [
+    {
+      "name": "Inflection Fellowship 2026 (Edge City)",
+      "url": "https://edgecity.notion.site/Announcing-the-Inflection-Fellowship-2026-at-Edge-Esmeralda-308d45cdfc59804893c2ee77cef6d420",
+      "why": "month-long in-person program for builders under 25; a search snippet said the deadline was April 1, 2026 (past). Page unreadable here."
+    },
+    {
+      "name": "Edge City compute grants with Prime Intellect",
+      "url": "https://edgeesmeralda2025.substack.com/p/announcing-our-first-inflection-grantees",
+      "why": "post says a compute-focused grant round was being finalized with Prime Intellect"
+    }
+  ],
+  "fund_id": "inflection_grants"
+}

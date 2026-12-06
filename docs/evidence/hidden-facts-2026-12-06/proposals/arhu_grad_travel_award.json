@@ -1,0 +1,349 @@
+{
+ "fund_id": "arhu_grad_travel_award",
+ "facts": [
+  {
+   "field": "dates",
+   "statement": "Round I closed on October 16, 2026 (a past window, applications closed at midnight).",
+   "quote": {
+    "text": "Round I: Friday, October 16, 2026",
+    "url": "https://arhu.umd.edu/academics/graduate-studies/fellowships-grants-awards"
+   },
+   "hidden_in": "fund_page",
+   "date": "2026-10-16",
+   "date_kind": "deadline"
+  },
+  {
+   "field": "dates",
+   "statement": "Round II closed at midnight on December 4, 2026 (a past window as of this sweep, December 6, 2026).",
+   "quote": {
+    "text": "Round II: Friday, December 4, 2026",
+    "url": "https://arhu.umd.edu/academics/graduate-studies/fellowships-grants-awards"
+   },
+   "hidden_in": "fund_page",
+   "date": "2026-12-04",
+   "date_kind": "deadline"
+  },
+  {
+   "field": "dates",
+   "statement": "The new application portal opened for Round 2 on November 9, 2026.",
+   "quote": {
+    "text": "Round 2 will open for applications on Monday, November 9, 2026.",
+    "url": "https://arhu.umd.edu/academics/graduate-studies/fellowships-grants-awards"
+   },
+   "hidden_in": "fund_page",
+   "date": "2026-11-09",
+   "date_kind": "window_opens"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "The online system closes at midnight on each deadline, and that is also the DGS recommendation deadline.",
+   "quote": {
+    "text": "The online application system will close at midnight on the deadlines below.",
+    "url": "https://arhuserv.umd.edu/sites/default/files/2026-11/2026-2027%20ARHU%20Travel%20Awards%20Call%20to%20Grad%20Students%20-%20New%20Portal%20Update.pdf"
+   },
+   "hidden_in": "pdf"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "The conference must be national or international, not regional.",
+   "quote": {
+    "text": "Conferences must be national or international (i.e. not a regional conference).",
+    "url": "https://arhuserv.umd.edu/sites/default/files/2026-11/2026-2027%20ARHU%20Travel%20Awards%20Call%20to%20Grad%20Students%20-%20New%20Portal%20Update.pdf"
+   },
+   "hidden_in": "pdf"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "You can apply before you have heard back on your presentation; just say so on the application and send the acceptance when you have it.",
+   "quote": {
+    "text": "Presenters can now apply without having yet received notice of acceptance, but are asked to note this on the application form.",
+    "url": "https://arhu.umd.edu/academics/graduate-studies/fellowships-grants-awards"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "The committee cannot award money to students who will have graduated by the time of the travel.",
+   "quote": {
+    "text": "The committee is not able to award funds to students who will have graduated by the time the travel is scheduled.",
+    "url": "https://arhu.umd.edu/sites/default/files/2026-08/FAQs%202026.pdf"
+   },
+   "hidden_in": "pdf"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "Any travel during the current academic year or closely before it is eligible in all three rounds.",
+   "quote": {
+    "text": "The committee recommends that students apply for the round that most closely precedes the date of travel, but any travel during the current academic year or closely preceding it is eligible for all three rounds.",
+    "url": "https://arhu.umd.edu/sites/default/files/2026-08/FAQs%202026.pdf"
+   },
+   "hidden_in": "pdf"
+  },
+  {
+   "field": "pays_for",
+   "statement": "Eligible expenses are conference fees and travel costs for domestic and international conferences and presentations.",
+   "quote": {
+    "text": "Eligible expenses include conference fees and travel expenses for domestic and international conferences and presentations.",
+    "url": "https://arhuserv.umd.edu/sites/default/files/2026-11/2026-2027%20ARHU%20Travel%20Awards%20Call%20to%20Grad%20Students%20-%20New%20Portal%20Update.pdf"
+   },
+   "hidden_in": "pdf"
+  },
+  {
+   "field": "selection",
+   "statement": "Priority goes to students near the end of their graduate careers going to major national or international conferences, and to students who have not received an ARHU travel award before.",
+   "quote": {
+    "text": "Priority will be given to students at the end of their graduate careers participating in national or international conferences of major professional organizations and students who have not received an ARHU travel award in the past.",
+    "url": "https://arhuserv.umd.edu/sites/default/files/2026-11/2026-2027%20ARHU%20Travel%20Awards%20Call%20to%20Grad%20Students%20-%20New%20Portal%20Update.pdf"
+   },
+   "hidden_in": "pdf"
+  },
+  {
+   "field": "selection",
+   "statement": "A 50-50 department match is not required, but applications that show matching support get priority.",
+   "quote": {
+    "text": "No, a 50-50 match is not required. However, priority will be given to applications that show matching support.",
+    "url": "https://arhu.umd.edu/sites/default/files/2026-08/FAQs%202026.pdf"
+   },
+   "hidden_in": "pdf"
+  },
+  {
+   "field": "selection",
+   "statement": "Students who have not received and used a travel award recently are preferred.",
+   "quote": {
+    "text": "Preference will be given to students who have not received and used a Travel Award in the recent past.",
+    "url": "https://arhu.umd.edu/sites/default/files/2026-08/FAQs%202026.pdf"
+   },
+   "hidden_in": "pdf"
+  },
+  {
+   "field": "selection",
+   "statement": "Your DGS must rank applicants from 1 (best) to 5, and the unit cannot rank everyone a 1.",
+   "quote": {
+    "text": "Rank applications with a number ranking between 1-5 with 1 being the highest rank and 5 being the lowest.",
+    "url": "https://arhuserv.umd.edu/sites/default/files/2026-11/2026-2027%20ARHU%20Travel%20Awards%20Memo%20to%20DGS%20-%20Updated%20Portal.pdf"
+   },
+   "hidden_in": "pdf"
+  },
+  {
+   "field": "selection",
+   "statement": "The committee will not award funds for applications that do not include the DGS ranking, recommendation and comments.",
+   "quote": {
+    "text": "The committee will not award funds for applications that do not include this DGS input.",
+    "url": "https://arhuserv.umd.edu/sites/default/files/2026-11/2026-2027%20ARHU%20Travel%20Awards%20Memo%20to%20DGS%20-%20Updated%20Portal.pdf"
+   },
+   "hidden_in": "pdf"
+  },
+  {
+   "field": "selection",
+   "statement": "Your DGS is asked to describe matching funds and the value of the conference at your stage in the comment.",
+   "quote": {
+    "text": "In the comment section linked at the far right of each entry, give a brief description of any matching funds as well as an assessment of the merit of the student’s work and the value of the conference at this stage in the student’s career.",
+    "url": "https://arhuserv.umd.edu/sites/default/files/2026-11/2026-2027%20ARHU%20Travel%20Awards%20Memo%20to%20DGS%20-%20Updated%20Portal.pdf"
+   },
+   "hidden_in": "pdf"
+  },
+  {
+   "field": "obligations",
+   "statement": "Award money is for the specific presentation in your application; it cannot be moved to another trip if you do not use it.",
+   "quote": {
+    "text": "No. The committee only offers a Travel Award for the specific presentation described in the application.",
+    "url": "https://arhu.umd.edu/sites/default/files/2026-08/FAQs%202026.pdf"
+   },
+   "hidden_in": "pdf"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "Applications are entirely online; no paper applications are accepted.",
+   "quote": {
+    "text": "The application process for Travel Awards is entirely online. No paper applications will be accepted.",
+    "url": "https://arhuserv.umd.edu/sites/default/files/2026-11/2026-2027%20ARHU%20Travel%20Awards%20Call%20to%20Grad%20Students%20-%20New%20Portal%20Update.pdf"
+   },
+   "hidden_in": "pdf"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "You can save a draft and come back, then ask your DGS to add their required recommendation once you submit.",
+   "quote": {
+    "text": "Students can work on an application, save, and come back to the site as well, so they don’t have to complete the full application at once. Students should reach out to their DGS once their application has been submitted to request that the DGS add their required recommendation and comments.",
+    "url": "https://arhu.umd.edu/academics/graduate-studies/fellowships-grants-awards"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "The application asks for a 5-page CV, a two-paragraph description of the research for non-specialists, a description of the conference and its review process, how it helps your career, other funding sources, estimated costs, and your acceptance letter if you have it.",
+   "quote": {
+    "text": "Short CV (5 page max.) Brief description (no more than two paragraphs) of the research to be presented, its significance in the field, and the format of the presentation (e.g. panel, poster presentation, performance, exhibition, etc.). Please keep in mind that your research should be contextualized for non-specialists Brief description of the conference, its organizing body, and the review process for the accepted research Statement of the contribution the conference will make to your career Statement of other funding sources (e.g. Goldhaber Travel Awards from the Graduate School). Students are encouraged to apply for outside funding. Estimated costs Copy of the letter/email accepting the presentation, if available",
+    "url": "https://arhu.umd.edu/academics/graduate-studies/fellowships-grants-awards"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "You are encouraged to apply for outside funding, such as the Graduate School's Goldhaber travel award, and list it on the application.",
+   "quote": {
+    "text": "Statement of other funding sources (e.g. Goldhaber Travel Awards from the Graduate School). Students are encouraged to apply for outside funding.",
+    "url": "https://arhu.umd.edu/academics/graduate-studies/fellowships-grants-awards"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "The portal moved to forms.arhu.umd.edu starting with Round 2; the old apply.arhu.umd.edu portal is being shut down by the end of fall 2026.",
+   "quote": {
+    "text": "The previous portal, https://apply.arhu.umd.edu, will be decommissioned by the end of the fall 2026 semester.",
+    "url": "https://arhu.umd.edu/academics/graduate-studies/fellowships-grants-awards"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "contact",
+   "statement": "Questions go to Betsy Yuen at myuen@umd.edu; portal problems go to the ARHU Webmaster Team.",
+   "quote": {
+    "text": "If you have questions about the Travel Awards, please contact Betsy Yuen at myuen@umd.edu.",
+    "url": "https://arhuserv.umd.edu/sites/default/files/2026-11/2026-2027%20ARHU%20Travel%20Awards%20Call%20to%20Grad%20Students%20-%20New%20Portal%20Update.pdf"
+   },
+   "hidden_in": "pdf"
+  }
+ ],
+ "silent": [
+  {
+   "field": "amount",
+   "checked": [
+    "https://arhu.umd.edu/academics/graduate-studies/fellowships-grants-awards",
+    "https://arhu.umd.edu/media/arhu-travel-award-faq-2026",
+    "https://arhu.umd.edu/sites/default/files/2026-08/FAQs%202026.pdf",
+    "https://arhuserv.umd.edu/sites/default/files/2026-11/2026-2027%20ARHU%20Travel%20Awards%20Call%20to%20Grad%20Students%20-%20New%20Portal%20Update.pdf",
+    "https://arhuserv.umd.edu/sites/default/files/2026-11/2026-2027%20ARHU%20Travel%20Awards%20Memo%20to%20DGS%20-%20Updated%20Portal.pdf"
+   ]
+  },
+  {
+   "field": "typical_award",
+   "checked": [
+    "https://arhu.umd.edu/academics/graduate-studies/fellowships-grants-awards",
+    "https://arhu.umd.edu/media/arhu-travel-award-faq-2026",
+    "https://arhu.umd.edu/sites/default/files/2026-08/FAQs%202026.pdf",
+    "https://arhuserv.umd.edu/sites/default/files/2026-11/2026-2027%20ARHU%20Travel%20Awards%20Call%20to%20Grad%20Students%20-%20New%20Portal%20Update.pdf",
+    "https://arhuserv.umd.edu/sites/default/files/2026-11/2026-2027%20ARHU%20Travel%20Awards%20Memo%20to%20DGS%20-%20Updated%20Portal.pdf"
+   ]
+  },
+  {
+   "field": "wont_pay_for",
+   "checked": [
+    "https://arhu.umd.edu/academics/graduate-studies/fellowships-grants-awards",
+    "https://arhu.umd.edu/media/arhu-travel-award-faq-2026",
+    "https://arhu.umd.edu/sites/default/files/2026-08/FAQs%202026.pdf",
+    "https://arhuserv.umd.edu/sites/default/files/2026-11/2026-2027%20ARHU%20Travel%20Awards%20Call%20to%20Grad%20Students%20-%20New%20Portal%20Update.pdf",
+    "https://arhuserv.umd.edu/sites/default/files/2026-11/2026-2027%20ARHU%20Travel%20Awards%20Memo%20to%20DGS%20-%20Updated%20Portal.pdf"
+   ]
+  },
+  {
+   "field": "how_money_arrives",
+   "checked": [
+    "https://arhu.umd.edu/academics/graduate-studies/fellowships-grants-awards",
+    "https://arhu.umd.edu/media/arhu-travel-award-faq-2026",
+    "https://arhu.umd.edu/sites/default/files/2026-08/FAQs%202026.pdf",
+    "https://arhuserv.umd.edu/sites/default/files/2026-11/2026-2027%20ARHU%20Travel%20Awards%20Call%20to%20Grad%20Students%20-%20New%20Portal%20Update.pdf",
+    "https://arhuserv.umd.edu/sites/default/files/2026-11/2026-2027%20ARHU%20Travel%20Awards%20Memo%20to%20DGS%20-%20Updated%20Portal.pdf"
+   ]
+  },
+  {
+   "field": "tax",
+   "checked": [
+    "https://arhu.umd.edu/academics/graduate-studies/fellowships-grants-awards",
+    "https://arhu.umd.edu/media/arhu-travel-award-faq-2026",
+    "https://arhu.umd.edu/sites/default/files/2026-08/FAQs%202026.pdf",
+    "https://arhuserv.umd.edu/sites/default/files/2026-11/2026-2027%20ARHU%20Travel%20Awards%20Call%20to%20Grad%20Students%20-%20New%20Portal%20Update.pdf",
+    "https://arhuserv.umd.edu/sites/default/files/2026-11/2026-2027%20ARHU%20Travel%20Awards%20Memo%20to%20DGS%20-%20Updated%20Portal.pdf"
+   ]
+  },
+  {
+   "field": "lead_time",
+   "checked": [
+    "https://arhu.umd.edu/academics/graduate-studies/fellowships-grants-awards",
+    "https://arhu.umd.edu/media/arhu-travel-award-faq-2026",
+    "https://arhu.umd.edu/sites/default/files/2026-08/FAQs%202026.pdf",
+    "https://arhuserv.umd.edu/sites/default/files/2026-11/2026-2027%20ARHU%20Travel%20Awards%20Call%20to%20Grad%20Students%20-%20New%20Portal%20Update.pdf",
+    "https://arhuserv.umd.edu/sites/default/files/2026-11/2026-2027%20ARHU%20Travel%20Awards%20Memo%20to%20DGS%20-%20Updated%20Portal.pdf"
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://arhu.umd.edu/academics/graduate-studies/fellowships-grants-awards",
+   "result": "used"
+  },
+  {
+   "url": "https://arhu.umd.edu/media/arhu-travel-award-faq-2026",
+   "result": "used"
+  },
+  {
+   "url": "https://arhu.umd.edu/sites/default/files/2026-08/FAQs%202026.pdf",
+   "result": "used"
+  },
+  {
+   "url": "https://arhuserv.umd.edu/sites/default/files/2026-11/2026-2027%20ARHU%20Travel%20Awards%20Call%20to%20Grad%20Students%20-%20New%20Portal%20Update.pdf",
+   "result": "used"
+  },
+  {
+   "url": "https://arhuserv.umd.edu/sites/default/files/2026-11/2026-2027%20ARHU%20Travel%20Awards%20Memo%20to%20DGS%20-%20Updated%20Portal.pdf",
+   "result": "used"
+  },
+  {
+   "url": "https://arhuserv.umd.edu/sites/default/files/2026-11/2026-2027%20Arbuthnot%20Student%20Support%20Fund%20Call%20for%20Nominations.pdf",
+   "result": "used for leads"
+  },
+  {
+   "url": "https://forms.arhu.umd.edu/",
+   "result": "blocked: application portal needs login; not opened"
+  }
+ ],
+ "notes": [
+  "The ARHU pages never state a dollar amount or typical award for the travel award, and never say how or when the money is paid.",
+  "The fund page says 'Round I/II/III'; the Call PDF says 'Round 1/2/3'. Same dates.",
+  "The 'Call to Graduate Students' PDF still says to use forms.arhu.umd.edu and click Travel Awards, so the portal switch is the main change versus 2025-26.",
+  "The ARHU page says ICSSA can be received twice; the Graduate School says once. See the icssa proposal."
+ ],
+ "leads": [
+  {
+   "name": "ARHU Nancy and Stephen Arbuthnot Endowed Graduate Student Support Fund in Humanities",
+   "url": "https://arhuserv.umd.edu/sites/default/files/2026-11/2026-2027%20Arbuthnot%20Student%20Support%20Fund%20Call%20for%20Nominations.pdf",
+   "why": "about $600-$1000 for ARHU humanities grad students who are first-generation or military; nominated by department; deadline Dec 4, 2026 at midnight (just passed)"
+  },
+  {
+   "name": "ARHU Bonnie Thornton Dill Dean's Graduate Research Award",
+   "url": "https://arhuserv.umd.edu/sites/default/files/2026-11/2026-2027%20Bonnie%20Thornton%20Dill%20Award%20Call%20for%20Nominations%20-%20Updated%20Portal.pdf",
+   "why": "minimum $1,500 for research on race, gender and inequality; master's or doctoral; Dec 4, 2026 deadline (just passed)"
+  },
+  {
+   "name": "ARHU James F. Harris Arts and Humanities Visionary Scholarship",
+   "url": "https://arhuserv.umd.edu/sites/default/files/2026-11/2026-2027%20James%20F.%20Harris%20Award%20Call%20for%20Nominations%20-%20Updated%20Portal.pdf",
+   "why": "scholarship for service and community engagement plus scholarship; Dec 4, 2026 deadline (just passed)"
+  },
+  {
+   "name": "ARHU Mary Savage Snouffer Dissertation Fellowship",
+   "url": "https://arhu.umd.edu/sites/default/files/2025-10/2026-2027%20Snouffer%20Fellowship%20Call%20for%20Nominations.docx_.pdf",
+   "why": "up to two 9.5-month stipends for humanities PhDs for 2027-28; nominations due April 16, 2027"
+  },
+  {
+   "name": "ARHU nominations for Caramello Distinguished Dissertation Award",
+   "url": "https://arhu.umd.edu/academics/graduate-studies/fellowships-grants-awards",
+   "why": "$1000 honorarium; ARHU deadline January 29, 2027"
+  },
+  {
+   "name": "Ann G. Wylie Dissertation Fellowship",
+   "url": "https://arhu.umd.edu/academics/graduate-studies/fellowships-grants-awards",
+   "why": "$15,000 stipend plus tuition and insurance for a semester; programs nominate by February 10, 2027 noon"
+  },
+  {
+   "name": "Outstanding Graduate Assistant Awards",
+   "url": "https://arhu.umd.edu/academics/graduate-studies/fellowships-grants-awards",
+   "why": "no cash, but a mandatory-fee credit; ARHU nominations due January 13, 2027"
+  },
+  {
+   "name": "ARHU Internal Funding Opportunities",
+   "url": "https://arhu.umd.edu/research/research-services-faculty/internal-funding-opportunities",
+   "why": "linked from the page, not read"
+  }
+ ]
+}

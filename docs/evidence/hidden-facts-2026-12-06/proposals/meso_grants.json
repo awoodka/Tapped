@@ -1,0 +1,151 @@
+{
+ "fund_id": "meso_grants",
+ "facts": [
+  {
+   "field": "selection",
+   "statement": "The Clark School expects groups to use other funding such as SGA, and this is weighed when reviewing future MESO grant requests.",
+   "quote": {
+    "text": "It is an expectation from the Clark School that orgs are taking advantage of various existing funding resources and this is factored in when reviewing future MESO grant applications.",
+    "url": "https://eng.umd.edu/meso"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "amount",
+   "statement": "Requests above $10,000 are decided case by case.",
+   "quote": {
+    "text": "Requests beyond $10,000 will be assessed on a case by case basis.",
+    "url": "https://eng.umd.edu/meso"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "amount",
+   "statement": "MESO grants replace the old Dean's Office funding, and the state cut UMD budgets from 2024-25 to 2025-26.",
+   "quote": {
+    "text": "This will take the place of Dean’s Office funding moving forward. Please keep in mind that UMD budgets were reduced from 2024-2025 to 2025-2026 due to state budget restraints.",
+    "url": "https://eng.umd.edu/meso"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "Starting Fall 2026, a group must be actively MESO-recognized to get MESO benefits.",
+   "quote": {
+    "text": "Beginning Fall 2026, orgs will need to be actively recognized by MESO to receive its benefits, including access to tabling at the Maryland Engineering Student Org Fair.",
+    "url": "https://eng.umd.edu/meso"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "MESO Members and STEM Affiliates both get every MESO benefit.",
+   "quote": {
+    "text": "Both recognition types have access to all MESO benefits.",
+    "url": "https://eng.umd.edu/meso"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "The application needs a budget on MESO's template.",
+   "quote": {
+    "text": "You will be asked to submit a budget using this template: https://go.umd.edu/MESObudget",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSdH-HSPFUgA5sXevsqtMeN3-YhCucWyNwAv1TO7uhXfJmL_XQ/viewform?usp=header"
+   },
+   "hidden_in": "form"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "Confirm your Worktag number with your advisor before applying.",
+   "quote": {
+    "text": "1) Confirming your Worktag number with your advisor.",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSdH-HSPFUgA5sXevsqtMeN3-YhCucWyNwAv1TO7uhXfJmL_XQ/viewform?usp=header"
+   },
+   "hidden_in": "form"
+  },
+  {
+   "field": "contact",
+   "statement": "MESO offers coaching meetings with staff to help with goals and resources.",
+   "quote": {
+    "text": "Meet with Our MESO Team: We're here to provide coaching, feedback, and to connect you with resources to make your goals happen!",
+    "url": "https://eng.umd.edu/meso"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "contact",
+   "statement": "MESO team email is meso@umd.edu.",
+   "quote": {
+    "text": "Questions? Email meso@umd.edu.",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSdH-HSPFUgA5sXevsqtMeN3-YhCucWyNwAv1TO7uhXfJmL_XQ/viewform?usp=header"
+   },
+   "hidden_in": "form"
+  }
+ ],
+ "silent": [
+  {
+   "field": "tax",
+   "checked": [
+    "https://eng.umd.edu/meso",
+    "https://docs.google.com/forms/d/e/1FAIpQLSdH-HSPFUgA5sXevsqtMeN3-YhCucWyNwAv1TO7uhXfJmL_XQ/viewform?usp=header"
+   ]
+  },
+  {
+   "field": "how_money_arrives",
+   "checked": [
+    "https://eng.umd.edu/meso",
+    "https://docs.google.com/forms/d/e/1FAIpQLSdH-HSPFUgA5sXevsqtMeN3-YhCucWyNwAv1TO7uhXfJmL_XQ/viewform?usp=header"
+   ]
+  },
+  {
+   "field": "typical_award",
+   "checked": [
+    "https://eng.umd.edu/meso",
+    "https://docs.google.com/forms/d/e/1FAIpQLSdH-HSPFUgA5sXevsqtMeN3-YhCucWyNwAv1TO7uhXfJmL_XQ/viewform?usp=header"
+   ]
+  },
+  {
+   "field": "wont_pay_for",
+   "checked": [
+    "https://eng.umd.edu/meso",
+    "https://docs.google.com/forms/d/e/1FAIpQLSdH-HSPFUgA5sXevsqtMeN3-YhCucWyNwAv1TO7uhXfJmL_XQ/viewform?usp=header",
+    "https://go.umd.edu/MESObudget"
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://eng.umd.edu/meso",
+   "result": "used"
+  },
+  {
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdH-HSPFUgA5sXevsqtMeN3-YhCucWyNwAv1TO7uhXfJmL_XQ/viewform?usp=header",
+   "result": "used (closed form text)"
+  },
+  {
+   "url": "https://go.umd.edu/MESObudget",
+   "result": "read as CSV export; no sentence-form facts quoted"
+  },
+  {
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSe9GfPYFzAYDqVcvEHzEmZZF2t6EACNH_NJ2CGxV5-1xLZiig/viewform?usp=header",
+   "result": "read: recognition form"
+  },
+  {
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdpnoZyHTBPfrhwZT38Fv49q5YMEryPzamAYYegHT0_hCW12A/viewform?usp=sharing&ouid=117546306860640155374",
+   "result": "read: renewal form"
+  },
+  {
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfDTI9NrmfESqb6wtSHnmg7sw1j-yKkKWRLvRkzGnAKD7j17Q/viewform",
+   "result": "blocked: needs sign-in (HTTP 401)"
+  }
+ ],
+ "notes": [
+  "Fall cycle (past): apps open August 31, close September 17, notified week of October 5, funds mid-October, spend by end of December. Years not in the quote.",
+  "Spring A: notified the week of March 8, funds mid-March, spend by May 28. Spring B: notified week of April 19, funds end of April, spend by May 28. No years in the table.",
+  "Recognition cycle: new and renewal forms due November 19 (opened October 5); spring recognition 'likely due in April'. No year in the quote.",
+  "Budget template (Google Sheet): categories are flights, ground transport, per diem, hotel, conference and competition registration, event food, room costs, event materials incl. marketing, hardware, software, electronics. It defines a 'one time large expense' as start-up costs over $10,000 for new or relaunching orgs. Template contact: experientialengr@umd.edu.",
+  "The grant form says it 'will reopen on January 27 and close on February 16' with no year."
+ ],
+ "leads": []
+}

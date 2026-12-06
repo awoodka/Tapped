@@ -1,0 +1,2648 @@
+[
+  {
+    "fund": "goldhaber_travel_grant",
+    "status": "listed",
+    "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants",
+    "error": null,
+    "unread": [
+      {
+        "href": "https://gradschool.umd.edu/admissions/admissions-requirements",
+        "text": "Admissions Requirements",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/calendar/deadlines/admissions-deadlines",
+        "text": "Admissions Deadlines",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/admissions/application-process",
+        "text": "Application Process",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/admissions/application-process/apply-now",
+        "text": "Apply",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/admissions/faqs",
+        "text": "Admissions FAQs",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/feewaiverinformation",
+        "text": "Application Fee Waiver",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/calendar/deadlines",
+        "text": "Deadlines",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/policies",
+        "text": "Policies",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://app.testudo.umd.edu/main/graduationApp",
+        "text": "Check Graduation Application Status",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding",
+        "text": "Funding",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/tuition-and-fees",
+        "text": "Tuition &amp; Fees",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/assistantship-information",
+        "text": "Assistantship Information",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards",
+        "text": "Student Fellowships &amp; Awards",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/fellowships-awards/external-fellowships-funding",
+        "text": "External Opportunities",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/funding-application-resources",
+        "text": "Funding Application Resources",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/resources-current-fellows",
+        "text": "Resources for Current Fellows",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/faculty-and-staff/course-related-policies",
+        "text": "Course Policies",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/faculty-and-staff-awards",
+        "text": "Faculty &amp; Staff Awards",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/flagship-fellowship",
+        "text": "Flagship Fellowship",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/presidents-fellowship",
+        "text": "President&#039;s Fellowship",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/ronald-e-mcnair-doctoral-fellowship",
+        "text": "Ronald E. McNair Doctoral Fellowship",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/deans-fellowship-program",
+        "text": "Dean’s Fellowship Program",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/semester-dissertation-fellowships-wylie-and-lee-thornton",
+        "text": "Dissertation Fellowships",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/kulkarni-foundation-summer-research-fellowship",
+        "text": "Kulkarni Foundation Summer Research Fellowship",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/distinguished-dissertation-award",
+        "text": "Charles A. Caramello Distinguished Dissertation Award",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/outstanding-graduate-assistant-awards",
+        "text": "Outstanding Graduate Assistant Awards",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/dr-mabel-s-spencer-award-excellence-graduate-achievement",
+        "text": "Dr. Mabel S. Spencer Award for Excellence in Graduate Achievement",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/Arshad-H-and-Suellen-H-Rizvi-Endowed-Graduate-Fellowship",
+        "text": "Arshad H. and Suellen H. Rizvi Endowed Graduate Fellowship",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/dr-james-w-longest-memorial-award-social-science-research",
+        "text": "Dr. James W. Longest Memorial Award for Social Science Research",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/phi-delta-gamma-graduate-fellowship",
+        "text": "Phi Delta Gamma Graduate Fellowship",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/michael-j-pelczar-award-excellence-graduate-study",
+        "text": "The Michael J. Pelczar Award for Excellence in Graduate Study",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/endowed-summer-fellowship-archival-work-english-studies",
+        "text": "Endowed Summer Fellowship for Archival Work in English Studies",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/endowed-Kulkarni-Foundation-Endowed-PhD-Fellowship",
+        "text": "Kulkarni Foundation Endowed PhD Fellowship",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants/goldhaber-icssa-reimbursement",
+        "text": "reimbursement instructions here.",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/fulkfellowship",
+        "text": "The David and Winifred &quot;Winkle&quot; Fulk Fellowship",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/international-graduate-research-fellowships",
+        "text": "International Graduate Research Fellowships",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/big-ten-academic-alliance-smithsonian-institution-fellowship",
+        "text": "Big Ten Academic Alliance Smithsonian Institution Fellowship",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/endowed-awards",
+        "text": "Endowed Awards",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/southern-regional-education-board-doctoral-scholar-award",
+        "text": "Southern Regional Education Board Doctoral Scholar Award (limited submission)",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/summer-internship-fellowship",
+        "text": "Summer Internship Fellowship",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://umdsurvey.umd.edu/jfe/form/SV_bskFW12EuMJZ6EC",
+        "text": "Submit Application Here",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://umdsurvey.umd.edu/jfe/form/SV_42C1T4qAZh0ISLI",
+        "text": "Travel Award Acceptance Form",
+        "type": "policy_page"
+      }
+    ]
+  },
+  {
+    "fund": "icssa",
+    "status": "listed",
+    "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants",
+    "error": null,
+    "unread": [
+      {
+        "href": "https://gradschool.umd.edu/admissions/admissions-requirements",
+        "text": "Admissions Requirements",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/calendar/deadlines/admissions-deadlines",
+        "text": "Admissions Deadlines",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/admissions/application-process",
+        "text": "Application Process",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/admissions/application-process/apply-now",
+        "text": "Apply",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/admissions/faqs",
+        "text": "Admissions FAQs",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/feewaiverinformation",
+        "text": "Application Fee Waiver",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/calendar/deadlines",
+        "text": "Deadlines",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/policies",
+        "text": "Policies",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://app.testudo.umd.edu/main/graduationApp",
+        "text": "Check Graduation Application Status",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding",
+        "text": "Funding",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/tuition-and-fees",
+        "text": "Tuition &amp; Fees",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/assistantship-information",
+        "text": "Assistantship Information",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards",
+        "text": "Student Fellowships &amp; Awards",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/fellowships-awards/external-fellowships-funding",
+        "text": "External Opportunities",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/funding-application-resources",
+        "text": "Funding Application Resources",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/resources-current-fellows",
+        "text": "Resources for Current Fellows",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/faculty-and-staff/course-related-policies",
+        "text": "Course Policies",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/faculty-and-staff-awards",
+        "text": "Faculty &amp; Staff Awards",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/flagship-fellowship",
+        "text": "Flagship Fellowship",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/presidents-fellowship",
+        "text": "President&#039;s Fellowship",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/ronald-e-mcnair-doctoral-fellowship",
+        "text": "Ronald E. McNair Doctoral Fellowship",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/deans-fellowship-program",
+        "text": "Dean’s Fellowship Program",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/semester-dissertation-fellowships-wylie-and-lee-thornton",
+        "text": "Dissertation Fellowships",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/kulkarni-foundation-summer-research-fellowship",
+        "text": "Kulkarni Foundation Summer Research Fellowship",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/distinguished-dissertation-award",
+        "text": "Charles A. Caramello Distinguished Dissertation Award",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/outstanding-graduate-assistant-awards",
+        "text": "Outstanding Graduate Assistant Awards",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/dr-mabel-s-spencer-award-excellence-graduate-achievement",
+        "text": "Dr. Mabel S. Spencer Award for Excellence in Graduate Achievement",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/Arshad-H-and-Suellen-H-Rizvi-Endowed-Graduate-Fellowship",
+        "text": "Arshad H. and Suellen H. Rizvi Endowed Graduate Fellowship",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/dr-james-w-longest-memorial-award-social-science-research",
+        "text": "Dr. James W. Longest Memorial Award for Social Science Research",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/phi-delta-gamma-graduate-fellowship",
+        "text": "Phi Delta Gamma Graduate Fellowship",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/michael-j-pelczar-award-excellence-graduate-study",
+        "text": "The Michael J. Pelczar Award for Excellence in Graduate Study",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/endowed-summer-fellowship-archival-work-english-studies",
+        "text": "Endowed Summer Fellowship for Archival Work in English Studies",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/endowed-Kulkarni-Foundation-Endowed-PhD-Fellowship",
+        "text": "Kulkarni Foundation Endowed PhD Fellowship",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants/goldhaber-icssa-reimbursement",
+        "text": "reimbursement instructions here.",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/fulkfellowship",
+        "text": "The David and Winifred &quot;Winkle&quot; Fulk Fellowship",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/international-graduate-research-fellowships",
+        "text": "International Graduate Research Fellowships",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/big-ten-academic-alliance-smithsonian-institution-fellowship",
+        "text": "Big Ten Academic Alliance Smithsonian Institution Fellowship",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/endowed-awards",
+        "text": "Endowed Awards",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/southern-regional-education-board-doctoral-scholar-award",
+        "text": "Southern Regional Education Board Doctoral Scholar Award (limited submission)",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/summer-internship-fellowship",
+        "text": "Summer Internship Fellowship",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://umdsurvey.umd.edu/jfe/form/SV_bskFW12EuMJZ6EC",
+        "text": "Submit Application Here",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://umdsurvey.umd.edu/jfe/form/SV_42C1T4qAZh0ISLI",
+        "text": "Travel Award Acceptance Form",
+        "type": "policy_page"
+      }
+    ]
+  },
+  {
+    "fund": "gs_summer_research_fellowship",
+    "status": "listed",
+    "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/gs-summer-fellowships",
+    "error": null,
+    "unread": [
+      {
+        "href": "https://gradschool.umd.edu/admissions/admissions-requirements",
+        "text": "Admissions Requirements",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/calendar/deadlines/admissions-deadlines",
+        "text": "Admissions Deadlines",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/admissions/application-process",
+        "text": "Application Process",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/admissions/application-process/apply-now",
+        "text": "Apply",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/admissions/faqs",
+        "text": "Admissions FAQs",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/feewaiverinformation",
+        "text": "Application Fee Waiver",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/calendar/deadlines",
+        "text": "Deadlines",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/policies",
+        "text": "Policies",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://app.testudo.umd.edu/main/graduationApp",
+        "text": "Check Graduation Application Status",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding",
+        "text": "Funding",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/tuition-and-fees",
+        "text": "Tuition &amp; Fees",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/assistantship-information",
+        "text": "Assistantship Information",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards",
+        "text": "Student Fellowships &amp; Awards",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/fellowships-awards/external-fellowships-funding",
+        "text": "External Opportunities",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/funding-application-resources",
+        "text": "Funding Application Resources",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/resources-current-fellows",
+        "text": "Resources for Current Fellows",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/faculty-and-staff/course-related-policies",
+        "text": "Course Policies",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/faculty-and-staff-awards",
+        "text": "Faculty &amp; Staff Awards",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/flagship-fellowship",
+        "text": "Flagship Fellowship",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/presidents-fellowship",
+        "text": "President&#039;s Fellowship",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/ronald-e-mcnair-doctoral-fellowship",
+        "text": "Ronald E. McNair Doctoral Fellowship",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/deans-fellowship-program",
+        "text": "Dean’s Fellowship Program",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/semester-dissertation-fellowships-wylie-and-lee-thornton",
+        "text": "Dissertation Fellowships",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/kulkarni-foundation-summer-research-fellowship",
+        "text": "Kulkarni Foundation Summer Research Fellowship",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/distinguished-dissertation-award",
+        "text": "Charles A. Caramello Distinguished Dissertation Award",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/outstanding-graduate-assistant-awards",
+        "text": "Outstanding Graduate Assistant Awards",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/dr-mabel-s-spencer-award-excellence-graduate-achievement",
+        "text": "Dr. Mabel S. Spencer Award for Excellence in Graduate Achievement",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/Arshad-H-and-Suellen-H-Rizvi-Endowed-Graduate-Fellowship",
+        "text": "Arshad H. and Suellen H. Rizvi Endowed Graduate Fellowship",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/dr-james-w-longest-memorial-award-social-science-research",
+        "text": "Dr. James W. Longest Memorial Award for Social Science Research",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/phi-delta-gamma-graduate-fellowship",
+        "text": "Phi Delta Gamma Graduate Fellowship",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/michael-j-pelczar-award-excellence-graduate-study",
+        "text": "The Michael J. Pelczar Award for Excellence in Graduate Study",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/endowed-summer-fellowship-archival-work-english-studies",
+        "text": "Endowed Summer Fellowship for Archival Work in English Studies",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/endowed-Kulkarni-Foundation-Endowed-PhD-Fellowship",
+        "text": "Kulkarni Foundation Endowed PhD Fellowship",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/fulkfellowship",
+        "text": "The David and Winifred &quot;Winkle&quot; Fulk Fellowship",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/international-graduate-research-fellowships",
+        "text": "International Graduate Research Fellowships",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/big-ten-academic-alliance-smithsonian-institution-fellowship",
+        "text": "Big Ten Academic Alliance Smithsonian Institution Fellowship",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/endowed-awards",
+        "text": "Endowed Awards",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/southern-regional-education-board-doctoral-scholar-award",
+        "text": "Southern Regional Education Board Doctoral Scholar Award (limited submission)",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/summer-internship-fellowship",
+        "text": "Summer Internship Fellowship",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/sites/default/files/2026-10/DGS%20Questionnaire2027.pdf",
+        "text": "The DGS Questionnaire",
+        "type": "document"
+      },
+      {
+        "href": "https://terpengage.umd.edu/gsawards/s/",
+        "text": "terpengage.umd.edu/gsawards/s/",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://forms.gle/gUEEsijaNyEUU66G9",
+        "text": "GS Fellowship and Award Report Form",
+        "type": "document"
+      }
+    ]
+  },
+  {
+    "fund": "nsf_grfp",
+    "status": "listed",
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program",
+    "error": null,
+    "unread": [
+      {
+        "href": "https://www.nsf.gov/funding/opportunities",
+        "text": "Funding Search",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.nsf.gov/awardsearch/",
+        "text": "Award Search",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.nsf.gov/funding/initiatives",
+        "text": "NSF-wide Initiatives",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.nsf.gov/funding/initiatives/reu",
+        "text": "Research Experiences for Undergraduates",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.nsf.gov/funding/getting-started",
+        "text": "For Everyone",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.nsf.gov/funding/early-career-researchers",
+        "text": "For Early-Career Researchers",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.nsf.gov/funding/postdocs",
+        "text": "For Postdoctoral Fellows",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.nsf.gov/funding/graduate-students",
+        "text": "For Graduate Students",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.nsf.gov/funding/undergraduates",
+        "text": "For Undergraduates",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.nsf.gov/funding/industry",
+        "text": "For Industry",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.nsf.gov/funding/entrepreneurs",
+        "text": "For Entrepreneurs",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.nsf.gov/funding/preparing-proposal",
+        "text": "Preparing Your Proposal",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.nsf.gov/funding/submitting-proposal",
+        "text": "Submitting Your Proposal",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.nsf.gov/policies/pappg",
+        "text": "Proposal &amp; Award Policies &amp; Procedures Guide (PAPPG) and its supplements",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.nsf.gov/funding/merit-review",
+        "text": "How We Make Funding Decisions",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.nsf.gov/awards",
+        "text": "NSF Awardees",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.nsf.gov/awards/request-a-change",
+        "text": "Request a Change to Your Award",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.nsf.gov/awards/report-your-outcomes",
+        "text": "Report Your Outcomes",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.nsf.gov/awards/who-to-contact",
+        "text": "Who to Contact With Questions",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.nsf.gov/funding",
+        "text": "Funding Seekers",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.nsf.gov/awards/terms-conditions",
+        "text": "award terms and conditions",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.nsf.gov/notices/important/important-notice-no-149-updates-nsf-research-security/in149",
+        "text": "research security policies",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.nsf.gov/funding/initiatives/grfp",
+        "text": "Learn about the initiative",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.nsf.gov/funding/initiatives/grfp/applicants/faq",
+        "text": "Frequently Asked Questions (FAQ) for GRFP applicants",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.nsf.gov/funding/information/faq-additional-faq-nsf-graduate-research-fellowship-program",
+        "text": "Additional FAQ for applicants",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.nsf.gov/policies/document/graduate-research-fellowship-program-grfp-administrative",
+        "text": "Administrative Guide for fellows and coordinating officials",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://tableau.external.nsf.gov/views/ProgramAwards/Summary?pims_id=6201&embed=y&%3AisGuestRedirectFromVizportal=y&%3Atoolbar=no&Fpec=717200",
+        "text": "Map of recent awards made through this program",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.nsf.gov/about/budget",
+        "text": "Budget, Performance &amp; Financial Reporting",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.nsf.gov/policies/scientific-integrity",
+        "text": "Scientific Integrity",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.nsf.gov/policies/digital/vulnerability-disclosure",
+        "text": "Vulnerability disclosure",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.nsf.gov/policies/privacy",
+        "text": "Privacy",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.nsf.gov/policies/foia",
+        "text": "FOIA",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.nsf.gov/policies/accessibility",
+        "text": "Accessibility",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.nsf.gov/policies/nsf_plain_language.jsp",
+        "text": "Plain language",
+        "type": "policy_page"
+      }
+    ]
+  },
+  {
+    "fund": "meso_grants",
+    "status": "listed",
+    "url": "https://eng.umd.edu/meso",
+    "error": null,
+    "unread": [
+      {
+        "href": "https://eng.umd.edu/apply",
+        "text": "Apply",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://eng.umd.edu/academics-students/current-students/undergraduate-honors-awards",
+        "text": "Undergraduate Awards Ceremony",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://eng.umd.edu/transfer/admission-faqs",
+        "text": "Transfer Admission FAQs",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://eng.umd.edu/services/academic-policies",
+        "text": "Academic Policies",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://eng.umd.edu/services/exception",
+        "text": "Exception to Policy",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://eng.umd.edu/services/exception/checklist",
+        "text": "Submission Checklist",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://eng.umd.edu/services/exception/faqs",
+        "text": "FAQs",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://eng.umd.edu/careers/students/policies",
+        "text": "Policies",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://eng.umd.edu/careers/employers/policies",
+        "text": "Policies",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://eng.umd.edu/alumni/awards",
+        "text": "Alumni Awards",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://eng.umd.edu/alumni/awards/glenn-l-martin-medal",
+        "text": "Glenn L. Martin Medal",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://eng.umd.edu/alumni/awards/greenaugh",
+        "text": "Greenaugh Award",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://eng.umd.edu/alumni/awards/innovation-hall-fame",
+        "text": "Innovation Hall of Fame",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://eng.umd.edu/alumni/awards/125th-anniversary-medal",
+        "text": "125th Anniversary Medal",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://eng.umd.edu/alumni/alumni/society/2014-2018",
+        "text": "Early Career Award 2014-2018",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://eng.umd.edu/meso?tab=Resources",
+        "text": "Resources &amp; Funding",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://docs.google.com/forms/d/e/1FAIpQLSe9GfPYFzAYDqVcvEHzEmZZF2t6EACNH_NJ2CGxV5-1xLZiig/viewform?usp=header",
+        "text": "MESO New Recognition Form",
+        "type": "document"
+      },
+      {
+        "href": "https://docs.google.com/forms/d/e/1FAIpQLSe9GfPYFzAYDqVcvEHzEmZZF2t6EACNH_NJ2CGxV5-1xLZiig/viewform?usp=sharing&ouid=117546306860640155374",
+        "text": "MESO New Recognition Form",
+        "type": "document"
+      },
+      {
+        "href": "https://docs.google.com/spreadsheets/d/1o1GWOEvEnf3wR8BNDjfk_s9nX4bbUKuMLUkxtMyX0jQ/edit?usp=sharing",
+        "text": "MESO recognition status",
+        "type": "document"
+      },
+      {
+        "href": "https://docs.google.com/forms/d/e/1FAIpQLSdpnoZyHTBPfrhwZT38Fv49q5YMEryPzamAYYegHT0_hCW12A/viewform?usp=sharing&ouid=117546306860640155374",
+        "text": "MESO Renewal Form",
+        "type": "document"
+      },
+      {
+        "href": "https://docs.google.com/forms/d/e/1FAIpQLSdH-HSPFUgA5sXevsqtMeN3-YhCucWyNwAv1TO7uhXfJmL_XQ/viewform?usp=header",
+        "text": "MESO Grant Application",
+        "type": "document"
+      },
+      {
+        "href": "https://launch.umd.edu/",
+        "text": "crowdfunding platform",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://stamp.umd.edu/pepsi_enhancement_fund",
+        "text": "Apply",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://stamp.umd.edu/activities/student_org_resource_center_sorc/sorc_finance/selfgenerated_revenue",
+        "text": "fundraising opportunities",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://docs.google.com/forms/d/e/1FAIpQLSe9GfPYFzAYDqVcvEHzEmZZF2t6EACNH_NJ2CGxV5-1xLZiig/viewform",
+        "text": "Apply",
+        "type": "document"
+      },
+      {
+        "href": "https://docs.google.com/forms/d/e/1FAIpQLSfDTI9NrmfESqb6wtSHnmg7sw1j-yKkKWRLvRkzGnAKD7j17Q/viewform",
+        "text": "complete this form",
+        "type": "document"
+      },
+      {
+        "href": "https://umd.edu/privacy-notice",
+        "text": "Privacy Policy",
+        "type": "policy_page"
+      }
+    ]
+  },
+  {
+    "fund": "doe_scgsr",
+    "status": "listed",
+    "url": "https://science.osti.gov/wdts/scgsr",
+    "error": null,
+    "unread": [
+      {
+        "href": "https://science.osti.gov/budget",
+        "text": "Budget",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://science.osti.gov/About/Honors-and-Awards",
+        "text": "Honors & Awards",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://science.osti.gov/ssp",
+        "text": "Safety and Security Policy",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://science.osti.gov/lp",
+        "text": "Laboratory Policy",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://science.osti.gov/User-Facilities/Policies-and-Processes",
+        "text": "Policies and Processes",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://science.osti.gov/Funding-Opportunities",
+        "text": "Funding",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://science.osti.gov/grants",
+        "text": "Office of Sponsored Activities",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://science.osti.gov/Funding-Opportunities/Award",
+        "text": "Topical Funding Opportunity Awards",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://science.osti.gov/Leaving-Office-of-Science?url=https%3a%2f%2fpamspublic.science.energy.gov%2fWebPAMSExternal%2finterface%2fawards%2fAwardSearchExternal.aspx&title=Award+Search+%2f+Public+Abstracts&id=0285cbaf-bef8-4e54-a38e-8b116fc1c613&external=true",
+        "text": "Award Search / Public Abstracts",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://science.osti.gov/Funding-Opportunities/Find-Funding",
+        "text": "Find Funding",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://science.osti.gov/Funding-Opportunities/Digital-Data-Management",
+        "text": "Digital Research Data Management",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://science.osti.gov/Funding-Opportunities/Acknowledgements",
+        "text": "Acknowledgements of Federal Support",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://science.osti.gov/wdts/scgsr/SCGSR-Awards-and-Publications",
+        "text": "Information about SCGSR Awards",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://science.osti.gov/wdts/scgsr/How-to-Apply",
+        "text": "&ldquo;how to apply&rdquo; workshop",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://science.osti.gov/wdts/scgsr/How-to-Apply/Identifying-a-Collaborating-DOE-Laboratory-Scientist/View-Potential-Collaborating-Scientists",
+        "text": "running list of scientists",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://science.osti.gov/wdts/scgsr/Frequently-Asked-Questions",
+        "text": "FAQ resource",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://science.osti.gov/wdts/scgsr/How-to-Apply/Graduate-Transcripts",
+        "text": "transcripts, proof of PhD candidacy",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://science.osti.gov/wdts/scgsr/How-to-Apply/Letters-of-Support",
+        "text": "letters of support",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://science.osti.gov/wdts/scgsr/How-to-Apply/Priority-SC-Research-Areas",
+        "text": "priority research areas",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://science.osti.gov/wdts/scgsr/How-to-Apply/Application-Evaluation-and-Selection",
+        "text": "merit review criteria",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://science.osti.gov/wdts/scgsr/How-to-Apply/DOE-Lab-POCs",
+        "text": "participating DOE National Laboratories and User Facilities.",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://science.osti.gov/csc/FOIA/How-to-Submit-a-FOIA-Request",
+        "text": "FOIA Requests",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://science.osti.gov/Web-Policies",
+        "text": "Web Policies",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://science.osti.gov/Leaving-Office-of-Science?url=https%3a%2f%2fwww.directives.doe.gov&title=Directives%2c+Delegations+%26+Requirements&id=14f8765d-6d83-4955-a1d0-009eda5d7534&external=true",
+        "text": "Directives, Delegations &amp; Requirements",
+        "type": "policy_page"
+      }
+    ]
+  },
+  {
+    "fund": "arhu_grad_travel_award",
+    "status": "listed",
+    "url": "https://arhu.umd.edu/academics/graduate-studies/fellowships-grants-awards",
+    "error": null,
+    "unread": [
+      {
+        "href": "https://admissions.umd.edu/apply",
+        "text": "Apply",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://arhu.umd.edu/about/service-awards",
+        "text": "Service Awards",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://arhu.umd.edu/academics/advising/exceptions-policy",
+        "text": "Exceptions to Policy",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://arhu.umd.edu/research/research-services-faculty/internal-funding-opportunities",
+        "text": "Internal Funding Opportunities",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://apply.arhu.umd.edu/",
+        "text": "https://apply.arhu.umd.edu",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://forms.arhu.umd.edu/",
+        "text": "online application system",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://arhu.umd.edu/media/arhu-travel-award-faq-2026",
+        "text": "ARHU Graduate Travel Awards FAQ",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://arhuserv.umd.edu/sites/default/files/2026-11/2026-2027%20ARHU%20Travel%20Awards%20Memo%20to%20DGS%20-%20Updated%20Portal.pdf",
+        "text": "Instructions to DGS",
+        "type": "document"
+      },
+      {
+        "href": "https://arhuserv.umd.edu/sites/default/files/2026-11/2026-2027%20ARHU%20Travel%20Awards%20Call%20to%20Grad%20Students%20-%20New%20Portal%20Update.pdf",
+        "text": "Call to Graduate Students",
+        "type": "document"
+      },
+      {
+        "href": "https://arhu.umd.edu/sites/default/files/2025-10/2026-2027%20Snouffer%20Fellowship%20Call%20for%20Nominations.docx_.pdf",
+        "text": "printable version",
+        "type": "document"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/distinguished-dissertation-award",
+        "text": "here",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/dissertation-fellowship",
+        "text": "The Graduate School website",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://arhuserv.umd.edu/sites/default/files/2026-11/2026-2027%20Bonnie%20Thornton%20Dill%20Award%20Call%20for%20Nominations%20-%20Updated%20Portal.pdf",
+        "text": "a printable copy",
+        "type": "document"
+      },
+      {
+        "href": "https://arhuserv.umd.edu/sites/default/files/2026-11/2026-2027%20James%20F.%20Harris%20Award%20Call%20for%20Nominations%20-%20Updated%20Portal.pdf",
+        "text": "a printable copy",
+        "type": "document"
+      },
+      {
+        "href": "https://arhuserv.umd.edu/sites/default/files/2026-11/2026-2027%20Arbuthnot%20Student%20Support%20Fund%20Call%20for%20Nominations.pdf",
+        "text": "a printable copy",
+        "type": "document"
+      },
+      {
+        "href": "https://umdsurvey.umd.edu/jfe/form/SV_blndilfBQjUzdNc",
+        "text": "Outstanding Assistant Award Nomination Sheet",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/student-fellowships-awards/outstanding-graduate-assistant-awards",
+        "text": "here",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.gradschool.umd.edu/funding/student-fellowships-awards",
+        "text": "The&nbsp;Graduate School website",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/fellowships-awards/external-opportunities",
+        "text": "External Funding:",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://gradschool.umd.edu/funding/funding-application-resources",
+        "text": "Funding Application Resources:",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://umd.edu/privacy-notice",
+        "text": "Privacy Policy",
+        "type": "policy_page"
+      }
+    ]
+  },
+  {
+    "fund": "sga_funding",
+    "status": "encoded",
+    "url": "https://umdsgafinance.weebly.com/",
+    "error": null,
+    "unread": [
+      {
+        "href": "https://umdsgafinance.weebly.com/our-committee.html",
+        "text": "Our Committee",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://umdsgafinance.weebly.com/policy-on-the-disbursement-of-the-student-activities-fee.html",
+        "text": "Policy on the Disbursement of the Student Activities Fee",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://umdsgafinance.weebly.com/historic-resources.html",
+        "text": "Historic Resources &gt;",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://umdsgafinance.weebly.com/historic-budget-information.html",
+        "text": "Historic Budget Information",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://umdsgafinance.weebly.com/retired-resources.html",
+        "text": "Retired Resources",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://umdsgafinance.weebly.com/historic-sga-info.html",
+        "text": "Historic SGA Info",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://umdsgafinance.weebly.com/historic-monthly-budget-results.html",
+        "text": "Historic Monthly Budget Results",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://umdsgafinance.weebly.com/other-funding-options.html",
+        "text": "Other Funding Options",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://umdsgafinance.weebly.com/application-resources.html",
+        "text": "Application Resources",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://umdsgafinance.weebly.com/application-steps.html",
+        "text": "Application Steps",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://umdsgafinance.weebly.com/submitter-certification.html",
+        "text": "Submitter Certification",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://umdsgafinance.weebly.com/budget-application.html",
+        "text": "Budget Application",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://umdsgafinance.weebly.com/monthly-funding-results.html",
+        "text": "Monthly Funding Results",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://umdsgafinance.weebly.com/management-of-funds.html",
+        "text": "Management of Funds",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://umdsgafinance.weebly.com/emergency-funding.html",
+        "text": "Emergency Funding",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://umdsgafinance.weebly.com/line-item-transfer.html",
+        "text": "Line Item Transfer",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://umdsgafinance.weebly.com/funding-for-club-sports.html",
+        "text": "Funding for Club Sports",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://umdsgafinance.weebly.com/audit--review.html",
+        "text": "Audit & Review",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://umdsgafinance.weebly.com/cdn-cgi/l/email-protection#2f5c484e4c49406f5a424b014a4b5a",
+        "text": "",
+        "type": "policy_page"
+      }
+    ]
+  },
+  {
+    "fund": "bsos_summer_research_initiative",
+    "status": "listed",
+    "url": "https://bsos.umd.edu/diversity/summer-research-initiative",
+    "error": null,
+    "unread": [
+      {
+        "href": "https://bsos.umd.edu/undergraduate/academic-programs#academic-honors-awards",
+        "text": "Academic Honors &amp; Awards",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://bsos.umd.edu/undergraduate/prospective-new-students#applying",
+        "text": "Applying to Maryland",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://bsos.umd.edu/sites/bsos.umd.edu/files/2027%20SRI%20Supplemental%20Application%20Personal%20Statement%20Instructions.docx_0.pdf",
+        "text": "2027 SRI Supplemental Personal Statement Instructions",
+        "type": "document"
+      },
+      {
+        "href": "https://bsos.umd.edu/sites/bsos.umd.edu/files/2027%20SRI%20Overview%20and%20Application%20Instructions.docx.pdf",
+        "text": "2027 SRI Overview and Application Instructions",
+        "type": "document"
+      },
+      {
+        "href": "https://bsos.umd.edu/sri-application/",
+        "text": "BSOS SRI Supplemental Application",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://bsos.umd.edu/sites/bsos.umd.edu/files/SRI/2024%20SRI%20Closing%20Reception%20Booklet%20FINAL%20(1)%20(1).pdf",
+        "text": "2024 SRI Cohort and Research Poster Titles",
+        "type": "document"
+      },
+      {
+        "href": "https://bsos.umd.edu/sites/bsos.umd.edu/files/SRI/C__Users_brobins7_AppData_Local_Temp_mso325F.tmp_.pdf",
+        "text": "2023 SRI Cohort and Research Poster Titles",
+        "type": "document"
+      },
+      {
+        "href": "https://bsos.umd.edu/sites/bsos.umd.edu/files/SRI/C__Users_brobins7_AppData_Local_Temp_mso933D.tmp_.pdf",
+        "text": "2022 SRI Cohort and Research Poster Titles",
+        "type": "document"
+      },
+      {
+        "href": "https://bsos.umd.edu/sites/bsos.umd.edu/files/SRI/cf202472-9063-40ba-92da-1345124af15e_0.pdf",
+        "text": "2019 SRI Cohort and Research Poster Titles",
+        "type": "document"
+      },
+      {
+        "href": "https://bsos.umd.edu/sites/bsos.umd.edu/files/SRI/C__Users_mmyers17_AppData_Local_Temp_mso6A8.tmp__0.pdf",
+        "text": "2018 SRI Cohort and Research Poster Titles",
+        "type": "document"
+      },
+      {
+        "href": "https://bsos.umd.edu/sites/bsos.umd.edu/files/SRI/14d9bbfc-5c18-4147-a75f-9259c162ff6c.pdf",
+        "text": "2017 SRI Cohort and Research Poster Titles",
+        "type": "document"
+      },
+      {
+        "href": "https://bsos.umd.edu/sites/bsos.umd.edu/files/SRI/75eb9f85-bba8-48c5-a201-d451e2fea7da.pdf",
+        "text": "2016 SRI Cohort and Research Poster Titles",
+        "type": "document"
+      },
+      {
+        "href": "https://bsos.umd.edu/sites/bsos.umd.edu/files/SRI/df337001-f05d-4e0b-8bac-6b47db692f8d.pdf",
+        "text": "2015 SRI Cohort and Research Poster Titles",
+        "type": "document"
+      },
+      {
+        "href": "https://bsos.umd.edu/sites/bsos.umd.edu/files/SRI/f2eb557d-2fa7-45f5-ac6f-bff453f2691b.pdf",
+        "text": "2014 SRI Cohort and Research Poster Titles",
+        "type": "document"
+      },
+      {
+        "href": "https://bsos.umd.edu/sites/bsos.umd.edu/files/SRI/8880b8a6-47e9-49d4-8b34-ecfad47d5e40.pdf",
+        "text": "2013 SRI Cohort and Research Poster Titles",
+        "type": "document"
+      },
+      {
+        "href": "https://bsos.umd.edu/sites/bsos.umd.edu/files/SRI/e8cddba8-4bb4-4a95-b7fe-1b6064f6bba1.pdf",
+        "text": "2012 SRI Cohort and Research Poster Titles",
+        "type": "document"
+      }
+    ]
+  },
+  {
+    "fund": "clark_lsurf_urp",
+    "status": "listed",
+    "url": "https://eng.umd.edu/cmse/student-programs/lsamp/research",
+    "error": null,
+    "unread": [
+      {
+        "href": "https://eng.umd.edu/apply",
+        "text": "Apply",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://eng.umd.edu/academics-students/current-students/undergraduate-honors-awards",
+        "text": "Undergraduate Awards Ceremony",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://eng.umd.edu/transfer/admission-faqs",
+        "text": "Transfer Admission FAQs",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://eng.umd.edu/services/academic-policies",
+        "text": "Academic Policies",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://eng.umd.edu/services/exception",
+        "text": "Exception to Policy",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://eng.umd.edu/services/exception/checklist",
+        "text": "Submission Checklist",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://eng.umd.edu/services/exception/faqs",
+        "text": "FAQs",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://eng.umd.edu/careers/students/policies",
+        "text": "Policies",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://eng.umd.edu/careers/employers/policies",
+        "text": "Policies",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://eng.umd.edu/alumni/awards",
+        "text": "Alumni Awards",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://eng.umd.edu/alumni/awards/glenn-l-martin-medal",
+        "text": "Glenn L. Martin Medal",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://eng.umd.edu/alumni/awards/greenaugh",
+        "text": "Greenaugh Award",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://eng.umd.edu/alumni/awards/innovation-hall-fame",
+        "text": "Innovation Hall of Fame",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://eng.umd.edu/alumni/awards/125th-anniversary-medal",
+        "text": "125th Anniversary Medal",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://eng.umd.edu/alumni/alumni/society/2014-2018",
+        "text": "Early Career Award 2014-2018",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://umd.edu/privacy-notice",
+        "text": "Privacy Policy",
+        "type": "policy_page"
+      }
+    ]
+  },
+  {
+    "fund": "awesome_foundation_dc",
+    "status": "listed",
+    "url": "https://www.awesomefoundation.org/en/chapters/dc",
+    "error": null,
+    "unread": [
+      {
+        "href": "https://www.awesomefoundation.org/en/submissions/new",
+        "text": "Apply",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.awesomefoundation.org/en/submissions/new?chapter=dc",
+        "text": "Apply For a Grant",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.awesomefoundation.org/en/projects/187917-the-newtons-vex-worlds-fund",
+        "text": "The Newtons VEX Worlds Fund By Pierce Lilly April 2022",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://docs.google.com/document/d/e/2PACX-1vRGVSnAIF1oTII-w-Ew04jPd0Q6Wq5tGyfbBFiqHGQvo-qYNUoOCzhOoOButib8HQ/pub",
+        "text": "For more grant applicant advice, please see our written guide",
+        "type": "document"
+      },
+      {
+        "href": "https://drive.google.com/file/d/13PNtME4iskFhUQJ_KpckFAu348Il7LaO/view?usp=sharing",
+        "text": "Advancing Philanthropy Magazine",
+        "type": "document"
+      },
+      {
+        "href": "https://docs.google.com/document/d/1Z7z71aUxwyU4ySKMbm7yJ58vZ1N5rU_wedF3tk5qyQg/edit?usp=sharing",
+        "text": "Awesome DC Grant Applicant Guide, Pro Tips & FAQ",
+        "type": "document"
+      },
+      {
+        "href": "https://docs.google.com/document/d/1R7IxSRwFG-6kspv1GsfOn7B8cfnYAtFyuGtopTs82_c/edit?usp=sharing",
+        "text": "Awesome DC Trustee Guide & FAQ",
+        "type": "document"
+      },
+      {
+        "href": "https://docs.google.com/document/d/1ij2rhnlDR_xudX2d3MS0_6u827s6DzevGmzAPlOeI5s/edit?usp=sharing",
+        "text": "Tax Deductible Donation Guide & FAQ",
+        "type": "document"
+      },
+      {
+        "href": "https://docs.google.com/document/d/1ATjuzpSAl2B7D41CWy-o-Guc1MG4ziQn0RAWTT3H-7U/edit?usp=sharing",
+        "text": "Awesome Foundation DC Press Information",
+        "type": "document"
+      },
+      {
+        "href": "https://forms.gle/LD3aT9KctWQMqBpW9",
+        "text": "Interested in becoming a trustee and/or funding a trustee spot? Read more!",
+        "type": "document"
+      },
+      {
+        "href": "https://docs.google.com/document/d/1SbsshU4-ZMC4zju7Fz-UDv8VhR3LjYzg3obn_-xknEo/edit?usp=sharing",
+        "text": "tax-deductible donations",
+        "type": "document"
+      },
+      {
+        "href": "https://docs.google.com/document/d/1VAevsr-3e3-7JotZ8AObPMlJz7wopdni4e-2cb2f0QA/edit?usp=sharing",
+        "text": "Learn more in the Trustee guide",
+        "type": "document"
+      },
+      {
+        "href": "https://www.awesomefoundation.org/en/faq",
+        "text": "FAQ",
+        "type": "policy_page"
+      }
+    ]
+  },
+  {
+    "fund": "sorc_self_generated_revenue",
+    "status": "listed",
+    "url": "https://stamp.umd.edu/get_involved/sorc_finance/selfgenerated_revenue",
+    "error": null,
+    "unread": [
+      {
+        "href": "https://stamp.umd.edu/get_involved/clubs_activities_organizations/student_org_resource_center_sorc/finance_support_3",
+        "text": "The Current Page is Self-Generated Revenue",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://stamp.umd.edu/host_event/policies_procedures",
+        "text": "Policies",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://stamp.umd.edu/host_event/faqs",
+        "text": "FAQs",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://stamp.umd.edu/about_us/university_awards",
+        "text": "University Awards",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://stamp.umd.edu/pepsi_enhancement_fund",
+        "text": "Pepsi Enhancement Fund",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://stamp.umd.edu/get_involved/clubs_activities_organizations/student_org_resource_center_sorc/finance_support/bank",
+        "text": "Bank Accounts",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://stamp.umd.edu/get_involved/clubs_activities_organizations/student_org_resource_center_sorc/finance_support",
+        "text": "Internal Service Request",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://stamp.umd.edu/get_involved/student_org_resource_center_sorc/finance_support/contracts",
+        "text": "Contracts",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://stamp.umd.edu/get_involved/clubs_activities_organizations/student_org_resource_center_sorc/finance_support_2",
+        "text": "Inventory Control Policy",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://stamp.umd.edu/get_involved/student_org_resource_center_sorc/finance_support/line_item_transfer",
+        "text": "Line Item Transfer",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://stamp.umd.edu/get_involved/clubs_activities_organizations/student_org_resource_center_sorc/finance_support/travel",
+        "text": "Travel",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.see.umd.edu/sfb",
+        "text": "SEE Review Board Funding",
+        "type": "policy_page"
+      }
+    ]
+  },
+  {
+    "fund": "sadat_arts_justice_peace",
+    "status": "listed",
+    "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition",
+    "error": null,
+    "unread": [
+      {
+        "href": "https://docs.google.com/forms/d/e/1FAIpQLSeMqqAsBSIcjQD-eKGvrd1ADTARX0-LxItWhybUrT5Zpm37nA/viewform",
+        "text": "Intent to Submit Artwork Form",
+        "type": "document"
+      },
+      {
+        "href": "https://docs.google.com/forms/d/e/1FAIpQLSdoaWErtc7ipRawOBRovv3ttU0wfiCHp-aECL6bXuHyJXLfMA/viewform",
+        "text": "Artwork Detail Submission Form",
+        "type": "document"
+      },
+      {
+        "href": "https://docs.google.com/forms/d/e/1FAIpQLSeQDQzovW8Or0Mu7MTZGezXxHLwlFBhXRRyzatqbLzrZdkazQ/viewform",
+        "text": "2027 Sadat Poetry Category Submission Form",
+        "type": "document"
+      },
+      {
+        "href": "https://docs.google.com/forms/d/e/1FAIpQLSchecgWcN1ZmSQmrntmcLmzbVOMzheUdZucMXfgh-HBVy2R7Q/viewform",
+        "text": "Sadat 2027 Film Category Submission Form",
+        "type": "document"
+      },
+      {
+        "href": "https://docs.google.com/forms/d/e/1FAIpQLScjwLIg_S0YCHOTLom0fSi-scd1yxP3tKv8-pmZJ9a4VZwz4g/viewform",
+        "text": "2027 Sadat Music Composition Category Submission Form",
+        "type": "document"
+      },
+      {
+        "href": "https://docs.google.com/forms/d/e/1FAIpQLSeyY4pFBqcEJiLAKPSgh1KcDZigvbU1iSr487wlvQggZp0rzw/viewform",
+        "text": "2027 Sadat Chamber Music Performance Category Submission Form",
+        "type": "document"
+      },
+      {
+        "href": "https://arts.umd.edu/2025-award-winners-sadat-arts-justice-and-peace-competition",
+        "text": "2025 Award Winners of the Sadat Arts for Justice and Peace Competition",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://today.umd.edu/student-works-awarded-in-expanded-sadat-arts-for-justice-and-peace-program",
+        "text": "Student Works Awarded in Expanded Sadat Arts for Justice and Peace Program",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://umd.edu/faqs-heoaconsumer-information",
+        "text": "FAQs (HEOA/Consumer Information)",
+        "type": "policy_page"
+      }
+    ]
+  },
+  {
+    "fund": "honors_research_grant",
+    "status": "listed",
+    "url": "https://honors.umd.edu/current-students/grants-awards/",
+    "error": null,
+    "unread": [
+      {
+        "href": "https://honors.umd.edu/prospective-students/admissions-process/first-year/",
+        "text": "Admissions Process",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://honors.umd.edu/prospective-students/admissions-process/current-and-transfer/",
+        "text": "Current Student &#038; Transfer Admissions",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://honors.umd.edu/faqs/",
+        "text": "Frequently Asked Questions (FAQs)",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://honors.umd.edu/academics/academic-policies/",
+        "text": "Academic Policies",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://forms.gle/J77s2HEC2gdVUood6",
+        "text": "Apply for an Honors research grant",
+        "type": "document"
+      },
+      {
+        "href": "http://forms.gle/Fz9vSBTLkYdHmYc89",
+        "text": "Student Application Form",
+        "type": "document"
+      },
+      {
+        "href": "http://forms.gle/zJw2o5UBjr3MBQDN6",
+        "text": "Faculty Mentor Form",
+        "type": "document"
+      },
+      {
+        "href": "https://honors.umd.edu/winston-awards-history/",
+        "text": "See the full Winston Awards history",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.admissions.umd.edu/#card-9-finance",
+        "text": "Need-based scholarships",
+        "type": "policy_page"
+      }
+    ]
+  },
+  {
+    "fund": "cmns_summer_award",
+    "status": "listed",
+    "url": "https://cmns.umd.edu/undergraduate/current-students/scholarships/undergraduate-summer-research-travel-and-educational",
+    "error": null,
+    "unread": [
+      {
+        "href": "https://cmns.umd.edu/about/college-awards",
+        "text": "College Awards",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://cmns.umd.edu/undergraduate/future-students/biofire/frequently-asked-questions",
+        "text": "FAQs",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://cmns.umd.edu/undergraduate/current-students/student-services/academic-policies",
+        "text": "Academic Policies",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://cmns.umd.edu/undergraduate/current-students/student-services/exceptions-policy",
+        "text": "Exceptions to Policy",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://cmns.umd.edu/undergraduate/current-students/student-services/peer-mentors/peer-mentor-application-information",
+        "text": "Peer Mentor Application Information",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://cmns.umd.edu/undergraduate/current-students/scholarships-awards",
+        "text": "Scholarships",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://cmns.umd.edu/graduate/science-academy/about/frequently-asked-questions",
+        "text": "FAQs",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://cmns.umd.edu/graduate/college-fellowships-and-awards",
+        "text": "Graduate Fellowships",
+        "type": "policy_page"
+      }
+    ]
+  },
+  {
+    "fund": "venturewell_eteam",
+    "status": "listed",
+    "url": "https://venturewell.org/e-team-program/",
+    "error": null,
+    "unread": [
+      {
+        "href": "https://venturewell.org/e-team-grantees/",
+        "text": "Meet Our Innovator Teams",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://venturewell.org/faculty-grantees/",
+        "text": "Meet Our Faculty Grantees",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://oms.aws.venturewell.org/go/pioneer-spring-2027",
+        "text": "Apply Now for Pioneer",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://oms.aws.venturewell.org/go/propel-spring-2027",
+        "text": "Apply Now for Propel",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://venturewell.org/student-grants/e-team-guidelines/",
+        "text": "Application Guidelines",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://venturewell.org/privacy-policy/",
+        "text": "Read More",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://venturewell.org/terms-of-service/",
+        "text": "terms of service",
+        "type": "policy_page"
+      }
+    ]
+  },
+  {
+    "fund": "dingman_center_angels",
+    "status": "listed",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/dingman-center-angels",
+    "error": null,
+    "unread": [
+      {
+        "href": "https://www.rhsmith.umd.edu/centers-initiatives/h-kent-baker-center-behavioral-finance",
+        "text": "Center for Behavioral Finance",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.rhsmith.umd.edu/centers-initiatives/financial-policy",
+        "text": "Center for Financial Policy",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.rhsmith.umd.edu/apply",
+        "text": "Apply",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://drive.google.com/file/d/13eZUboPOmCgGKx-Px21cZKuTnJ9a1Msw/view?usp=sharing",
+        "text": "Key Questions to Consider",
+        "type": "document"
+      },
+      {
+        "href": "https://drive.google.com/file/d/1PDK9lq_sDZwd7MPXDDyH01n2GJkG6AaU/view",
+        "text": "Dingman Center Angels Investor application",
+        "type": "document"
+      },
+      {
+        "href": "https://umd.edu/privacy-notice",
+        "text": "Privacy Policy",
+        "type": "policy_page"
+      }
+    ]
+  },
+  {
+    "fund": "sbir_sttr",
+    "status": "listed",
+    "url": "https://www.sbir.gov/",
+    "error": null,
+    "unread": [
+      {
+        "href": "https://www.sbir.gov/about/policies",
+        "text": "Policy Directives",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.sbir.gov/awards",
+        "text": "Portfolio - Award Data",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.sbir.gov/faq",
+        "text": "Frequently Asked Questions (FAQ)",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.sbir.gov/community/gafc",
+        "text": "Growth Accelerator Fund Competition (GAFC)",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.sbir.gov/success/sbir-sttr-tibbetts-award-winner-re-3d-inc",
+        "text": "Read about their projects",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.sbir.gov/success/sbir-sttr-tibbetts-award-winner-simba-chain",
+        "text": "Learn more about their business",
+        "type": "policy_page"
+      }
+    ]
+  },
+  {
+    "fund": "bsos_experience_funds",
+    "status": "listed",
+    "url": "https://bsos.umd.edu/undergraduate/bsos-undergraduate-experience-funds",
+    "error": null,
+    "unread": [
+      {
+        "href": "https://bsos.umd.edu/%69%6E%64%65%78.%70%68%70/undergraduate/academic-programs#academic-honors-awards",
+        "text": "Academic Honors &amp; Awards",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://bsos.umd.edu/%69%6E%64%65%78.%70%68%70/undergraduate/prospective-new-students#applying",
+        "text": "Applying to Maryland",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://bsos.umd.edu/%69%6E%64%65%78.%70%68%70/undergraduate/bsos-undergraduate-experience-funds",
+        "text": "BSOS Undergraduate Experience Funds",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://docs.google.com/document/d/1s057BMvmGrHZUBXAAzpiJ1MeP3Pbb5U_zpKmQNvoBbg/edit?usp=sharing",
+        "text": "these suggestions",
+        "type": "document"
+      },
+      {
+        "href": "https://fellercenter.umd.edu/gain-experience/research",
+        "text": "funding",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://fellercenter.umd.edu/bsosesearchfund",
+        "text": "BSOS Undergraduate Research Award",
+        "type": "policy_page"
+      }
+    ]
+  },
+  {
+    "fund": "medici_project",
+    "status": "listed",
+    "url": "https://1517fund.com/medici",
+    "error": null,
+    "unread": [
+      {
+        "href": "https://1517fund.com/",
+        "text": "",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://1517fund.com/post/1517-summit-escape-from-captivity",
+        "text": "Read more 1517 Summit: Escape from Captivity Join us at the 1517 Summit in San Diego this ",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://1517fund.com/post",
+        "text": "News",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://1517fund.com/podcasts",
+        "text": "Podcasts",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://jobs.1517fund.com/",
+        "text": "Jobs",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://1517fund.com/library",
+        "text": "Library",
+        "type": "policy_page"
+      }
+    ]
+  },
+  {
+    "fund": "dingman_efund",
+    "status": "encoded",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+    "error": null,
+    "unread": [
+      {
+        "href": "https://www.rhsmith.umd.edu/centers-initiatives/h-kent-baker-center-behavioral-finance",
+        "text": "Center for Behavioral Finance",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.rhsmith.umd.edu/centers-initiatives/financial-policy",
+        "text": "Center for Financial Policy",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.rhsmith.umd.edu/apply",
+        "text": "Apply",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://drive.google.com/file/d/11IzBJgz1DGqL2jGTWfga18JQcZH2d_wq/view?usp=sharing",
+        "text": "DOWNLOAD COMPLETE HONOR ROLL",
+        "type": "document"
+      },
+      {
+        "href": "https://umd.edu/privacy-notice",
+        "text": "Privacy Policy",
+        "type": "policy_page"
+      }
+    ]
+  },
+  {
+    "fund": "dingman_spark_fund",
+    "status": "listed",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+    "error": null,
+    "unread": [
+      {
+        "href": "https://www.rhsmith.umd.edu/centers-initiatives/h-kent-baker-center-behavioral-finance",
+        "text": "Center for Behavioral Finance",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.rhsmith.umd.edu/centers-initiatives/financial-policy",
+        "text": "Center for Financial Policy",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.rhsmith.umd.edu/apply",
+        "text": "Apply",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://drive.google.com/file/d/11IzBJgz1DGqL2jGTWfga18JQcZH2d_wq/view?usp=sharing",
+        "text": "DOWNLOAD COMPLETE HONOR ROLL",
+        "type": "document"
+      },
+      {
+        "href": "https://umd.edu/privacy-notice",
+        "text": "Privacy Policy",
+        "type": "policy_page"
+      }
+    ]
+  },
+  {
+    "fund": "fearless_founders_seed_funding",
+    "status": "listed",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/new-venture-practicum",
+    "error": null,
+    "unread": [
+      {
+        "href": "https://www.rhsmith.umd.edu/centers-initiatives/h-kent-baker-center-behavioral-finance",
+        "text": "Center for Behavioral Finance",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.rhsmith.umd.edu/centers-initiatives/financial-policy",
+        "text": "Center for Financial Policy",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.rhsmith.umd.edu/apply",
+        "text": "Apply",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://docs.google.com/forms/d/e/1FAIpQLSfdSrpwpwLOZ_y0okeNeODrzovVssPdhGtNWRP4U095rxtVAg/viewform",
+        "text": "New Venture Practicum interest form",
+        "type": "document"
+      },
+      {
+        "href": "https://umd.edu/privacy-notice",
+        "text": "Privacy Policy",
+        "type": "policy_page"
+      }
+    ]
+  },
+  {
+    "fund": "dorm_room_fund",
+    "status": "listed",
+    "url": "https://www.dormroomfund.com/",
+    "error": null,
+    "unread": [
+      {
+        "href": "https://www.dormroomfund.com/portfolio",
+        "text": "Portfolio",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.dormroomfund.com/our-team",
+        "text": "Team",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.dormroomfund.com/join",
+        "text": "Join the investor team",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://blog.dormroomfund.com/",
+        "text": "Blog",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.dormroomfund.com/legal",
+        "text": "Legal",
+        "type": "policy_page"
+      }
+    ]
+  },
+  {
+    "fund": "solo_grants",
+    "status": "encoded",
+    "url": "https://sologrants.com/guide/solo-grant",
+    "error": null,
+    "unread": [
+      {
+        "href": "https://sologrants.com/guide",
+        "text": "Every microgrant worth knowing",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://sologrants.com/fund",
+        "text": "Contribute to the fund →",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://sologrants.com/guide/writing",
+        "text": "How to write a winning application",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://sologrants.com/guide/santiago",
+        "text": "From dorm room to real-life Iron Man",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://sologrants.com/privacy",
+        "text": "Privacy",
+        "type": "policy_page"
+      }
+    ]
+  },
+  {
+    "fund": "stewart_dugal_fellowships",
+    "status": "listed",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-center/initiatives-programs/stewart-dugal-fellowships",
+    "error": null,
+    "unread": [
+      {
+        "href": "https://www.rhsmith.umd.edu/centers-initiatives/h-kent-baker-center-behavioral-finance",
+        "text": "Center for Behavioral Finance",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.rhsmith.umd.edu/centers-initiatives/financial-policy",
+        "text": "Center for Financial Policy",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.rhsmith.umd.edu/apply",
+        "text": "Apply",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://umd.edu/privacy-notice",
+        "text": "Privacy Policy",
+        "type": "policy_page"
+      }
+    ]
+  },
+  {
+    "fund": "umd_sustainability_mini_grant",
+    "status": "listed",
+    "url": "https://sustainability.umd.edu/sustainability-grants/umd-sustainability-mini-grant",
+    "error": null,
+    "unread": [
+      {
+        "href": "https://sustainability.umd.edu/grants",
+        "text": "Sustainability Grants",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://sustainability.umd.edu/sustainability-grants/other-funding-sources",
+        "text": "Other Funding Sources",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://docs.google.com/forms/d/e/1FAIpQLSe0hjeQY_uOeJLAcFCBiGM3O5hAFo81AEPfuBn-6zn2Rp-ORA/viewform",
+        "text": "Mini-Grant Application",
+        "type": "document"
+      },
+      {
+        "href": "https://docs.google.com/document/d/1E2z03IsUgcIByBC9382CDTJfECMy4igJukQ-B0vqlPU/edit?tab=t.0",
+        "text": "Proposal Guidelines",
+        "type": "document"
+      }
+    ]
+  },
+  {
+    "fund": "see_collaborations_fund",
+    "status": "listed",
+    "url": "https://www.see.umd.edu/funding",
+    "error": null,
+    "unread": [
+      {
+        "href": "https://forms.gle/SFV7n3wqH8ZsHKYAA",
+        "text": "Funding Application",
+        "type": "document"
+      },
+      {
+        "href": "https://www.see.umd.edu/_files/ugd/bf3f39_0901c7de49d64c0d8f08339951124f25.pdf",
+        "text": "Collaborations Funding Bylaws",
+        "type": "document"
+      },
+      {
+        "href": "https://terplink.umd.edu/submitter/form/start/597576",
+        "text": "Funding Application",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.see.umd.edu/press",
+        "text": "Press Policy",
+        "type": "policy_page"
+      }
+    ]
+  },
+  {
+    "fund": "pitch_dingman",
+    "status": "encoded",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition",
+    "error": null,
+    "unread": [
+      {
+        "href": "https://www.rhsmith.umd.edu/centers-initiatives/h-kent-baker-center-behavioral-finance",
+        "text": "Center for Behavioral Finance",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.rhsmith.umd.edu/centers-initiatives/financial-policy",
+        "text": "Center for Financial Policy",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.rhsmith.umd.edu/apply",
+        "text": "Apply",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://umd.edu/privacy-notice",
+        "text": "Privacy Policy",
+        "type": "policy_page"
+      }
+    ]
+  },
+  {
+    "fund": "gsg_event_funding",
+    "status": "listed",
+    "url": "https://www.gsgumd.org/funding/process",
+    "error": null,
+    "unread": [
+      {
+        "href": "https://docs.google.com/forms/d/e/1FAIpQLSfbGlt0CvHmCrpCE5BD8Y03DvS1n8jS0YzHjNoKAHrcaN_lTA/viewform?usp=sharing&ouid=113318901096116853134",
+        "text": "Register for the Welcome Shuttle from Dulles!",
+        "type": "document"
+      },
+      {
+        "href": "https://www.gsgumd.org/budget-finance",
+        "text": "Budget &amp; Finance",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.gsgumd.org/rules",
+        "text": "Rules",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.gsgumd.org/funding",
+        "text": "Apply for Funding",
+        "type": "policy_page"
+      }
+    ]
+  },
+  {
+    "fund": "vital_signs_mini_grants",
+    "status": "listed",
+    "url": "https://theclarice.umd.edu/vital-signs-mini-grants/creative-arts-for-black-lives",
+    "error": null,
+    "unread": [
+      {
+        "href": "https://theclarice.umd.edu/visit-us/faq",
+        "text": "FAQ",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://theclarice.umd.edu/vital-signs-mini-grants",
+        "text": "Vital Signs Mini-Grants",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://theclarice.umd.edu/terms-and-conditions",
+        "text": "Terms and Conditions",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://theclarice.umd.edu/privacy-policy",
+        "text": "Privacy Policy",
+        "type": "policy_page"
+      }
+    ]
+  },
+  {
+    "fund": "mrc_robotics_team_sponsorship",
+    "status": "listed",
+    "url": "https://robotics.umd.edu/opportunities/student-teams",
+    "error": null,
+    "unread": [
+      {
+        "href": "https://advancedengineering.umd.edu/application-process",
+        "text": "Apply",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://robotics.umd.edu/education/sponsorship",
+        "text": "Conference Travel and Publication Awards",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://it.umd.edu/security/Nethics/Policy/privacypolicy.html",
+        "text": "Privacy Policy",
+        "type": "policy_page"
+      }
+    ]
+  },
+  {
+    "fund": "dogood_challenge",
+    "status": "listed",
+    "url": "https://dogood.umd.edu/research-impact/projects/do-good-challenge",
+    "error": null,
+    "unread": [
+      {
+        "href": "https://docs.google.com/forms/d/e/1FAIpQLSfu7BNmJ4iy38D79i0uZgb20wIJF6LVluqyTrHqwXSag4_pqA/viewform",
+        "text": "Applications Not Currently Open? Complete This Interest Form",
+        "type": "document"
+      },
+      {
+        "href": "https://drive.google.com/file/d/15enQvjeY1i95Rn1fspSTJXyoiALvvHwV/view?usp=sharing",
+        "text": "recorded Challenge Information Session",
+        "type": "document"
+      },
+      {
+        "href": "https://umd.edu/privacy-notice",
+        "text": "Privacy Policy",
+        "type": "policy_page"
+      }
+    ]
+  },
+  {
+    "fund": "spire",
+    "status": "listed",
+    "url": "https://our.umd.edu/spire",
+    "error": null,
+    "unread": [
+      {
+        "href": "https://our.umd.edu/faqs",
+        "text": "FAQs",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://policies.umd.edu/research/university-of-maryland-intellectual-property-policy",
+        "text": "intellectual property policy",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://drive.google.com/file/d/12L4EAcXQUt1lSx0YJMDQu3cs1xVPc2kj/view?usp=sharing",
+        "text": "rubric.",
+        "type": "document"
+      }
+    ]
+  },
+  {
+    "fund": "aspire",
+    "status": "listed",
+    "url": "https://aspire.umd.edu/",
+    "error": null,
+    "unread": [
+      {
+        "href": "https://cdn.prod.website-files.com/6aa3a09a3ce07e483fc435d2/6abd28402dbfdf50bcbb5537_StudentAppForm%2009232026.pdf",
+        "text": "",
+        "type": "document"
+      },
+      {
+        "href": "https://cdn.prod.website-files.com/6aa3a09a3ce07e483fc435d2/6abd2840c9883dfaa2282640_Mentor%20APIRE%20Form_2026.pdf",
+        "text": "",
+        "type": "document"
+      },
+      {
+        "href": "https://cdn.prod.website-files.com/6aa3a09a3ce07e483fc435d2/6aa3a09a3ce07e483fc4365b_ProjDescForm202412.pdf",
+        "text": "download the form",
+        "type": "document"
+      }
+    ]
+  },
+  {
+    "fund": "chesapeake_bay_seed_capital_fund",
+    "status": "listed",
+    "url": "https://cbscf.umd.edu/",
+    "error": null,
+    "unread": [
+      {
+        "href": "https://cbscf.umd.edu/cbscf-apply",
+        "text": "Apply",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://cbscf.umd.edu/cbscf-impact",
+        "text": "Read the Fund&#x27;s Impact »",
+        "type": "policy_page"
+      }
+    ]
+  },
+  {
+    "fund": "discovery_fund",
+    "status": "listed",
+    "url": "https://innovate.umd.edu/resources/discoveryfund",
+    "error": null,
+    "unread": [
+      {
+        "href": "https://today.umd.edu/discovery-fund-to-seed-local-innovation-ecosystem",
+        "text": "announcement of the Discovery Fund",
+        "type": "policy_page"
+      },
+      {
+        "href": "https://www.umd.edu/policies-and-procedures",
+        "text": "Privacy Policy",
+        "type": "policy_page"
+      }
+    ]
+  },
+  {
+    "fund": "dogood_accelerator_fellows",
+    "status": "listed",
+    "url": "https://dogood.umd.edu/research-impact/projects/accelerator-fellows",
+    "error": null,
+    "unread": [
+      {
+        "href": "https://forms.gle/mhg6wP5TskuJSwJ36",
+        "text": "Applications Not Currently Open? Complete This Interest Form",
+        "type": "document"
+      },
+      {
+        "href": "https://umd.edu/privacy-notice",
+        "text": "Privacy Policy",
+        "type": "policy_page"
+      }
+    ]
+  },
+  {
+    "fund": "launch_umd",
+    "status": "listed",
+    "url": "https://launch.umd.edu/about",
+    "error": null,
+    "unread": [
+      {
+        "href": "https://launch.umd.edu/",
+        "text": "University of Maryland Crowdfunding",
+        "type": "policy_page"
+      },
+      {
+        "href": "http://www.it.umd.edu/security/Nethics/Policy/privacypolicy.html",
+        "text": "Privacy Policy",
+        "type": "policy_page"
+      }
+    ]
+  },
+  {
+    "fund": "z_fellows",
+    "status": "listed",
+    "url": "https://www.zfellows.com/",
+    "error": null,
+    "unread": [
+      {
+        "href": "https://docs.google.com/forms/u/0/d/1z5HG9Pj0hIxS2oZL_wcJS5QqDZlcVbkhYGHp5Kp_IGM/viewform?edit_requested=true",
+        "text": "Apply Now",
+        "type": "document"
+      },
+      {
+        "href": "https://docs.google.com/forms/u/0/d/1z5HG9Pj0hIxS2oZL_wcJS5QqDZlcVbkhYGHp5Kp_IGM/viewform",
+        "text": "Apply Now",
+        "type": "document"
+      }
+    ]
+  },
+  {
+    "fund": "mips",
+    "status": "listed",
+    "url": "https://mips.umd.edu/",
+    "error": null,
+    "unread": [
+      {
+        "href": "https://mips.umd.edu/mips-apply",
+        "text": "Full application details →",
+        "type": "policy_page"
+      }
+    ]
+  },
+  {
+    "fund": "dogood_minigrant",
+    "status": "listed",
+    "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
+    "error": null,
+    "unread": [
+      {
+        "href": "https://umd.edu/privacy-notice",
+        "text": "Privacy Policy",
+        "type": "policy_page"
+      }
+    ]
+  },
+  {
+    "fund": "xfoundry_xperience",
+    "status": "listed",
+    "url": "https://www.xfoundry.org/xperience",
+    "error": null,
+    "unread": [
+      {
+        "href": "https://www.xfoundry.org/privacy-policy",
+        "text": "Privacy Policy",
+        "type": "policy_page"
+      }
+    ]
+  },
+  {
+    "fund": "xfoundry_horizons_challenge",
+    "status": "listed",
+    "url": "https://www.xfoundry.org/horizons-challenge",
+    "error": null,
+    "unread": [
+      {
+        "href": "https://www.xfoundry.org/privacy-policy",
+        "text": "Privacy Policy",
+        "type": "policy_page"
+      }
+    ]
+  },
+  {
+    "fund": "goldwater_scholarship",
+    "status": "listed",
+    "url": "https://scholarships.umd.edu/goldwater-scholarship",
+    "error": null,
+    "unread": [
+      {
+        "href": "https://scholarships.umd.edu/about/faqs",
+        "text": "FAQs",
+        "type": "policy_page"
+      }
+    ]
+  },
+  {
+    "fund": "fulbright_us_student",
+    "status": "listed",
+    "url": "https://scholarships.umd.edu/fulbright-us-student-program",
+    "error": null,
+    "unread": [
+      {
+        "href": "https://scholarships.umd.edu/about/faqs",
+        "text": "FAQs",
+        "type": "policy_page"
+      }
+    ]
+  },
+  {
+    "fund": "artsamp_student_grants",
+    "status": "listed",
+    "url": "https://arts.umd.edu/create/opportunities/artsamp-grants",
+    "error": null,
+    "unread": [
+      {
+        "href": "https://umd.edu/faqs-heoaconsumer-information",
+        "text": "FAQs (HEOA/Consumer Information)",
+        "type": "policy_page"
+      }
+    ]
+  },
+  {
+    "fund": "terp_startup_accelerator",
+    "status": "listed",
+    "url": "https://innovate.umd.edu/resources/terpstartupaccelerator",
+    "error": null,
+    "unread": [
+      {
+        "href": "https://www.umd.edu/policies-and-procedures",
+        "text": "Privacy Policy",
+        "type": "policy_page"
+      }
+    ]
+  },
+  {
+    "fund": "hatchery",
+    "status": "listed",
+    "url": "https://www.hatchery.umd.edu/apply",
+    "error": null,
+    "unread": []
+  },
+  {
+    "fund": "mtech_impact_seed_fund",
+    "status": "listed",
+    "url": "https://ideafactory.umd.edu/learning/impact-seed-fund",
+    "error": null,
+    "unread": []
+  },
+  {
+    "fund": "umd_sustainability_fund",
+    "status": "listed",
+    "url": "https://sustainability.umd.edu/sustainability-fund",
+    "error": "HTTP 403",
+    "unread": []
+  },
+  {
+    "fund": "nasa_human_lander_challenge",
+    "status": "listed",
+    "url": "https://hulc.nianet.org/",
+    "error": null,
+    "unread": []
+  },
+  {
+    "fund": "inflection_grants",
+    "status": "listed",
+    "url": "https://www.inflectiongrants.com/",
+    "error": null,
+    "unread": []
+  },
+  {
+    "fund": "aadhum_microgrants",
+    "status": "listed",
+    "url": "https://aadhum.umd.edu/programs/microgrants",
+    "error": null,
+    "unread": []
+  }
+]

@@ -1,0 +1,121 @@
+{
+ "fund_id": "mrc_robotics_team_sponsorship",
+ "facts": [
+  {
+   "field": "who_can_apply",
+   "statement": "MRC is not offering sponsorship to K-12 or high school robotics teams for fiscal year 2027.",
+   "quote": {
+    "text": "Please note: Sponsorship for K–12/high school robotics teams are not being offered for Fiscal Year 2027 (FY27).",
+    "url": "https://robotics.umd.edu/opportunities/student-teams"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "Sponsored teams must send MRC the competition results, the names of winning teams, a list of team members and photos.",
+   "quote": {
+    "text": "Sponsored teams should provide the competition results to MRC, including the names of the winning teams, list of team members, and photos for use on the MRC website and social media.",
+    "url": "https://robotics.umd.edu/opportunities/student-teams"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "Recipients are invited to present their competition at the MRC Student Seminar Series.",
+   "quote": {
+    "text": "Recipients are also invited to give a presentation about their paper or competition as part of the MRC Student Seminar Series.",
+    "url": "https://robotics.umd.edu/opportunities/student-teams"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "For the listed teams such as Terrapin Rockets, contact the team advisor or see the team's website to apply.",
+   "quote": {
+    "text": "To apply, contact team advisor.",
+    "url": "https://robotics.umd.edu/opportunities/student-teams"
+   },
+   "hidden_in": "fund_page"
+  }
+ ],
+ "silent": [
+  {
+   "field": "amount",
+   "checked": [
+    "https://robotics.umd.edu/opportunities/student-teams",
+    "https://robotics.umd.edu/education/sponsorship"
+   ]
+  },
+  {
+   "field": "typical_award",
+   "checked": [
+    "https://robotics.umd.edu/opportunities/student-teams",
+    "https://robotics.umd.edu/education/sponsorship"
+   ]
+  },
+  {
+   "field": "dates",
+   "checked": [
+    "https://robotics.umd.edu/opportunities/student-teams",
+    "https://robotics.umd.edu/education/sponsorship"
+   ]
+  },
+  {
+   "field": "tax",
+   "checked": [
+    "https://robotics.umd.edu/opportunities/student-teams"
+   ]
+  },
+  {
+   "field": "how_money_arrives",
+   "checked": [
+    "https://robotics.umd.edu/opportunities/student-teams",
+    "https://robotics.umd.edu/education/sponsorship"
+   ]
+  },
+  {
+   "field": "selection",
+   "checked": [
+    "https://robotics.umd.edu/opportunities/student-teams"
+   ]
+  },
+  {
+   "field": "lead_time",
+   "checked": [
+    "https://robotics.umd.edu/opportunities/student-teams"
+   ]
+  },
+  {
+   "field": "wont_pay_for",
+   "checked": [
+    "https://robotics.umd.edu/opportunities/student-teams"
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://robotics.umd.edu/opportunities/student-teams",
+   "result": "used"
+  },
+  {
+   "url": "https://robotics.umd.edu/education/sponsorship",
+   "result": "read: sibling Conference Travel and Publication Awards page, repeats the acknowledgement"
+  },
+  {
+   "url": "https://advancedengineering.umd.edu/application-process",
+   "result": "not read: unrelated program"
+  }
+ ],
+ "notes": [
+  "The page lists five UMD teams with advisors: Autonomous Micro Air Vehicle (Josh Gaus), UMD Drone Racing (Dr. Mumu Xu), Robotics @ Maryland (Dr. Dave Akin), Terrapin Rockets (Dr. Christopher Cadou), Leatherbacks Combat Robotics (no advisor named).",
+  "The sibling conference award page says 'Funding is subject to availability and approval by the Institute for Systems Research.' It is about conference travel, not team sponsorship.",
+  "The conference travel award page is a separate fund for students presenting at conferences; Tapped may not list it."
+ ],
+ "leads": [
+  {
+   "name": "MRC Conference Travel and Publication Awards",
+   "url": "https://robotics.umd.edu/education/sponsorship",
+   "why": "A fund Tapped may not list. Students presenting robotics papers email robotics@umd.edu with conference details and advisor confirmation."
+  }
+ ]
+}

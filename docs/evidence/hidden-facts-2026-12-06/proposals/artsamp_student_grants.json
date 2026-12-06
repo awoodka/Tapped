@@ -1,0 +1,426 @@
+{
+  "fund_id": "artsamp_student_grants",
+  "facts": [
+    {
+      "field": "dates",
+      "statement": "The fall 2026 round opened September 1, 2026 (a past window).",
+      "quote": {
+        "text": "Sept 1, 2026 Application opens",
+        "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants"
+      },
+      "hidden_in": "other_page",
+      "date": "2026-09-01",
+      "date_kind": "window_opens"
+    },
+    {
+      "field": "dates",
+      "statement": "The fall 2026 round closed October 15, 2026 at 11:59 p.m. (a past window).",
+      "quote": {
+        "text": "Grant applications due: Thursday, October 15, 2026 at 11:59 p.m.",
+        "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants"
+      },
+      "hidden_in": "other_page",
+      "date": "2026-10-15",
+      "date_kind": "deadline"
+    },
+    {
+      "field": "dates",
+      "statement": "Fall 2026 applicants were told the result on November 9, 2026 (a past round).",
+      "quote": {
+        "text": "Applicants notified: November 9, 2026",
+        "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants"
+      },
+      "hidden_in": "other_page",
+      "date": "2026-11-09",
+      "date_kind": "decision"
+    },
+    {
+      "field": "dates",
+      "statement": "The fall 2026 grant period starts January 2027 and runs to December 2027.",
+      "quote": {
+        "text": "Grant period: January 2027 - December 2027",
+        "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants"
+      },
+      "hidden_in": "other_page",
+      "date": "2027-01-01",
+      "date_kind": "program_start"
+    },
+    {
+      "field": "dates",
+      "statement": "The spring 2026 round opened February 3, 2026, a guide to when spring 2027 may open (a past window; spring 2027 is not posted).",
+      "quote": {
+        "text": "Feb 3, 2026 Application opens",
+        "url": "https://arts.umd.edu/student-artsamp-grants-spring-2026"
+      },
+      "hidden_in": "other_page",
+      "date": "2026-02-03",
+      "date_kind": "window_opens"
+    },
+    {
+      "field": "dates",
+      "statement": "The spring 2026 round closed March 1, 2026 at 11:59 p.m., a guide to when spring 2027 may close (a past window; spring 2027 is not posted).",
+      "quote": {
+        "text": "Grant applications due: Sunday, March 1, 2026 at 11:59 p.m.",
+        "url": "https://arts.umd.edu/student-artsamp-grants-spring-2026"
+      },
+      "hidden_in": "other_page",
+      "date": "2026-03-01",
+      "date_kind": "deadline"
+    },
+    {
+      "field": "dates",
+      "statement": "Spring 2026 applicants were told the result on April 1, 2026 (a past round).",
+      "quote": {
+        "text": "Applicants notified: April 1, 2026",
+        "url": "https://arts.umd.edu/student-artsamp-grants-spring-2026"
+      },
+      "hidden_in": "other_page",
+      "date": "2026-04-01",
+      "date_kind": "decision"
+    },
+    {
+      "field": "pays_for",
+      "statement": "The grant pays for programming and research costs, conference fees, rentals or subscriptions, software, and supplies and equipment tied directly to the project. The list is not complete.",
+      "quote": {
+        "text": "Allowable expenses include (but are not limited to): programming and research expenses conference fees rentals or subscriptions software supplies and equipment directly related to the project",
+        "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants"
+      },
+      "hidden_in": "other_page"
+    },
+    {
+      "field": "pays_for",
+      "statement": "If your project uses a UMD performance or rehearsal space, talk to TDPS or The Clarice about rental fees and booking, and budget for them.",
+      "quote": {
+        "text": "If your proposal includes a performance or rehearsal space using UMD venues, even if you are a TDPS student, be sure to contact TDPS or The Clarice directly to discuss budgeting for rental fees, booking a space, and finding availability for your project.",
+        "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants"
+      },
+      "hidden_in": "other_page"
+    },
+    {
+      "field": "pays_for",
+      "statement": "If a Student Impact Grant project uses the Singh Family Sandbox Makerspace, list its supplies and equipment as an in-kind cost in the budget.",
+      "quote": {
+        "text": "If you are planning to use the Singh Family Sandbox Makerspace to accomplish your project goals, please include the supplies, equipment, or resources as an “in-kind” cost within your budget.",
+        "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants"
+      },
+      "hidden_in": "other_page"
+    },
+    {
+      "field": "wont_pay_for",
+      "statement": "The grant does not pay for food, alcohol, travel, or the applicant's own pay (stipend, course release or summer salary). The list is not complete.",
+      "quote": {
+        "text": "Unallowable expenses include (but are not limited to) Food Alcohol Travel Financial compensation directly to the applicant; i.e., the applicant cannot use the award to support their own stipend, a course release, or summer salary",
+        "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants"
+      },
+      "hidden_in": "other_page"
+    },
+    {
+      "field": "amount",
+      "statement": "If your project costs more than the grant cap, your budget must say where the rest comes from.",
+      "quote": {
+        "text": "If the project proposal includes expenses beyond this amount, the budget must clearly explain the source(s) of additional funding.",
+        "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants"
+      },
+      "hidden_in": "other_page"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "Your budget must be itemized, justified, and list any other funding and whether it is committed or pending.",
+      "quote": {
+        "text": "Provide an itemized budget and justify planned expenditures. Include any other sources of funding and whether those funds are committed or pending.",
+        "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants"
+      },
+      "hidden_in": "other_page"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "Apply by uploading one PDF that is single-spaced with one-inch margins and 12-point font. A template is offered but not required.",
+      "quote": {
+        "text": "All materials should be single-spaced, with one-inch margins and 12-point font.",
+        "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants"
+      },
+      "hidden_in": "other_page"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "The project narrative is limited to 2 pages.",
+      "quote": {
+        "text": "This project narrative (maximum 2 pages) should detail your project’s objectives, outcomes, and connections to Arts for All.",
+        "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants"
+      },
+      "hidden_in": "other_page"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "Collaborative Student Grant teams also submit a one-page profile of each person's skills and background.",
+      "quote": {
+        "text": "Individual or Team Profiles: Provide a summary of the credentials, skills, talents and approaches of each individual or team member (one page maximum).",
+        "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants"
+      },
+      "hidden_in": "other_page"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "If your project involves human subject research, plan for an ethics (IRB) review, which takes about 2 to 3 weeks, but you do not need it finished before you apply.",
+      "quote": {
+        "text": "New projects that might require an IRB review are NOT required to complete the review before submitting their application. However, they must allocate time for this process (approx. 2-3 weeks) within their project timeline.",
+        "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants"
+      },
+      "hidden_in": "other_page"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "You do not need venues booked when you apply, but researching venue costs and availability makes your budget and timeline look more realistic.",
+      "quote": {
+        "text": "We strongly encourage you to research venue costs and availability before submitting a proposal, even if you do not have confirmed bookings by the time of submission.",
+        "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants"
+      },
+      "hidden_in": "other_page"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "Arts for All will give feedback on your project idea if you email them.",
+      "quote": {
+        "text": "If you have questions or would like feedback on your project, please contact us at arts@umd.edu.",
+        "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants"
+      },
+      "hidden_in": "other_page"
+    },
+    {
+      "field": "who_can_apply",
+      "statement": "You do not need to be an arts major or in an arts college.",
+      "quote": {
+        "text": "Students do not need to be enrolled in an arts-based degree or college to apply.",
+        "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants"
+      },
+      "hidden_in": "other_page"
+    },
+    {
+      "field": "who_can_apply",
+      "statement": "You must be a full-time College Park student now and plan to be full-time next semester.",
+      "quote": {
+        "text": "Plan to be enrolled full-time next semester (Spring 2027)",
+        "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants"
+      },
+      "hidden_in": "other_page"
+    },
+    {
+      "field": "who_can_apply",
+      "statement": "Student organizations can apply, as long as the proposal names the members who will manage the project.",
+      "quote": {
+        "text": "If applying on behalf of a student organization, are there clearly identified members who will manage the project?",
+        "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants"
+      },
+      "hidden_in": "other_page"
+    },
+    {
+      "field": "how_money_arrives",
+      "statement": "Money is paid up front in November, either to your student account, to a department research account (with your department business office's written agreement), or to a student organization's account.",
+      "quote": {
+        "text": "If applying on behalf of a student organization, funds can be transferred to the student organization account.",
+        "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants"
+      },
+      "hidden_in": "other_page"
+    },
+    {
+      "field": "how_money_arrives",
+      "statement": "Funds are sent the same month the decision is announced (November for the fall 2026 round), before the January grant period starts.",
+      "quote": {
+        "text": "Funds will be dispersed in November 2026, and students have a few options for how to receive funds:",
+        "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants"
+      },
+      "hidden_in": "other_page"
+    },
+    {
+      "field": "how_money_arrives",
+      "statement": "Paying into a student account gives you direct access to the money during the grant period.",
+      "quote": {
+        "text": "However, this method gives the student direct access to the funds throughout the grant period.",
+        "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants"
+      },
+      "hidden_in": "other_page"
+    },
+    {
+      "field": "selection",
+      "statement": "Proposals that center the Arts for All priorities (arts open to all students, arts connected to technology and other fields, arts engaged with social justice) have the best chance.",
+      "quote": {
+        "text": "Proposals that center these priorities have the highest chance of success.",
+        "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants"
+      },
+      "hidden_in": "other_page"
+    },
+    {
+      "field": "selection",
+      "statement": "Reviewers score arts integration, goals and rationale, and feasibility (realistic timeline and budget, with every cost allowable).",
+      "quote": {
+        "text": "Does the budget clearly explain costs? Are all costs allowable under the terms of this grant?",
+        "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants"
+      },
+      "hidden_in": "other_page"
+    },
+    {
+      "field": "selection",
+      "statement": "Priority goes to proposals that show the project is collaborative and interdisciplinary (Collaborative Student Grants).",
+      "quote": {
+        "text": "priority consideration will be given to proposals that demonstrate how their research is collaborative and interdisciplinary.",
+        "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants"
+      },
+      "hidden_in": "other_page"
+    },
+    {
+      "field": "selection",
+      "statement": "Priority goes to proposals with full community involvement and co-creation (Student Impact Grants).",
+      "quote": {
+        "text": "Priority consideration will be given to proposals that demonstrate not only community engagement, but full community involvement and impact through co-creation and collaboration.",
+        "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants"
+      },
+      "hidden_in": "other_page"
+    },
+    {
+      "field": "selection",
+      "statement": "ArtsAMP has awarded more than 120 grants since Arts for All began in 2021.",
+      "quote": {
+        "text": "120+ ArtsAMP grants awarded since Arts for All established in 2021",
+        "url": "https://arts.umd.edu/create/opportunities/artsamp-grants"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "selection",
+      "statement": "The spring 2026 round funded 17 projects across faculty, students and student organizations.",
+      "quote": {
+        "text": "Learn more about the 17 arts-based, interdisciplinary projects developed by faculty, students and student organizations.",
+        "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants"
+      },
+      "hidden_in": "other_page"
+    },
+    {
+      "field": "selection",
+      "statement": "The fall 2025 round funded 14 student projects.",
+      "quote": {
+        "text": "Learn more about 14 new interdisciplinary student projects.",
+        "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants"
+      },
+      "hidden_in": "other_page"
+    },
+    {
+      "field": "obligations",
+      "statement": "Student Impact Grant projects must include a plan to measure their impact.",
+      "quote": {
+        "text": "Include a plan to measure the impact of the project",
+        "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants"
+      },
+      "hidden_in": "other_page"
+    },
+    {
+      "field": "obligations",
+      "statement": "Graduate Student Research Grant projects must help move the student toward degree benchmarks such as a thesis or dissertation.",
+      "quote": {
+        "text": "Help advance the student toward degree benchmarks, including thesis and dissertation projects",
+        "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants"
+      },
+      "hidden_in": "other_page"
+    },
+    {
+      "field": "contact",
+      "statement": "Questions go to the Arts for All team at arts@umd.edu.",
+      "quote": {
+        "text": "Please email the Arts for All team at arts@umd.edu.",
+        "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants"
+      },
+      "hidden_in": "other_page"
+    },
+    {
+      "field": "who_can_apply",
+      "statement": "The spring 2026 round listed Student Impact Grants for undergraduates and graduate students only, while the fall 2026 round also lets student organizations apply, so eligibility can change by round.",
+      "quote": {
+        "text": "Available to undergraduate and graduate students",
+        "url": "https://arts.umd.edu/student-artsamp-grants-spring-2026"
+      },
+      "hidden_in": "other_page"
+    }
+  ],
+  "silent": [
+    {
+      "field": "typical_award",
+      "checked": [
+        "https://arts.umd.edu/fall-2026-student-artsamp-grants",
+        "https://arts.umd.edu/student-artsamp-grants-spring-2026",
+        "https://arts.umd.edu/create/opportunities/artsamp-grants"
+      ]
+    },
+    {
+      "field": "lead_time",
+      "checked": [
+        "https://arts.umd.edu/fall-2026-student-artsamp-grants",
+        "https://arts.umd.edu/student-artsamp-grants-spring-2026",
+        "https://arts.umd.edu/create/opportunities/artsamp-grants"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://arts.umd.edu/create/opportunities/artsamp-grants",
+      "result": "used"
+    },
+    {
+      "url": "https://arts.umd.edu/fall-2026-student-artsamp-grants",
+      "result": "used"
+    },
+    {
+      "url": "https://arts.umd.edu/student-artsamp-grants-spring-2026",
+      "result": "used (spring 2026 round, closed)"
+    },
+    {
+      "url": "https://arts.umd.edu/funding/artsamp-grants/grant-faq",
+      "result": "redirects to the Opportunities page; no FAQ text"
+    },
+    {
+      "url": "https://arts.umd.edu/create/opportunities",
+      "result": "used for leads"
+    },
+    {
+      "url": "https://arts.umd.edu/fall-2025-artsamp-grants-students",
+      "result": "blocked: HTTP error"
+    },
+    {
+      "url": "https://arts.umd.edu/spring-2025-artsamp-grants-students",
+      "result": "blocked: HTTP error"
+    },
+    {
+      "url": "https://umd.edu/faqs-heoaconsumer-information",
+      "result": "not read: campus-wide consumer information, not about this fund"
+    }
+  ],
+  "notes": [
+    "Spring 2027 round is not posted on any official page as of 2026-12-06. Spring 2026 opened Feb 3 and closed Mar 1, so a similar window is likely but unconfirmed.",
+    "Fall 2026 'Funds disbursed: November 2026' has no day, so it is not a dated fact. The fall page also says the grant period is January to December 2027, while the spring 2026 page said May 2026 to May 2027.",
+    "The fall page's Student Impact eligibility says 'Spring 2026' where the other two say 'Spring 2027'. Looks like a typo.",
+    "The pages never say whether grant money may pay collaborators, performers, printing or equipment rentals by name. Only the allowed and not-allowed lists above are stated. Paying the applicant is banned; paying other people is not addressed.",
+    "A web search snippet said the grant FAQ says May graduates cannot apply in the spring cycle, but the FAQ page now redirects and the claim could not be quoted. Treat as a lead.",
+    "The student grants are 'Available in the fall and spring' per the main ArtsAMP page; faculty grants are spring only.",
+    "Application form links ('Apply for a ... Grant') were not resolved to a readable form."
+  ],
+  "leads": [
+    {
+      "name": "Arts for All Event Funding",
+      "url": "https://arts.umd.edu/create/opportunities",
+      "why": "Funds student organizations or groups to host an arts experience on campus; a separate fund Tapped may not list."
+    },
+    {
+      "name": "Arts for All Fellowships",
+      "url": "https://arts.umd.edu/create/opportunities",
+      "why": "Yearlong graduate and faculty cohorts for arts-based research."
+    },
+    {
+      "name": "Arts for All Awards and Competitions",
+      "url": "https://arts.umd.edu/create/opportunities",
+      "why": "On-campus and off-campus competitions page."
+    },
+    {
+      "name": "Singh Family Sandbox Makerspace",
+      "url": "https://www.sandbox.umd.edu/",
+      "why": "Free supplies and equipment that ArtsAMP and AADHum both tell applicants to budget as in-kind."
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+ "fund_id": "fearless_founders_seed_funding",
+ "facts": [
+  {
+   "field": "how_to_apply",
+   "statement": "About 20 students are accepted into the New Venture Practicum each fall.",
+   "quote": {
+    "text": "We accept about 20 students every fall.",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/new-venture-practicum"
+   },
+   "hidden_in": "fund_page",
+   "notes": "The interest form says about 25 per semester; see next fact."
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "The interest form says about 25 students are accepted each semester, not 20 each fall.",
+   "quote": {
+    "text": "We accept about 25 students each semester who are working on a venture idea.",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSfdSrpwpwLOZ_y0okeNeODrzovVssPdhGtNWRP4U095rxtVAg/viewform"
+   },
+   "hidden_in": "form",
+   "source_dated": "Fall 2026 interest survey",
+   "notes": "Conflicts with the practicum page (about 20 every fall).",
+   "conflicts_with": "About 20 students are accepted into the New Venture Practicum each fall."
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "Applications are reviewed on a rolling basis, so apply early.",
+   "quote": {
+    "text": "Applications are reviewed on a rolling basis. For best consideration, submit your application early!",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSfdSrpwpwLOZ_y0okeNeODrzovVssPdhGtNWRP4U095rxtVAg/viewform"
+   },
+   "hidden_in": "form",
+   "source_dated": "Fall 2026 interest survey"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "The course is 3 credits, listed under business (BMGT) or engineering (ENES), by permission only.",
+   "quote": {
+    "text": "New Venture Practicum is a 3 credit course. It is cross-listed in Testudo as permission-only BMGT468R/ENES498R.",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSfdSrpwpwLOZ_y0okeNeODrzovVssPdhGtNWRP4U095rxtVAg/viewform"
+   },
+   "hidden_in": "form",
+   "source_dated": "Fall 2026 interest survey"
+  },
+  {
+   "field": "contact",
+   "statement": "Course questions go to lbyram@umd.edu.",
+   "quote": {
+    "text": "Contact lbyram@umd.edu with questions.",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSfdSrpwpwLOZ_y0okeNeODrzovVssPdhGtNWRP4U095rxtVAg/viewform"
+   },
+   "hidden_in": "form",
+   "source_dated": "Fall 2026 interest survey"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "To apply you need the interest form and an idea for a business you are actively working on.",
+   "quote": {
+    "text": "In order to apply directly to the New Venture Practicum cohort, you must have: Completed the New Venture Practicum interest form. An idea for a business that you are actively working on.",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/new-venture-practicum"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "selection",
+   "statement": "Customer interviews, attending Dingman Fridays or a prototype earn bonus points.",
+   "quote": {
+    "text": "Bonus points if you've completed customer interviews, attended Dingman Fridays, or are already working on a prototype!",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/new-venture-practicum"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "The course meets weekly with advising sessions and ends with a required final presentation.",
+   "quote": {
+    "text": "The Fearless Founders course will include regular class meetings once a week plus several advising sessions. You will also be required to complete a final presentation.",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/new-venture-practicum"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "selection",
+   "statement": "The seed funding is won by pitching in the final class.",
+   "quote": {
+    "text": "In the final class, students pitch for seed funding to move their business forward.",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs"
+   },
+   "hidden_in": "other_page",
+   "notes": "First official source that says how the seed money is awarded."
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "The practicum course is for undergraduates committed to an idea after validation.",
+   "quote": {
+    "text": "This three-credit course is for undergraduate students committed to an idea after validation.",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "The initiatives page calls the practicum a spring semester course.",
+   "quote": {
+    "text": "New Venture Practicum is a three-credit spring semester course, cross-listed in Testudo as permission-only BMGT468R/ENES498R.",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs"
+   },
+   "hidden_in": "other_page",
+   "notes": "Conflicts with the practicum page, which says fall. The interest form says each semester."
+  }
+ ],
+ "silent": [
+  {
+   "field": "amount",
+   "checked": [
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/new-venture-practicum",
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs",
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+    "https://docs.google.com/forms/d/e/1FAIpQLSfdSrpwpwLOZ_y0okeNeODrzovVssPdhGtNWRP4U095rxtVAg/viewform"
+   ]
+  },
+  {
+   "field": "typical_award",
+   "checked": [
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/new-venture-practicum",
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs",
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+    "https://docs.google.com/forms/d/e/1FAIpQLSfdSrpwpwLOZ_y0okeNeODrzovVssPdhGtNWRP4U095rxtVAg/viewform"
+   ]
+  },
+  {
+   "field": "dates",
+   "checked": [
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/new-venture-practicum",
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs",
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+    "https://docs.google.com/forms/d/e/1FAIpQLSfdSrpwpwLOZ_y0okeNeODrzovVssPdhGtNWRP4U095rxtVAg/viewform"
+   ]
+  },
+  {
+   "field": "pays_for",
+   "checked": [
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/new-venture-practicum",
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs",
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+    "https://docs.google.com/forms/d/e/1FAIpQLSfdSrpwpwLOZ_y0okeNeODrzovVssPdhGtNWRP4U095rxtVAg/viewform"
+   ]
+  },
+  {
+   "field": "wont_pay_for",
+   "checked": [
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/new-venture-practicum",
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs",
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+    "https://docs.google.com/forms/d/e/1FAIpQLSfdSrpwpwLOZ_y0okeNeODrzovVssPdhGtNWRP4U095rxtVAg/viewform"
+   ]
+  },
+  {
+   "field": "how_money_arrives",
+   "checked": [
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/new-venture-practicum",
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs",
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+    "https://docs.google.com/forms/d/e/1FAIpQLSfdSrpwpwLOZ_y0okeNeODrzovVssPdhGtNWRP4U095rxtVAg/viewform"
+   ]
+  },
+  {
+   "field": "tax",
+   "checked": [
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/new-venture-practicum",
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs",
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+    "https://docs.google.com/forms/d/e/1FAIpQLSfdSrpwpwLOZ_y0okeNeODrzovVssPdhGtNWRP4U095rxtVAg/viewform"
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/new-venture-practicum",
+   "result": "used"
+  },
+  {
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfdSrpwpwLOZ_y0okeNeODrzovVssPdhGtNWRP4U095rxtVAg/viewform",
+   "result": "used (see notes; quotes taken from it are in facts)"
+  },
+  {
+   "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs",
+   "result": "used"
+  }
+ ],
+ "notes": [
+  "Seed amount: no official page found states a dollar amount for Fearless Founders seed funding. Old news (2014-2015) on rhsmith.umd.edu and dingmanblog.com give past totals (e.g. $11,000 across 13 companies in 2015) but were not read or quoted."
+ ],
+ "leads": [
+  {
+   "name": "Fearless Founders seed funds news, 2014-2015",
+   "url": "https://dingmanblog.com/2015/12/14/fearless-founders-complete-successful-semester-by-winning-seed-funds/",
+   "why": "old amounts of seed funds the cohorts won; could set a typical award"
+  }
+ ]
+}

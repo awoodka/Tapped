@@ -1,0 +1,516 @@
+{
+ "fund_id": "nsf_grfp",
+ "facts": [
+  {
+   "field": "dates",
+   "statement": "FY2027 competition: Life Sciences applications were due October 19, 2026 at 8 p.m. Eastern (a past window).",
+   "quote": {
+    "text": "October 19, 2026 Life Sciences",
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation"
+   },
+   "hidden_in": "fund_page",
+   "date": "2026-10-19",
+   "date_kind": "deadline"
+  },
+  {
+   "field": "dates",
+   "statement": "FY2027: Computer and Information Science and Engineering, Materials Research, Psychology and Social Sciences were due October 20, 2026 (past).",
+   "quote": {
+    "text": "October 20, 2026 Computer and Information Science and Engineering; Materials Research; Psychology; Social Sciences",
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation"
+   },
+   "hidden_in": "fund_page",
+   "date": "2026-10-20",
+   "date_kind": "deadline"
+  },
+  {
+   "field": "dates",
+   "statement": "FY2027: Engineering was due October 22, 2026 (past).",
+   "quote": {
+    "text": "October 22, 2026 Engineering",
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation"
+   },
+   "hidden_in": "fund_page",
+   "date": "2026-10-22",
+   "date_kind": "deadline"
+  },
+  {
+   "field": "dates",
+   "statement": "FY2027: Chemistry, Geosciences, Mathematical Sciences, and Physics and Astronomy were due October 23, 2026 (past).",
+   "quote": {
+    "text": "October 23, 2026 Chemistry; Geosciences; Mathematical Sciences; Physics and Astronomy",
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation"
+   },
+   "hidden_in": "fund_page",
+   "date": "2026-10-23",
+   "date_kind": "deadline"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "Your major field of study picks your deadline, and nothing is accepted after 8:00 p.m. Eastern.",
+   "quote": {
+    "text": "Applications are due by 8:00 p.m. Eastern Time (ET) on the deadline date for the selected field of study in the applications. Applications will not be accepted after 8:00 p.m. ET",
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "selection",
+   "statement": "Winners are announced in early April each year.",
+   "quote": {
+    "text": "The anticipated announcement for the Fellowship awards is early April each year.",
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "selection",
+   "statement": "The FY2027 solicitation expects about 1,500 awards.",
+   "quote": {
+    "text": "Estimated Number of Awards: 1,500",
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "selection",
+   "statement": "For the previous round (FY2026) NSF made 2,500 offers and named another 1,470 applicants Honorable Mention.",
+   "quote": {
+    "text": "NSF has made offers and will award 2,500 fellowships. An additional 1,470 applicants were named as Honorable Mentions.",
+    "url": "https://www.nsf.gov/funding/information/faq-additional-faq-nsf-graduate-research-fellowship-program"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "selection",
+   "statement": "Applicants who are not offered an award can be named Honorable Mention, which NSF calls a significant national academic achievement.",
+   "quote": {
+    "text": "The NSF accords Honorable Mention to meritorious applicants who do not receive Fellowship offers. This is considered a significant national academic achievement.",
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "selection",
+   "statement": "Reviewers weigh Intellectual Merit and Broader Impacts, and NSF also considers your academic level and the geographic spread of awards.",
+   "quote": {
+    "text": "Applications are reviewed and selected using the NSF Merit Review criteria. NSF takes into consideration applicants' academic level and geographic distribution of the awards.",
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "selection",
+   "statement": "Hundreds of applications each year are returned without review for ineligibility, missing documents or formatting.",
+   "quote": {
+    "text": "Yes. Each year, hundreds of applications are determined to be ineligible for the reasons described in Section IV of the solicitation and are returned to applicants without review.",
+    "url": "https://www.nsf.gov/funding/information/faq-additional-faq-nsf-graduate-research-fellowship-program"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "selection",
+   "statement": "An application sent to a field deadline that does not match your research plan and degree program is returned without review.",
+   "quote": {
+    "text": "Applications submitted to a Major Field of Study deadline that is not aligned with the proposed research plan and degree program will be deemed ineligible and returned without review.",
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "selection",
+   "statement": "Interdisciplinary applications are reviewed only by experts in the first major field you choose.",
+   "quote": {
+    "text": "No. Your application will be reviewed based on the first Major Field of Study that you select.",
+    "url": "https://www.nsf.gov/funding/initiatives/grfp/applicants/faq"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "amount",
+   "statement": "Each fellowship is anticipated at $159,000 total over its three funded years, if funds are available.",
+   "quote": {
+    "text": "Anticipated Funding Amount: $159,000 Per award (Fellowship), pending the availability of funds.",
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "amount",
+   "statement": "The stipend is paid in monthly increments of $3,083, on your school's disbursement schedule.",
+   "quote": {
+    "text": "The NSF Graduate Research Fellowship Program Fellowship stipend is $37,000 for a 12-month tenure period, prorated in monthly increments of $3,083, disbursed according to the awardee institution's disbursement schedule.",
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "how_money_arrives",
+   "statement": "Your school gets the money and pays you, and it must waive the tuition and fees normally charged to similar students.",
+   "quote": {
+    "text": "During receipt of the Fellowship support, the institution is required to exempt Fellows from paying tuition and fees normally charged to students of similar academic standing, unless such charges are optional or are refundable.",
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "how_money_arrives",
+   "statement": "The school, not you, covers tuition and required fees above the $16,000 allowance.",
+   "quote": {
+    "text": "The awardee institution is responsible for tuition and required fees in excess of the Cost of Education allowance.",
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "tax",
+   "statement": "NSF issues no W-2 or 1099 forms for the stipend.",
+   "quote": {
+    "text": "NSF also will not issue W-2 or 1099 Forms.",
+    "url": "https://nsf-gov-resources.nsf.gov/files/nsf25033.pdf"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "Effective April 2025"
+  },
+  {
+   "field": "tax",
+   "statement": "Stipends may be taxable income and you are responsible for filing and paying any taxes due.",
+   "quote": {
+    "text": "Stipends may be considered taxable income.",
+    "url": "https://nsf-gov-resources.nsf.gov/files/nsf25033.pdf"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "Effective April 2025"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "You must be a U.S. citizen, national or permanent resident by the application deadline.",
+   "quote": {
+    "text": "Applicants must be U.S. citizens, nationals, or permanent residents (\"green card\" holders) by the application deadline, and if offered a fellowship, at the time of acceptance.",
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "Students on a visa and people waiting on a green card are not eligible.",
+   "quote": {
+    "text": "Individuals who are not U.S. citizens, U.S. nationals, or permanent residents. This includes foreign nationals who are in the U.S. on a student visa and those awaiting green cards.",
+    "url": "https://www.nsf.gov/funding/initiatives/grfp/applicants/faq"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "Anyone who already holds a master's, doctoral or terminal degree is ineligible, even in their first year of a PhD.",
+   "quote": {
+    "text": "No. If you have a master's degree, you are not eligible.",
+    "url": "https://www.nsf.gov/funding/initiatives/grfp/applicants/faq"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "Seniors and bachelor's holders who have never been in grad school can apply every year; grad students can apply only once, in the first year of their first graduate program.",
+   "quote": {
+    "text": "Undergraduate seniors in bachelor's degree programs and bachelor's degree holders with no prior enrollment in a graduate degree program can apply unlimited times before enrolling in a graduate degree program.",
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "MD/PhD, JD/PhD and other joint professional-science programs are ineligible.",
+   "quote": {
+    "text": "Joint or combined professional degree-science programs (e.g., MD/PhD or JD/PhD) and dual professional degree-science programs are ineligible.",
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "Research aimed at human disease or health treatment is generally not eligible, with limited exceptions in bioengineering and similar areas.",
+   "quote": {
+    "text": "Research for which the goals are directly human disease- or health-related, including the etiology and diagnosis of and treatment and/or interventions for physical or mental disease or disorder is not eligible for support.",
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "Research meant to influence or advocate for specific policies, and conservation or wildlife management work, is not eligible.",
+   "quote": {
+    "text": "Research with the expressed intent to influence, advocate for, or effect specific policies and outcomes is not eligible.",
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "Current NSF employees cannot apply.",
+   "quote": {
+    "text": "Individuals who are current NSF employees.",
+    "url": "https://www.nsf.gov/funding/initiatives/grfp/applicants/faq"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "You can submit only one application per annual competition.",
+   "quote": {
+    "text": "An eligible applicant may submit only one application per annual competition.",
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "wont_pay_for",
+   "statement": "The fellowship awards no indirect costs to your school.",
+   "quote": {
+    "text": "The Fellowship awards no indirect costs to the awardee institution.",
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "There is no service or payback requirement.",
+   "quote": {
+    "text": "There is no cost to the Fellow, no service or payback requirement.",
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "You cannot accept the fellowship if you accept or are supported by another federal graduate fellowship.",
+   "quote": {
+    "text": "An individual may not accept the Graduate Research Fellowship if the individual accepts or is supported by another federal graduate fellowship.",
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "You may take non-federal paid assistantships or internships; check your school's policy and report other federal support.",
+   "quote": {
+    "text": "Internships, assistantships, and traineeships are different than fellowships and therefore Fellows may be permitted to receive additional compensation from one of these if the funding is from a non-federal source or is a component of a benefits package provided to veterans.",
+    "url": "https://nsf-gov-resources.nsf.gov/files/nsf25033.pdf"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "Effective April 2025"
+  },
+  {
+   "field": "obligations",
+   "statement": "You may do a reasonable amount of teaching or research assistant work without NSF approval, and your school decides whether it pays extra.",
+   "quote": {
+    "text": "Fellows may receive additional compensation for such activities, at the discretion of the awardee IHE.",
+    "url": "https://nsf-gov-resources.nsf.gov/files/nsf25033.pdf"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "Effective April 2025"
+  },
+  {
+   "field": "obligations",
+   "statement": "You must submit an annual activities report and declare your fellowship status each year, or the fellowship is terminated.",
+   "quote": {
+    "text": "Failure to declare Fellowship status by the established deadline violates the terms and conditions for NSF Fellowship awards, and results in termination of the Fellowship.",
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "You must accept or decline the offer by the deadline in your letter or the offer is revoked and you cannot reapply.",
+   "quote": {
+    "text": "Failure to comply with the deadline and acceptance of Fellowship Terms and Conditions by the deadline will result in revocation of the Fellowship offer and render applicants ineligible to re-apply.",
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "You may transfer schools after completing the first fellowship year.",
+   "quote": {
+    "text": "The Fellowship is portable and can be transferred to a different IHE if a Fellow chooses to transfer after completion of the first Fellowship year.",
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "Publications and presentations from the fellowship must acknowledge NSF GRFP support.",
+   "quote": {
+    "text": "All publications, presentations, and creative works based on activities conducted during the Fellowship must acknowledge NSF GRFP Support and provide a disclaimer by including the following statement in the Acknowledgements or other appropriate section:",
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "NSF claims no rights to inventions or writings from the fellowship, though other funders might.",
+   "quote": {
+    "text": "The National Science Foundation claims no rights to any inventions or writings that might result from its fellowship or traineeship grants.",
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "GRFP funds people, not a specific project, so you need not complete the exact plan you proposed.",
+   "quote": {
+    "text": "No. GRFP funds people, not specific projects. Your plan demonstrates potential, not a binding commitment.",
+    "url": "https://www.nsf.gov/funding/initiatives/grfp/applicants/faq"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "Fellows on approved medical leave can get up to three months of paid leave from the stipend.",
+   "quote": {
+    "text": "NSF support provides up to three months of paid medical leave.",
+    "url": "https://nsf-gov-resources.nsf.gov/files/nsf25033.pdf"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "Effective April 2025"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "The personal statement is limited to 3 pages and the graduate research plan to 2 pages.",
+   "quote": {
+    "text": "The Personal, Relevant Background, and Future Goals Statement maximum is three (3) pages (PDF); the Graduate Research Plan Statement maximum is two (2) pages (PDF).",
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "Each statement needs separate headings for Intellectual Merit and Broader Impacts.",
+   "quote": {
+    "text": "Address NSF's Merit Review Criteria (Section VI) of \"Intellectual Merit\" and \"Broader Impacts\" under separate individual headings in both Personal and Research Plan statements.",
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "Official undergraduate transcripts are required; first-term graduate transcripts may be unofficial.",
+   "quote": {
+    "text": "Official undergraduate academic transcripts are required. Graduate transcripts may be unofficial if the institution of higher education (IHE) does not provide official transcripts for first year, first academic term graduate students.",
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "You list three reference writers (up to five), they cannot be family, and the list cannot change after you submit.",
+   "quote": {
+    "text": "Reference writers cannot be family members of the applicant. Applicants must provide name and contact information for three (3) reference writers; up to five (5) can be provided.",
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "The FAQ says at least two reference letters must arrive for your application to be reviewed.",
+   "quote": {
+    "text": "At least two letters must be received for your application to be reviewed.",
+    "url": "https://www.nsf.gov/funding/initiatives/grfp/applicants/faq"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "No GRE scores are needed.",
+   "quote": {
+    "text": "GRE scores are not part of the NSF GRFP application.",
+    "url": "https://www.nsf.gov/funding/initiatives/grfp/applicants/faq"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "NSF does not give out past successful applications.",
+   "quote": {
+    "text": "No. NSF does not provide past applications or statements.",
+    "url": "https://www.nsf.gov/funding/initiatives/grfp/applicants/faq"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "lead_time",
+   "statement": "Anyone needing accessibility help must tell NSF at least three weeks before the deadline.",
+   "quote": {
+    "text": "Applicants and reference letter writers requiring accessibility accommodation are asked to notify the GRF Operations Center at least three weeks before the relevant deadline to coordinate assistance for submitting the application or reference letter.",
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "contact",
+   "statement": "For help with the application module, contact the NSF Service Desk.",
+   "quote": {
+    "text": "If you require assistance with the GRFP module, please contact the NSF Service Desk.",
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation"
+   },
+   "hidden_in": "fund_page"
+  }
+ ],
+ "silent": [
+  {
+   "field": "typical_award",
+   "checked": [
+    "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program",
+    "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation",
+    "https://www.nsf.gov/funding/initiatives/grfp/applicants/faq",
+    "https://www.nsf.gov/funding/information/faq-additional-faq-nsf-graduate-research-fellowship-program",
+    "https://nsf-gov-resources.nsf.gov/files/nsf25033.pdf"
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program",
+   "result": "used"
+  },
+  {
+   "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation",
+   "result": "used"
+  },
+  {
+   "url": "https://www.nsf.gov/funding/initiatives/grfp/applicants/faq",
+   "result": "used"
+  },
+  {
+   "url": "https://www.nsf.gov/funding/information/faq-additional-faq-nsf-graduate-research-fellowship-program",
+   "result": "used"
+  },
+  {
+   "url": "https://nsf-gov-resources.nsf.gov/files/nsf25033.pdf",
+   "result": "used"
+  },
+  {
+   "url": "https://www.nsf.gov/policies/document/graduate-research-fellowship-program-grfp-administrative",
+   "result": "used (landing page; the guide PDF nsf25033 was read)"
+  }
+ ],
+ "notes": [
+  "NSF 26-526 is the FY2027 competition and its deadlines (October 19 to 23, 2026) have passed; no solicitation for the next competition is posted as of December 6, 2026.",
+  "Reference letters for FY2027 were due 'Friday, October 16 by 8:00 p.m. Eastern Time (ET)', year not in the sentence.",
+  "The solicitation says to name three reference writers; the FAQ says at least two letters must be received. Both are quoted.",
+  "The 1,500 expected awards in the FY2027 solicitation differs from the 2,500 offers made in FY2026; they are different years.",
+  "The Administrative Guide PDF is dated 'Effective April 2025', older than the 2026 solicitation."
+ ],
+ "leads": [
+  {
+   "name": "NSF GRFP Applicant Eligibility questionnaire and Applicant Webinar materials",
+   "url": "https://www.nsf.gov/funding/initiatives/grfp",
+   "why": "linked from the program page, not read"
+  },
+  {
+   "name": "UMD National Scholarships Office (campus GRFP support)",
+   "url": "https://scholarships.umd.edu",
+   "why": "UMD office that may offer GRFP workshops or review; not checked"
+  }
+ ]
+}

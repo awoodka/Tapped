@@ -1,0 +1,291 @@
+{
+ "fund_id": "sbir_sttr",
+ "facts": [
+  {
+   "field": "who_can_apply",
+   "statement": "The company must have fewer than 500 employees, and most applicants have fewer than 10.",
+   "quote": {
+    "text": "Has fewer than 500 employees (most applicants have fewer than 10).",
+    "url": "https://www.sbir.gov/apply"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "A nonprofit cannot receive an award directly.",
+   "quote": {
+    "text": "No. A non-profit organization cannot directly receive an SBIR or STTR award. Non-profits may be a minority investor or subcontractor or sub-grantee on a project.",
+    "url": "https://www.sbir.gov/apply"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "You need a Unique Entity ID from SAM.gov to receive an award, so register the company first.",
+   "quote": {
+    "text": "You must have a Unique Entity ID (UEI) from SAM.gov to receive SBIR/STTR awards.",
+    "url": "https://www.sbir.gov/apply"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "The lead researcher must work mainly (more than half of their time) for the company, or for the research institution in STTR, so a full-time student or employee elsewhere generally cannot lead.",
+   "quote": {
+    "text": "For both Phase I and Phase II, the primary employment of the Principal Investigator/Project Manager must be with the SBC (or the Research Institution – STTR only) at the time of award and during the conduct of the proposed project.",
+    "url": "https://www.sbir.gov/about/policies"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "A company majority-owned by a student or faculty member is a recognized 'student/faculty-owned' small business.",
+   "quote": {
+    "text": "Student/Faculty-owned SBC. A small business that is majority-owned by a faculty member or a student of an institution of higher education as defined in 20 U.S.C. 1001.",
+    "url": "https://www.sbir.gov/about/policies"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "STTR requires the company to formally partner with a research institution such as a university.",
+   "quote": {
+    "text": "The primary difference from SBIR is that for STTR, the small business must formally partner with a research institution.",
+    "url": "https://www.sbir.gov/apply"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "In STTR the company must do at least 40% of the work and the university or lab at least 30%.",
+   "quote": {
+    "text": "The STTR program requires that the small business performs at least 40% of the R&D and the single partnering research institution to perform at least 30% of the R&D.",
+    "url": "https://www.sbir.gov/faq"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "STTR partners must sign an agreement on who owns the intellectual property.",
+   "quote": {
+    "text": "STTR requires the Small Business Concern (SBC) and its partnering institution to establish an intellectual property agreement detailing the allocation of intellectual property rights and rights to carry out follow-on research, development or commercialization activities.",
+    "url": "https://www.sbir.gov/faq"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "In SBIR Phase I the company must do at least two-thirds of the research itself.",
+   "quote": {
+    "text": "For Phase I, the proposing firm must perform a minimum of two-thirds of the research and/or analytical effort.",
+    "url": "https://www.sbir.gov/faq"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "amount",
+   "statement": "The apply page gives Phase I as $50,000 to $323,000 over 6 to 12 months, a different ceiling from the About page.",
+   "quote": {
+    "text": "Time Frame: 6-12 months Award Amounts: $50,000-$323,000",
+    "url": "https://www.sbir.gov/apply"
+   },
+   "hidden_in": "other_page",
+   "conflicts_with": "As of October 16, 2026, agencies may issue a Phase I award up to $335,937 without seeking SBA approval."
+  },
+  {
+   "field": "amount",
+   "statement": "The apply page gives Phase II as $650,000 to $2.2 million over 24 months.",
+   "quote": {
+    "text": "Time Frame: 24 months Award Amounts: $650,000-$2.2 million",
+    "url": "https://www.sbir.gov/apply"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "amount",
+   "statement": "The FAQ says SBIR Phase I awards normally do not exceed $150,000 and last six months, and Phase II normally $1,000,000 over two years, older figures than the other pages.",
+   "quote": {
+    "text": "SBIR Phase I awards normally do not exceed $150,000 and have a six-month period of performance.",
+    "url": "https://www.sbir.gov/faq"
+   },
+   "hidden_in": "other_page",
+   "conflicts_with": "As of October 16, 2026, agencies may issue a Phase I award up to $335,937 without seeking SBA approval."
+  },
+  {
+   "field": "amount",
+   "statement": "Awards include a reasonable fee or profit for the company on top of costs.",
+   "quote": {
+    "text": "Fee or Profit. Except as expressly excluded or limited by statute, awarding agencies must provide for a reasonable fee or profit on SBIR/STTR Funding Agreements, consistent with normal profit margins provided to profit-making firms for R/R&D work.",
+    "url": "https://www.sbir.gov/about/policies"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "amount",
+   "statement": "The award may not cover all your R&D costs.",
+   "quote": {
+    "text": "If you receive funding, be strategic about how you use it, as the award amount may not cover all of your R&D expenses.",
+    "url": "https://www.sbir.gov/apply"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "wont_pay_for",
+   "statement": "Only proposals that answer a specific topic in a current agency solicitation are funded; you cannot pitch your own idea.",
+   "quote": {
+    "text": "No. The SBIR/STTR program does not fund unsolicited proposals (proposals that do not refer to and address a specific topic in a current agency SBIR/STTR solicitation).",
+    "url": "https://www.sbir.gov/faq"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "wont_pay_for",
+   "statement": "No SBIR or STTR money is awarded in Phase III commercialization.",
+   "quote": {
+    "text": "No SBIR/STTR funding is awarded in Phase III.",
+    "url": "https://www.sbir.gov/apply"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "wont_pay_for",
+   "statement": "You cannot be paid twice for the same work under SBIR and STTR.",
+   "quote": {
+    "text": "Yes, but they may not perform the same or essentially equivalent work under more than one contract or grant. Collecting funds more than once for the same work is fraud.",
+    "url": "https://www.sbir.gov/faq"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "how_money_arrives",
+   "statement": "Payment is by progress payments or a set schedule; advance payments are optional.",
+   "quote": {
+    "text": "SBIR/STTR Awardees may be paid under an applicable, authorized progress payment procedure or in accordance with a negotiated/definitized price and payment schedule. Advance payments are optional and may be made under appropriate law.",
+    "url": "https://www.sbir.gov/about/policies"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "Read the entire solicitation first, apply through the agency program before the closing date, and expect each agency to run its own process.",
+   "quote": {
+    "text": "Before you apply, read the entire solicitation carefully. This may prevent administrative mistakes that could disqualify your proposal.",
+    "url": "https://www.sbir.gov/apply"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "Past winners can apply for Phase I again with a new innovation, or for Phase II to continue earlier work.",
+   "quote": {
+    "text": "Previous awardees may apply for Phase I funding for new innovations and Phase II funding for continuing R&D.",
+    "url": "https://www.sbir.gov/apply"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "Some states run Phase 0 programs that pay the cost of preparing a proposal.",
+   "quote": {
+    "text": "Some states have matching programs to cover the costs of creating a proposal.",
+    "url": "https://www.sbir.gov/apply"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "lead_time",
+   "statement": "Review times vary by agency, so check with the agency you apply to.",
+   "quote": {
+    "text": "Review process times vary; check with the specific agency.",
+    "url": "https://www.sbir.gov/apply"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "selection",
+   "statement": "Awards are competitive and made after proposal evaluation by each agency.",
+   "quote": {
+    "text": "Awards are made on a competitive basis after proposal evaluation.",
+    "url": "https://www.sbir.gov/faq"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "contact",
+   "statement": "For other SBA programs, call the SBA answer desk.",
+   "quote": {
+    "text": "To receive information on other SBA programs, please contact your local SBA office or call the SBA answer Desk: 1-800-8-ASK-SBA.",
+    "url": "https://www.sbir.gov/faq"
+   },
+   "hidden_in": "other_page"
+  }
+ ],
+ "silent": [
+  {
+   "field": "dates",
+   "checked": [
+    "https://www.sbir.gov/",
+    "https://www.sbir.gov/apply",
+    "https://www.sbir.gov/faq",
+    "https://www.sbir.gov/about"
+   ]
+  },
+  {
+   "field": "tax",
+   "checked": [
+    "https://www.sbir.gov/faq",
+    "https://www.sbir.gov/about/policies"
+   ]
+  },
+  {
+   "field": "typical_award",
+   "checked": [
+    "https://www.sbir.gov/about",
+    "https://www.sbir.gov/apply"
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.sbir.gov/",
+   "result": "used"
+  },
+  {
+   "url": "https://www.sbir.gov/about",
+   "result": "used"
+  },
+  {
+   "url": "https://www.sbir.gov/apply",
+   "result": "used"
+  },
+  {
+   "url": "https://www.sbir.gov/faq",
+   "result": "used"
+  },
+  {
+   "url": "https://www.sbir.gov/about/policies",
+   "result": "used (Policy Directive text, 177 KB)"
+  },
+  {
+   "url": "https://www.sbir.gov/faqs",
+   "result": "blocked: HTTP 404"
+  },
+  {
+   "url": "https://www.sbir.gov/sbirsearch/topics/",
+   "result": "blocked: HTTP 404"
+  }
+ ],
+ "notes": [
+  "Phase I and Phase II ceilings appear four ways on sbir.gov: about page ($335,937 and $2,239,578 as of October 16, 2026), apply page ($50,000-$323,000 and $650,000-$2.2 million), home page ($50,000 - $275,000), FAQ ($150,000 and $1,000,000). Tapped already logged three; the apply-page and FAQ figures are added here.",
+  "No single national deadline exists: each of the agencies (about 11 SBIR, 6 STTR) posts its own solicitation dates. sbir.gov points to agency sites for dates.",
+  "Each agency sets its own review and award timing, and the Policy Directive (the PDF-equivalent page) says agencies, not SBA, make awards. No agency solicitation was read.",
+  "Fit for UMD students: only a for-profit company owned mostly by citizens or permanent residents can win; a student alone cannot. The student route is to be employed by or own such a company, or to be the research partner in an STTR."
+ ],
+ "leads": [
+  {
+   "name": "Growth Accelerator Fund Competition (GAFC)",
+   "url": "https://www.sbir.gov/community/gafc",
+   "why": "Linked from sbir.gov; a competition for SBIR-linked accelerators, not read."
+  }
+ ]
+}

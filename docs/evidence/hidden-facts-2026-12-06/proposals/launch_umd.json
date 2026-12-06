@@ -1,0 +1,128 @@
+{
+ "fund_id": "launch_umd",
+ "facts": [
+  {
+   "field": "obligations",
+   "statement": "A project runs live for about 30 days, and the best ones have a specific deadline that creates urgency.",
+   "quote": {
+    "text": "The best crowdfunding projects have a specific deadline that creates a sense of urgency to encourage donations during the 30 day period during which a project is live.",
+    "url": "https://launch.umd.edu/about"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "tax",
+   "statement": "Gifts to Launch projects are tax-deductible as allowed by law.",
+   "quote": {
+    "text": "Contributions to Launch projects support specific areas of the University of Maryland and are tax-deductible as allowed by law.",
+    "url": "https://launch.umd.edu/about"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "how_money_arrives",
+   "statement": "Gifts must be made online, not by mail or phone, unless the project leaders arrange it.",
+   "quote": {
+    "text": "No. All gifts to LaunchUMD projects should be submitted online, unless you are able to make arrangements with the project leaders.",
+    "url": "https://launch.umd.edu/about"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "selection",
+   "statement": "Projects must appeal to a broad audience and have potential to go viral on social media.",
+   "quote": {
+    "text": "Projects must be able to appeal to a broader audience and have the potential to become viral on social media.",
+    "url": "https://launch.umd.edu/about"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "Explain in your application how your group is unique and what you would do with the money.",
+   "quote": {
+    "text": "In your application, explain how your group is unique and what you would do with the funds that you raise.",
+    "url": "https://launch.umd.edu/about"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "Teams run peer-to-peer outreach through their own networks, social media and email.",
+   "quote": {
+    "text": "The platform combines online fundraising with peer-to-peer outreach, allowing campaign teams to leverage their personal networks, social media channels, and email communications to reach potential donors.",
+    "url": "https://launch.umd.edu/about"
+   },
+   "hidden_in": "other_page"
+  }
+ ],
+ "silent": [
+  {
+   "field": "amount",
+   "checked": [
+    "https://launch.umd.edu/about",
+    "https://launch.umd.edu/"
+   ]
+  },
+  {
+   "field": "typical_award",
+   "checked": [
+    "https://launch.umd.edu/about",
+    "https://launch.umd.edu/",
+    "https://launch.umd.edu/g/givingtuesdaystudents"
+   ]
+  },
+  {
+   "field": "dates",
+   "checked": [
+    "https://launch.umd.edu/about",
+    "https://launch.umd.edu/"
+   ]
+  },
+  {
+   "field": "wont_pay_for",
+   "checked": [
+    "https://launch.umd.edu/about"
+   ]
+  },
+  {
+   "field": "contact",
+   "checked": [
+    "https://launch.umd.edu/about"
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://launch.umd.edu/about",
+   "result": "used"
+  },
+  {
+   "url": "https://launch.umd.edu/",
+   "result": "read: campaign listings, no rules"
+  },
+  {
+   "url": "https://launch.umd.edu/g/givingtuesdaystudents",
+   "result": "read: Giving Tuesday Student Challenge 2026 campaign page"
+  },
+  {
+   "url": "https://airtable.com/apppJIzH7YAuwIKh5/pagqSl4Frw7tWFEWn/form",
+   "result": "blocked: form needs JavaScript, no text"
+  },
+  {
+   "url": "https://launch.umd.edu/apply",
+   "result": "404"
+  }
+ ],
+ "notes": [
+  "Searches found no stated platform or payment-processing fee. Another Launch page names Cybersource while the About page names Braintree.",
+  "Campaign pages show about 24 days left and a funding thermometer, but no rules."
+ ],
+ "leads": [
+  {
+   "name": "Giving Tuesday Student Challenge 2026 (Do Good)",
+   "url": "https://launch.umd.edu/g/givingtuesdaystudents",
+   "why": "A Do Good campaign on Launch UMD with 15 student projects, likely a time-bound crowdfunding challenge Tapped may not list."
+  }
+ ]
+}

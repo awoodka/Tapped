@@ -1,0 +1,366 @@
+{
+ "fund_id": "mips",
+ "facts": [
+  {
+   "field": "obligations",
+   "statement": "A large firm (over 1,000 employees) matches with at least 50% cash and 25% in-kind; MIPS pays up to $100,000 per phase.",
+   "quote": {
+    "text": "Large >1,000 FTE 50% 25% $100,000",
+    "url": "https://mips.umd.edu/mips-apply"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "A medium firm (100 to 1,000 employees) matches with at least 50% cash and 25% in-kind; MIPS pays up to $100,000 per phase.",
+   "quote": {
+    "text": "Medium 100-1,000 FTE 50% 25% $100,000",
+    "url": "https://mips.umd.edu/mips-apply"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "A small firm (21 to 100 employees, or 1 to 20 opting out of start-up financials) matches with at least 20% cash and 30% in-kind.",
+   "quote": {
+    "text": "Small 21-100 FTE (or 1-20 opting out of start-up financials) 20% 30% $100,000",
+    "url": "https://mips.umd.edu/mips-apply"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "A start-up (under 20 employees, under $2M sales, no public stock) matches with at least 10% cash and 35% in-kind; MIPS pays up to $90,000 per phase.",
+   "quote": {
+    "text": "Start-up <20 FTE, <$2M sales, no public stock, product-development mode 10% 35% $90,000",
+    "url": "https://mips.umd.edu/mips-apply"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "amount",
+   "statement": "The cash match is measured against the university budget: MIPS and the company together equal it, and the company also contributes its own work in-kind.",
+   "quote": {
+    "text": "Matching is based on the University Budget for the project: MIPS and the company both contribute cash, and together they equal the University Budget.",
+    "url": "https://mips.umd.edu/mips-apply"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "amount",
+   "statement": "No MIPS money goes to the company; MIPS and the company fund the university side only.",
+   "quote": {
+    "text": "No MIPS funds flow to the company; the company bears the cost of its own effort.",
+    "url": "https://mips.umd.edu/mips-apply"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "amount",
+   "statement": "Overhead counts toward the match; the page also states a $5,000 minimum, and each University System of Maryland school has its own overhead.",
+   "quote": {
+    "text": "Minimum $5,000 university and company overhead count toward the match; each USM institution has its own overhead structure.",
+    "url": "https://mips.umd.edu/mips-apply"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "amount",
+   "statement": "Projects can be one year (one phase) or two years (two phases); a one-phase project may look more attractive because MIPS weighs its own total cost.",
+   "quote": {
+    "text": "Both one-year (one-phase) and two-year (two-phase) projects are eligible. A two-phase proposal is evaluated on the merits of the entire project, and one MIPS evaluation factor is the total cost of the project to MIPS, so, other considerations being equal, a one-phase project may be more attractive.",
+    "url": "https://mips.umd.edu/mips-apply"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "amount",
+   "statement": "A two-phase project is funded for year one first; year two is a non-competing renewal at the same terms.",
+   "quote": {
+    "text": "If selected, a two-phase project is funded for year one; MIPS reviews its status near year-end, and year two may be funded as a non-competing renewal through an amendment to the existing contract, on the same terms.",
+    "url": "https://mips.umd.edu/mips-apply"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "pays_for",
+   "statement": "Funded projects support the graduate students who work on them.",
+   "quote": {
+    "text": "Support for the graduate students who work on funded projects",
+    "url": "https://mips.umd.edu/"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "Start-ups must submit an 8-page business plan summary, a balance sheet and a 3-5 year financial forecast.",
+   "quote": {
+    "text": "Submit an executive summary of your business plan (8 pages max) covering value proposition, market, team, and business model, plus a current balance sheet and a 3-5 year financial pro forma.",
+    "url": "https://mips.umd.edu/mips-apply"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "The company must be in good standing in the State of Maryland.",
+   "quote": {
+    "text": "Company in good standing in the State of Maryland",
+    "url": "https://mips.umd.edu/mips-apply"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "Companies must disclose any ownership by a state employee or other conflicts involving state employees.",
+   "quote": {
+    "text": "Maryland's ethics rules are stringent: each proposing company must disclose any substantial ownership position held by a state employee, or any other potential conflict involving a state employee.",
+    "url": "https://mips.umd.edu/mips-apply"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "Faculty and graduate student researchers can come from any of 14 participating Maryland institutions.",
+   "quote": {
+    "text": "MIPS faculty come from any of the 14 participating institutions.",
+    "url": "https://mips.umd.edu/mips-apply"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "how_money_arrives",
+   "statement": "Out-of-state companies prepay both shares, and MIPS reimburses its share after the Maryland facility requirements are met.",
+   "quote": {
+    "text": "Out-of-state awards require prepaying both the MIPS and company portions; MIPS reimburses its portion once the Maryland facility requirements are met.",
+    "url": "https://mips.umd.edu/mips-apply"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "Start with a Statement of Interest (separate forms for company and faculty), then a MIPS staff member gives access to MIPStrack where the joint proposal is filed.",
+   "quote": {
+    "text": "A MIPS staff member will give you access to MIPStrack, the online application system, where the proposal is filed jointly by the participating company and faculty member.",
+    "url": "https://mips.umd.edu/mips-apply"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "lead_time",
+   "statement": "Meet MIPS staff before writing; they will give a preliminary review of the proposal.",
+   "quote": {
+    "text": "Meet with a MIPS staff member before writing your proposal, even if you know the program. Staff can help plan the proposal, assist with submission, and give it a preliminary review.",
+    "url": "https://mips.umd.edu/mips-apply"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "selection",
+   "statement": "Proposals pass four reviews: staff screening, technical merit, business case, then an Evaluation Board.",
+   "quote": {
+    "text": "Four stages: MIPS staff screening, technical experts on technical merit, business experts on the economic case, and the Evaluation Board, which recommends projects for funding.",
+    "url": "https://mips.umd.edu/mips-apply"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "selection",
+   "statement": "Reviewers do not sign NDAs, so keep proprietary detail out of the proposal.",
+   "quote": {
+    "text": "Reviewers do not sign NDAs. Talk with MIPS staff before submitting anything sensitive, and keep proprietary detail out of the proposal itself.",
+    "url": "https://mips.umd.edu/mips-apply"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "selection",
+   "statement": "Unfunded teams can get a debrief and help resubmitting next round.",
+   "quote": {
+    "text": "If a proposal is not funded, a MIPS staff member can debrief the proposal team and assist the team in making improvements for re-submittal in the next round of awards.",
+    "url": "https://mips.umd.edu/mips-apply"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "Teams agree to write reports during and after the project.",
+   "quote": {
+    "text": "Agreement to prepare reports during and after the project",
+    "url": "https://mips.umd.edu/mips-apply"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "Intellectual property created jointly by the company and the university is owned jointly.",
+   "quote": {
+    "text": "IP developed jointly is owned jointly",
+    "url": "https://mips.umd.edu/mips-apply"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "The company generally pays the patenting or copyright costs for IP it wants to license exclusively.",
+   "quote": {
+    "text": "The company generally pays the patenting or copyright costs for IP it wants to license exclusively",
+    "url": "https://mips.umd.edu/mips-apply"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "The company gets the first chance to negotiate an exclusive or non-exclusive commercial license to all project IP.",
+   "quote": {
+    "text": "The company has the first option to negotiate an exclusive or non-exclusive commercial license to all project IP",
+    "url": "https://mips.umd.edu/mips-apply"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "tax",
+   "statement": "MIPS takes no equity in the company.",
+   "quote": {
+    "text": "Does MIPS take equity in the company? No.",
+    "url": "https://mips.umd.edu/mips-apply"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "dates",
+   "statement": "Round 78: Evaluation Board selections on December 10, 2026.",
+   "quote": {
+    "text": "December 10, 2026 Evaluation Board selections",
+    "url": "https://mips.umd.edu/mips-apply"
+   },
+   "hidden_in": "other_page",
+   "date": "2026-12-10",
+   "date_kind": "decision"
+  },
+  {
+   "field": "dates",
+   "statement": "Round 78: companies sign agreements electronically by January 8, 2027.",
+   "quote": {
+    "text": "January 8, 2027 Companies electronically execute agreements",
+    "url": "https://mips.umd.edu/mips-apply"
+   },
+   "hidden_in": "other_page",
+   "date": "2027-01-08",
+   "date_kind": "cutoff"
+  },
+  {
+   "field": "dates",
+   "statement": "Round 78: projects start February 1, 2027.",
+   "quote": {
+    "text": "February 1, 2027 Project commencement",
+    "url": "https://mips.umd.edu/mips-apply"
+   },
+   "hidden_in": "other_page",
+   "date": "2027-02-01",
+   "date_kind": "program_start"
+  },
+  {
+   "field": "dates",
+   "statement": "Round 78: MIPStrack accounts opened September 2, 2026.",
+   "quote": {
+    "text": "September 2, 2026 MIPStrack accounts available",
+    "url": "https://mips.umd.edu/mips-apply"
+   },
+   "hidden_in": "other_page",
+   "date": "2026-09-02",
+   "date_kind": "window_opens"
+  },
+  {
+   "field": "lead_time",
+   "statement": "Decisions come within 60 days of the proposal deadline.",
+   "quote": {
+    "text": "Award decisions within 60 days of the proposal deadline",
+    "url": "https://mips.umd.edu/"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "contact",
+   "statement": "Main office phone is (301) 405-3891 on the Contact page and the Apply page header.",
+   "quote": {
+    "text": "MIPS OFFICE (301) 405-3891",
+    "url": "https://mips.umd.edu/mips-contact"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "contact",
+   "statement": "The How to Apply step 2 lists (301) 405-3981, with two digits swapped from the other number.",
+   "quote": {
+    "text": "Call the MIPS office at (301) 405-3981 or email mips@umd.edu to speak with a staff member about submitting a proposal.",
+    "url": "https://mips.umd.edu/mips-apply"
+   },
+   "hidden_in": "other_page",
+   "conflicts_with": "Main office phone is (301) 405-3891 on the Contact page and the Apply page header."
+  },
+  {
+   "field": "contact",
+   "statement": "The MIPS director is Joseph Naft and the associate director is Ronnie Gist.",
+   "quote": {
+    "text": "Joseph Naft DIRECTOR (301) 405-3886 jnaft@umd.edu Ronnie Gist ASSOCIATE DIRECTOR (301) 405-3890 rgist@umd.edu",
+    "url": "https://mips.umd.edu/mips-contact"
+   },
+   "hidden_in": "other_page"
+  }
+ ],
+ "silent": [
+  {
+   "field": "typical_award",
+   "checked": [
+    "https://mips.umd.edu/",
+    "https://mips.umd.edu/mips-apply",
+    "https://mips.umd.edu/mips-impact"
+   ]
+  },
+  {
+   "field": "wont_pay_for",
+   "checked": [
+    "https://mips.umd.edu/",
+    "https://mips.umd.edu/mips-apply"
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://mips.umd.edu/",
+   "result": "used"
+  },
+  {
+   "url": "https://mips.umd.edu/mips-apply",
+   "result": "used"
+  },
+  {
+   "url": "https://mips.umd.edu/mips-contact",
+   "result": "used"
+  },
+  {
+   "url": "https://mips.umd.edu/mips-impact",
+   "result": "read, impact statistics only"
+  },
+  {
+   "url": "https://mips.umd.edu/mips-projects",
+   "result": "read, project stories only"
+  },
+  {
+   "url": "MIPStrack (online application system)",
+   "result": "blocked: account is created by MIPS staff; not opened"
+  },
+  {
+   "url": "Company and Faculty Statement of Interest forms",
+   "result": "not opened: form pages linked from mips-apply"
+  }
+ ],
+ "notes": [
+  "The apply page says free webinars are 'January 5', 'February 9', 'March 9' with no year; they likely belong to the next round.",
+  "The only posted round is Round 78: deadline October 15, 2026 (already recorded), selections December 10, 2026, agreements January 8, 2027, start February 1, 2027. No Round 79 dates are posted. Past by today (2026-12-06) except the January and February 2027 dates.",
+  "The home page says MIPS works with 12 University System of Maryland institutions 'plus Morgan State University and St. Mary's College of Maryland'; the apply page lists 14 institutions including UMCES. Counts agree.",
+  "The page says it is for companies and a faculty member to file together. A student alone cannot apply. Graduate students can be paid as researchers on a funded project, but no stipend amount is posted.",
+  "Phone numbers differ by two digits on the same page, see facts."
+ ],
+ "leads": []
+}

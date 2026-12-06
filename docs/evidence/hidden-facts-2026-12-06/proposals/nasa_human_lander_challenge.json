@@ -1,0 +1,489 @@
+{
+ "fund_id": "nasa_human_lander_challenge",
+ "facts": [
+  {
+   "field": "who_can_apply",
+   "statement": "International students at a U.S. school can be on a team but cannot win prize money, a NASA tour or attend the Forum.",
+   "quote": {
+    "text": "Although eligible foreign nationals attending the proposing U.S.-based university/college can participate on a HuLC Team, they are not eligible to win a prize from NASA. HuLC prizes are defined as any of the following: monetary award, NASA site visit/tour, and final forum attendance/presentation.",
+    "url": "https://hulc.nianet.org/wp-content/uploads/2027-HuLC-Participation-Agreement.pdf"
+   },
+   "hidden_in": "pdf"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "Foreign national students must be full-time students, and each must sign an acknowledgement form with the proposal.",
+   "quote": {
+    "text": "Teams may be comprised of a combination of full-time or part-time undergraduate and/or graduate students (although foreign national students must be full-time students), and can include senior capstone students, clubs, multi-university teams, or multi-disciplinary teams.",
+    "url": "https://hulc.nianet.org/wp-content/uploads/2027-Human-Lander-Challenge-Phase-1-Guidelines.pdf"
+   },
+   "hidden_in": "pdf"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "Every foreign national team member must upload a signed Foreign National Acknowledgement Form with the proposal.",
+   "quote": {
+    "text": "When submitting the proposal, teams are required to upload a signed HuLC Foreign National Acknowledgement Form for each foreign national team member, acknowledging the policy above.",
+    "url": "https://hulc.nianet.org/wp-content/uploads/2027-Human-Lander-Challenge-Phase-1-Guidelines.pdf"
+   },
+   "hidden_in": "pdf"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "Foreign national students must have a valid student visa, live in the U.S. and follow technology export laws.",
+   "quote": {
+    "text": "a full-time student who, during the time of the challenge: o is enrolled full-time at the proposing U.S-based university/college o has a valid student visa, o resides in the U.S., and o is compliance with all local, state, and U.S. Government laws and regulations regarding the sale and export of technology.",
+    "url": "https://hulc.nianet.org/wp-content/uploads/2027-HuLC-Participation-Agreement.pdf"
+   },
+   "hidden_in": "pdf"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "At least two student team members must be U.S. citizens or permanent residents.",
+   "quote": {
+    "text": "At least two student team members must be U.S. citizens or lawful permanent residents of the United States.",
+    "url": "https://hulc.nianet.org/wp-content/uploads/2027-HuLC-Participation-Agreement.pdf"
+   },
+   "hidden_in": "pdf"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "The team must be led by a U.S. citizen or permanent resident.",
+   "quote": {
+    "text": "Teams must be comprised of otherwise eligible individuals and led by a U.S. citizen or lawful permanent resident of the United States.",
+    "url": "https://hulc.nianet.org/wp-content/uploads/2027-HuLC-Participation-Agreement.pdf"
+   },
+   "hidden_in": "pdf"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "All team members must be at least 18.",
+   "quote": {
+    "text": "All team members must be 18 years of age or older.",
+    "url": "https://hulc.nianet.org/wp-content/uploads/2027-HuLC-Participation-Agreement.pdf"
+   },
+   "hidden_in": "pdf"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "The faculty advisor must be a U.S. citizen or permanent resident employed by the lead school.",
+   "quote": {
+    "text": "To serve as a Faculty Advisor, an individual must be a US Citizen or Legal Permanent resident, employed by the lead college or university in a teaching and/or research capacity, and be able to manage challenge-related administrative and financial responsibilities on behalf of the team.",
+    "url": "https://hulc.nianet.org/faqs/"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "Foreign colleges and universities cannot take part.",
+   "quote": {
+    "text": "Foreign colleges / universities are not eligible to participate in the HuLC Competition.",
+    "url": "https://hulc.nianet.org/wp-content/uploads/2027-HuLC-Participation-Agreement.pdf"
+   },
+   "hidden_in": "pdf"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "Only one faculty advisor is needed, from the lead university, even for multi-university teams.",
+   "quote": {
+    "text": "No. Only one advisor is required, from the lead university.",
+    "url": "https://hulc.nianet.org/faqs/"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "You can join more than one team.",
+   "quote": {
+    "text": "An individual may join more than one team.",
+    "url": "https://hulc.nianet.org/wp-content/uploads/2027-HuLC-Participation-Agreement.pdf"
+   },
+   "hidden_in": "pdf"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "People or employers already getting government money for similar projects are not eligible for an award.",
+   "quote": {
+    "text": "If the participant or their employer is receiving Government funding for similar projects, the participant or their employer is not eligible for an award under this Challenge.",
+    "url": "https://hulc.nianet.org/wp-content/uploads/2027-HuLC-Participation-Agreement.pdf"
+   },
+   "hidden_in": "pdf"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "NASA employees, NIA associates and their families, and Pathways interns working in scope are excluded from winning.",
+   "quote": {
+    "text": "Employees of NASA, National Institute of Aerospace Associates, and any of their subsidiaries and affiliates, and immediate family members (spouse, parent, child, sibling and their respective spouses, regardless of where they live) or persons living in the same households of such employees, are not eligible.",
+    "url": "https://hulc.nianet.org/wp-content/uploads/2027-HuLC-Participation-Agreement.pdf"
+   },
+   "hidden_in": "pdf"
+  },
+  {
+   "field": "wont_pay_for",
+   "statement": "Prize money cannot be used to support foreign nationals; military academy students face the same limit.",
+   "quote": {
+    "text": "HuLC awards may not be used to support foreign nationals or federal employees acting within the scope of employment.",
+    "url": "https://hulc.nianet.org/wp-content/uploads/2027-HuLC-Participation-Agreement.pdf"
+   },
+   "hidden_in": "pdf"
+  },
+  {
+   "field": "wont_pay_for",
+   "statement": "Finalist teams cover their own Forum travel, lodging and a meal fee.",
+   "quote": {
+    "text": "Teams should plan to cover their own transportation and lodging expenses, as well as a TBD forum meal fee.",
+    "url": "https://hulc.nianet.org/faqs/"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "how_money_arrives",
+   "statement": "The $9,000 goes to the university and the faculty advisor decides how to allocate it.",
+   "quote": {
+    "text": "Allocation of the funds is at the discretion of the team’s faculty advisor.",
+    "url": "https://hulc.nianet.org/wp-content/uploads/2027-Human-Lander-Challenge-Phase-1-Guidelines.pdf"
+   },
+   "hidden_in": "pdf"
+  },
+  {
+   "field": "how_money_arrives",
+   "statement": "The lead school decides how to split prize money among team members and partners.",
+   "quote": {
+    "text": "The lead academic institution is solely responsible for allocating any prize funds as they deem appropriate.",
+    "url": "https://hulc.nianet.org/wp-content/uploads/2027-HuLC-Participation-Agreement.pdf"
+   },
+   "hidden_in": "pdf"
+  },
+  {
+   "field": "how_money_arrives",
+   "statement": "The team's financial contact must be a university employee, not a student.",
+   "quote": {
+    "text": "Student team members may not be Financial POCs.",
+    "url": "https://hulc.nianet.org/wp-content/uploads/2027-Human-Lander-Challenge-Phase-1-Guidelines.pdf"
+   },
+   "hidden_in": "pdf"
+  },
+  {
+   "field": "how_money_arrives",
+   "statement": "A wrong W-9 at submission can delay prize payment.",
+   "quote": {
+    "text": "If this information is incorrect at the time of submission, it could result in delays in prize disbursement.",
+    "url": "https://hulc.nianet.org/wp-content/uploads/2027-Human-Lander-Challenge-Phase-1-Guidelines.pdf"
+   },
+   "hidden_in": "pdf"
+  },
+  {
+   "field": "how_money_arrives",
+   "statement": "Phase 2 prizes are paid the same way, to the university.",
+   "quote": {
+    "text": "The overall top three teams will receive an additional prize distributed in the same manner as the initial award, as follows:",
+    "url": "https://hulc.nianet.org/wp-content/uploads/2027-Human-Lander-Challenge-Phase-1-Guidelines.pdf"
+   },
+   "hidden_in": "pdf"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "The proposal package is a 5-7 page proposal, a 2-minute video and a concept graphic.",
+   "quote": {
+    "text": "Based on a review of initial proposal package submissions (5-7-page proposal and 2-minute video) in Phase 1, up to 12 teams will be selected to receive a $9,000 prize and advance to Phase 2",
+    "url": "https://hulc.nianet.org/wp-content/uploads/2027-Human-Lander-Challenge-Phase-1-Guidelines.pdf"
+   },
+   "hidden_in": "pdf"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "A notice of intent is optional and non-binding but keeps you informed.",
+   "quote": {
+    "text": "Note: Submitting an NOI does not bind any participant or team to submitting a proposal.",
+    "url": "https://hulc.nianet.org/wp-content/uploads/2027-Human-Lander-Challenge-Phase-1-Guidelines.pdf"
+   },
+   "hidden_in": "pdf"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "The faculty advisor must sign an approval attestation, or the proposal is not reviewed.",
+   "quote": {
+    "text": "Important Note: Submissions without a valid Faculty Advisor Approval Attestation will be deemed non-compliant and will not be reviewed.",
+    "url": "https://hulc.nianet.org/wp-content/uploads/2027-Human-Lander-Challenge-Phase-1-Guidelines.pdf"
+   },
+   "hidden_in": "pdf"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "No revisions after you submit, and late submissions are not accepted.",
+   "quote": {
+    "text": "No revisions will be accepted after submission. Proof the proposal and video files carefully.",
+    "url": "https://hulc.nianet.org/wp-content/uploads/2027-Human-Lander-Challenge-Phase-1-Guidelines.pdf"
+   },
+   "hidden_in": "pdf"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "The form closes at midnight Eastern with no late entries.",
+   "quote": {
+    "text": "Late submissions will not be accepted; the form will close promptly at midnight Eastern Time.",
+    "url": "https://hulc.nianet.org/wp-content/uploads/2027-Human-Lander-Challenge-Phase-1-Guidelines.pdf"
+   },
+   "hidden_in": "pdf"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "Proposals need 11 or 12 point fonts, AIAA citation style, and appendices only for references and calculations.",
+   "quote": {
+    "text": "Font size must be 11 or 12 pt throughout, including in all tables, charts, and graphs. Any text smaller than this will not be reviewed.",
+    "url": "https://hulc.nianet.org/wp-content/uploads/2027-Human-Lander-Challenge-Phase-1-Guidelines.pdf"
+   },
+   "hidden_in": "pdf"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "AI use must be disclosed in a separate-page paragraph, and excessive use can hurt selection.",
+   "quote": {
+    "text": "Excessive use may negatively impact selection.",
+    "url": "https://hulc.nianet.org/wp-content/uploads/2027-Human-Lander-Challenge-Phase-1-Guidelines.pdf"
+   },
+   "hidden_in": "pdf"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "The video can be at most 2 minutes long.",
+   "quote": {
+    "text": "Videos may not exceed 2 minutes in duration.",
+    "url": "https://hulc.nianet.org/wp-content/uploads/2027-Human-Lander-Challenge-Phase-1-Guidelines.pdf"
+   },
+   "hidden_in": "pdf"
+  },
+  {
+   "field": "selection",
+   "statement": "Proposal and video together score up to 100 points.",
+   "quote": {
+    "text": "The proposal and video together can earn a maximum of 100 points.",
+    "url": "https://hulc.nianet.org/wp-content/uploads/2027-Human-Lander-Challenge-Phase-1-Guidelines.pdf"
+   },
+   "hidden_in": "pdf"
+  },
+  {
+   "field": "selection",
+   "statement": "Technical credibility and feasibility is worth up to 50 points.",
+   "quote": {
+    "text": "Technical Credibility and Feasibility (Max 50 points)",
+    "url": "https://hulc.nianet.org/wp-content/uploads/2027-Human-Lander-Challenge-Phase-1-Guidelines.pdf"
+   },
+   "hidden_in": "pdf"
+  },
+  {
+   "field": "selection",
+   "statement": "Technical innovation is worth up to 25 points.",
+   "quote": {
+    "text": "Technical Innovation (Max 25 points)",
+    "url": "https://hulc.nianet.org/wp-content/uploads/2027-Human-Lander-Challenge-Phase-1-Guidelines.pdf"
+   },
+   "hidden_in": "pdf"
+  },
+  {
+   "field": "selection",
+   "statement": "Technical management (schedule, cost, adoption path) is worth up to 20 points.",
+   "quote": {
+    "text": "Technical Management (Max 20 points)",
+    "url": "https://hulc.nianet.org/wp-content/uploads/2027-Human-Lander-Challenge-Phase-1-Guidelines.pdf"
+   },
+   "hidden_in": "pdf"
+  },
+  {
+   "field": "selection",
+   "statement": "The video is worth 5 points.",
+   "quote": {
+    "text": "Video Evaluation Criteria (5 Points Total)",
+    "url": "https://hulc.nianet.org/wp-content/uploads/2027-Human-Lander-Challenge-Phase-1-Guidelines.pdf"
+   },
+   "hidden_in": "pdf"
+  },
+  {
+   "field": "selection",
+   "statement": "NASA can decline to award prizes if no submission is good enough.",
+   "quote": {
+    "text": "The Sponsor reserves the right not to select awardees if the judges believe that no submission demonstrates sufficient innovation, potential, and/or achievement.",
+    "url": "https://hulc.nianet.org/wp-content/uploads/2027-HuLC-Participation-Agreement.pdf"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "Participation Agreement dated October 22, 2026"
+  },
+  {
+   "field": "selection",
+   "statement": "Being named a finalist does not guarantee payment; NASA can check compliance first.",
+   "quote": {
+    "text": "By agreeing to this Participation Agreement, participants acknowledge and understand that being announced as a Finalist or subsequent First or Second Place Winner does not guarantee receipt of an Award.",
+    "url": "https://hulc.nianet.org/wp-content/uploads/2027-HuLC-Participation-Agreement.pdf"
+   },
+   "hidden_in": "pdf"
+  },
+  {
+   "field": "obligations",
+   "statement": "Finalists write a 10-15 page technical paper, make a poster and give a 25-minute talk plus 20 minutes of questions at the Forum.",
+   "quote": {
+    "text": "25-minute Presentation, with an additional 20-minutes of Q&A at the HuLC Forum in June",
+    "url": "https://hulc.nianet.org/wp-content/uploads/2027-Human-Lander-Challenge-Phase-1-Guidelines.pdf"
+   },
+   "hidden_in": "pdf"
+  },
+  {
+   "field": "obligations",
+   "statement": "Only U.S. citizens and permanent residents may attend the Forum, and at least two student team members must.",
+   "quote": {
+    "text": "If selected as a finalist: o only U.S. Citizen and lawful permanent resident team members may attend the Forum, and o at least two U.S. citizen or lawful permanent resident student team members must attend the HuLC Forum.",
+    "url": "https://hulc.nianet.org/wp-content/uploads/2027-Human-Lander-Challenge-Phase-1-Guidelines.pdf"
+   },
+   "hidden_in": "pdf"
+  },
+  {
+   "field": "obligations",
+   "statement": "Finalist papers, posters and presentations are posted publicly on the HuLC website.",
+   "quote": {
+    "text": "All finalists’ technical papers, presentations, and posters will be posted and archived on the HuLC Website, and winning technical papers may be submitted through NASA’s Technical Report Server (NTRS).",
+    "url": "https://hulc.nianet.org/wp-content/uploads/2027-Human-Lander-Challenge-Phase-1-Guidelines.pdf"
+   },
+   "hidden_in": "pdf"
+  },
+  {
+   "field": "obligations",
+   "statement": "Finalists should not present or publish elsewhere before the Forum.",
+   "quote": {
+    "text": "Teams should wait until after the Forum before presenting or publishing their work at external conferences or in other technical venues.",
+    "url": "https://hulc.nianet.org/faqs/"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "Winners give NASA and NIA permission to use names, likenesses and submissions for promotion.",
+   "quote": {
+    "text": "Upon acceptance of award, teams grant to the NIA and NASA the right to use names, likeness, submission materials not marked with protective markings, photographs, voices, opinions, and/or hometown and state for promotional purposes in any media, in perpetuity, worldwide, without further payment or consideration.",
+    "url": "https://hulc.nianet.org/wp-content/uploads/2027-HuLC-Participation-Agreement.pdf"
+   },
+   "hidden_in": "pdf"
+  },
+  {
+   "field": "obligations",
+   "statement": "Participants keep their intellectual property, though NASA may negotiate a license.",
+   "quote": {
+    "text": "Participants retain all rights, title and interest in any inventions, software or work of authorship they invent or create.",
+    "url": "https://hulc.nianet.org/wp-content/uploads/2027-HuLC-Participation-Agreement.pdf"
+   },
+   "hidden_in": "pdf"
+  },
+  {
+   "field": "dates",
+   "statement": "Teams are told their selection status on April 7, 2027.",
+   "quote": {
+    "text": "April 7, 2027 Teams Notified of Selection Status",
+    "url": "https://hulc.nianet.org/challenge-details/"
+   },
+   "hidden_in": "other_page",
+   "date": "2027-04-07",
+   "date_kind": "decision"
+  },
+  {
+   "field": "dates",
+   "statement": "The technical paper is due June 1, 2027 for finalists.",
+   "quote": {
+    "text": "June 1, 2027 Deadline to Submit a Technical Paper",
+    "url": "https://hulc.nianet.org/challenge-details/"
+   },
+   "hidden_in": "other_page",
+   "date": "2027-06-01",
+   "date_kind": "deadline"
+  },
+  {
+   "field": "dates",
+   "statement": "The Forum registration and payment deadline is May 20, 2027 (matched by order in the PDF table).",
+   "quote": {
+    "text": "May 20, 2027 June 1, 2027 June 17, 2027 June 21-24, 2027 Deadline to Register and Pay for the HuLC Forum",
+    "url": "https://hulc.nianet.org/wp-content/uploads/2027-Human-Lander-Challenge-Phase-1-Guidelines.pdf"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "Guidelines change log entries dated 10/20/2026 and 10/28/2027 (the second year is probably a typo for 2026)",
+   "date": "2027-05-20",
+   "date_kind": "deadline"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "All Phase 1 deadlines are 11:59 PM Eastern on the stated date.",
+   "quote": {
+    "text": "All deadlines must be met by 11:59 PM Eastern on the date specified below, unless otherwise indicated.",
+    "url": "https://hulc.nianet.org/challenge-details/"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "contact",
+   "statement": "The NIA HuLC program team handles questions.",
+   "quote": {
+    "text": "For HuLC inquiries, please contact the NIA HuLC Program Team at HuLC@nianet.org.",
+    "url": "https://hulc.nianet.org/wp-content/uploads/2027-Human-Lander-Challenge-Phase-1-Guidelines.pdf"
+   },
+   "hidden_in": "pdf"
+  }
+ ],
+ "silent": [
+  {
+   "field": "tax",
+   "checked": [
+    "https://hulc.nianet.org/",
+    "https://hulc.nianet.org/faqs/",
+    "https://hulc.nianet.org/challenge-details/",
+    "https://hulc.nianet.org/wp-content/uploads/2027-Human-Lander-Challenge-Phase-1-Guidelines.pdf",
+    "https://hulc.nianet.org/wp-content/uploads/2027-HuLC-Participation-Agreement.pdf"
+   ]
+  },
+  {
+   "field": "typical_award",
+   "checked": [
+    "https://hulc.nianet.org/",
+    "https://hulc.nianet.org/challenge-details/",
+    "https://hulc.nianet.org/wp-content/uploads/2027-Human-Lander-Challenge-Phase-1-Guidelines.pdf"
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://hulc.nianet.org/",
+   "result": "used"
+  },
+  {
+   "url": "https://hulc.nianet.org/faqs/",
+   "result": "used"
+  },
+  {
+   "url": "https://hulc.nianet.org/challenge-details/",
+   "result": "used"
+  },
+  {
+   "url": "https://hulc.nianet.org/wp-content/uploads/2027-Human-Lander-Challenge-Phase-1-Guidelines.pdf",
+   "result": "used"
+  },
+  {
+   "url": "https://hulc.nianet.org/wp-content/uploads/2027-HuLC-Participation-Agreement.pdf",
+   "result": "used"
+  },
+  {
+   "url": "https://www.nasa.gov/directorates/esdmd/artemis-campaign-development-division/human-landing-system-program/nasa-opens-2027-human-lander-challenge-for-lunar-communications/",
+   "result": "read, nothing beyond the guidelines"
+  },
+  {
+   "url": "https://hulc.nianet.org/resources/",
+   "result": "not read: linked templates and checklists"
+  },
+  {
+   "url": "https://hulc.nianet.org/wp-content/uploads/2027-HuLC-Competition-Flyer.pdf",
+   "result": "not read: flyer"
+  }
+ ],
+ "notes": [
+  "Date typos on the official pages: the Challenge Details page lists 'June 17, 2026' for the chart deck and 'June 21-24, 2026' for the Forum, while the Guidelines PDF lists them for 2027; the FAQ says the Q&A session was 'held on November 16th, 2027'; the guidelines change log has an entry dated '10/28/2027'. The Guidelines PDF and the Participation Agreement (dated October 22, 2026) both say June 2027 for the Forum, so the 2026 and 2027 years on the other pages are probably typos.",
+  "Past dates: questions for the Q&A due October 22, 2026 (noon ET); Q&A session November 16, 2026. Proposal deadline March 4, 2027 is already in Tapped.",
+  "The Guidelines say a notice of intent is accepted 'through March 4, 2027' and is non-binding.",
+  "The PDF dates table is scrambled by text extraction (dates in one block, descriptions in another). The May 20, 2027 registration date is matched by order and by the Details page for the other rows.",
+  "Participation Agreement says a team 'shall still be eligible to win a prize' if foreign nationals sign the acknowledgement, while the same document says foreign nationals are 'not eligible to win a prize'. Read together: the team can win and receive money, but foreign nationals cannot receive or be supported by it."
+ ],
+ "leads": []
+}

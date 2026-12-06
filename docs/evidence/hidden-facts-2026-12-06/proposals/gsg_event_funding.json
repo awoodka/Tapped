@@ -1,0 +1,332 @@
+{
+ "fund_id": "gsg_event_funding",
+ "facts": [
+  {
+   "field": "lead_time",
+   "statement": "Send the request at least one month ahead if it is under 5% of the year's event budget, and six weeks ahead if it is over 5%. Later requests are considered only in extraordinary cases.",
+   "quote": {
+    "text": "Submit the EFR form at LEAST one month in advance for requests less than 5% of budget and 6 weeks for requests over 5% of the budget. Any requests made with shorter notice will only be considered under extraordinary circumstances.",
+    "url": "https://www.gsgumd.org/_files/ugd/af46ec_c8044202488f44e7a7e8e085747b5a01.pdf"
+   },
+   "hidden_in": "pdf"
+  },
+  {
+   "field": "amount",
+   "statement": "The committee alone can approve requests at or below 5% of the yearly event budget ($500 in 2024-25). Larger requests go to the GSG Assembly, which meets monthly September to May.",
+   "quote": {
+    "text": "BFC can only approve EFRs at or below 5% of the amount allocated to EFR ($500 in 2024–2025). An EFR above 5% must be approved by the GSG Assembly, which meets every month from September to May.",
+    "url": "https://www.gsgumd.org/_files/ugd/af46ec_8986c8185e8440498bddff6bd24c743e.pdf"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "2025 (BFC Best Practice-2025)"
+  },
+  {
+   "field": "selection",
+   "statement": "Before you plan a request, look up the year's event budget, because the 5% rule is based on it.",
+   "quote": {
+    "text": "First, look up the EFR budget for the year. This amount is important as you plan your request.",
+    "url": "https://www.gsgumd.org/_files/ugd/af46ec_c8044202488f44e7a7e8e085747b5a01.pdf"
+   },
+   "hidden_in": "pdf"
+  },
+  {
+   "field": "obligations",
+   "statement": "Submit a post-event report within 2 weeks of the event or face sanctions.",
+   "quote": {
+    "text": "A Post Event Report is required and due 2 weeks after the event Failure to provide will result in sanctions (see GSG Bylaws)",
+    "url": "https://www.gsgumd.org/_files/ugd/af46ec_c8044202488f44e7a7e8e085747b5a01.pdf"
+   },
+   "hidden_in": "pdf"
+  },
+  {
+   "field": "obligations",
+   "statement": "The post-event report needs the event sign-up sheet and at least one photo with the GSG sign.",
+   "quote": {
+    "text": "GSOs must include the event sign-up sheet and at least one photo with the event and GSG sign in their post-event report.",
+    "url": "https://www.gsgumd.org/_files/ugd/af46ec_8986c8185e8440498bddff6bd24c743e.pdf"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "2025"
+  },
+  {
+   "field": "obligations",
+   "statement": "All ads for a funded event must say it is funded in part by the Graduate Student Activities Fee and show the GSG logo.",
+   "quote": {
+    "text": "ALL advertising for event/program that is awarded monies is required to state “This (name of program) is funded in part by your Graduate Student Activities Fee and is open to the entire graduate student community” and the GSG logo",
+    "url": "https://www.gsgumd.org/_files/ugd/af46ec_c8044202488f44e7a7e8e085747b5a01.pdf"
+   },
+   "hidden_in": "pdf"
+  },
+  {
+   "field": "wont_pay_for",
+   "statement": "Religious events are not funded.",
+   "quote": {
+    "text": "Religious events cannot be funded as these events do not encourage all graduate student participation and target specific graduate student groups.",
+    "url": "https://www.gsgumd.org/_files/ugd/af46ec_8986c8185e8440498bddff6bd24c743e.pdf"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "2025"
+  },
+  {
+   "field": "wont_pay_for",
+   "statement": "Gifts or prizes for guests, speakers or students, and capital purchases, are not funded.",
+   "quote": {
+    "text": "Gifts or prizes for guests, speakers, or students or any capital expenditure for events are prohibited to fund by the GSG bylaws.",
+    "url": "https://www.gsgumd.org/_files/ugd/af46ec_8986c8185e8440498bddff6bd24c743e.pdf"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "2025"
+  },
+  {
+   "field": "wont_pay_for",
+   "statement": "Bottled water and decorations are not funded.",
+   "quote": {
+    "text": "EFR-approved funds can also not be used to pay for bottled water and decorations.",
+    "url": "https://www.gsgumd.org/_files/ugd/af46ec_8986c8185e8440498bddff6bd24c743e.pdf"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "2025"
+  },
+  {
+   "field": "amount",
+   "statement": "Food above $10 per graduate student is accepted only depending on the event and the GSG budget.",
+   "quote": {
+    "text": "The amount for food over $10 per graduate student will be only accepted based on the GSO event situation and the GSG EFR budget scenario.",
+    "url": "https://www.gsgumd.org/_files/ugd/af46ec_8986c8185e8440498bddff6bd24c743e.pdf"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "2025"
+  },
+  {
+   "field": "wont_pay_for",
+   "statement": "Events must be on campus.",
+   "quote": {
+    "text": "Event must be on-campus",
+    "url": "https://www.gsgumd.org/_files/ugd/af46ec_c8044202488f44e7a7e8e085747b5a01.pdf"
+   },
+   "hidden_in": "pdf"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "The expected audience must be mostly graduate students, and the event open to all graduate students.",
+   "quote": {
+    "text": "The anticipated attendance must be majority graduate students",
+    "url": "https://www.gsgumd.org/_files/ugd/af46ec_c8044202488f44e7a7e8e085747b5a01.pdf"
+   },
+   "hidden_in": "pdf"
+  },
+  {
+   "field": "selection",
+   "statement": "Educational and professional development events that draw many graduate students and mix disciplines are preferred.",
+   "quote": {
+    "text": "Educational or professional development events, especially those that appeal to a large portion of the graduate student population and encourage cross-disciplinary interaction, are given preference.",
+    "url": "https://www.gsgumd.org/_files/ugd/af46ec_8986c8185e8440498bddff6bd24c743e.pdf"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "2025"
+  },
+  {
+   "field": "selection",
+   "statement": "The group must show effort to reach grad students outside its own group through publicity and outreach before the event.",
+   "quote": {
+    "text": "The applicant graduate student organization (GSO) must show a concerted effort to be inclusive of the graduate student body outside of their own organization through publicity and outreach prior to GSG-funded events, as outlined clearly in EFR guidelines.",
+    "url": "https://www.gsgumd.org/_files/ugd/af46ec_8986c8185e8440498bddff6bd24c743e.pdf"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "2025"
+  },
+  {
+   "field": "obligations",
+   "statement": "Groups that break the rules or give false information are barred from event funding for one year.",
+   "quote": {
+    "text": "Organizations who fail to abide by best practices or provide fraudulent information will be barred from applying for event funding for one year (starting from the date when such behavior is detected).",
+    "url": "https://www.gsgumd.org/_files/ugd/af46ec_8986c8185e8440498bddff6bd24c743e.pdf"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "2025"
+  },
+  {
+   "field": "obligations",
+   "statement": "Groups must disclose members who also sit on the GSG Assembly or its budget committee.",
+   "quote": {
+    "text": "Applicant GSOs must declare all members who are also members of the GSG Assembly and GSG BFC to avoid conflict of interest and maintain the BFC’s integrity.",
+    "url": "https://www.gsgumd.org/_files/ugd/af46ec_8986c8185e8440498bddff6bd24c743e.pdf"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "2025"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "University offices and departments can also request event funding if the event benefits graduate students (2018 bylaws).",
+   "quote": {
+    "text": "Any University office or department, as long as the proposed event will benefit graduate students.",
+    "url": "https://www.gsgumd.org/_files/ugd/af46ec_3c0387ebdff549fb8d858401a8402f38.pdf"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "February 27, 2018"
+  },
+  {
+   "field": "amount",
+   "statement": "A request from an individual graduate student cannot be approved for more than 5% of the event budget (2018 bylaws).",
+   "quote": {
+    "text": "No EFR submitted by an individual graduate student may be approved for more than five-percent by either the BFC or the Assembly.",
+    "url": "https://www.gsgumd.org/_files/ugd/af46ec_3c0387ebdff549fb8d858401a8402f38.pdf"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "February 27, 2018"
+  },
+  {
+   "field": "selection",
+   "statement": "For requests under 5%, the committee gives a decision within seven calendar days of submission (2018 bylaws).",
+   "quote": {
+    "text": "The BFC will provide the planning entity with a decision within seven calendar days of the original submission of the EFR.",
+    "url": "https://www.gsgumd.org/_files/ugd/af46ec_3c0387ebdff549fb8d858401a8402f38.pdf"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "February 27, 2018"
+  },
+  {
+   "field": "wont_pay_for",
+   "statement": "Funding may go only to the fiscal year it is budgeted in. An event in a later fiscal year cannot be funded (2018 bylaws).",
+   "quote": {
+    "text": "EFR events may only be funded from the budget of the fiscal year in which they occur.",
+    "url": "https://www.gsgumd.org/_files/ugd/af46ec_3c0387ebdff549fb8d858401a8402f38.pdf"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "February 27, 2018"
+  },
+  {
+   "field": "wont_pay_for",
+   "statement": "Travel such as hotels is covered only for an event with broad impact, never mainly for individuals' benefit (2018 bylaws).",
+   "quote": {
+    "text": "Travel expenses, such as hotel accommodations and transportation costs, may be covered only in the context of an event with broad reaching impact and may not have as their primary purpose the financial or other material advantage of individual persons.",
+    "url": "https://www.gsgumd.org/_files/ugd/af46ec_3c0387ebdff549fb8d858401a8402f38.pdf"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "February 27, 2018"
+  },
+  {
+   "field": "obligations",
+   "statement": "If you have other funding, you must list the amounts and requirements, and GSG may lower its award (2018 bylaws).",
+   "quote": {
+    "text": "If the planning entity has other sources of funding, those amounts and any requirements for such funding must be disclosed, and contact numbers for any other funding entities must be included with the EFR.",
+    "url": "https://www.gsgumd.org/_files/ugd/af46ec_3c0387ebdff549fb8d858401a8402f38.pdf"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "February 27, 2018"
+  },
+  {
+   "field": "obligations",
+   "statement": "Missing the post-event report within four weeks makes the group ineligible for funding for a full calendar year (2018 bylaws).",
+   "quote": {
+    "text": "Failure to submit this report within four weeks of the event will result in automatic sanctions that make the planning entity ineligible for funding for a full calendar year.",
+    "url": "https://www.gsgumd.org/_files/ugd/af46ec_3c0387ebdff549fb8d858401a8402f38.pdf"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "February 27, 2018"
+  },
+  {
+   "field": "how_money_arrives",
+   "statement": "Approved groups get an award letter, which is GSG's official commitment and is shown to campus units that pay out the funds (2018 bylaws).",
+   "quote": {
+    "text": "This letter of award will constitute the GSG’s official commitment to fund the event, and it should be accompanied by the approved budget when presented to other campus units for disbursement of funds.",
+    "url": "https://www.gsgumd.org/_files/ugd/af46ec_3c0387ebdff549fb8d858401a8402f38.pdf"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "February 27, 2018"
+  },
+  {
+   "field": "contact",
+   "statement": "The Budget and Finance chair for event funding questions is the GSG VP for Financial Affairs, gsg-vpfa@umd.edu.",
+   "quote": {
+    "text": "For more information about BFC, please contact Sydney Overton, VPFA, at gsg-vpfa@umd.edu.",
+    "url": "https://www.gsgumd.org/budget-finance"
+   },
+   "hidden_in": "other_page"
+  }
+ ],
+ "silent": [
+  {
+   "field": "amount",
+   "checked": [
+    "https://www.gsgumd.org/funding/process",
+    "https://www.gsgumd.org/_files/ugd/af46ec_c8044202488f44e7a7e8e085747b5a01.pdf",
+    "https://www.gsgumd.org/_files/ugd/af46ec_8986c8185e8440498bddff6bd24c743e.pdf",
+    "https://www.gsgumd.org/budget-finance"
+   ]
+  },
+  {
+   "field": "typical_award",
+   "checked": [
+    "https://www.gsgumd.org/funding/process",
+    "https://www.gsgumd.org/_files/ugd/af46ec_c8044202488f44e7a7e8e085747b5a01.pdf",
+    "https://www.gsgumd.org/_files/ugd/af46ec_8986c8185e8440498bddff6bd24c743e.pdf",
+    "https://www.gsgumd.org/budget-finance"
+   ]
+  },
+  {
+   "field": "tax",
+   "checked": [
+    "https://www.gsgumd.org/funding/process",
+    "https://www.gsgumd.org/_files/ugd/af46ec_c8044202488f44e7a7e8e085747b5a01.pdf",
+    "https://www.gsgumd.org/_files/ugd/af46ec_8986c8185e8440498bddff6bd24c743e.pdf",
+    "https://www.gsgumd.org/_files/ugd/af46ec_3c0387ebdff549fb8d858401a8402f38.pdf"
+   ]
+  },
+  {
+   "field": "how_money_arrives",
+   "checked": [
+    "https://www.gsgumd.org/funding/process",
+    "https://www.gsgumd.org/_files/ugd/af46ec_c8044202488f44e7a7e8e085747b5a01.pdf",
+    "https://www.gsgumd.org/_files/ugd/af46ec_8986c8185e8440498bddff6bd24c743e.pdf"
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.gsgumd.org/_files/ugd/af46ec_c8044202488f44e7a7e8e085747b5a01.pdf",
+   "result": "used"
+  },
+  {
+   "url": "https://www.gsgumd.org/_files/ugd/af46ec_8986c8185e8440498bddff6bd24c743e.pdf",
+   "result": "used"
+  },
+  {
+   "url": "https://www.gsgumd.org/_files/ugd/af46ec_3c0387ebdff549fb8d858401a8402f38.pdf",
+   "result": "used (dated 2018, may be stale)"
+  },
+  {
+   "url": "https://www.gsgumd.org/budget-finance",
+   "result": "used"
+  },
+  {
+   "url": "https://www.gsgumd.org/rules",
+   "result": "read, nothing"
+  },
+  {
+   "url": "https://www.gsgumd.org/funding/process",
+   "result": "used"
+  },
+  {
+   "url": "https://terplink.umd.edu/submitter/form/start/326098",
+   "result": "blocked: needs sign-in"
+  },
+  {
+   "url": "https://www.gsgumd.org/_files/ugd/af46ec_59f540483a974f61a2a92682412196fa.pdf",
+   "result": "read: individual Graduate Student Grant, 2019-20 vintage"
+  }
+ ],
+ "notes": [
+  "The 2018 bylaws say wages or honoraria for a supervised service contract are not personal financial gain, while the 2025 checklist bars salaries. Not recorded.",
+  "A 2018-dated bylaw says one month ahead for all requests; the checklist adds 6 weeks for large ones. The checklist is newer.",
+  "The 2025 best practice sheet states a $500 approval limit for 2024-25. An older draft copy (af46ec_df897b79...) says $800. Both are stale.",
+  "Assembly months: the 2025 sheet says September to May; an older draft says September to June."
+ ],
+ "leads": [
+  {
+   "name": "GSG Graduate Student Grant (conference travel and research, individual grad students)",
+   "url": "https://www.gsgumd.org/_files/ugd/af46ec_59f540483a974f61a2a92682412196fa.pdf",
+   "why": "Budget & Finance page links 'Grant application guidelines'; the PDF shows $400 per fiscal year (2019-20), advance payment only, deadlines Mar 8 and May 24. Dated, needs a current check. Tapped does not list it."
+  }
+ ]
+}

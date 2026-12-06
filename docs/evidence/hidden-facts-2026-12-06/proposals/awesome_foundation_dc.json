@@ -1,0 +1,375 @@
+{
+  "fund_id": "awesome_foundation_dc",
+  "facts": [
+    {
+      "field": "pays_for",
+      "statement": "Winners get $1,000 in cash, with no strings attached and no repayment.",
+      "quote": {
+        "text": "All chapters provide grants with no strings attached and claim no ownership over the projects they support. We do not wish for the funds to be repaid.",
+        "url": "https://www.awesomefoundation.org/en/faq"
+      },
+      "hidden_in": "other_page"
+    },
+    {
+      "field": "pays_for",
+      "statement": "The example winning budget paid for equipment (a press, tools), supplies, paper, digital printing and signage for a mobile art project, so physical supplies and printing are fine when itemized.",
+      "quote": {
+        "text": "Mini Block Printing Press: $370 Printmaking supplies: $300 Carving blocks: 10 6x8” X $5, 5 8x10” X $10 = $100 Printmaking paper: $40 Any possible digital printing: $40 Lino Cutters: $30 Breyer and inking plate: $25 Barens: $15 Printmaking inks: $50 (dependent on # of colors) Signage: $30",
+        "url": "https://docs.google.com/document/d/e/2PACX-1vRGVSnAIF1oTII-w-Ew04jPd0Q6Wq5tGyfbBFiqHGQvo-qYNUoOCzhOoOButib8HQ/pub"
+      },
+      "hidden_in": "google_doc"
+    },
+    {
+      "field": "pays_for",
+      "statement": "The chapter funds new, small projects where $1,000 makes the difference.",
+      "quote": {
+        "text": "Some organizations are super-well funded so we focus on helping the little guys and girls and tend to fund small but mighty projects that $1,000 will actually make a difference.",
+        "url": "https://docs.google.com/document/d/1Z7z71aUxwyU4ySKMbm7yJ58vZ1N5rU_wedF3tk5qyQg/export?format=txt"
+      },
+      "hidden_in": "google_doc"
+    },
+    {
+      "field": "wont_pay_for",
+      "statement": "The chapter generally does not fund events that already happened, so apply before the project.",
+      "quote": {
+        "text": "We generally don’t fund grant proposals for past events after they’ve happened, so when you apply is very important.",
+        "url": "https://docs.google.com/document/d/1Z7z71aUxwyU4ySKMbm7yJ58vZ1N5rU_wedF3tk5qyQg/export?format=txt"
+      },
+      "hidden_in": "google_doc"
+    },
+    {
+      "field": "wont_pay_for",
+      "statement": "Projects focused on Northern Virginia, Maryland or Baltimore are not funded.",
+      "quote": {
+        "text": "We can’t emphasize this enough -- we only fund projects that are focused on the city of Washington, DC; not North Virginia, or Maryland, or Baltimore (there are AF chapters that serve those areas).",
+        "url": "https://docs.google.com/document/d/e/2PACX-1vRGVSnAIF1oTII-w-Ew04jPd0Q6Wq5tGyfbBFiqHGQvo-qYNUoOCzhOoOButib8HQ/pub"
+      },
+      "hidden_in": "google_doc"
+    },
+    {
+      "field": "wont_pay_for",
+      "statement": "Awesome chapters generally do not fund personal projects with limited community impact, or existing efforts that a small grant would not noticeably help.",
+      "quote": {
+        "text": "some types of projects are generally not supported — typically ones that are personal and limited in their community impact, and existing efforts that would not see significant incremental benefit from a small grant.",
+        "url": "https://www.awesomefoundation.org/en/faq"
+      },
+      "hidden_in": "other_page"
+    },
+    {
+      "field": "wont_pay_for",
+      "statement": "The chapter probably will not fund the same project twice.",
+      "quote": {
+        "text": "You can definitely apply multiple times but to be honest, we probably won’t award a grant for the same project, just to help better spread the diverse Awesomeness around the community!",
+        "url": "https://docs.google.com/document/d/1Z7z71aUxwyU4ySKMbm7yJ58vZ1N5rU_wedF3tk5qyQg/export?format=txt"
+      },
+      "hidden_in": "google_doc"
+    },
+    {
+      "field": "who_can_apply",
+      "statement": "Anyone can apply: individuals, groups and organizations.",
+      "quote": {
+        "text": "Anyone is eligible for a grant — individuals, groups, and organizations alike. If you can fill out the application form, you can apply.",
+        "url": "https://www.awesomefoundation.org/en/faq"
+      },
+      "hidden_in": "other_page"
+    },
+    {
+      "field": "who_can_apply",
+      "statement": "You can reapply if you lose, and the chapter sometimes tells early applicants to apply closer to the deadline.",
+      "quote": {
+        "text": "Definitely, in fact, sometimes when an applicant applies too far ahead of time, we encourage them to apply closer to the deadline and they sometimes get it.",
+        "url": "https://docs.google.com/document/d/1Z7z71aUxwyU4ySKMbm7yJ58vZ1N5rU_wedF3tk5qyQg/export?format=txt"
+      },
+      "hidden_in": "google_doc"
+    },
+    {
+      "field": "lead_time",
+      "statement": "Apply when the project is 1 to 3 months from starting. Projects a year away should wait.",
+      "quote": {
+        "text": "We don’t have a hard rule about this but tend to favor grants that are pre-launch and/or launching within a month or three.",
+        "url": "https://docs.google.com/document/d/1Z7z71aUxwyU4ySKMbm7yJ58vZ1N5rU_wedF3tk5qyQg/export?format=txt"
+      },
+      "hidden_in": "google_doc"
+    },
+    {
+      "field": "lead_time",
+      "statement": "Projects a year away should wait to apply.",
+      "quote": {
+        "text": "If your project is a year away, wait to apply for a better chance at getting the grant.",
+        "url": "https://www.awesomefoundation.org/en/chapters/dc"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "selection",
+      "statement": "The chapter decides at a monthly meeting, usually the last Monday of the month, and tells applicants the following week.",
+      "quote": {
+        "text": "Every month we hold a meeting, usually on the last Monday of the month to decide. The grant winner and all the applicants are usually notified that following week",
+        "url": "https://docs.google.com/document/d/1Z7z71aUxwyU4ySKMbm7yJ58vZ1N5rU_wedF3tk5qyQg/export?format=txt"
+      },
+      "hidden_in": "google_doc"
+    },
+    {
+      "field": "selection",
+      "statement": "Four criteria: is it awesome, does it directly benefit DC, will $1,000 make an actual impact, and is it immediately actionable.",
+      "quote": {
+        "text": "#1 - Is it awesome? (Is it unique? Interesting? Impactful? There's all sorts of types of awesome.)",
+        "url": "https://docs.google.com/document/d/1Z7z71aUxwyU4ySKMbm7yJ58vZ1N5rU_wedF3tk5qyQg/export?format=txt"
+      },
+      "hidden_in": "google_doc"
+    },
+    {
+      "field": "selection",
+      "statement": "Each month about 25 to 50 people apply for one grant, so for each monthly grant the odds are roughly 1 in 25 to 1 in 50.",
+      "quote": {
+        "text": "Every month we have an average 25-50 applicants to choose from.",
+        "url": "https://docs.google.com/document/d/1Z7z71aUxwyU4ySKMbm7yJ58vZ1N5rU_wedF3tk5qyQg/export?format=txt"
+      },
+      "hidden_in": "google_doc"
+    },
+    {
+      "field": "selection",
+      "statement": "About 10 to 12 grants are given per year, one per month, sometimes with a smaller second grant for a runner-up.",
+      "quote": {
+        "text": "We do one grant per month and try to award 10-12 grants per year, depending on how the board’s schedule and funding works out.",
+        "url": "https://docs.google.com/document/d/1Z7z71aUxwyU4ySKMbm7yJ58vZ1N5rU_wedF3tk5qyQg/export?format=txt"
+      },
+      "hidden_in": "google_doc"
+    },
+    {
+      "field": "selection",
+      "statement": "Sometimes a second, smaller grant goes to a runner-up if enough money is pooled.",
+      "quote": {
+        "text": "Sometimes if there’s enough money pooled, we will do a second, smaller grant to a runner-up.",
+        "url": "https://docs.google.com/document/d/1Z7z71aUxwyU4ySKMbm7yJ58vZ1N5rU_wedF3tk5qyQg/export?format=txt"
+      },
+      "hidden_in": "google_doc"
+    },
+    {
+      "field": "selection",
+      "statement": "Track record and ability to carry out the project are heavily weighed, so describe your experience.",
+      "quote": {
+        "text": "Also, demonstrated experience, a track record and the ability and resources to execute on the grant idea are heavily considered",
+        "url": "https://docs.google.com/document/d/1Z7z71aUxwyU4ySKMbm7yJ58vZ1N5rU_wedF3tk5qyQg/export?format=txt"
+      },
+      "hidden_in": "google_doc"
+    },
+    {
+      "field": "selection",
+      "statement": "Trustees cannot contact you before deciding, so give more detail rather than less.",
+      "quote": {
+        "text": "Being as detailed as possible in your application helps us A LOT because we can’t make contact with you and that’s all we have to go by.",
+        "url": "https://docs.google.com/document/d/1Z7z71aUxwyU4ySKMbm7yJ58vZ1N5rU_wedF3tk5qyQg/export?format=txt"
+      },
+      "hidden_in": "google_doc"
+    },
+    {
+      "field": "selection",
+      "statement": "Trustees vote online for finalists, then vote and discuss at the monthly meeting to reach a consensus.",
+      "quote": {
+        "text": "At the Board Meeting, Trustees and guests vote for their favorites, then there’s a group discussion and selection of the final award winner based on a consensus of the votes.",
+        "url": "https://docs.google.com/document/d/1Z7z71aUxwyU4ySKMbm7yJ58vZ1N5rU_wedF3tk5qyQg/export?format=txt"
+      },
+      "hidden_in": "google_doc"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "The online form asks for your name, email, project title, a project description (2,000 characters), how you will use the money (500 characters), and about yourself (500 characters). You can upload up to 5 images.",
+      "quote": {
+        "text": "Upload up to 5 images that will help the trustees better understand your project.",
+        "url": "https://www.awesomefoundation.org/en/submissions/new?chapter=dc"
+      },
+      "hidden_in": "other_page"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "The form asks which DC Ward you live in and which Ward or Wards your project serves.",
+      "quote": {
+        "text": "VERY IMPORTANT: How does your project *directly* benefit the city and citizens of Washington DC? Specifically: #1 -What DC Ward are you based in? #2 - What DC Ward(s) will your proposal serve?",
+        "url": "https://www.awesomefoundation.org/en/submissions/new?chapter=dc"
+      },
+      "hidden_in": "other_page"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "Say when the project happens, when you need the money, and how you will raise the rest.",
+      "quote": {
+        "text": "VERY IMPORTANT: When will your project take place, when do you need the money and how will you raise the rest of the money required for success?",
+        "url": "https://www.awesomefoundation.org/en/submissions/new?chapter=dc"
+      },
+      "hidden_in": "other_page"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "Give an itemized list of costs showing how $1,000 makes a difference.",
+      "quote": {
+        "text": "An itemized list of necessary expenses shows that you've considered how $1,000 will make a difference for your project.",
+        "url": "https://docs.google.com/document/d/e/2PACX-1vRGVSnAIF1oTII-w-Ew04jPd0Q6Wq5tGyfbBFiqHGQvo-qYNUoOCzhOoOButib8HQ/pub"
+      },
+      "hidden_in": "google_doc"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "The chapter asks you to watch a short video guide before applying.",
+      "quote": {
+        "text": "Please watch this quick video before applying -- it will absolutely help you write your proposal and increase the likelihood of you getting selected for the grant!",
+        "url": "https://docs.google.com/document/d/1Z7z71aUxwyU4ySKMbm7yJ58vZ1N5rU_wedF3tk5qyQg/export?format=txt"
+      },
+      "hidden_in": "google_doc"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "A sketch or images help even if you are not a visual artist.",
+      "quote": {
+        "text": "Even if you're not a visual artist, including a sketch showing your vision can be helpful to convey the idea to us.",
+        "url": "https://docs.google.com/document/d/e/2PACX-1vRGVSnAIF1oTII-w-Ew04jPd0Q6Wq5tGyfbBFiqHGQvo-qYNUoOCzhOoOButib8HQ/pub"
+      },
+      "hidden_in": "google_doc"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "You can apply to more than one Awesome chapter, but say which others you applied to.",
+      "quote": {
+        "text": "However, we'd encourage you to mention in your applications which other chapter or chapters you've applied to.",
+        "url": "https://www.awesomefoundation.org/en/faq"
+      },
+      "hidden_in": "other_page"
+    },
+    {
+      "field": "how_money_arrives",
+      "statement": "The winner collects the $1,000 in person at the next monthly meeting, where they are photographed or filmed.",
+      "quote": {
+        "text": "Attend our next meeting to collect it and get their picture taken or video shot describing their project.",
+        "url": "https://docs.google.com/document/d/1Z7z71aUxwyU4ySKMbm7yJ58vZ1N5rU_wedF3tk5qyQg/export?format=txt"
+      },
+      "hidden_in": "google_doc"
+    },
+    {
+      "field": "how_money_arrives",
+      "statement": "Chapters give the monthly grant in cash to the winner.",
+      "quote": {
+        "text": "the money is pooled together from the coffers of ten or so self-organizing, volunteer “Trustees” and given in cash to the grant winner each month.",
+        "url": "https://www.awesomefoundation.org/en/chapters/dc"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "obligations",
+      "statement": "That is all that is required of a winner: attend a meeting to collect the money. Reporting back is invited but not mandatory.",
+      "quote": {
+        "text": "That’s all! It’s no strings attached.",
+        "url": "https://docs.google.com/document/d/1Z7z71aUxwyU4ySKMbm7yJ58vZ1N5rU_wedF3tk5qyQg/export?format=txt"
+      },
+      "hidden_in": "google_doc"
+    },
+    {
+      "field": "obligations",
+      "statement": "Grantees are invited, not required, to return to a later meeting to share the impact.",
+      "quote": {
+        "text": "We also invite Grantees to attend the next meeting of the Awesome Foundation DC to share with the board the impact that the funding had (which is appreciated but not mandatory).",
+        "url": "https://docs.google.com/document/d/1Z7z71aUxwyU4ySKMbm7yJ58vZ1N5rU_wedF3tk5qyQg/export?format=txt"
+      },
+      "hidden_in": "google_doc"
+    },
+    {
+      "field": "obligations",
+      "statement": "The chapter asks winners to promote where the funding came from on social media or in person.",
+      "quote": {
+        "text": "We definitely appreciate any help the grantee can offer in community awareness or promotion about where the Awesome funding came from on social media or in real life",
+        "url": "https://docs.google.com/document/d/1Z7z71aUxwyU4ySKMbm7yJ58vZ1N5rU_wedF3tk5qyQg/export?format=txt"
+      },
+      "hidden_in": "google_doc"
+    },
+    {
+      "field": "selection",
+      "statement": "If you hear nothing for a few months after applying, the project likely was not selected, but chapters usually keep considering earlier applications.",
+      "quote": {
+        "text": "If you haven't heard anything within a few months of applying, it's likely your project was not selected. Most chapters continue to consider applications from previous months, however, so there's no need to apply again unless your idea has changed.",
+        "url": "https://www.awesomefoundation.org/en/faq"
+      },
+      "hidden_in": "other_page"
+    },
+    {
+      "field": "contact",
+      "statement": "Chapter questions go to DC@awesomefoundation.org.",
+      "quote": {
+        "text": "Have a question or is something missing in these guides? Email DC [at] awesomefoundation.org",
+        "url": "https://www.awesomefoundation.org/en/chapters/dc"
+      },
+      "hidden_in": "fund_page"
+    }
+  ],
+  "silent": [
+    {
+      "field": "tax",
+      "checked": [
+        "https://www.awesomefoundation.org/en/chapters/dc",
+        "https://docs.google.com/document/d/1Z7z71aUxwyU4ySKMbm7yJ58vZ1N5rU_wedF3tk5qyQg/export?format=txt",
+        "https://docs.google.com/document/d/e/2PACX-1vRGVSnAIF1oTII-w-Ew04jPd0Q6Wq5tGyfbBFiqHGQvo-qYNUoOCzhOoOButib8HQ/pub",
+        "https://www.awesomefoundation.org/en/faq",
+        "https://docs.google.com/document/d/1ij2rhnlDR_xudX2d3MS0_6u827s6DzevGmzAPlOeI5s/export?format=txt"
+      ]
+    },
+    {
+      "field": "typical_award",
+      "checked": [
+        "https://www.awesomefoundation.org/en/chapters/dc",
+        "https://docs.google.com/document/d/1Z7z71aUxwyU4ySKMbm7yJ58vZ1N5rU_wedF3tk5qyQg/export?format=txt",
+        "https://docs.google.com/document/d/e/2PACX-1vRGVSnAIF1oTII-w-Ew04jPd0Q6Wq5tGyfbBFiqHGQvo-qYNUoOCzhOoOButib8HQ/pub",
+        "https://www.awesomefoundation.org/en/faq"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://www.awesomefoundation.org/en/chapters/dc",
+      "result": "used"
+    },
+    {
+      "url": "https://docs.google.com/document/d/1Z7z71aUxwyU4ySKMbm7yJ58vZ1N5rU_wedF3tk5qyQg/export?format=txt",
+      "result": "used (Grant Applicant Guide, Pro Tips & FAQ, Updated 7/20/2020)"
+    },
+    {
+      "url": "https://docs.google.com/document/d/e/2PACX-1vRGVSnAIF1oTII-w-Ew04jPd0Q6Wq5tGyfbBFiqHGQvo-qYNUoOCzhOoOButib8HQ/pub",
+      "result": "used (written guide / model application)"
+    },
+    {
+      "url": "https://www.awesomefoundation.org/en/faq",
+      "result": "used"
+    },
+    {
+      "url": "https://www.awesomefoundation.org/en/submissions/new?chapter=dc",
+      "result": "used"
+    },
+    {
+      "url": "https://docs.google.com/document/d/1R7IxSRwFG-6kspv1GsfOn7B8cfnYAtFyuGtopTs82_c/export?format=txt",
+      "result": "read; trustee FAQ, no applicant rules beyond the monthly meeting"
+    },
+    {
+      "url": "https://docs.google.com/document/d/1ij2rhnlDR_xudX2d3MS0_6u827s6DzevGmzAPlOeI5s/export?format=txt",
+      "result": "read; about donor tax deductibility, not grantee tax"
+    },
+    {
+      "url": "https://drive.google.com/file/d/13PNtME4iskFhUQJ_KpckFAu348Il7LaO/view?usp=sharing",
+      "result": "not read: magazine profile, not rules"
+    },
+    {
+      "url": "https://docs.google.com/document/d/1ATjuzpSAl2B7D41CWy-o-Guc1MG4ziQn0RAWTT3H-7U/edit?usp=sharing",
+      "result": "not read: press information"
+    }
+  ],
+  "notes": [
+    "The applicant guide is dated 'Updated 7/20/2020' so it is old; the chapter page still shows the same four criteria and 2026 grants.",
+    "The chapter page lists a 'next grant deadline' of Dec 6, 2026 and Jan 17, 2027 (already recorded); the guide says the meeting is usually the last Monday of the month, so the decision day is not the deadline.",
+    "The chapter page recent winners include arts projects (Doo-Wop tribute, Hand Dance tribute, book shop); winners live across DC wards.",
+    "No document says whether the $1,000 is taxable or whether the chapter issues tax forms. The FAQ says most chapters are 'almost none formally registered as organizations'.",
+    "The guide says the money is 'no strings attached'. It does not restrict spending to the budget in the application, but a budget is expected."
+  ],
+  "leads": [
+    {
+      "name": "Awesome Foundation Baltimore chapter",
+      "url": "https://www.awesomefoundation.org/en/chapters/baltimore",
+      "why": "The DC chapter tells Maryland-focused projects to apply there instead."
+    }
+  ]
+}

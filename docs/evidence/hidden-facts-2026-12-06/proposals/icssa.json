@@ -1,0 +1,229 @@
+{
+ "fund_id": "icssa",
+ "facts": [
+  {
+   "field": "who_can_apply",
+   "statement": "You must show proof you were accepted to present and be enrolled at UMD when you travel.",
+   "quote": {
+    "text": "The graduate student must show proof of acceptance to present at the conference and be enrolled at the University of Maryland at the time of travel to the conference.",
+    "url": "https://gradschool.umd.edu/sites/default/files/2025-09/ICSSA_guidelines%20and%20application_Updated%20Aug%202025.pdf"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "Updated January 2026"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "The guidelines say it must be a major international conference held outside the U.S., and you must be presenting a paper, poster or other research or creative work.",
+   "quote": {
+    "text": "To be eligible, a graduate student must be presenting a paper, poster, or other research or creative material at a major, international scholarly, scientific, or professional conference that is held outside of the US.",
+    "url": "https://gradschool.umd.edu/sites/default/files/2025-09/ICSSA_guidelines%20and%20application_Updated%20Aug%202025.pdf"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "Updated January 2026"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "The Graduate School's guidelines say doctoral students can receive the ICSSA only once during their graduate education.",
+   "quote": {
+    "text": "Doctoral students are eligible to receive the ICSSA only once during their graduate education at the University of Maryland.",
+    "url": "https://gradschool.umd.edu/sites/default/files/2025-09/ICSSA_guidelines%20and%20application_Updated%20Aug%202025.pdf"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "Updated January 2026"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "ARHU's page says students can get the ICSSA twice, once before candidacy (master's or doctoral) and once after candidacy (doctoral only), which differs from the Graduate School's once-only rule.",
+   "quote": {
+    "text": "Graduate students are eligible to receive the ICSSA twice, once before candidacy (which includes both doctoral and MA students) and a second time after the achievement of candidacy (doctoral students only).",
+    "url": "https://arhu.umd.edu/academics/graduate-studies/fellowships-grants-awards"
+   },
+   "hidden_in": "other_page",
+   "conflicts_with": "The Graduate School's guidelines say doctoral students can receive the ICSSA only once during their graduate education."
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "You can apply for the ICSSA at the same time as the Goldhaber.",
+   "quote": {
+    "text": "Graduate students may apply for this Award in conjunction with an application for the Goldhaber Travel Award.",
+    "url": "https://gradschool.umd.edu/sites/default/files/2025-09/ICSSA_guidelines%20and%20application_Updated%20Aug%202025.pdf"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "Updated January 2026"
+  },
+  {
+   "field": "obligations",
+   "statement": "No department cost-share is required, and the award cannot be transferred to someone else.",
+   "quote": {
+    "text": "The Award is not transferrable. No departmental cost-share is required.",
+    "url": "https://gradschool.umd.edu/sites/default/files/2025-09/ICSSA_guidelines%20and%20application_Updated%20Aug%202025.pdf"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "Updated January 2026"
+  },
+  {
+   "field": "lead_time",
+   "statement": "Submit before the first day of the conference.",
+   "quote": {
+    "text": "Application Deadline: Students must submit the application before the first day of the conference.",
+    "url": "https://gradschool.umd.edu/sites/default/files/2025-09/ICSSA_guidelines%20and%20application_Updated%20Aug%202025.pdf"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "Updated January 2026"
+  },
+  {
+   "field": "selection",
+   "statement": "ARHU's page says ICSSA funds go out first come, first served, which suggests applying early.",
+   "quote": {
+    "text": "Funds will be distributed on a first come, first serve basis.",
+    "url": "https://arhu.umd.edu/academics/graduate-studies/fellowships-grants-awards"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "The application is a cover sheet co-signed by you and your department, plus your conference invitation.",
+   "quote": {
+    "text": "A complete application includes: 1) The ICSSA Application Cover Sheet (co-signed by the student and department), 2) Conference Invitation",
+    "url": "https://gradschool.umd.edu/sites/default/files/2025-09/ICSSA_guidelines%20and%20application_Updated%20Aug%202025.pdf"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "Updated January 2026"
+  },
+  {
+   "field": "amount",
+   "statement": "The award is adjusted to the registration fee you actually paid, up to $500, if it differs from your award letter.",
+   "quote": {
+    "text": "If the actual registration fee is different than the amount stated in the award letter, then the ICSSA can be adjusted (up to $500).",
+    "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants/goldhaber-icssa-reimbursement"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "how_money_arrives",
+   "statement": "If you pay the fee, you give your department a Concur report and it reimburses you, then claims the money from the Graduate School.",
+   "quote": {
+    "text": "If the student pays the registration fee, students will need to submit their Concur Report to their department or program to receive reimbursement. Once reimbursed to the student, the department would seek a reimbursement from the Graduate School.",
+    "url": "https://gradschool.umd.edu/sites/default/files/2025-09/ICSSA_guidelines%20and%20application_Updated%20Aug%202025.pdf"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "Updated January 2026"
+  },
+  {
+   "field": "how_money_arrives",
+   "statement": "If a department credit card pays the registration fee, the department claims the money from the Graduate School directly.",
+   "quote": {
+    "text": "If a department credit card pays the registration fee, the department would seek a reimbursement from the Graduate School.",
+    "url": "https://gradschool.umd.edu/sites/default/files/2025-09/ICSSA_guidelines%20and%20application_Updated%20Aug%202025.pdf"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "Updated January 2026"
+  },
+  {
+   "field": "how_money_arrives",
+   "statement": "You submit a receipt showing the registration fee, then your department pays you and later requests reimbursement.",
+   "quote": {
+    "text": "Students must submit a receipt showing the cost of the registration fee; then the department will disburse the award to the student.",
+    "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants/goldhaber-icssa-reimbursement"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "how_money_arrives",
+   "statement": "Departments are asked to request the Graduate School's money within six months after you return from the conference.",
+   "quote": {
+    "text": "We ask department to send requests within six months after the student returns from the conference.",
+    "url": "https://gradschool.umd.edu/node/182"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "Awarded students must complete the Travel Award Acceptance Form.",
+   "quote": {
+    "text": "Awarded students must complete the Travel Award Acceptance Form.",
+    "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "Awarded students must book travel in Concur and keep all receipts.",
+   "quote": {
+    "text": "Awarded students must use Concur for travel arrangements. Please keep all receipts.",
+    "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "contact",
+   "statement": "Questions go to Robyn Kotzker (x 5-0281, rkotzker@umd.edu) or gradtravelawards@umd.edu.",
+   "quote": {
+    "text": "For questions, please contact Program Director for Office of Funding Opportunities, Robyn Kotzker at x 5-0281 or rkotzker@umd.edu or gradtravelawards@umd.edu",
+    "url": "https://gradschool.umd.edu/sites/default/files/2025-09/ICSSA_guidelines%20and%20application_Updated%20Aug%202025.pdf"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "Updated January 2026"
+  }
+ ],
+ "silent": [
+  {
+   "field": "tax",
+   "checked": [
+    "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants",
+    "https://gradschool.umd.edu/sites/default/files/2025-09/ICSSA_guidelines%20and%20application_Updated%20Aug%202025.pdf",
+    "https://gradschool.umd.edu/node/182",
+    "https://docs.google.com/document/d/1kyWVV3JJuF420gK8lZwfzDlApohpVWzVgkdqXbFIpCc/export?format=txt"
+   ]
+  },
+  {
+   "field": "typical_award",
+   "checked": [
+    "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants",
+    "https://gradschool.umd.edu/sites/default/files/2025-09/ICSSA_guidelines%20and%20application_Updated%20Aug%202025.pdf",
+    "https://gradschool.umd.edu/node/182",
+    "https://docs.google.com/document/d/1kyWVV3JJuF420gK8lZwfzDlApohpVWzVgkdqXbFIpCc/export?format=txt"
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants",
+   "result": "used"
+  },
+  {
+   "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants/goldhaber-icssa-reimbursement",
+   "result": "used"
+  },
+  {
+   "url": "https://gradschool.umd.edu/node/182",
+   "result": "used (department reimbursement instructions)"
+  },
+  {
+   "url": "https://docs.google.com/document/d/1kyWVV3JJuF420gK8lZwfzDlApohpVWzVgkdqXbFIpCc/export?format=txt",
+   "result": "read; says only 'Rolling deadline' for both travel grants"
+  },
+  {
+   "url": "https://umdsurvey.umd.edu/jfe/form/SV_bskFW12EuMJZ6EC",
+   "result": "blocked: Qualtrics form renders empty in the reader; not submitted"
+  },
+  {
+   "url": "https://umdsurvey.umd.edu/jfe/form/SV_42C1T4qAZh0ISLI",
+   "result": "blocked: Travel Award Acceptance Form, Qualtrics, renders empty"
+  },
+  {
+   "url": "https://umdsurvey.umd.edu/jfe/form/SV_0SyU7ETCRgRNZWu",
+   "result": "blocked: department reimbursement request form, Qualtrics, renders empty"
+  },
+  {
+   "url": "https://arhu.umd.edu/academics/graduate-studies/fellowships-grants-awards",
+   "result": "used for the twice-versus-once conflict"
+  }
+ ],
+ "notes": [
+  "The Spring 2027 deadlines Google Doc lists the ICSSA as 'Rolling deadline', which has no date to record.",
+  "The ICSSA PDF (Updated January 2026) is newer than the file name suggests; its URL says Aug 2025.",
+  "The Graduate School page says students may receive each award once; the ARHU grad page says twice. ARHU's wording may be older."
+ ],
+ "leads": []
+}

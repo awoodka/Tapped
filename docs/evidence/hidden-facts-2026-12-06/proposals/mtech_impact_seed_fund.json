@@ -1,0 +1,119 @@
+{
+ "fund_id": "mtech_impact_seed_fund",
+ "facts": [
+  {
+   "field": "amount",
+   "statement": "Seed Fund Grants of $2,000 to $5,000 go to thoroughly researched plans.",
+   "quote": {
+    "text": "Seed Fund Grants of $2,000 to $5,000 are awarded to thoroughly researched, well-developed plans, while Opportunity Assessment Grants of $500 to $1,000 are given to promising ideas that require further research to assess the opportunity.",
+    "url": "https://ideafactory.umd.edu/learning/impact-seed-fund"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "Proposals are accepted on a rolling basis, so there is no deadline. A committee reviews each one.",
+   "quote": {
+    "text": "Proposals are accepted on a rolling basis. A committee reviews each proposal.",
+    "url": "https://ideafactory.umd.edu/learning/impact-seed-fund"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "selection",
+   "statement": "Plans about the environment, education, healthcare and underserved communities are favored, but any plan with some positive impact is eligible.",
+   "quote": {
+    "text": "While plans that address the environment, education, healthcare, and other underserved markets and communities are favored, any plan considering or offering some form of positive impact is eligible.",
+    "url": "https://ideafactory.umd.edu/learning/impact-seed-fund"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "A committee assigns a mentor to each winning company to oversee how the money is used.",
+   "quote": {
+    "text": "A committee assigns a mentor to each grant-winning company to oversee the use of the funds.",
+    "url": "https://ideafactory.umd.edu/learning/impact-seed-fund"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "The fund is aimed at students in Hinman CEOs, the living-learning entrepreneurship program, among other Idea Factory programs.",
+   "quote": {
+    "text": "Among the programs that the Impact Seed Fund is targeted towards is Hinman CEOs, the nation's first living-learning entrepreneurship program, which places entrepreneurially-minded students from all academic disciplines in a unique living community to explore new ventures.",
+    "url": "https://ideafactory.umd.edu/learning/impact-seed-fund"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "contact",
+   "statement": "Email mtecheducation@umd.edu to ask about the fund.",
+   "quote": {
+    "text": "Interested? Email",
+    "url": "https://ideafactory.umd.edu/learning/impact-seed-fund"
+   },
+   "hidden_in": "fund_page"
+  }
+ ],
+ "silent": [
+  {
+   "field": "tax",
+   "checked": [
+    "https://ideafactory.umd.edu/learning/impact-seed-fund",
+    "https://ideafactory.umd.edu/students"
+   ]
+  },
+  {
+   "field": "lead_time",
+   "checked": [
+    "https://ideafactory.umd.edu/learning/impact-seed-fund",
+    "https://ideafactory.umd.edu/students"
+   ]
+  },
+  {
+   "field": "how_money_arrives",
+   "checked": [
+    "https://ideafactory.umd.edu/learning/impact-seed-fund",
+    "https://ideafactory.umd.edu/students"
+   ]
+  },
+  {
+   "field": "wont_pay_for",
+   "checked": [
+    "https://ideafactory.umd.edu/learning/impact-seed-fund",
+    "https://ideafactory.umd.edu/students"
+   ]
+  },
+  {
+   "field": "dates",
+   "checked": [
+    "https://ideafactory.umd.edu/learning/impact-seed-fund",
+    "https://ideafactory.umd.edu/students"
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://ideafactory.umd.edu/learning/impact-seed-fund",
+   "result": "used (the page text looks old; it calls the fund 'new' and gives no date)"
+  },
+  {
+   "url": "https://mtech.umd.edu/learning/mtech-impact-seed-fund-apply",
+   "result": "blocked: HTTP 404"
+  },
+  {
+   "url": "https://www.mtech.umd.edu/learning/mtech-impact-seed-fund",
+   "result": "blocked: HTTP 404"
+  },
+  {
+   "url": "https://ideafactory.umd.edu/learning/hinman-ceos",
+   "result": "blocked: HTTP 404"
+  }
+ ],
+ "notes": [
+  "The fund page is undated and its wording ('new, Impact Seed Fund program') suggests it is old. Ask mtecheducation@umd.edu whether the fund is still active before relying on it.",
+  "A search result showed 'IMPACT SEED FUND' at mtech.umd.edu/learning/mtech-impact-seed-fund-apply but that URL now 404s."
+ ],
+ "leads": []
+}

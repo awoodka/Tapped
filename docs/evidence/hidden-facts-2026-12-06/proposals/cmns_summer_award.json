@@ -1,0 +1,196 @@
+{
+  "fund_id": "cmns_summer_award",
+  "facts": [
+    {
+      "field": "who_can_apply",
+      "statement": "You must be in a CMNS primary or secondary major as of January 1, 2027 and in good academic standing.",
+      "quote": {
+        "text": "Enrolled in a CMNS major (primary or secondary major) as of January 1, 2027.",
+        "url": "https://cmns.umd.edu/undergraduate/current-students/scholarships/undergraduate-summer-research-travel-and-educational"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "who_can_apply",
+      "statement": "You must be in good academic standing.",
+      "quote": {
+        "text": "In good academic standing.",
+        "url": "https://cmns.umd.edu/undergraduate/current-students/scholarships/undergraduate-summer-research-travel-and-educational"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "pays_for",
+      "statement": "It can pay for research costs, field course or conference travel and other summer activities, such as commuting, airfare, registration, short courses or lab supplies.",
+      "quote": {
+        "text": "Please describe the purpose(s) to which you’ll put the award, including but not limited to commuting costs, an airline ticket, registration fees, short course tuition, or lab supplies.",
+        "url": "https://cmns.umd.edu/undergraduate/current-students/scholarships/undergraduate-summer-research-travel-and-educational"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "pays_for",
+      "statement": "Past winners did research on campus, traveled internationally to intern at research institutions, or took short courses and competed academically.",
+      "quote": {
+        "text": "Past award recipients included students conducting research on the College Park campus, some who traveled internationally to work as interns at research institutions, and others who traveled to take short courses or participate in academic competitions.",
+        "url": "https://cmns.umd.edu/undergraduate/current-students/scholarships/undergraduate-summer-research-travel-and-educational"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "Submit one Word or PDF file by 5 PM Eastern Friday, February 5, 2027.",
+      "quote": {
+        "text": "The application should be prepared as a single file (Microsoft Word or PDF).",
+        "url": "https://cmns.umd.edu/undergraduate/current-students/scholarships/undergraduate-summer-research-travel-and-educational"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "The file needs a resume of at most 2 pages showing your GPA.",
+      "quote": {
+        "text": "Current resume (not to exceed 2 pages), with a cumulative GPA listed.",
+        "url": "https://cmns.umd.edu/undergraduate/current-students/scholarships/undergraduate-summer-research-travel-and-educational"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "Include a statement of up to 1,000 words on your interests, the summer opportunity and the award impact, with a cost for each use.",
+      "quote": {
+        "text": "Application statement (1000 words or less) describing the student's interests, the summer opportunity, and the potential impact of the award.",
+        "url": "https://cmns.umd.edu/undergraduate/current-students/scholarships/undergraduate-summer-research-travel-and-educational"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "You must list other financial support you have or are seeking for the same activity.",
+      "quote": {
+        "text": "Statement of sources of support - please describe briefly if you have received or are applying for other types of financial support for this research or educational activity.",
+        "url": "https://cmns.umd.edu/undergraduate/current-students/scholarships/undergraduate-summer-research-travel-and-educational"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "You list two recommenders, one a UMD faculty member, and no letters are required.",
+      "quote": {
+        "text": "One recommender listed must be a UMD faculty member. No letters of recommendation are needed; rather, recommenders may be contacted by the review committee to provide additional information about an applicant as part of the decision-making process.",
+        "url": "https://cmns.umd.edu/undergraduate/current-students/scholarships/undergraduate-summer-research-travel-and-educational"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "Applications are uploaded through Scholarship Universe.",
+      "quote": {
+        "text": "Completed application materials will be uploaded via Scholarship Universe.",
+        "url": "https://cmns.umd.edu/undergraduate/current-students/scholarships/undergraduate-summer-research-travel-and-educational"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "dates",
+      "statement": "Decisions are expected by March 19, 2027.",
+      "quote": {
+        "text": "We anticipate notifying awardees and announcing decisions by March 19, 2027.",
+        "url": "https://cmns.umd.edu/undergraduate/current-students/scholarships/undergraduate-summer-research-travel-and-educational"
+      },
+      "hidden_in": "fund_page",
+      "date": "2027-03-19",
+      "date_kind": "decision"
+    },
+    {
+      "field": "selection",
+      "statement": "A review committee meets during February and may contact your recommenders.",
+      "quote": {
+        "text": "Applications will be reviewed during February.",
+        "url": "https://cmns.umd.edu/undergraduate/current-students/scholarships/undergraduate-summer-research-travel-and-educational"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "selection",
+      "statement": "The award went to seven students in 2023, so expect a small number of winners.",
+      "quote": {
+        "text": "Seven Science Terps Receive CMNS Alumni Network Summer Awards June 2, 2023",
+        "url": "https://cmns.umd.edu/news-events/news/cmns-alumni-network-summer-awards-2023"
+      },
+      "hidden_in": "other_page",
+      "source_dated": "June 2, 2023"
+    },
+    {
+      "field": "selection",
+      "statement": "The award went to six students in 2022.",
+      "quote": {
+        "text": "Six Science Terps Received CMNS Alumni Network Summer Awards August 29, 2022",
+        "url": "https://cmns.umd.edu/news-events/news/six-science-terps-received-cmns-alumni-network-summer-awards"
+      },
+      "hidden_in": "other_page",
+      "source_dated": "August 29, 2022"
+    },
+    {
+      "field": "contact",
+      "statement": "Questions go to Robert Infantino, CMNS Associate Dean, Undergraduate Education.",
+      "quote": {
+        "text": "For further information or if you have questions, please contact Robert Infantino, CMNS Associate Dean, Undergraduate Education.",
+        "url": "https://cmns.umd.edu/undergraduate/current-students/scholarships/undergraduate-summer-research-travel-and-educational"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "obligations",
+      "statement": "You must be willing to present your results at an Alumni Association Network meeting or similar event.",
+      "quote": {
+        "text": "Willing to present the results of their educational or research experience at an Alumni Association Network Meeting or similar event.",
+        "url": "https://cmns.umd.edu/undergraduate/current-students/scholarships/undergraduate-summer-research-travel-and-educational"
+      },
+      "hidden_in": "fund_page"
+    }
+  ],
+  "silent": [
+    {
+      "field": "tax",
+      "checked": [
+        "https://cmns.umd.edu/undergraduate/current-students/scholarships/undergraduate-summer-research-travel-and-educational",
+        "https://cmns.umd.edu/undergraduate/current-students/scholarships-awards"
+      ]
+    },
+    {
+      "field": "how_money_arrives",
+      "checked": [
+        "https://cmns.umd.edu/undergraduate/current-students/scholarships/undergraduate-summer-research-travel-and-educational"
+      ]
+    },
+    {
+      "field": "typical_award",
+      "checked": [
+        "https://cmns.umd.edu/undergraduate/current-students/scholarships/undergraduate-summer-research-travel-and-educational"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://cmns.umd.edu/undergraduate/current-students/scholarships/undergraduate-summer-research-travel-and-educational",
+      "result": "used"
+    },
+    {
+      "url": "https://cmns.umd.edu/news-events/news/six-science-terps-received-cmns-alumni-network-summer-awards",
+      "result": "used (2022)"
+    },
+    {
+      "url": "https://cmns.umd.edu/news-events/news/cmns-alumni-network-summer-awards-2023",
+      "result": "used (2023)"
+    },
+    {
+      "url": "https://cmns.umd.edu/undergraduate/current-students/scholarships-awards",
+      "result": "not read"
+    }
+  ],
+  "notes": [
+    "The page names the Scholarship Universe link as \"Application Form\"; it needs sign-in so was not opened."
+  ],
+  "leads": []
+}

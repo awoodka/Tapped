@@ -1,0 +1,190 @@
+{
+  "facts": [
+    {
+      "field": "who_can_apply",
+      "statement": "There is no age limit, and high school dropouts, college students and people with jobs have all been accepted.",
+      "quote": {
+        "text": "there's no age restriction to apply!",
+        "url": "https://www.zfellows.com/"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "who_can_apply",
+      "statement": "You can live anywhere. Cohorts are mostly online, with the last day in person in San Francisco or New York.",
+      "quote": {
+        "text": "Cohorts are mostly virtual, with the last day of the program in-person in SF or NYC.",
+        "url": "https://www.zfellows.com/"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "obligations",
+      "statement": "Most fellows travel to San Francisco or New York for the whole program week.",
+      "quote": {
+        "text": "Most Z Fellows end up coming to SF or NYC for the entire week.",
+        "url": "https://www.zfellows.com/"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "who_can_apply",
+      "statement": "You do not need a company, a team, or to drop out or quit your job.",
+      "quote": {
+        "text": "Do I need to have a company? No. We can help you set up one.",
+        "url": "https://www.zfellows.com/"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "who_can_apply",
+      "statement": "Students do not have to leave school or quit a job.",
+      "quote": {
+        "text": "Do I need to drop out or quit my job? No.",
+        "url": "https://www.zfellows.com/"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "who_can_apply",
+      "statement": "You can apply alone or with co-founders.",
+      "quote": {
+        "text": "No. You can apply solo or with your co-founders.",
+        "url": "https://www.zfellows.com/"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "One application covers the whole team. Mention your co-founder in it.",
+      "quote": {
+        "text": "You can fill out just one application for your team. If you have a co-founder, make sure to note this somewhere in your application.",
+        "url": "https://www.zfellows.com/"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "lead_time",
+      "statement": "Applications are reviewed on a rolling basis with no deadline. You are considered for the next cohort.",
+      "quote": {
+        "text": "Applications are reviewed on a rolling basis and there is no deadline to submit an application. We run multiple cohorts every year. Apply and you'll be considered for the next one.",
+        "url": "https://www.zfellows.com/"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "lead_time",
+      "statement": "Cohorts run about every other month in 2026.",
+      "quote": {
+        "text": "Cohorts run roughly every other month in 2026.",
+        "url": "https://docs.google.com/forms/u/0/d/e/1FAIpQLSeKZ2LFKJFxACeeBN9WXA-lAaT6BelMCSjzD4lb5waJqNadyA/viewform"
+      },
+      "hidden_in": "form"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "If you were rejected before, you can reapply right away.",
+      "quote": {
+        "text": "If you've been rejected before, you can re-apply now.",
+        "url": "https://www.zfellows.com/"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "selection",
+      "statement": "Each cohort is a small group of ten builders.",
+      "quote": {
+        "text": "A one-week experience bringing together ten builders with founders of billion dollar companies.",
+        "url": "https://www.zfellows.com/"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "obligations",
+      "statement": "The optional $10,000 is an investment that turns into company stock at your next priced round. You can take part without the money.",
+      "quote": {
+        "text": "It's up to you. You can participate without money or we can give you a $10,000 investment at a $1B valuation cap.",
+        "url": "https://www.zfellows.com/"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "The application asks for your birthday, phone number, whether you are technical, where you are in school or work, and short written answers of about 100 words each.",
+      "quote": {
+        "text": "Birthday * Date Phone Number * Your answer Are you technical? *",
+        "url": "https://docs.google.com/forms/u/0/d/e/1FAIpQLSeKZ2LFKJFxACeeBN9WXA-lAaT6BelMCSjzD4lb5waJqNadyA/viewform"
+      },
+      "hidden_in": "form"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "An optional one-minute intro video is requested, and a demo of your product is not wanted.",
+      "quote": {
+        "text": "We're excited to meet you - please use this time to talk about yourselves and do not show a demo of your product.",
+        "url": "https://docs.google.com/forms/u/0/d/e/1FAIpQLSeKZ2LFKJFxACeeBN9WXA-lAaT6BelMCSjzD4lb5waJqNadyA/viewform"
+      },
+      "hidden_in": "form"
+    },
+    {
+      "field": "contact",
+      "statement": "The founder invites questions by text.",
+      "quote": {
+        "text": "Text Cory (the founder) at 650-505-9984",
+        "url": "https://www.zfellows.com/"
+      },
+      "hidden_in": "fund_page"
+    }
+  ],
+  "silent": [
+    {
+      "field": "typical_award",
+      "checked": [
+        "https://www.zfellows.com/",
+        "https://docs.google.com/forms/u/0/d/e/1FAIpQLSeKZ2LFKJFxACeeBN9WXA-lAaT6BelMCSjzD4lb5waJqNadyA/viewform"
+      ]
+    },
+    {
+      "field": "wont_pay_for",
+      "checked": [
+        "https://www.zfellows.com/",
+        "https://docs.google.com/forms/u/0/d/e/1FAIpQLSeKZ2LFKJFxACeeBN9WXA-lAaT6BelMCSjzD4lb5waJqNadyA/viewform"
+      ]
+    },
+    {
+      "field": "how_money_arrives",
+      "checked": [
+        "https://www.zfellows.com/",
+        "https://docs.google.com/forms/u/0/d/e/1FAIpQLSeKZ2LFKJFxACeeBN9WXA-lAaT6BelMCSjzD4lb5waJqNadyA/viewform"
+      ]
+    },
+    {
+      "field": "tax",
+      "checked": [
+        "https://www.zfellows.com/",
+        "https://docs.google.com/forms/u/0/d/e/1FAIpQLSeKZ2LFKJFxACeeBN9WXA-lAaT6BelMCSjzD4lb5waJqNadyA/viewform"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://www.zfellows.com/",
+      "result": "used"
+    },
+    {
+      "url": "https://docs.google.com/forms/u/0/d/e/1FAIpQLSeKZ2LFKJFxACeeBN9WXA-lAaT6BelMCSjzD4lb5waJqNadyA/viewform",
+      "result": "used (viewform read without sign-in)"
+    },
+    {
+      "url": "https://docs.google.com/forms/u/0/d/1z5HG9Pj0hIxS2oZL_wcJS5QqDZlcVbkhYGHp5Kp_IGM/viewform",
+      "result": "redirects to the same form"
+    }
+  ],
+  "notes": [
+    "The $10,000 SAFE document, pro rata rights, and any side letter terms are not published on the site or the form. A web search for them found only generic SAFE guides.",
+    "The FAQ answer 'When should I apply?' is cut off with an ellipsis on the page.",
+    "The site FAQ lists a contact email only as '[email protected]' (obfuscated), so the address was not recorded."
+  ],
+  "leads": [],
+  "fund_id": "z_fellows"
+}

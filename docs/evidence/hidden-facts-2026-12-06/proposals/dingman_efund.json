@@ -1,0 +1,135 @@
+{
+ "fund_id": "dingman_efund",
+ "facts": [
+  {
+   "field": "amount",
+   "statement": "In 2023 the Center gave one E-Fund award of $1,500, above the $1,000 top of the stated range.",
+   "quote": {
+    "text": "they will be receiving a bold infusion of $1,500",
+    "url": "https://dingmanblog.com/2023/11/06/dream-of-coffee-brewing-a-new-generation-of-specialty-coffee-lovers-with-the-e-fund-grant/"
+   },
+   "source_dated": "Nov 06 2023 (Dingman Center blog)",
+   "hidden_in": "other_site",
+   "notes": "Conflicts with the \"$250-$1000\" range on the resources page; the blog is older and informal."
+  },
+  {
+   "field": "amount",
+   "statement": "In 2023 another E-Fund award was $1,500, above the stated $1,000 top.",
+   "quote": {
+    "text": "amounting to a flourishing total of $1,500",
+    "url": "https://dingmanblog.com/2023/12/13/your-landscapers-blooming-into-success-with-the-dingman-e-fund/"
+   },
+   "source_dated": "Dec 13 2023 (Dingman Center blog)",
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "pays_for",
+   "statement": "Past E-Fund recipients spent the money on software subscriptions, marketing and advertising, and a Google business profile, as well as equipment.",
+   "quote": {
+    "text": "$700 towards new equipment, ramping up their operational efficiency. A $200 investment in a QuickBooks subscription to keep their job organization rooted in precision. An additional $100 for a Jobber subscription, ensuring they can branch out without tangling their workflow. $500 directed towards marketing and advertising, to spread the word about their fantastic foliage far and wide. Lastly, $100 to enhance their Google profile, keeping them visible to those seeking to rejuvenate their green spaces.",
+    "url": "https://dingmanblog.com/2023/12/13/your-landscapers-blooming-into-success-with-the-dingman-e-fund/"
+   },
+   "source_dated": "Dec 13 2023",
+   "hidden_in": "other_site"
+  }
+ ],
+ "silent": [
+  {
+   "field": "who_can_apply",
+   "checked": [
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs",
+    "https://dingman.umd.edu/dl/efund"
+   ]
+  },
+  {
+   "field": "dates",
+   "checked": [
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs",
+    "https://dingman.umd.edu/dl/efund"
+   ]
+  },
+  {
+   "field": "lead_time",
+   "checked": [
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving"
+   ]
+  },
+  {
+   "field": "how_money_arrives",
+   "checked": [
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+    "https://dingmanblog.com/category/e-fund/"
+   ]
+  },
+  {
+   "field": "tax",
+   "checked": [
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving"
+   ]
+  },
+  {
+   "field": "selection",
+   "checked": [
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+    "https://dingmanblog.com/category/e-fund/"
+   ]
+  },
+  {
+   "field": "wont_pay_for",
+   "checked": [
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving"
+   ]
+  },
+  {
+   "field": "obligations",
+   "checked": [
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving"
+   ]
+  },
+  {
+   "field": "contact",
+   "checked": [
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving"
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+   "result": "used"
+  },
+  {
+   "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs",
+   "result": "used, repeats the same range"
+  },
+  {
+   "url": "http://dingman.umd.edu/dl/efund",
+   "result": "blocked: HTTP 404 (redirects to https). Web Archive copy of 2025-07-16 only loads a JavaScript \"Dingman Portal\" shell with no text."
+  },
+  {
+   "url": "https://dingman.umd.edu",
+   "result": "blocked: empty page (JavaScript portal)"
+  },
+  {
+   "url": "https://dingmanblog.com/category/e-fund/",
+   "result": "used"
+  },
+  {
+   "url": "https://dingmanblog.com/2022/10/25/e-fund-grant-winners-fall-2022/",
+   "result": "read, awards of $324 and $1,000 listed, nothing about rules"
+  }
+ ],
+ "notes": [
+  "The \"read the requirements\" text on the resources page is NOT a link. Only the \"application form\" word links, to dingman.umd.edu/dl/efund (404). No page found anywhere states the E-Fund requirements; they probably lived behind the Dingman Portal.",
+  "Blog gives recipient examples: Spring 2021 $500, $640 (+$360 later), 2022 $324 and $1,000, 2023 $485, $1,000, $1,500, $1,500. Several awards sit under $500, so typical award is below the range midpoint, but no official statement of a typical award."
+ ],
+ "leads": [
+  {
+   "name": "Dingman Portal (dingman.umd.edu)",
+   "url": "https://dingman.umd.edu/",
+   "why": "JavaScript portal that likely hosts E-Fund and Spark Fund requirements and forms; needs a browser to read"
+  }
+ ]
+}

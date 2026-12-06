@@ -1,0 +1,168 @@
+{
+ "fund_id": "dogood_accelerator_fellows",
+ "facts": [
+  {
+   "field": "amount",
+   "statement": "Spring 2026 Fellows each received a $2,000 stipend.",
+   "quote": {
+    "text": "Selected through a competitive process, each Fellow will also receive a $2,000 stipend to support their work during the program.",
+    "url": "https://dogood.umd.edu/node/14875"
+   },
+   "hidden_in": "other_page",
+   "source_dated": "Spring 2026 news post"
+  },
+  {
+   "field": "amount",
+   "statement": "Summer 2026 Fellows received a $4,000 stipend, twice the fall and spring amount.",
+   "quote": {
+    "text": "We're excited to see how these students use their $4,000 stipend to achieve lasting impact.",
+    "url": "https://spp.umd.edu/node/15109"
+   },
+   "hidden_in": "other_page",
+   "source_dated": "Summer 2026 (post-Spring 2026 graduation)"
+  },
+  {
+   "field": "obligations",
+   "statement": "Summer Fellows spend 16 hours a week on the program, versus 5 hours a week for Fall Fellows.",
+   "quote": {
+    "text": "For 8 weeks, these fellows will spend 16 hours per week in one-on-one coaching sessions, working independently on their projects, and participating in developmental activities and programs that provide insights into valuable tools and resources, such as workshops, panel discussions and other community events that increase project development and impact.",
+    "url": "https://spp.umd.edu/node/15109"
+   },
+   "hidden_in": "other_page",
+   "source_dated": "Summer 2026"
+  },
+  {
+   "field": "selection",
+   "statement": "The Fall 2025 cohort took 24 fellows from a record 74 applications.",
+   "quote": {
+    "text": "The Fall Do Good Accelerator Fellows Program received a record-breaking 74 applications this semester.",
+    "url": "https://dogood.umd.edu/node/14546"
+   },
+   "hidden_in": "other_page",
+   "source_dated": "Fall 2025 news post"
+  },
+  {
+   "field": "selection",
+   "statement": "In Fall 2025, 24 of 74 applicants were accepted.",
+   "quote": {
+    "text": "I would like to extend a huge congratulations to the 24 fellows who were accepted into our 2025 Fall cohort.",
+    "url": "https://dogood.umd.edu/node/14546"
+   },
+   "hidden_in": "other_page",
+   "source_dated": "Fall 2025 news post"
+  },
+  {
+   "field": "selection",
+   "statement": "Spring 2026 admitted 26 students through a competitive process.",
+   "quote": {
+    "text": "These 26 incredible students will spend 8 weeks taking part in personalized 1:1 coaching, work independently on their projects, and join hands-on development opportunities to increase their project's impacts.",
+    "url": "https://dogood.umd.edu/node/14875"
+   },
+   "hidden_in": "other_page",
+   "source_dated": "Spring 2026 news post"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "The program runs fall, spring and summer, so there is more than one window a year.",
+   "quote": {
+    "text": "We offer an 8-week program during the fall, spring and summer semesters, designed to support students where they need it most, as they work diligently to increase their impact.",
+    "url": "https://dogood.umd.edu/research-impact/projects/accelerator-fellows"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "The ideal fellow is already carrying out the project and affecting the community.",
+   "quote": {
+    "text": "The ideal student for this program is one who is in the implementation phase (currently impacting the community).",
+    "url": "https://dogood.umd.edu/research-impact/projects/accelerator-fellows"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "how_money_arrives",
+   "statement": "The stipend is paid after you finish the fellowship, not at the start.",
+   "quote": {
+    "text": "Fall Fellows are required to work 5-hours each week at the Do Good Accelerator and will receive a $2,000 stipend upon successful completion of their fellowship.",
+    "url": "https://dogood.umd.edu/research-impact/projects/accelerator-fellows"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "contact",
+   "statement": "Questions go to Kisha McNeill, Do Good Accelerator Manager, kisham@umd.edu.",
+   "quote": {
+    "text": "Email Kisha McNeill, Do Good Accelerator Manager at kisham@umd.edu.",
+    "url": "https://dogood.umd.edu/research-impact/projects/accelerator-fellows"
+   },
+   "hidden_in": "fund_page"
+  }
+ ],
+ "silent": [
+  {
+   "field": "tax",
+   "checked": [
+    "https://dogood.umd.edu/research-impact/projects/accelerator-fellows",
+    "https://dogood.umd.edu/node/14875",
+    "https://spp.umd.edu/node/15109"
+   ]
+  },
+  {
+   "field": "lead_time",
+   "checked": [
+    "https://dogood.umd.edu/research-impact/projects/accelerator-fellows"
+   ]
+  },
+  {
+   "field": "wont_pay_for",
+   "checked": [
+    "https://dogood.umd.edu/research-impact/projects/accelerator-fellows"
+   ]
+  },
+  {
+   "field": "dates",
+   "checked": [
+    "https://dogood.umd.edu/research-impact/projects/accelerator-fellows",
+    "https://dogood.umd.edu/contact-dgi"
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://dogood.umd.edu/research-impact/projects/accelerator-fellows",
+   "result": "used"
+  },
+  {
+   "url": "https://dogood.umd.edu/node/14875",
+   "result": "used"
+  },
+  {
+   "url": "https://dogood.umd.edu/node/14546",
+   "result": "used"
+  },
+  {
+   "url": "https://spp.umd.edu/node/15109",
+   "result": "used"
+  },
+  {
+   "url": "https://go.umd.edu/acceleratorfellows",
+   "result": "redirects to the fund page"
+  },
+  {
+   "url": "https://dogood.umd.edu/research-impact/projects/do-good-accelerator",
+   "result": "blocked: not a real page"
+  }
+ ],
+ "notes": [
+  "Fall 2026 dates (Aug 3 open, Sep 14 close, Sep 24 notified, Sep 28 start, Nov 20 end) carry no year on their own lines, so no calendar facts.",
+  "No Spring 2027 or Summer 2027 window is posted. Last spring window (UMD Honors College post, not the fund's own page): 'Apply now through February 16 at go.umd.edu/acceleratorfellows' (Spring 2026). The Spring 2026 news post says summer applications were open by about April 2026.",
+  "Opportunity Desk, a third-party site, says fall fellows work 8 hours a week. The official page says 5. Not used."
+ ],
+ "leads": [
+  {
+   "name": "Impact Bootcamp, Spring 2027",
+   "url": "https://dogood.umd.edu/research-impact/projects/impact-bootcamp",
+   "why": "Free 6-week course with a Spring 2027 registration deadline of February 15, 2027, a step before Accelerator Fellows"
+  }
+ ]
+}

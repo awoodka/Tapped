@@ -1,0 +1,751 @@
+{
+ "fund_id": "sga_funding",
+ "facts": [
+  {
+   "field": "who_can_apply",
+   "statement": "Your group needs at least 25 undergraduate members to be SGA-recognized.",
+   "quote": {
+    "text": "Your group must have at least 25 undergraduate members.",
+    "url": "https://umdsgafinance.weebly.com/application-steps.html"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "A group that charges dues for active, voting membership cannot be SGA-recognized.",
+   "quote": {
+    "text": "Your group must not charge dues for active, voting membership.",
+    "url": "https://umdsgafinance.weebly.com/application-steps.html"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "SGA recognition has to be renewed every school year.",
+   "quote": {
+    "text": "Funding from the Student Activities Fee is only available to SGA-recognized student groups, and groups must be re-recognized every school year.",
+    "url": "https://umdsgafinance.weebly.com/application-steps.html"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "A group led by graduate students is not eligible for SGA funding and should go to the Graduate Student Government.",
+   "quote": {
+    "text": "If you are an organization with graduate students as leadership, you’re not eligible for SGA funding.",
+    "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/export?format=txt"
+   },
+   "hidden_in": "google_doc",
+   "source_dated": "Revised: August 2026"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "All of the group's officers must be undergraduates listed accurately in TerpLink.",
+   "quote": {
+    "text": "All officers are accurately listed and are *undergraduate students",
+    "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/export?format=txt"
+   },
+   "hidden_in": "google_doc",
+   "source_dated": "Revised: August 2026"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "The officer who submits must score 90% or higher on the SGA budget training modules.",
+   "quote": {
+    "text": "Budget Submitter (President or Treasurer) have attended and earned a 90% or higher on SGA Finance Budget Training Modules",
+    "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/export?format=txt"
+   },
+   "hidden_in": "google_doc",
+   "source_dated": "Revised: August 2026"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "Club Sports teams recognized by Recreation and Wellness cannot use the regular monthly deadlines. They have their own application, once a year.",
+   "quote": {
+    "text": "Groups that are recognized by the Department of Recreation & Wellness ARE NOT eligible to apply on regular student org deadlines, which occur three times a semester.",
+    "url": "https://umdsgafinance.weebly.com/funding-for-club-sports.html"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "Club Sports apply once a fiscal year, usually in April.",
+   "quote": {
+    "text": "Club Sports apply for funding once a fiscal year, usually in the month of April.",
+    "url": "https://umdsgafinance.weebly.com/funding-for-club-sports.html"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "amount",
+   "statement": "A group that has not been funded in the past four semesters is capped at $2,000 per program in its first allocation period.",
+   "quote": {
+    "text": "Groups who have not received funding for the past four semesters are limited to a $2,000 cap per program in the first allocation period they apply.",
+    "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/export?format=txt"
+   },
+   "hidden_in": "google_doc",
+   "source_dated": "Revised: August 2026"
+  },
+  {
+   "field": "amount",
+   "statement": "Emergency funding is capped at $2,000 per group per semester (FY27).",
+   "quote": {
+    "text": "A maximum of $2,000 per semester per organization (FY27)",
+    "url": "https://umdsgafinance.weebly.com/emergency-funding.html"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "lead_time",
+   "statement": "Emergency funding requests are due at least 15 days before the payment or program date.",
+   "quote": {
+    "text": "Submissions for Emergency Funding must be submitted at least fifteen (15) days prior to the date of payment or program.",
+    "url": "https://umdsgafinance.weebly.com/emergency-funding.html"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "Emergency funding is for unexpected costs after your original request, such as items that never arrive, arrive broken or get lost. Only SGA-recognized groups with certified submitters can apply.",
+   "quote": {
+    "text": "Only SGA Recognized student organizations and certified budget submitters may apply for Emergency Funding",
+    "url": "https://umdsgafinance.weebly.com/emergency-funding.html"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "Moving approved money to another program or spend category needs a line item transfer request at least 15 days before the payment or event date.",
+   "quote": {
+    "text": "Requests must be submitted no less than fifteen (15) days before the payment is date or event date-- whichever comes first!",
+    "url": "https://umdsgafinance.weebly.com/line-item-transfer.html"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "lead_time",
+   "statement": "Out-of-state travel requests must be in at least 60 days ahead.",
+   "quote": {
+    "text": "Out of State travel requests must be submitted at least 60 days prior",
+    "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/export?format=txt"
+   },
+   "hidden_in": "google_doc",
+   "source_dated": "Revised: August 2026"
+  },
+  {
+   "field": "amount",
+   "statement": "Printing and copying is capped at $5,000 per group per semester.",
+   "quote": {
+    "text": "Printing and Copying Services will be capped at $5,000 per student group per semester.",
+    "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/export?format=txt"
+   },
+   "hidden_in": "google_doc",
+   "source_dated": "Revised: August 2026"
+  },
+  {
+   "field": "amount",
+   "statement": "Any advertising is capped at $1 per undergraduate attending the event.",
+   "quote": {
+    "text": "Any form of advertising is capped at $1 per undergraduate student attending the event or program being put on.",
+    "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/export?format=txt"
+   },
+   "hidden_in": "google_doc",
+   "source_dated": "Revised: August 2026"
+  },
+  {
+   "field": "amount",
+   "statement": "Banners and table throws that stay with the group are capped at $150 per item, one of each.",
+   "quote": {
+    "text": "Advertising items that will stay with groups (banners, table throws, etc.) are capped at $150 per item. Groups may only receive funding for one of each item (banners, table throws, etc.).",
+    "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/export?format=txt"
+   },
+   "hidden_in": "google_doc",
+   "source_dated": "Revised: August 2026"
+  },
+  {
+   "field": "wont_pay_for",
+   "statement": "SGA does not pay for newspaper advertisements.",
+   "quote": {
+    "text": "Newspaper advertisements are not funded.",
+    "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/export?format=txt"
+   },
+   "hidden_in": "google_doc",
+   "source_dated": "Revised: August 2026"
+  },
+  {
+   "field": "wont_pay_for",
+   "statement": "General advertising that is not for a specific event is not funded, except banners and table throws that stay with the group.",
+   "quote": {
+    "text": "General advertising (advertising not targeted for a specific program or event) is not funded, with the exception of banners, table throws, or similar items that will stay with the group.",
+    "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/export?format=txt"
+   },
+   "hidden_in": "google_doc",
+   "source_dated": "Revised: August 2026"
+  },
+  {
+   "field": "amount",
+   "statement": "Group shirts for members to identify themselves are capped at $20 per undergraduate member, one item per member and one request a year.",
+   "quote": {
+    "text": "Shirts or other obviously visible apparel (i.e. top half of the body) requested to use as a way for members to identify themselves as part of a group will be capped at $20 per undergraduate student in the group. Such requests are limited to one item of apparel per member and one request per year.",
+    "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/export?format=txt"
+   },
+   "hidden_in": "google_doc",
+   "source_dated": "Revised: August 2026"
+  },
+  {
+   "field": "wont_pay_for",
+   "statement": "SGA does not pay for items that benefit individuals, such as free items, giveaways or clothing members keep.",
+   "quote": {
+    "text": "Student Activity Fee money cannot be spent toward physical items for the material benefit of individuals (i.e. Free items, giveaways, non-uniform wearing apparel)",
+    "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/export?format=txt"
+   },
+   "hidden_in": "google_doc",
+   "source_dated": "Revised: August 2026"
+  },
+  {
+   "field": "wont_pay_for",
+   "statement": "SGA does not pay for shoes, undergarments or makeup.",
+   "quote": {
+    "text": "Shoes, undergarments, and makeup will not be funded.",
+    "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/export?format=txt"
+   },
+   "hidden_in": "google_doc",
+   "source_dated": "Revised: August 2026"
+  },
+  {
+   "field": "amount",
+   "statement": "Costumes for performances or competitions are capped at $50 per undergraduate taking part.",
+   "quote": {
+    "text": "Costumes- for the purposes of performance, competition, or similar events- are capped at $50 per undergraduate student taking part in the event.",
+    "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/export?format=txt"
+   },
+   "hidden_in": "google_doc",
+   "source_dated": "Revised: August 2026"
+  },
+  {
+   "field": "amount",
+   "statement": "Decorations are capped at $1 per undergraduate attending.",
+   "quote": {
+    "text": "Funding for decorations is capped at $1 per undergraduate student attending the program or event.",
+    "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/export?format=txt"
+   },
+   "hidden_in": "google_doc",
+   "source_dated": "Revised: August 2026"
+  },
+  {
+   "field": "amount",
+   "statement": "Equipment rental is capped at $35 per undergraduate expected to attend.",
+   "quote": {
+    "text": "Equipment Rental is capped at $35 per UMD undergraduate student anticipated to attend.",
+    "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/export?format=txt"
+   },
+   "hidden_in": "google_doc",
+   "source_dated": "Revised: August 2026"
+  },
+  {
+   "field": "amount",
+   "statement": "Room rental for an event is capped at $20 per undergraduate expected to attend.",
+   "quote": {
+    "text": "Room/Space Rental is capped at $20 per anticipated undergraduate attendance for events.",
+    "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/export?format=txt"
+   },
+   "hidden_in": "google_doc",
+   "source_dated": "Revised: August 2026"
+  },
+  {
+   "field": "wont_pay_for",
+   "statement": "Off-campus event spaces generally cannot be funded, and you must explain why campus space does not work.",
+   "quote": {
+    "text": "If a group wishes to hold an event or program off-campus, the group must explain why on-campus space is insufficient for their needs. Pending University Legal Policy, off-campus spaces CANNOT be funded.",
+    "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/export?format=txt"
+   },
+   "hidden_in": "google_doc",
+   "source_dated": "Revised: August 2026"
+  },
+  {
+   "field": "amount",
+   "statement": "Rail, Enterprise rentals and DOTS charter buses are capped at $100 per day per undergraduate traveling, counted per round trip.",
+   "quote": {
+    "text": "Rail/Enterprise Rentals/DOTS Charter Services is capped at $100 per day per undergraduate student traveling. This cap is applied for each round trip individually.",
+    "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/export?format=txt"
+   },
+   "hidden_in": "google_doc",
+   "source_dated": "Revised: August 2026"
+  },
+  {
+   "field": "amount",
+   "statement": "Airfare is capped at $150 per undergraduate per round trip, and only for places more than 300 miles from campus.",
+   "quote": {
+    "text": "Airfare is capped at $150 per undergraduate student traveling per round trip. Airfare is only funded for travel to locations outside a 300-mile radius of the University.",
+    "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/export?format=txt"
+   },
+   "hidden_in": "google_doc",
+   "source_dated": "Revised: August 2026"
+  },
+  {
+   "field": "wont_pay_for",
+   "statement": "SGA does not pay for international travel.",
+   "quote": {
+    "text": "International travel will not be funded.",
+    "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/export?format=txt"
+   },
+   "hidden_in": "google_doc",
+   "source_dated": "Revised: August 2026"
+  },
+  {
+   "field": "wont_pay_for",
+   "statement": "SGA does not pay for road tolls on trips.",
+   "quote": {
+    "text": "Roadway tolls are not funded.",
+    "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/export?format=txt"
+   },
+   "hidden_in": "google_doc",
+   "source_dated": "Revised: August 2026"
+  },
+  {
+   "field": "wont_pay_for",
+   "statement": "SGA money can never pay for hotels or lodging. Only a group's own self-generated revenue can.",
+   "quote": {
+    "text": "Only SGR can be used to pay for hotels and lodging. SAF funds CANNOT be used to pay for hotels/lodging expenses under any circumstances.",
+    "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub"
+   },
+   "hidden_in": "google_doc"
+  },
+  {
+   "field": "amount",
+   "statement": "Conference and event registration fees are capped at $70 per undergraduate attendee per event.",
+   "quote": {
+    "text": "Conference fees are capped at $70 per undergraduate attendee per event.",
+    "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/export?format=txt"
+   },
+   "hidden_in": "google_doc",
+   "source_dated": "Revised: August 2026"
+  },
+  {
+   "field": "wont_pay_for",
+   "statement": "A conference fee that is a fundraiser for a parent organization or a political party or campaign is not funded.",
+   "quote": {
+    "text": "The conference fee may not be a fundraiser for a parent organization or for a political party/campaign.",
+    "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/export?format=txt"
+   },
+   "hidden_in": "google_doc",
+   "source_dated": "Revised: August 2026"
+  },
+  {
+   "field": "amount",
+   "statement": "Paid outside services such as speakers, DJs and performers are capped at $20 per day per undergraduate attending, or per member on TerpLink.",
+   "quote": {
+    "text": "Contractual services are capped at $20 per day per undergraduate student attending a program or event OR the membership roster as listed on Terplink.",
+    "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/export?format=txt"
+   },
+   "hidden_in": "google_doc",
+   "source_dated": "Revised: August 2026"
+  },
+  {
+   "field": "amount",
+   "statement": "Photographers are capped at $500 per event.",
+   "quote": {
+    "text": "Funding for photographers will be capped at $500 per event.",
+    "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/export?format=txt"
+   },
+   "hidden_in": "google_doc",
+   "source_dated": "Revised: August 2026"
+  },
+  {
+   "field": "wont_pay_for",
+   "statement": "A student member of your group cannot be paid for a service tied to your mission without SGA Legislature pre-approval.",
+   "quote": {
+    "text": "A student member of an organization who is providing a service that is directly related to the mission of that organization may not receive monetary compensation without pre-approval from the SGA Legislature.",
+    "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/export?format=txt"
+   },
+   "hidden_in": "google_doc",
+   "source_dated": "Revised: August 2026"
+  },
+  {
+   "field": "wont_pay_for",
+   "statement": "SORC cannot pay any UMD or Maryland state student or staff as a contracted vendor in the same calendar year they were enrolled or employed, unless they run a registered business with its own tax ID.",
+   "quote": {
+    "text": "SORC Finance is unable to pay undergraduate students, graduate students, or professional staff in the University System of Maryland (USM) or employed by the State of Maryland as contracted vendors due to employment and tax implications.",
+    "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub"
+   },
+   "hidden_in": "google_doc"
+  },
+  {
+   "field": "lead_time",
+   "statement": "Contract requests for paid vendors such as DJs or photographers are due at least 15 business days before the event.",
+   "quote": {
+    "text": "Contract requests must be submitted no later than fifteen (15) business days prior to the approved even date.",
+    "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub"
+   },
+   "hidden_in": "google_doc"
+  },
+  {
+   "field": "wont_pay_for",
+   "statement": "SGA does not pay for fuel or parking.",
+   "quote": {
+    "text": "Fuel and parking costs are not funded.",
+    "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/export?format=txt"
+   },
+   "hidden_in": "google_doc",
+   "source_dated": "Revised: August 2026"
+  },
+  {
+   "field": "wont_pay_for",
+   "statement": "SGA does not pay for off-campus advertising.",
+   "quote": {
+    "text": "Off-campus advertising is not funded.",
+    "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/export?format=txt"
+   },
+   "hidden_in": "google_doc",
+   "source_dated": "Revised: August 2026"
+  },
+  {
+   "field": "wont_pay_for",
+   "statement": "SGA does not pay for fundraisers unless another non-SGA funding source is shown.",
+   "quote": {
+    "text": "Fundraisers will not be funded with money allocated from the Student Activity Fee unless another source of funding is explained.",
+    "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/export?format=txt"
+   },
+   "hidden_in": "google_doc",
+   "source_dated": "Revised: August 2026"
+  },
+  {
+   "field": "wont_pay_for",
+   "statement": "SGA does not pay for insurance or warranties, except mandatory insurance on UMD Enterprise rentals.",
+   "quote": {
+    "text": "Anticipated expenses that have a possibility of not being incurred are not funded (e.g. Insurance, Warranties), with the exception of mandatory insurance for UMD Enterprise Rentals.",
+    "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/export?format=txt"
+   },
+   "hidden_in": "google_doc",
+   "source_dated": "Revised: August 2026"
+  },
+  {
+   "field": "wont_pay_for",
+   "statement": "SGA does not pay for 3D printing services.",
+   "quote": {
+    "text": "3D printing services are not eligible for funding from the Student Activities Fee.",
+    "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/export?format=txt"
+   },
+   "hidden_in": "google_doc",
+   "source_dated": "Revised: August 2026"
+  },
+  {
+   "field": "wont_pay_for",
+   "statement": "SGA does not pay for purchases that need recurring financial support.",
+   "quote": {
+    "text": "Purchases requiring recurring financial support will not be funded with Student Activity Fee money.",
+    "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/export?format=txt"
+   },
+   "hidden_in": "google_doc",
+   "source_dated": "Revised: August 2026"
+  },
+  {
+   "field": "wont_pay_for",
+   "statement": "SGA does not pay for programs that exclude people.",
+   "quote": {
+    "text": "Exclusionary programs/purchases are not funded.",
+    "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/export?format=txt"
+   },
+   "hidden_in": "google_doc",
+   "source_dated": "Revised: August 2026"
+  },
+  {
+   "field": "wont_pay_for",
+   "statement": "Sales tax on physical items is not funded unless you justify it.",
+   "quote": {
+    "text": "Taxes associated with requests for the purchase of physical items will not be funded by the Committee of Financial Affairs unless it is justified appropriately.",
+    "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/export?format=txt"
+   },
+   "hidden_in": "google_doc",
+   "source_dated": "Revised: August 2026"
+  },
+  {
+   "field": "tax",
+   "statement": "UMD is tax-exempt, so purchases made with university funds avoid most sales tax. If a vendor won't honor that, SORC asks you to find another vendor.",
+   "quote": {
+    "text": "The university is a tax-exempt organization so purchases made with university funds are exempt from most sales taxes.",
+    "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub"
+   },
+   "hidden_in": "google_doc"
+  },
+  {
+   "field": "obligations",
+   "statement": "If your event charges admission, it may only cover per-person costs SGA could not fund, such as food, insurance and giveaways.",
+   "quote": {
+    "text": "Programs utilizing any amount of Student Activity Fee may only charge admission to cover the per person cost of expenses directly incurred by the event which cannot be funded by the SGA (i.e. food, insurance, giveaways).",
+    "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/export?format=txt"
+   },
+   "hidden_in": "google_doc",
+   "source_dated": "Revised: August 2026"
+  },
+  {
+   "field": "obligations",
+   "statement": "Without a current inventory of items bought with SGA money, you will not get new funding for physical items.",
+   "quote": {
+    "text": "Your group will not receive any new funding for physical items unless an inventory record is provided.",
+    "url": "https://umdsgafinance.weebly.com/application-steps.html"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "obligations",
+   "statement": "Clothing bought with SGA money must be passed on to future members and counts as university inventory.",
+   "quote": {
+    "text": "Groups must demonstrate the apparel items will not go to the material benefit of individuals. Wearing Apparel items must be passed on to future years and members of the group and are considered inventory of the University.",
+    "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/export?format=txt"
+   },
+   "hidden_in": "google_doc",
+   "source_dated": "Revised: August 2026"
+  },
+  {
+   "field": "obligations",
+   "statement": "Overspending or ignoring SGA rules can lead to referral to the SGA Audit Committee, Student Conduct and sanctions.",
+   "quote": {
+    "text": "Failure to adhere to SGA guidelines could result in referral to the SGA Audit Committee, Student Conduct, and potential sanctions.",
+    "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub"
+   },
+   "hidden_in": "google_doc"
+  },
+  {
+   "field": "how_money_arrives",
+   "statement": "Winning funding does not mean you are paid. You must still file payment requests with SORC Finance, and SORC emails you when the money is in your account.",
+   "quote": {
+    "text": "Getting funded does not mean your payments have been completed",
+    "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/export?format=txt"
+   },
+   "hidden_in": "google_doc",
+   "source_dated": "Revised: August 2026"
+  },
+  {
+   "field": "how_money_arrives",
+   "statement": "All spring payment requests must be submitted by Reading Day, the day before final exams.",
+   "quote": {
+    "text": "All payment requests must be submitted by Reading Day (day before final exams) of each Spring semester",
+    "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub"
+   },
+   "hidden_in": "google_doc"
+  },
+  {
+   "field": "how_money_arrives",
+   "statement": "Unspent SGA funds are returned to SGA at the end of May.",
+   "quote": {
+    "text": "Any unspent funds will be returned to the SGA on the last day of May",
+    "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub"
+   },
+   "hidden_in": "google_doc"
+  },
+  {
+   "field": "selection",
+   "statement": "SGA decides on the specifics of each request, not only on your group's mission.",
+   "quote": {
+    "text": "Decisions on funding are based on the specifics of the request, not just the mission or values of the student group.",
+    "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/export?format=txt"
+   },
+   "hidden_in": "google_doc",
+   "source_dated": "Revised: August 2026"
+  },
+  {
+   "field": "selection",
+   "statement": "If the committee finds a cheaper comparable product, it cuts your funding to that price.",
+   "quote": {
+    "text": "If the Committee on Financial Affairs can find a comparable product to the item requested by a group at a lower cost, funding will be adjusted to the amount of the lower-cost product.",
+    "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/export?format=txt"
+   },
+   "hidden_in": "google_doc",
+   "source_dated": "Revised: August 2026"
+  },
+  {
+   "field": "selection",
+   "statement": "The committee can apply progressive budget cuts to groups to protect money for later months, and those cuts cannot be appealed.",
+   "quote": {
+    "text": "The Committee of Financial Affairs reserves the right to implement progressive budget cuts to groups if it is determined that the total amount meant to be fully funded to groups would significantly deplete the amount of money available in future budget periods. These cuts may not be appealed or funded in a different period.",
+    "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/export?format=txt"
+   },
+   "hidden_in": "google_doc",
+   "source_dated": "Revised: August 2026"
+  },
+  {
+   "field": "selection",
+   "statement": "After a decision, groups have 2 days to appeal to the Finance Committee.",
+   "quote": {
+    "text": "Student groups will have 2 days to appeal decisions to the Finance Committee",
+    "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/export?format=txt"
+   },
+   "hidden_in": "google_doc",
+   "source_dated": "Revised: August 2026"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "Only funding requests for programs within the current fiscal year (July 1 to June 30) are considered.",
+   "quote": {
+    "text": "Only funding requests for programs/purchases that fall within the current fiscal year (July 1-June 30) will be considered unless reasonable justification is provided to the Committee of Financial Affairs.",
+    "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/export?format=txt"
+   },
+   "hidden_in": "google_doc",
+   "source_dated": "Revised: August 2026"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "Quotes and invoices must be less than a year old and uncropped, showing the URL, dates, names and emails.",
+   "quote": {
+    "text": "Documentation cannot be more than one year old and must be uncropped (showing URL, dates, times, names. emails, etc)",
+    "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/export?format=txt"
+   },
+   "hidden_in": "google_doc",
+   "source_dated": "Revised: August 2026"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "Bring proof of secure on-campus storage for physical items, in the name of the President, Treasurer or group.",
+   "quote": {
+    "text": "Any on-campus storage space must be in the name of the President, Treasurer, or Group.",
+    "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/export?format=txt"
+   },
+   "hidden_in": "google_doc",
+   "source_dated": "Revised: August 2026"
+  },
+  {
+   "field": "obligations",
+   "statement": "The SPEND quiz must be passed with 100% before you get the payment forms.",
+   "quote": {
+    "text": "Students will be required to pass a final quiz with 100% before they are given access to the spending forms.",
+    "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub"
+   },
+   "hidden_in": "google_doc"
+  },
+  {
+   "field": "obligations",
+   "statement": "Groups that use SGA money for travel must also complete a separate Travel Training and quiz.",
+   "quote": {
+    "text": "If your group received funds for travel-related expenses (Enterprise vehicle rental, DOTS services, Airfare, Train, Hotel/Lodging, or Conference/Event Registration fees), you must complete a separate Travel Training.",
+    "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub"
+   },
+   "hidden_in": "google_doc"
+  },
+  {
+   "field": "lead_time",
+   "statement": "Airfare needs a travel request 15 business days ahead for fewer than 10 tickets and 20 business days for more. Trains need 20, vehicle rentals 10 and charter buses 15 business days.",
+   "quote": {
+    "text": "Vehicle rentals: 10 business days Airfare Less than 10 tickets: 15 business days in advance of travel date More than 10 tickets: 20 business days in advance of travel date Charter Buses: 15 business days prior to DOTS confirmation deadline Trains: 20 business days in advance",
+    "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub"
+   },
+   "hidden_in": "google_doc"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "Rental vans need all drivers aged 21 or older.",
+   "quote": {
+    "text": "All drivers must be 21+ years of age for Enterprise rentals through the university",
+    "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/export?format=txt"
+   },
+   "hidden_in": "google_doc",
+   "source_dated": "Revised: August 2026"
+  }
+ ],
+ "silent": [
+  {
+   "field": "typical_award",
+   "checked": [
+    "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/export?format=txt",
+    "https://umdsgafinance.weebly.com/",
+    "https://umdsgafinance.weebly.com/monthly-funding-results.html",
+    "https://umdsgafinance.weebly.com/faqs.html"
+   ]
+  },
+  {
+   "field": "tax",
+   "checked": [
+    "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/export?format=txt",
+    "https://umdsgafinance.weebly.com/faqs.html",
+    "https://umdsgafinance.weebly.com/management-of-funds.html"
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/export?format=txt",
+   "result": "used"
+  },
+  {
+   "url": "https://umdsgafinance.weebly.com/application-steps.html",
+   "result": "used"
+  },
+  {
+   "url": "https://umdsgafinance.weebly.com/emergency-funding.html",
+   "result": "used"
+  },
+  {
+   "url": "https://umdsgafinance.weebly.com/funding-for-club-sports.html",
+   "result": "used"
+  },
+  {
+   "url": "https://umdsgafinance.weebly.com/line-item-transfer.html",
+   "result": "used"
+  },
+  {
+   "url": "https://umdsgafinance.weebly.com/application-resources.html",
+   "result": "used"
+  },
+  {
+   "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub",
+   "result": "used"
+  },
+  {
+   "url": "https://umdsgafinance.weebly.com/management-of-funds.html",
+   "result": "used"
+  },
+  {
+   "url": "https://umdsgafinance.weebly.com/budget-application.html",
+   "result": "used"
+  },
+  {
+   "url": "https://umdsgafinance.weebly.com/funding-process.html",
+   "result": "used"
+  },
+  {
+   "url": "https://umdsgafinance.weebly.com/audit--review.html",
+   "result": "used"
+  },
+  {
+   "url": "https://umdsgafinance.weebly.com/policy-on-the-disbursement-of-the-student-activities-fee.html",
+   "result": "used"
+  },
+  {
+   "url": "https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf",
+   "result": "read, nothing beyond the Google Doc manual"
+  },
+  {
+   "url": "https://umdsgafinance.weebly.com/monthly-funding-results.html",
+   "result": "read, nothing new"
+  }
+ ],
+ "notes": [
+  "Yearly cap: manual says $60,000 in the text and $50,000 in the cap table (already logged as sga_yearly_cap).",
+  "The SGA home page lists the Committee address in the manual as sgacfo@umd.edu, while the FAQ lists SGAfinancecommittee@umd.edu.",
+  "Application Resources page links Sample Budgets and a 'Common SGA Funding Application Errors' document that were not found as separate readable links.",
+  "The Google Calendar of SGA deadlines is embedded and was already logged.",
+  "Manual says 3 fall and 3 spring budget cycles; Management of Funds page says ~750 student organizations."
+ ],
+ "leads": [
+  {
+   "name": "Pepsi Enhancement Fund",
+   "url": "https://stamp.umd.edu/pepsi_enhancement_fund",
+   "why": "The SGA manual says $50,000 is available each semester to student groups; check Tapped lists it"
+  },
+  {
+   "name": "Student Facilities Fund",
+   "url": "https://studentfacilitiesfund.umd.edu/",
+   "why": "Listed in the SGA manual as funding for student-supported facilities projects"
+  },
+  {
+   "name": "Cross-Cultural Program Fund (MICA)",
+   "url": "https://mica.umd.edu",
+   "why": "Named in the SGA manual's other funding sources; contact mica-office@umd.edu"
+  },
+  {
+   "name": "SGA Club Sports funding",
+   "url": "https://umdsgafinance.weebly.com/funding-for-club-sports.html",
+   "why": "Separate once-a-year route for Recreation and Wellness club sports"
+  }
+ ]
+}

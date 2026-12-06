@@ -1,0 +1,208 @@
+{
+ "fund_id": "discovery_fund",
+ "facts": [
+  {
+   "field": "who_can_apply",
+   "statement": "The fund is aimed at technology companies created or sponsored by UMD that locate in Prince George's County.",
+   "quote": {
+    "text": "The Discovery Fund is an early-stage investment fund formed to encourage the development and location of University of Maryland created or sponsored technology companies in Prince George’s County, Maryland.",
+    "url": "https://innovate.umd.edu/resources/discoveryfund"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "The company must be seeking to raise less than $1,000,000.",
+   "quote": {
+    "text": "Seeking to raise less than $1,000,000",
+    "url": "https://innovate.umd.edu/resources/discoveryfund"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "The valuation or valuation cap must be under $10,000,000.",
+   "quote": {
+    "text": "Valuation/Valuation Cap less than $10,000,000",
+    "url": "https://innovate.umd.edu/resources/discoveryfund"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "The stage is beta, launch or early commercialization.",
+   "quote": {
+    "text": "Seed stage: Companies in beta-to-launch-to-early commercialization development stages",
+    "url": "https://innovate.umd.edu/resources/discoveryfund"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "selection",
+   "statement": "Companies need defensible technology.",
+   "quote": {
+    "text": "Companies will have developed defensible technology",
+    "url": "https://innovate.umd.edu/resources/discoveryfund"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "selection",
+   "statement": "Companies need clear milestones they can reasonably reach, including funding.",
+   "quote": {
+    "text": "Clear milestones with reasonable chance to achieve (including funding)",
+    "url": "https://innovate.umd.edu/resources/discoveryfund"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "selection",
+   "statement": "Companies need evidence they are on the path to product-market fit.",
+   "quote": {
+    "text": "Evidence on the path to product-market fit",
+    "url": "https://innovate.umd.edu/resources/discoveryfund"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "selection",
+   "statement": "Projects must give strategic benefit to the county tech ecosystem, help recruit and retain companies, and have a path to sustainability.",
+   "quote": {
+    "text": "Projects must also meet the following criteria: Provide significant strategic benefit to Prince George’s County technology ecosystem Help to recruit and retain promising companies located in Prince George’s County Path to sustainability",
+    "url": "https://innovate.umd.edu/resources/discoveryfund"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "selection",
+   "statement": "Companies must show economic benefit to the region, such as jobs.",
+   "quote": {
+    "text": "Economic benefit to region (e.g., jobs)",
+    "url": "https://innovate.umd.edu/resources/discoveryfund"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "pays_for",
+   "statement": "Preferred fields are AR/VR, neuroscience, biomedical devices, data analytics, cybersecurity, quantum and advanced computing, but the list is not limited to these.",
+   "quote": {
+    "text": "The Discovery Fund invests in promising early-stage technology companies and related projects that catalyze economic development in Prince George’s County in the technology fields but not limited to: Advanced Data Computing and Information Technologies",
+    "url": "https://innovate.umd.edu/resources/discoveryfund"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "amount",
+   "statement": "The university funds the Discovery Fund with up to $1 million a year, so there is a yearly ceiling on total awards.",
+   "quote": {
+    "text": "The Discovery Fund will support innovative companies and startups based in College Park and throughout Prince George’s County with up to $1 million a year from the university.",
+    "url": "https://innovate.umd.edu/resources/discoveryfund"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "amount",
+   "statement": "Grants of up to $75,000 can be re-applied for each year.",
+   "quote": {
+    "text": "Grants up to $75,000 annually; can re-apply annually.",
+    "url": "https://innovate.umd.edu/resources/discoveryfund"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "Applications are accepted on a rolling basis, so there is no deadline.",
+   "quote": {
+    "text": "Applications are accepted on a rolling basis.",
+    "url": "https://innovate.umd.edu/resources/discoveryfund"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "contact",
+   "statement": "The fund's managing director is Stan Smith in the Office of Innovation; the page lists stsmith7@umd.edu.",
+   "quote": {
+    "text": "Stan Smith, Managing Director (Office of Innovation)",
+    "url": "https://innovate.umd.edu/resources/discoveryfund"
+   },
+   "hidden_in": "fund_page"
+  }
+ ],
+ "silent": [
+  {
+   "field": "how_money_arrives",
+   "checked": [
+    "https://innovate.umd.edu/resources/discoveryfund",
+    "https://qsf.umd.edu/capital-connections/discovery-fund",
+    "https://today.umd.edu/discovery-fund-to-seed-local-innovation-ecosystem"
+   ]
+  },
+  {
+   "field": "tax",
+   "checked": [
+    "https://innovate.umd.edu/resources/discoveryfund",
+    "https://qsf.umd.edu/capital-connections/discovery-fund"
+   ]
+  },
+  {
+   "field": "lead_time",
+   "checked": [
+    "https://innovate.umd.edu/resources/discoveryfund",
+    "https://qsf.umd.edu/capital-connections/discovery-fund",
+    "https://today.umd.edu/discovery-fund-to-seed-local-innovation-ecosystem"
+   ]
+  },
+  {
+   "field": "obligations",
+   "checked": [
+    "https://innovate.umd.edu/resources/discoveryfund",
+    "https://qsf.umd.edu/capital-connections/discovery-fund"
+   ]
+  },
+  {
+   "field": "typical_award",
+   "checked": [
+    "https://innovate.umd.edu/resources/discoveryfund",
+    "https://qsf.umd.edu/capital-connections/discovery-fund"
+   ]
+  },
+  {
+   "field": "dates",
+   "checked": [
+    "https://innovate.umd.edu/resources/discoveryfund",
+    "https://qsf.umd.edu/capital-connections/discovery-fund"
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://innovate.umd.edu/resources/discoveryfund",
+   "result": "used"
+  },
+  {
+   "url": "https://today.umd.edu/discovery-fund-to-seed-local-innovation-ecosystem",
+   "result": "used (announcement dated October 13, 2021)"
+  },
+  {
+   "url": "https://qsf.umd.edu/capital-connections/discovery-fund",
+   "result": "used"
+  },
+  {
+   "url": "https://www.umd.edu/policies-and-procedures",
+   "result": "not read: general privacy policy link"
+  }
+ ],
+ "notes": [
+  "No application form, link or process is published on the fund page. It lists only an email for Stan Smith and the Innovation Gateway office. The page does not say what an applicant submits.",
+  "The announcement is dated October 13, 2021 and says the first round was earmarked for quantum businesses. The fund page today lists quantum among seven fields.",
+  "The Quantum Startup Foundry page (qsf.umd.edu) restates the fund: 'With an annual budget of up to $1 million' and 'non-dilutive capital (e.g. grants)'. It adds that companies 'located or willing to relocate to Prince George's County' qualify.",
+  "Fund page text: 'Seed stage: Companies in beta-to-launch-to-early commercialization development stages'. The CBSCF page says 'advanced beyond prototype'. Different funds, same office."
+ ],
+ "leads": [
+  {
+   "name": "Terrapin Fund",
+   "url": "https://innovate.umd.edu/resources/discoveryfund",
+   "why": "The fund page names Stan Smith as Managing Director of the Discovery Fund and the Terrapin Fund. A search described the Terrapin Fund as a philanthropic fund for UMD-affiliated startups, but no official Terrapin Fund page was read."
+  }
+ ]
+}

@@ -1,0 +1,184 @@
+{
+  "facts": [
+    {
+      "field": "dates",
+      "statement": "The 2026 cohort A submission deadline is December 19, 2026, though cohort A registration closed November 27, 2026.",
+      "quote": {
+        "text": "Submission deadline Dec 19, 2026",
+        "url": "https://www.xfoundry.org/horizons-challenge"
+      },
+      "hidden_in": "fund_page",
+      "date": "2026-12-19",
+      "date_kind": "deadline"
+    },
+    {
+      "field": "dates",
+      "statement": "Cohort A registration ran September 1 to November 27, 2026 and is closed.",
+      "quote": {
+        "text": "Registration Sep 01 - Nov 27, 2026",
+        "url": "https://www.xfoundry.org/horizons-challenge"
+      },
+      "hidden_in": "fund_page",
+      "date": "2026-11-27",
+      "date_kind": "cutoff"
+    },
+    {
+      "field": "dates",
+      "statement": "Finalists for both cohorts are announced March 23, 2027.",
+      "quote": {
+        "text": "Finalists announced Mar 23, 2027",
+        "url": "https://www.xfoundry.org/horizons-challenge"
+      },
+      "hidden_in": "fund_page",
+      "date": "2027-03-23",
+      "date_kind": "decision"
+    },
+    {
+      "field": "dates",
+      "statement": "Live finals are April 6 to 7, 2027 at the NEXPLORE Summit.",
+      "quote": {
+        "text": "Live Finals 06–07 Apr 2027, NEXPLORE Summit",
+        "url": "https://www.xfoundry.org/horizons-challenge"
+      },
+      "hidden_in": "fund_page",
+      "date": "2027-04-06",
+      "date_kind": "program_start"
+    },
+    {
+      "field": "who_can_apply",
+      "statement": "You must be currently enrolled in an accredited partner university or community college in North America.",
+      "quote": {
+        "text": "Undergraduate and graduate students currently enrolled in an accredited partner university or community college (North America only)",
+        "url": "https://www.xfoundry.org/horizons-challenge"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "Teams submit a problem analysis, a pitch deck, a five-minute video pitch with transcript and a two-to-three-minute team video.",
+      "quote": {
+        "text": "What you submit: A problem analysis A pitch deck A five-minute video pitch with transcript A two-to-three-minute team video",
+        "url": "https://www.xfoundry.org/horizons-challenge"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "selection",
+      "statement": "Judges score need-statement quality, supporting research, synthesis and team capability.",
+      "quote": {
+        "text": "Need statement quality: names the problem without prescribing a solution Supporting research: stakeholders, population, and constraints backed by evidence Synthesis: every part of the need statement traces to your research Team capability: ability to encourage participation across disciplines",
+        "url": "https://www.xfoundry.org/horizons-challenge"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "selection",
+      "statement": "The winning topic is picked by an audience vote at the NEXPLORE Summit.",
+      "quote": {
+        "text": "After finalist teams present their problem-space analyses at the NEXPLORE Summit, the audience votes to select the focus area for the next Xperience Competition.",
+        "url": "https://www.xfoundry.org/horizons-challenge"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "obligations",
+      "statement": "Finalists pitch live at the 2027 NEXPLORE Summit.",
+      "quote": {
+        "text": "Pitch live at the 2027 NEXPLORE Summit to industry leaders, founders, and NASA judges, and get feedback that sharpens your thinking.",
+        "url": "https://www.xfoundry.org/horizons-challenge"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "obligations",
+      "statement": "There is no participation fee for students from a sponsored university.",
+      "quote": {
+        "text": "There is no participation fee for students from a sponsored university.",
+        "url": "https://www.xfoundry.org/horizons-challenge"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "who_can_apply",
+      "statement": "Teams may already have a solution in mind, but the challenge is only about defining the problem.",
+      "quote": {
+        "text": "Teams can participate in the Horizons Challenge with a solution in mind.",
+        "url": "https://www.xfoundry.org/horizons-challenge"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "lead_time",
+      "statement": "The challenge runs one semester.",
+      "quote": {
+        "text": "1 semester to define the problem",
+        "url": "https://www.xfoundry.org/horizons-challenge"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "contact",
+      "statement": "Email info@xfoundry.org.",
+      "quote": {
+        "text": "info@xfoundry.org",
+        "url": "https://www.xfoundry.org/horizons-challenge"
+      },
+      "hidden_in": "fund_page"
+    }
+  ],
+  "silent": [
+    {
+      "field": "tax",
+      "checked": [
+        "https://www.xfoundry.org/horizons-challenge",
+        "https://www.xfoundry.org/xperience",
+        "https://www.xfoundry.org/mental-health-xperience"
+      ]
+    },
+    {
+      "field": "how_money_arrives",
+      "checked": [
+        "https://www.xfoundry.org/horizons-challenge",
+        "https://www.xfoundry.org/xperience",
+        "https://www.xfoundry.org/mental-health-xperience"
+      ]
+    },
+    {
+      "field": "wont_pay_for",
+      "checked": [
+        "https://www.xfoundry.org/horizons-challenge",
+        "https://www.xfoundry.org/xperience",
+        "https://www.xfoundry.org/mental-health-xperience"
+      ]
+    },
+    {
+      "field": "typical_award",
+      "checked": [
+        "https://www.xfoundry.org/horizons-challenge",
+        "https://www.xfoundry.org/xperience",
+        "https://www.xfoundry.org/mental-health-xperience"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://www.xfoundry.org/horizons-challenge",
+      "result": "used"
+    },
+    {
+      "url": "https://www.xfoundry.org/xperience",
+      "result": "used"
+    },
+    {
+      "url": "https://go.xfoundry.org/xreg-BYSX",
+      "result": "blocked: ConneXions sign-in"
+    }
+  ],
+  "notes": [
+    "Semi-finalists: cohort A 'Jan 2027', cohort B 'Mar 2027' (no day).",
+    "How the $2,040 is paid, and whether UMD counts as a 'sponsored university', is not stated.",
+    "The winning need statement becomes the next Xperience, so a win leads into the SAFE competition."
+  ],
+  "leads": [],
+  "fund_id": "xfoundry_horizons_challenge"
+}

@@ -1,0 +1,524 @@
+{
+ "fund_id": "goldwater_scholarship",
+ "facts": [
+  {
+   "field": "who_can_apply",
+   "statement": "You must have a college GPA of at least 3.00 on a 4.00 scale; there is no higher cutoff.",
+   "quote": {
+    "text": "You have a college grade-point average of at least 3.00 on a 4.00 scale.",
+    "url": "https://goldwaterscholarship.gov/students/overview/"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "Only U.S. citizens, U.S. nationals and permanent residents can be nominated, so international students on visas are not eligible; permanent residents must upload a copy of their green card.",
+   "quote": {
+    "text": "You are a U.S. citizen or U.S. national from the 50 states, the District of Columbia, Puerto Rico, Guam, the U.S. Virgin Islands, American Samoa, the Commonwealth of the Northern Mariana Islands, the Republic of the Marshall Islands, the Federated States of Micronesia, or the Republic of Palau (or any other U.S. territory or possession) — or you are a permanent resident of the United States.",
+    "url": "https://goldwaterscholarship.gov/students/overview/"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "You must be enrolled full-time during the terms the scholarship pays for.",
+   "quote": {
+    "text": "You are a currently or previously matriculated sophomore or junior at an accredited 2-year or 4-year U.S. institution and will be a full-time matriculated student during the academic terms when receiving scholarship support.",
+    "url": "https://goldwaterscholarship.gov/students/overview/"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "For the 2027 competition, a sophomore is someone with 3 or 4 full-time semesters left starting September 2027.",
+   "quote": {
+    "text": "An undergraduate who has a minimum of three but not more than four semesters left of full-time undergraduate study beginning September 2027.",
+    "url": "https://goldwaterscholarship.gov/students/definition-of-terms/"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "A junior is someone with 1 or 2 full-time semesters left starting September 2027.",
+   "quote": {
+    "text": "An undergraduate who has a minimum of one but not more than two semesters left of full-time undergraduate study beginning September 2027.",
+    "url": "https://goldwaterscholarship.gov/students/definition-of-terms/"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "Clinical medicine, design engineering and social or behavioral psychology careers are not supported; translational and neuroscience research are.",
+   "quote": {
+    "text": "The Foundation does not support students whose career interests are clinical practice in medicine (translational research is supported), design work in engineering, or social/behavioral research in psychology (neuroscience research is supported).",
+    "url": "https://goldwaterscholarship.gov/students/overview/"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "If you transfer, a combined GPA below 3.0 across all your schools makes you ineligible.",
+   "quote": {
+    "text": "If you transfer, note that a cumulative GPA below 3.0 across your institutions makes you ineligible.",
+    "url": "https://goldwaterscholarship.gov/students/faq/"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "Students in a five-year BS/MS program cannot be funded in the fifth year.",
+   "quote": {
+    "text": "The scholarship supports undergraduate study only; treat your fourth year as your senior year.",
+    "url": "https://goldwaterscholarship.gov/students/faq/"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "You can be nominated by only one school in a given year.",
+   "quote": {
+    "text": "You may be nominated by only one institution in a given year.",
+    "url": "https://goldwaterscholarship.gov/students/nomination/"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "selection",
+   "statement": "Each school may nominate only four students a year (five with a transfer or veteran, six with both), so UMD runs an internal selection first.",
+   "quote": {
+    "text": "Each institution may nominate up to four students per year. An institution may nominate a fifth student if at least one nominee is a transfer student or a U.S. veteran, and a sixth if the nominees include both.",
+    "url": "https://goldwaterscholarship.gov/students/nomination/"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "selection",
+   "statement": "Reviewers weigh grades, research, essay, career goals, hardships, activities, leadership and letters together, with no formula.",
+   "quote": {
+    "text": "Reviewers evaluate applications holistically, giving balanced consideration to your academic record, research experience and research essay, career goals, any social or economic influences on your education, activities and recognitions, leadership, and letters of recommendation.",
+    "url": "https://goldwaterscholarship.gov/students/nomination/"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "selection",
+   "statement": "Financial need is not considered.",
+   "quote": {
+    "text": "The Goldwater is a merit scholarship; financial need is not considered.",
+    "url": "https://goldwaterscholarship.gov/students/faq/"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "selection",
+   "statement": "There are no quotas by state, school or major; reviewers read applications by discipline.",
+   "quote": {
+    "text": "Applications are reviewed by discipline, not geography, and there is no cap per institution or per discipline.",
+    "url": "https://goldwaterscholarship.gov/students/faq/"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "selection",
+   "statement": "Re-nominated students usually do better, so sophomores who miss out are encouraged to reapply as juniors.",
+   "quote": {
+    "text": "Sophomores who are not selected are encouraged to reapply as juniors; the success rate for re-nominated students is generally higher than for first-time nominees.",
+    "url": "https://goldwaterscholarship.gov/students/faq/"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "selection",
+   "statement": "Publications are not required or typical; what matters is your ownership of the research.",
+   "quote": {
+    "text": "Peer-reviewed co-authorship is neither required nor typical — most applicants report presentations rather than publications.",
+    "url": "https://goldwaterscholarship.gov/students/faq/"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "selection",
+   "statement": "Everyone nominated hears from the Foundation, not only winners.",
+   "quote": {
+    "text": "Everyone nominated hears from the Foundation, not only those selected: in late March the Chair of the Board of Trustees writes to all nominees to recognize the nomination itself.",
+    "url": "https://goldwaterscholarship.gov/students/nomination/"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "amount",
+   "statement": "The award is your costs minus your other aid, up to $7,500 a year, and Pell grants and school scholarships count as other aid.",
+   "quote": {
+    "text": "Annually, each Goldwater Scholar receives an amount equal to the cost of tuition, mandatory fees, books, and housing and meals minus the amount of support provided by other sources, up to a maximum of $7,500/academic year. Other sources of support include school scholarships, tuition waivers, basic education opportunity grants (e.g., Pell) and community, corporate, professional, and other similar awards.",
+    "url": "https://goldwaterscholarship.gov/scholars/terms-and-conditions/"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "amount",
+   "statement": "If other aid already covers your tuition, fees, housing and up to $1,000 of books, you get no Goldwater money but keep the title.",
+   "quote": {
+    "text": "If your tuition, mandatory fees paid by all undergraduate students, housing and meals, and books (up to $1,000) are covered by other educational support (scholarships, grants, etc.) for the academic year, then you are not eligible to receive financial support from the Goldwater Foundation.",
+    "url": "https://goldwaterscholarship.gov/scholars/faq/"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "amount",
+   "statement": "Family help, VA benefits, loans, work-study, research stipends and your own job do not count against the award.",
+   "quote": {
+    "text": "Do not include support from family, Veteran’s Administration, loans, work-study, research stipends or the Scholar’s employment.",
+    "url": "https://goldwaterscholarship.gov/scholars/terms-and-conditions/"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "amount",
+   "statement": "UMD cannot cut its own scholarships because you won; a school that does loses Goldwater funding for its winners.",
+   "quote": {
+    "text": "After the amount of the Goldwater Scholarship is determined, no institutionally controlled scholarship, fellowship, grant, or other such award may be reduced to offset the Goldwater Scholarship.",
+    "url": "https://goldwaterscholarship.gov/scholars/instructions/"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "amount",
+   "statement": "Scholarships you win after your amount is set do not reduce the Goldwater award.",
+   "quote": {
+    "text": "After the amount of a Goldwater scholarship is determined and payment is disbursed to a Scholar, additional scholarship or financial awards received by the Scholar will not reduce the amount of the Goldwater funding for that year.",
+    "url": "https://goldwaterscholarship.gov/scholars/terms-and-conditions/"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "pays_for",
+   "statement": "Books are counted at up to $1,000 a year.",
+   "quote": {
+    "text": "Expenses covered by the Goldwater Scholarship include tuition, mandatory fees, housing and meals, and books ($1,000).",
+    "url": "https://goldwaterscholarship.gov/scholars/instructions/"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "wont_pay_for",
+   "statement": "Nothing outside tuition, mandatory fees, books, and housing and meals is covered, and funding ends when you finish your undergraduate degree.",
+   "quote": {
+    "text": "Allowable expenses include tuition, mandatory fees, books, and housing and meals. No other education costs are covered.",
+    "url": "https://goldwaterscholarship.gov/scholars/terms-and-conditions/"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "wont_pay_for",
+   "statement": "Travel, conferences, equipment, insurance, childcare and computers are not paid.",
+   "quote": {
+    "text": "Will the Goldwater Foundation pay for travel, conferences, research equipment, insurance, childcare, computers, or other similar expenses? No.",
+    "url": "https://goldwaterscholarship.gov/scholars/faq/"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "wont_pay_for",
+   "statement": "Scholars are not eligible for funding after finishing the undergraduate degree.",
+   "quote": {
+    "text": "Scholars are not eligible for funding once they complete their undergraduate degree.",
+    "url": "https://goldwaterscholarship.gov/scholars/faq/"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "how_money_arrives",
+   "statement": "Money is sent by direct deposit to your own bank account, not to UMD, usually between August 15 and September 30.",
+   "quote": {
+    "text": "Most scholarship payments are made between August 15–September 30.",
+    "url": "https://goldwaterscholarship.gov/scholars/faq/"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "how_money_arrives",
+   "statement": "The Foundation pays you directly, so you must pay UMD and report the payment per UMD policy.",
+   "quote": {
+    "text": "Payment is made by electronic funds transfer (Direct Deposit) to the personal bank account designated on your Direct Deposit (DD) form. You are responsible for all financial obligations to your university and for reporting the scholarship payment in accordance with your university policy.",
+    "url": "https://goldwaterscholarship.gov/scholars/faq/"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "how_money_arrives",
+   "statement": "The account must be in your name (a joint account is fine) and cannot be an investment account or a parent-only account.",
+   "quote": {
+    "text": "Scholarship funds can only be deposited into the checking or savings account of the Goldwater awardee. The Treasury Department will not make payments to investment accounts or to an account not bearing the Scholar’s name.",
+    "url": "https://goldwaterscholarship.gov/scholars/instructions/"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "how_money_arrives",
+   "statement": "You cannot file the payment request until your financial aid and cost of attendance for the year are final, and late requests delay the money.",
+   "quote": {
+    "text": "Scholars may not submit forms until after their financial aid and cost of attendance for the upcoming academic year have been finalized.",
+    "url": "https://goldwaterscholarship.gov/scholars/instructions/"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "how_money_arrives",
+   "statement": "The payment request is due August 1, and missing it can delay your money.",
+   "quote": {
+    "text": "PRFs must be submitted to the Foundation no later than August 1. Contact the Foundation if you cannot meet this due date — unless prior permission has been granted, failure to meet the deadline may delay your funds.",
+    "url": "https://goldwaterscholarship.gov/scholars/instructions/"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "tax",
+   "statement": "The Foundation sends no tax form and does not report the payment to the IRS, but it cannot give tax advice.",
+   "quote": {
+    "text": "The scholarship payment does not generate a Form 1099, and it is not reported to the IRS.",
+    "url": "https://goldwaterscholarship.gov/scholars/faq/"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "You cannot apply to the Foundation yourself; you must be nominated through UMD's Campus Representative.",
+   "quote": {
+    "text": "You cannot apply to the Foundation directly. Every applicant is nominated by their institution through its Goldwater Campus Representative.",
+    "url": "https://goldwaterscholarship.gov/students/nomination/"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "The full application is a questionnaire, a research essay, three letters and transcripts, plus a green card copy if you are a permanent resident.",
+   "quote": {
+    "text": "Once you and your CR agree that applying for a Goldwater Scholarship is right for you, you will develop a full application: an online questionnaire, a research essay, three letters of recommendation, and transcripts (plus a permanent-resident document, if applicable).",
+    "url": "https://goldwaterscholarship.gov/students/nomination/"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "The research essay is three pages including references, in 12-point Arial, uploaded as a PDF with no hyperlinks.",
+   "quote": {
+    "text": "No more than 3 pages, including references and bibliographic information",
+    "url": "https://goldwaterscholarship.gov/students/research-essay/"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "The first step is a Student Interest Form that is not used in selection; follow up if your Campus Representative does not reply within about a week.",
+   "quote": {
+    "text": "This submission is simply a conversation starter — it alerts your CR that you are interested in being considered, and the information you provide is never used in the Foundation’s selection decisions. If you do not hear from your CR within about a week, follow up with an email or call.",
+    "url": "https://goldwaterscholarship.gov/students/nomination/"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "Transcripts from every school that counts toward your GPA are needed, official or unofficial, and must not be password protected.",
+   "quote": {
+    "text": "Transcripts must not be password protected: password-protected files cannot be opened by the Foundation and will make your nomination incomplete.",
+    "url": "https://goldwaterscholarship.gov/students/nomination/"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "The application asks whether you used AI; spelling, grammar, brainstorming and finding research are allowed but fabricating is not.",
+   "quote": {
+    "text": "You may not use it to fabricate, falsify, or plagiarize your story or your research.",
+    "url": "https://goldwaterscholarship.gov/students/nomination/"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "Only your Campus Representative can add or replace a letter writer.",
+   "quote": {
+    "text": "Only your Campus Representative can add, remove, or replace a letter writer — you cannot change writers from your side of the application.",
+    "url": "https://goldwaterscholarship.gov/students/faq/"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "lead_time",
+   "statement": "Ask letter writers at least a month before the campus deadline and give them a month or more.",
+   "quote": {
+    "text": "You should give your letter writers a month, or more, to write your letters.",
+    "url": "https://goldwaterscholarship.gov/students/faq/"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "lead_time",
+   "statement": "Talk to the Campus Representative early in the fall because the campus deadline comes weeks before the national one.",
+   "quote": {
+    "text": "Connect with your Campus Representative early in the fall, and see all key dates.",
+    "url": "https://goldwaterscholarship.gov/students/overview/"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "lead_time",
+   "statement": "Late or incomplete nominations are not reviewed; only your Campus Representative can ask for a disaster extension of up to five business days.",
+   "quote": {
+    "text": "Nominations are due the last Friday in January at 5:00 p.m. Central Time; late or incomplete nominations are not reviewed.",
+    "url": "https://goldwaterscholarship.gov/students/nomination/"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "obligations",
+   "statement": "Scholars must file a short annual report by June 30 for four years starting the year after graduation.",
+   "quote": {
+    "text": "The report should be submitted by June 30 of each year for a period of four (4) years beginning the year after graduation.",
+    "url": "https://goldwaterscholarship.gov/scholars/instructions/"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "obligations",
+   "statement": "You must stay a full-time student in good standing preparing for a research career, and must tell the Foundation about changes; a change can mean repaying money.",
+   "quote": {
+    "text": "A change in status may require the Scholar to repay all or part of the funding provided by the Goldwater Foundation.",
+    "url": "https://goldwaterscholarship.gov/scholars/instructions/"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "obligations",
+   "statement": "Study abroad, an internship or co-op can change your funding, so contact the Foundation before filing the payment request.",
+   "quote": {
+    "text": "Scholars considering study abroad, or whose academic program includes an internship or co-op, must contact the Foundation prior to submitting their PRF.",
+    "url": "https://goldwaterscholarship.gov/scholars/instructions/"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "obligations",
+   "statement": "Funding is subject to the availability of funds.",
+   "quote": {
+    "text": "This award is made subject to the availability of funds.",
+    "url": "https://goldwaterscholarship.gov/scholars/terms-and-conditions/"
+   },
+   "hidden_in": "other_site"
+  },
+  {
+   "field": "contact",
+   "statement": "Goldwater Help Center by phone or email.",
+   "quote": {
+    "text": "It will grow over time — if your question isn’t here, ask your Campus Representative or the Goldwater Help Center at 507-931-8335 or goldwater@scholarshipamerica.org.",
+    "url": "https://goldwaterscholarship.gov/students/faq/"
+   },
+   "hidden_in": "other_site"
+  }
+ ],
+ "silent": [
+  {
+   "field": "dates",
+   "checked": [
+    "https://scholarships.umd.edu/goldwater-scholarship",
+    "https://goldwaterscholarship.gov/students/nomination/",
+    "https://goldwaterscholarship.gov/",
+    "https://goldwaterscholarship.gov/students/overview/",
+    "https://scholarships.umd.edu/about/faqs"
+   ]
+  },
+  {
+   "field": "typical_award",
+   "checked": [
+    "https://goldwaterscholarship.gov/students/overview/",
+    "https://goldwaterscholarship.gov/scholars/instructions/",
+    "https://goldwaterscholarship.gov/scholars/faq/"
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://goldwater.scholarsapply.org/",
+   "result": "301 redirect to https://goldwaterscholarship.gov; the application itself sits behind Login, which was not opened"
+  },
+  {
+   "url": "https://goldwaterscholarship.gov/",
+   "result": "used"
+  },
+  {
+   "url": "https://goldwaterscholarship.gov/students/overview/",
+   "result": "used"
+  },
+  {
+   "url": "https://goldwaterscholarship.gov/students/faq/",
+   "result": "used"
+  },
+  {
+   "url": "https://goldwaterscholarship.gov/students/nomination/",
+   "result": "used"
+  },
+  {
+   "url": "https://goldwaterscholarship.gov/students/application-questions/",
+   "result": "used"
+  },
+  {
+   "url": "https://goldwaterscholarship.gov/students/research-essay/",
+   "result": "used"
+  },
+  {
+   "url": "https://goldwaterscholarship.gov/students/definition-of-terms/",
+   "result": "used"
+  },
+  {
+   "url": "https://goldwaterscholarship.gov/scholars/instructions/",
+   "result": "used"
+  },
+  {
+   "url": "https://goldwaterscholarship.gov/scholars/terms-and-conditions/",
+   "result": "used"
+  },
+  {
+   "url": "https://goldwaterscholarship.gov/scholars/faq/",
+   "result": "used"
+  },
+  {
+   "url": "https://goldwaterscholarship.gov/campus-representatives/nomination-process/",
+   "result": "used"
+  },
+  {
+   "url": "https://goldwaterscholarship.gov/campus-representatives/faq/",
+   "result": "used"
+  },
+  {
+   "url": "https://goldwaterscholarship.gov/letter-writers/faq/",
+   "result": "used"
+  },
+  {
+   "url": "https://scholarships.umd.edu/goldwater-scholarship",
+   "result": "used"
+  },
+  {
+   "url": "https://scholarships.umd.edu/about/faqs",
+   "result": "read, nothing about Goldwater"
+  },
+  {
+   "url": "https://goldwaterscholarship.gov/faqs/",
+   "result": "blocked: HTTP 404"
+  }
+ ],
+ "notes": [
+  "UMD campus deadline: the UMD page says 'UMCP Campus Deadline: TBA'. No dated 2026 or 2027 UMD campus deadline is on any official page found. Other UMD NSO pages (home, about, FAQs) carry no deadline either.",
+  "National deadline has no year on any official page: 'Last Friday in January · 5:00 p.m. Central Time' (home page) and 'Last Friday in January, 5:00 p.m. Central Time' (nomination page). The last Friday of January 2027 is January 29, 2027, but that is arithmetic, not a quote.",
+  "Application opens 'First Tuesday in September'; scholars announced 'Last Friday in March'; payment request 'no later than August 1'; payments 'August 15 and September 30'. All without a year.",
+  "Foundation says campus deadlines run 'September – January', set by each Campus Representative, and that letter writers need four to five weeks, so a campus deadline is probably well before the national one. Call UMD NSO (301-314-1289) to confirm.",
+  "The UMD page requires a 3.0 GPA; the national page also says 3.00 minimum. No conflict.",
+  "Students defined as sophomore or junior by semesters remaining 'beginning September 2027', so this page describes the 2027 competition, which is the one whose nominations are due January 2027."
+ ],
+ "leads": [
+  {
+   "name": "Barry Goldwater Summer Research Internship Program (freshmen and sophomores, $10,500, 10 weeks, summer 2027)",
+   "url": "https://goldwaterscholarship.gov/goldwater-summer-research-internship-program-2027/",
+   "why": "Press release dated August 21, 2026 says applications were due November 2, 2026, so this round is closed. The release says it is for college freshmen and sophomores and pays $10,500. Application site named: goldwaterinternship.gov."
+  }
+ ]
+}

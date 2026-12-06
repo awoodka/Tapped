@@ -1,0 +1,180 @@
+{
+  "facts": [
+    {
+      "field": "wont_pay_for",
+      "statement": "It does not pay for pitch decks, a nicer logo, conference travel or market research, besides salaries and runway.",
+      "quote": {
+        "text": "Not salaries, runway, pitch decks, a nicer logo, conference travel, or \"market research.\" Parts, not payroll.",
+        "url": "https://sologrants.com/guide/solo-grant"
+      },
+      "hidden_in": "fund_page",
+      "source_dated": "Last updated: January 28, 2025"
+    },
+    {
+      "field": "pays_for",
+      "statement": "It funds hardware, software, research, creative work and community building, and a budgeted line counts if it moves the build.",
+      "quote": {
+        "text": "We fund hardware, software, research, creative work, and community building.",
+        "url": "https://sologrants.com/"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "who_can_apply",
+      "statement": "Anyone of any age or nationality can apply, aimed at people who cannot easily fund the build themselves.",
+      "quote": {
+        "text": "It’s open to anyone, any age, anywhere in the world, and it’s especially for people who can’t easily cover the cost of the build themselves.",
+        "url": "https://sologrants.com/"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "who_can_apply",
+      "statement": "The page says eligible people are blocked from self-funding the build and explains why it asks about finances.",
+      "quote": {
+        "text": "To make sure we fund builders who've pushed as far as they can before money became the wall.",
+        "url": "https://sologrants.com/guide/solo-grant"
+      },
+      "hidden_in": "fund_page",
+      "source_dated": "Last updated: January 28, 2025"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "The form takes about five minutes with no deck or warm intro, then a 15-minute interview.",
+      "quote": {
+        "text": "Submit the form — about five minutes, no deck, no warm intro.",
+        "url": "https://sologrants.com/guide/solo-grant"
+      },
+      "hidden_in": "fund_page",
+      "source_dated": "Last updated: January 28, 2025"
+    },
+    {
+      "field": "selection",
+      "statement": "Lean, researched, itemized budgets are favored, and reviewers may raise the amount if the project needs it.",
+      "quote": {
+        "text": "Reviewers favor lean, well-researched budgets. Conservative estimates read well: reviewers will often increase funding to cover unforeseen challenges, so you don’t lose by asking for exactly what you need.",
+        "url": "https://sologrants.com/guide/writing"
+      },
+      "hidden_in": "other_page"
+    },
+    {
+      "field": "selection",
+      "statement": "Reaching the interview is a good sign.",
+      "quote": {
+        "text": "If you’ve reached the interview, reviewers already lean toward funding you.",
+        "url": "https://sologrants.com/guide/writing"
+      },
+      "hidden_in": "other_page"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "Applying again is allowed, but new applicants get priority.",
+      "quote": {
+        "text": "New applicants get priority, but repeat applications are welcome.",
+        "url": "https://sologrants.com/"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "obligations",
+      "statement": "The only expectation is that the money goes into the build.",
+      "quote": {
+        "text": "We only expect the money to go into the build.",
+        "url": "https://sologrants.com/guide/solo-grant"
+      },
+      "hidden_in": "fund_page",
+      "source_dated": "Last updated: January 28, 2025"
+    },
+    {
+      "field": "obligations",
+      "statement": "Funded builders get community perks like hosting credits.",
+      "quote": {
+        "text": "You get some perks, like hosting credits, and an invite to a space where builders swap feedback, spare parts, and introductions, and celebrate each other’s wins.",
+        "url": "https://sologrants.com/"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "contact",
+      "statement": "Email kai@solofounders.com with inquiries.",
+      "quote": {
+        "text": "Inquiries: kai@solofounders.com",
+        "url": "https://sologrants.com/guide/solo-grant"
+      },
+      "hidden_in": "fund_page",
+      "source_dated": "Last updated: January 28, 2025"
+    }
+  ],
+  "silent": [
+    {
+      "field": "dates",
+      "checked": [
+        "https://sologrants.com/guide/solo-grant",
+        "https://sologrants.com/",
+        "https://sologrants.com/guide/writing",
+        "https://sologrants.com/guide/santiago",
+        "https://sologrants.com/faq"
+      ]
+    },
+    {
+      "field": "tax",
+      "checked": [
+        "https://sologrants.com/guide/solo-grant",
+        "https://sologrants.com/",
+        "https://sologrants.com/guide/writing",
+        "https://sologrants.com/guide/santiago",
+        "https://sologrants.com/faq"
+      ]
+    },
+    {
+      "field": "typical_award",
+      "checked": [
+        "https://sologrants.com/guide/solo-grant",
+        "https://sologrants.com/",
+        "https://sologrants.com/guide/writing",
+        "https://sologrants.com/guide/santiago",
+        "https://sologrants.com/faq"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://sologrants.com/guide/solo-grant",
+      "result": "used"
+    },
+    {
+      "url": "https://sologrants.com/",
+      "result": "used (FAQ on the home page)"
+    },
+    {
+      "url": "https://sologrants.com/guide/writing",
+      "result": "used"
+    },
+    {
+      "url": "https://sologrants.com/guide/santiago",
+      "result": "read, nothing about terms"
+    },
+    {
+      "url": "https://airtable.com/appHaOk5VRk50CpcF/pag93ybs2R8OfxZXD/form",
+      "result": "blocked: Airtable form, text empty"
+    }
+  ],
+  "notes": [
+    "The guide page is dated January 28, 2025 and the home page is newer; money 'wired the same week we say yes' (guide) vs 'about ten days' total in both.",
+    "A recipient review on the guide page says the application took 'an hour or two' versus the page's 'about five minutes'.",
+    "Tax treatment is not stated."
+  ],
+  "leads": [
+    {
+      "name": "Solo Founders Program",
+      "url": "https://solofounders.com/program",
+      "why": "three-month in-person SF accelerator with a $100K investment and ten founders, for builders past the project stage"
+    },
+    {
+      "name": "SF Travel Grants",
+      "url": "https://sftravelgrants.com",
+      "why": "covers a flight to San Francisco and seven nights, per the Solo Grants banner"
+    }
+  ],
+  "fund_id": "solo_grants"
+}

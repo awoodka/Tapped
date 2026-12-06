@@ -1,0 +1,437 @@
+{
+ "fund_id": "pitch_dingman",
+ "facts": [
+  {
+   "field": "amount",
+   "statement": "There is no entry fee.",
+   "quote": {
+    "text": "Entry Fees: Pitch Dingman Competition does not have an entry fee.",
+    "url": "https://drive.usercontent.google.com/download?id=1Y2DMvHv9aAfPwVinR_-3GPNNl6_pM-sG&export=download"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "Rules Overview PDC 2026-27"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "Ventures that have raised over $400,000 in investments or grants, or earned over $100,000 in revenue in the previous calendar year, are not eligible.",
+   "quote": {
+    "text": "ventures that have already raised over $400,000 in investments or grants, or have earned over $100,000 in revenue during the previous calendar year are not eligible to compete",
+    "url": "https://drive.usercontent.google.com/download?id=1Y2DMvHv9aAfPwVinR_-3GPNNl6_pM-sG&export=download"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "Rules Overview PDC 2026-27"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "The venture must have a revenue-generating model; nonprofits must earn at least half of revenue from sales.",
+   "quote": {
+    "text": "Ventures can be in any industry, and must have a revenue-generating model. Both for-profits and nonprofits are allowed to apply, as long as 50% or more of the venture’s revenue is gained from earned revenue.",
+    "url": "https://drive.usercontent.google.com/download?id=1Y2DMvHv9aAfPwVinR_-3GPNNl6_pM-sG&export=download"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "Rules Overview PDC 2026-27"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "Students on a gap year or gap semester cannot compete in the student tracks.",
+   "quote": {
+    "text": "No – for the student tracks, only active students during the current academic year and semester of the competition track are eligible to submit an application.",
+    "url": "https://drive.usercontent.google.com/download?id=1Y2DMvHv9aAfPwVinR_-3GPNNl6_pM-sG&export=download"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "Rules Overview PDC 2026-27"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "Students who graduated last spring or summer cannot compete.",
+   "quote": {
+    "text": "Sadly, no. Spring and summer are part of last year’s academic and fiscal year, not the current year. You must be a current student in good standing to compete.",
+    "url": "https://drive.usercontent.google.com/download?id=1Y2DMvHv9aAfPwVinR_-3GPNNl6_pM-sG&export=download"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "Rules Overview PDC 2026-27"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "You may have to show proof of enrollment, such as transcripts.",
+   "quote": {
+    "text": "You may be required to provide proof of enrollment, such as transcripts.",
+    "url": "https://drive.usercontent.google.com/download?id=1Y2DMvHv9aAfPwVinR_-3GPNNl6_pM-sG&export=download"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "Rules Overview PDC 2026-27"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "You can submit only one application per semester, though you can be on several teams if each has a different team leader.",
+   "quote": {
+    "text": "You can only submit one application per semester.",
+    "url": "https://drive.usercontent.google.com/download?id=1Y2DMvHv9aAfPwVinR_-3GPNNl6_pM-sG&export=download"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "Rules Overview PDC 2026-27"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "Buy-outs, expansions of existing companies, real estate syndications, tax shelters, franchises and spin-outs from corporations are generally excluded.",
+   "quote": {
+    "text": "Generally excluded are the following: buy-outs, expansions of existing companies, real estate syndications, tax shelters, franchises, license agreements to expand current distribution, and spin-outs from existing corporations.",
+    "url": "https://drive.usercontent.google.com/download?id=1Y2DMvHv9aAfPwVinR_-3GPNNl6_pM-sG&export=download"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "Rules Overview PDC 2026-27"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "Non-students can be on the team, but only UMD students may pitch, and only 2 student leaders per team can pitch on stage.",
+   "quote": {
+    "text": "However, only UMD students may compete (present the plan on-stage and answer questions from the competition judges).",
+    "url": "https://drive.usercontent.google.com/download?id=1Y2DMvHv9aAfPwVinR_-3GPNNl6_pM-sG&export=download"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "Rules Overview PDC 2026-27"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "Student founders are expected to own at least 50% of the equity, but this can be waived case by case and is waived for nonprofits.",
+   "quote": {
+    "text": "Members of the student team are expected to also own equity in the new venture, at least 50% of the equity.",
+    "url": "https://drive.usercontent.google.com/download?id=1Y2DMvHv9aAfPwVinR_-3GPNNl6_pM-sG&export=download"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "Rules Overview PDC 2026-27"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "The Center can include or exclude any team for any reason.",
+   "quote": {
+    "text": "reserves the right to include or exclude any teams at its sole discretion for any reason.",
+    "url": "https://drive.usercontent.google.com/download?id=1Y2DMvHv9aAfPwVinR_-3GPNNl6_pM-sG&export=download"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "Rules Overview PDC 2026-27"
+  },
+  {
+   "field": "obligations",
+   "statement": "Pitching team members must arrive on time at Idea Track Finals, Semifinals and Finals and attend all coaching sessions.",
+   "quote": {
+    "text": "To be considered for any award, all pitching (presenting) team members must arrive at Idea Track Finals, or Pitch Dingman Competition Semifinals and at Pitch Dingman Competition Finals at the scheduled arrival time. You must also attend all coaching sessions as specified in the timeline.",
+    "url": "https://drive.usercontent.google.com/download?id=1Y2DMvHv9aAfPwVinR_-3GPNNl6_pM-sG&export=download"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "Rules Overview PDC 2026-27"
+  },
+  {
+   "field": "obligations",
+   "statement": "Presentations are public and can be broadcast, and nobody there signs a nondisclosure agreement.",
+   "quote": {
+    "text": "All sessions of the competition, including but not limited to oral presentations and question/answer sessions, are open to the public at large.",
+    "url": "https://drive.usercontent.google.com/download?id=1Y2DMvHv9aAfPwVinR_-3GPNNl6_pM-sG&export=download"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "Rules Overview PDC 2026-27"
+  },
+  {
+   "field": "obligations",
+   "statement": "The Center may use your submitted materials, photos and video to promote the event.",
+   "quote": {
+    "text": "The Dingman-Lamone Center for Entrepreneurship reserves the right to use any photos or videos of competitors, participants and attendees in publicizing and promoting the event.",
+    "url": "https://drive.usercontent.google.com/download?id=1Y2DMvHv9aAfPwVinR_-3GPNNl6_pM-sG&export=download"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "Rules Overview PDC 2026-27"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "You pick a preferred track, but the Center decides which track your venture competes in.",
+   "quote": {
+    "text": "You may indicate which track you prefer in the application. Based on your interest and your application responses, the Dingman-Lamone Center will make the final decision for which track your venture will compete in.",
+    "url": "https://drive.usercontent.google.com/download?id=1Y2DMvHv9aAfPwVinR_-3GPNNl6_pM-sG&export=download"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "Rules Overview PDC 2026-27"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "Pitch decks should be 5 to 10 slides; some tracks ask for a short video.",
+   "quote": {
+    "text": "Your pitch deck should be short (no more than 5-10 slides) and to the point.",
+    "url": "https://drive.usercontent.google.com/download?id=1Y2DMvHv9aAfPwVinR_-3GPNNl6_pM-sG&export=download"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "Rules Overview PDC 2026-27"
+  },
+  {
+   "field": "selection",
+   "statement": "Judges act like early-stage investors and pick the team they would most likely fund.",
+   "quote": {
+    "text": "Ultimately, the winning team should be the team in which the judges would most likely invest their money.",
+    "url": "https://drive.usercontent.google.com/download?id=1Y2DMvHv9aAfPwVinR_-3GPNNl6_pM-sG&export=download"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "Rules Overview PDC 2026-27"
+  },
+  {
+   "field": "selection",
+   "statement": "Advanced-track judges score each criterion 0 to 5, and market validation (interviews, testing, revenue, customers, users, grants) is one of them.",
+   "quote": {
+    "text": "Venture has an MVP, prototype, or operational business, and clear evidence of market validation (customer interviews, testing, revenue, customers, users, grants, etc).",
+    "url": "https://drive.usercontent.google.com/download?id=1Y2DMvHv9aAfPwVinR_-3GPNNl6_pM-sG&export=download"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "Rules Overview PDC 2026-27"
+  },
+  {
+   "field": "selection",
+   "statement": "Idea Track judges score how the prize money will move you forward and whether you show commitment to launch.",
+   "quote": {
+    "text": "Founder demonstrates commitment or passion to launch this venture, and how the prize money will help move them forward.",
+    "url": "https://drive.usercontent.google.com/download?id=1Y2DMvHv9aAfPwVinR_-3GPNNl6_pM-sG&export=download"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "Rules Overview PDC 2026-27"
+  },
+  {
+   "field": "selection",
+   "statement": "Judges are alumni founders, local investors, venture mentors and invited panel judges.",
+   "quote": {
+    "text": "Judges will consist of Alumni Founders, local Investors, Venture Mentors, and Panel Judges invited for the competition.",
+    "url": "https://drive.usercontent.google.com/download?id=1Y2DMvHv9aAfPwVinR_-3GPNNl6_pM-sG&export=download"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "Rules Overview PDC 2026-27"
+  },
+  {
+   "field": "how_money_arrives",
+   "statement": "The Center contacts winners within 2 weeks; the university processes awards in the next couple of months.",
+   "quote": {
+    "text": "awards will be processed and sent by the University of Maryland within the next couple months.",
+    "url": "https://drive.usercontent.google.com/download?id=1Y2DMvHv9aAfPwVinR_-3GPNNl6_pM-sG&export=download"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "Rules Overview PDC 2026-27"
+  },
+  {
+   "field": "how_money_arrives",
+   "statement": "After handing off paperwork, the Center cannot speed up payment; the winner must follow up with the university.",
+   "quote": {
+    "text": "the Dingman-Lamone Center has no control over the remaining process or timeline.",
+    "url": "https://drive.usercontent.google.com/download?id=1Y2DMvHv9aAfPwVinR_-3GPNNl6_pM-sG&export=download"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "Rules Overview PDC 2026-27"
+  },
+  {
+   "field": "how_money_arrives",
+   "statement": "Unclaimed award money is lost at the end of the university fiscal year (July) and does not roll over.",
+   "quote": {
+    "text": "the Dingman-Lamone Center is bound by the University’s fiscal year, which ends in July. Funds that awardees do not follow up on, or that are not processed by the end of the fiscal year, do not roll over to the next year and are forfeit.",
+    "url": "https://drive.usercontent.google.com/download?id=1Y2DMvHv9aAfPwVinR_-3GPNNl6_pM-sG&export=download"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "Rules Overview PDC 2026-27"
+  },
+  {
+   "field": "obligations",
+   "statement": "You keep your placing even if the cash is forfeited.",
+   "quote": {
+    "text": "The status of the awardee (first place, second place, etc) will still be honored.",
+    "url": "https://drive.usercontent.google.com/download?id=1Y2DMvHv9aAfPwVinR_-3GPNNl6_pM-sG&export=download"
+   },
+   "hidden_in": "pdf",
+   "source_dated": "Rules Overview PDC 2026-27"
+  },
+  {
+   "field": "selection",
+   "statement": "Pitch decks are read by the judges before the live rounds; Idea Track may also need a short video.",
+   "quote": {
+    "text": "All tracks' applications consist of a series of questions about you and your business as well as a pitch deck. The Idea Track may also be asked to create a short video.",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "Idea Track: no minimum requirements, pre-revenue and pre-MVP is fine.",
+   "quote": {
+    "text": "There are no minimum requirements for entry; ideas or ventures can be pre-revenue and pre-MVP and barely more than something-you've-been-thinking-about.",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "Go to the spring tracks instead if you made over $1,500 in revenue or raised over $1,500, ran more than 1 B2B pilot, or have more than 30 software users.",
+   "quote": {
+    "text": "You should apply for the spring tracks instead if any of these statements describe your venture: made more than $1500 in earned lifetime revenue; or, has made more than $1500 in investments, grants, and/or donations; or has more than 1 active pilot test (B2B); or is software/tech that has more than 30 users or testers.",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "Main Street Track is for small businesses with at least $1,000 in revenue and initial customers.",
+   "quote": {
+    "text": "This track is for small businesses with revenue (minimum $ 1,000) and initial customers who are not necessarily focused on scale.",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "The Quattrone Tech Track has no minimum revenue requirement.",
+   "quote": {
+    "text": "There is no minimum revenue requirement.",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "amount",
+   "statement": "Fall Idea Track prizes: Best in Show $5,000; six $3,000 category awards; Audience Choice $1,000.",
+   "quote": {
+    "text": "Best in Show: $5,000 Best in Customer Discovery: $3,000 Best in Problem-Solution Fit: $3,000 Best in Go-To-Market Strategy: $3,000 Best in Innovative Solution: $3,000 Best in Sustainability: $3,000 Best in Social Impact: $3,000 Terp Town Audience Choice: $1,000",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "amount",
+   "statement": "Main Street Track prizes: $15,000, $8,000, $5,000, Audience Choice $1,000, semifinalist $500.",
+   "quote": {
+    "text": "Grand Prize: $15,000 2nd Place: $8,000 3rd Place: $5,000 Audience Choice: $1000 Semifinalist Prize: $500",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "amount",
+   "statement": "Fall 2026 Idea Track: the Top 20 ideas that do not win a category prize also got $500 each.",
+   "quote": {
+    "text": "Top 20 Venture Ideas also include ($500 each):",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition"
+   },
+   "hidden_in": "fund_page",
+   "notes": "past result, fall 2026"
+  },
+  {
+   "field": "selection",
+   "statement": "86% of winners and 78% of finalists since 2016 are still operating.",
+   "quote": {
+    "text": "of Pitch Dingman Competition winners and 78% of finalists are still currently operating their businesses, since 2016.",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition"
+   },
+   "hidden_in": "fund_page",
+   "notes": "odds not stated; stat context only"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "A VIP application window opens before the general one on January 5, 2027.",
+   "quote": {
+    "text": "Spring 2027: All Advanced Tracks Quattrone Tech, Main Street Tracks VIP Applications open: January 5",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition"
+   },
+   "date": "2027-01-05",
+   "date_kind": "window_opens",
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "dates",
+   "statement": "Round 1 results are announced March 2, 2027.",
+   "quote": {
+    "text": "Spring 2027: All Advanced Tracks Quattrone Tech, Main Street Tracks VIP Applications open: January 5 All Applications open: January 27 Application deadline: February 12 at 11:59 p.m. Round 1 Announced: March 2",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition"
+   },
+   "date": "2027-03-02",
+   "date_kind": "decision",
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "dates",
+   "statement": "Round 2 semifinal pitches are April 2, 2027.",
+   "quote": {
+    "text": "Spring 2027: All Advanced Tracks Quattrone Tech, Main Street Tracks VIP Applications open: January 5 All Applications open: January 27 Application deadline: February 12 at 11:59 p.m. Round 1 Announced: March 2 Next Round Bootcamp: March 8-11, 25-29 Round 2 Semifinals Pitch: April 2",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition"
+   },
+   "date": "2027-04-02",
+   "date_kind": "program_start",
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "dates",
+   "statement": "Finals and the awards ceremony are April 22, 2027.",
+   "quote": {
+    "text": "Spring 2027: All Advanced Tracks Quattrone Tech, Main Street Tracks VIP Applications open: January 5 All Applications open: January 27 Application deadline: February 12 at 11:59 p.m. Round 1 Announced: March 2 Next Round Bootcamp: March 8-11, 25-29 Round 2 Semifinals Pitch: April 2 Finals Prep Bootcamp & Pitch Practice: April 7-15 Finals Competition Day – Terp Town, All Tracks Finals & Awards Ceremony: April 22",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition"
+   },
+   "date": "2027-04-22",
+   "date_kind": "program_end",
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "dates",
+   "statement": "Fall 2026 Idea Track applications closed October 18, 2026 (past window); the Idea Showcase was November 18.",
+   "quote": {
+    "text": "Fall 2026: Idea Track Applications open: October 2 at 10 a.m. Info Session: October 7, 1-2 p.m. at the Center Application deadline: October 18 at 11:59 p.m.",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition"
+   },
+   "date": "2026-10-18",
+   "date_kind": "deadline",
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "dates",
+   "statement": "Fall 2026 Idea Track applications opened October 2, 2026 (past window).",
+   "quote": {
+    "text": "Fall 2026: Idea Track Applications open: October 2 at 10 a.m.",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition"
+   },
+   "date": "2026-10-02",
+   "date_kind": "window_opens",
+   "hidden_in": "fund_page"
+  }
+ ],
+ "silent": [
+  {
+   "field": "contact",
+   "checked": [
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition",
+    "https://drive.usercontent.google.com/download?id=1Y2DMvHv9aAfPwVinR_-3GPNNl6_pM-sG&export=download"
+   ]
+  },
+  {
+   "field": "tax",
+   "checked": [
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition",
+    "https://drive.usercontent.google.com/download?id=1Y2DMvHv9aAfPwVinR_-3GPNNl6_pM-sG&export=download"
+   ]
+  },
+  {
+   "field": "lead_time",
+   "checked": [
+    "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition",
+    "https://drive.usercontent.google.com/download?id=1Y2DMvHv9aAfPwVinR_-3GPNNl6_pM-sG&export=download"
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition",
+   "result": "used"
+  },
+  {
+   "url": "https://drive.google.com/file/d/1Y2DMvHv9aAfPwVinR_-3GPNNl6_pM-sG/view?usp=sharing",
+   "result": "used (Rules Overview PDC 2026-27)"
+  },
+  {
+   "url": "http://go.umd.edu/pitchcomponents",
+   "result": "not read (pitch deck template link)"
+  }
+ ],
+ "notes": [
+  "Rules PDF says the venture must have a revenue-generating model and the eligibility window is \"August 2025 through May 2026\", which is last year's wording left in the 2026-27 rules.",
+  "The rules PDF gives no prize amounts; amounts are on the page only.",
+  "The PDF also has a judging rubric for Alumni tracks (not covered here).",
+  "The \"VIP\" application window is not explained on the page."
+ ]
+}

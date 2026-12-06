@@ -1,0 +1,290 @@
+{
+  "fund_id": "bsos_summer_research_initiative",
+  "facts": [
+    {
+      "field": "who_can_apply",
+      "statement": "You must be a US citizen or permanent resident.",
+      "quote": {
+        "text": "Be a citizen or permanent residents of the United States;",
+        "url": "https://bsos.umd.edu/sites/bsos.umd.edu/files/2027%20SRI%20Overview%20and%20Application%20Instructions.docx.pdf"
+      },
+      "hidden_in": "pdf"
+    },
+    {
+      "field": "who_can_apply",
+      "statement": "You must be enrolled full-time at an accredited four-year school, and junior or senior status by fall 2027 is preferred.",
+      "quote": {
+        "text": "Be enrolled full-time at an accredited four-year higher education institution, with preference given to those will have obtained junior or senior status by the fall 2027;",
+        "url": "https://bsos.umd.edu/sites/bsos.umd.edu/files/2027%20SRI%20Overview%20and%20Application%20Instructions.docx.pdf"
+      },
+      "hidden_in": "pdf"
+    },
+    {
+      "field": "who_can_apply",
+      "statement": "You need a cumulative GPA of 3.0 or better.",
+      "quote": {
+        "text": "Possess an excellent academic record, including a 3.0 or better cumulative GPA.",
+        "url": "https://bsos.umd.edu/sites/bsos.umd.edu/files/2027%20SRI%20Overview%20and%20Application%20Instructions.docx.pdf"
+      },
+      "hidden_in": "pdf"
+    },
+    {
+      "field": "who_can_apply",
+      "statement": "You need to have taken a basic statistics or research methods course.",
+      "quote": {
+        "text": "Will have taken a basic statistics or research methodology course; and",
+        "url": "https://bsos.umd.edu/sites/bsos.umd.edu/files/2027%20SRI%20Overview%20and%20Application%20Instructions.docx.pdf"
+      },
+      "hidden_in": "pdf"
+    },
+    {
+      "field": "who_can_apply",
+      "statement": "Students planning a PhD are preferred over those planning only a master's degree.",
+      "quote": {
+        "text": "Demonstrate an interest in pursuing graduate study in one of the behavioral or social science fields, with preference given to those interested in doctoral training;",
+        "url": "https://bsos.umd.edu/sites/bsos.umd.edu/files/2027%20SRI%20Overview%20and%20Application%20Instructions.docx.pdf"
+      },
+      "hidden_in": "pdf"
+    },
+    {
+      "field": "who_can_apply",
+      "statement": "Applicants to Hearing and Speech Sciences who plan a PhD get top priority over clinical MA or AuD plans.",
+      "quote": {
+        "text": "For applicants interested in placements in the Department of Hearing and Speech Sciences, the highest priority will be given to those who intend to pursue a PhD rather than the clinical MA or AuD.",
+        "url": "https://bsos.umd.edu/sites/bsos.umd.edu/files/2027%20SRI%20Overview%20and%20Application%20Instructions.docx.pdf"
+      },
+      "hidden_in": "pdf"
+    },
+    {
+      "field": "dates",
+      "statement": "Letters of recommendation can be submitted as late as March 1, 2027, though February 10 is encouraged.",
+      "quote": {
+        "text": "March 1, 2027: Deadline for letters of recommendation submitted through the BTAA SROP application portal.",
+        "url": "https://bsos.umd.edu/sites/bsos.umd.edu/files/2027%20SRI%20Overview%20and%20Application%20Instructions.docx.pdf"
+      },
+      "hidden_in": "pdf",
+      "date": "2027-03-01",
+      "date_kind": "deadline"
+    },
+    {
+      "field": "dates",
+      "statement": "The BTAA SROP application and transcript are due February 10, 2027.",
+      "quote": {
+        "text": "February 10, 2027: The Big Ten Academic Alliance (BTAA) Summer Research Opportunities Program (SROP) application and transcript.",
+        "url": "https://bsos.umd.edu/sites/bsos.umd.edu/files/2027%20SRI%20Overview%20and%20Application%20Instructions.docx.pdf"
+      },
+      "hidden_in": "pdf",
+      "date": "2027-02-10",
+      "date_kind": "deadline"
+    },
+    {
+      "field": "dates",
+      "statement": "The program runs Tuesday, June 1 to Friday, July 23, 2027.",
+      "quote": {
+        "text": "The Summer 2027 program dates are Tuesday, June 1, 2027 - Friday, July 23, 2027 at the University of Maryland, College Park.",
+        "url": "https://bsos.umd.edu/sites/bsos.umd.edu/files/2027%20SRI%20Overview%20and%20Application%20Instructions.docx.pdf"
+      },
+      "hidden_in": "pdf",
+      "date": "2027-06-01",
+      "date_kind": "program_start"
+    },
+    {
+      "field": "dates",
+      "statement": "The program ends Friday, July 23, 2027.",
+      "quote": {
+        "text": "The Summer 2027 program dates are Tuesday, June 1, 2027 - Friday, July 23, 2027 at the University of Maryland, College Park.",
+        "url": "https://bsos.umd.edu/sites/bsos.umd.edu/files/2027%20SRI%20Overview%20and%20Application%20Instructions.docx.pdf"
+      },
+      "hidden_in": "pdf",
+      "date": "2027-07-23",
+      "date_kind": "program_end"
+    },
+    {
+      "field": "obligations",
+      "statement": "The program is full-time, 40 hours a week for eight weeks.",
+      "quote": {
+        "text": "The Summer Research Initiative (SRI) is a full-time commitment requiring 40 hours of participation per week over the eight-week period.",
+        "url": "https://bsos.umd.edu/sites/bsos.umd.edu/files/2027%20SRI%20Overview%20and%20Application%20Instructions.docx.pdf"
+      },
+      "hidden_in": "pdf"
+    },
+    {
+      "field": "obligations",
+      "statement": "You must live in the university housing the program provides and join all activities.",
+      "quote": {
+        "text": "Participants are required to reside in the university housing provided by the program and to participate in all SRI activities throughout the summer including research projects, assignments and scheduled meetings with research and program mentors.",
+        "url": "https://bsos.umd.edu/sites/bsos.umd.edu/files/2027%20SRI%20Overview%20and%20Application%20Instructions.docx.pdf"
+      },
+      "hidden_in": "pdf"
+    },
+    {
+      "field": "obligations",
+      "statement": "You should not take summer classes or hold a job that interferes with the program.",
+      "quote": {
+        "text": "To ensure a meaningful and immersive experience, students should not register for summer classes, hold employment that interferes with their participation.",
+        "url": "https://bsos.umd.edu/sites/bsos.umd.edu/files/2027%20SRI%20Overview%20and%20Application%20Instructions.docx.pdf"
+      },
+      "hidden_in": "pdf"
+    },
+    {
+      "field": "pays_for",
+      "statement": "Besides the stipend, SRI covers housing, program expenses, round trip travel and weekday group dinners.",
+      "quote": {
+        "text": "The SRI will also cover housing, expenses related program activities, round trip travel to and from College Park. Students will reside in on-campus group housing provided by the program and will receive group dinners Monday through Friday at the SRI lodging location.",
+        "url": "https://bsos.umd.edu/sites/bsos.umd.edu/files/2027%20SRI%20Overview%20and%20Application%20Instructions.docx.pdf"
+      },
+      "hidden_in": "pdf"
+    },
+    {
+      "field": "tax",
+      "statement": "The $4,000 stipend is stated \"before taxes\", so expect taxes to apply.",
+      "quote": {
+        "text": "Students in the Summer Research Initiative (SRI) will receive a $4,000 stipend (before taxes) to support their participation in the program.",
+        "url": "https://bsos.umd.edu/sites/bsos.umd.edu/files/2027%20SRI%20Overview%20and%20Application%20Instructions.docx.pdf"
+      },
+      "hidden_in": "pdf"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "You apply twice: first the BTAA SROP application, then the BSOS supplemental application, and you must select University of Maryland in the BTAA portal.",
+      "quote": {
+        "text": "To apply to the University of Maryland’s(UMD) Behavioral and Social Sciences (BSOS) Summer Research Initiative (SRI) in the BTAA SROP application portal, students must select the University of Maryland (UMD) for us to access your BTAA SROP application.",
+        "url": "https://bsos.umd.edu/sites/bsos.umd.edu/files/2027%20SRI%20Overview%20and%20Application%20Instructions.docx.pdf"
+      },
+      "hidden_in": "pdf"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "Rank up to three departments and up to three faculty mentors in the supplemental application; placement is not guaranteed.",
+      "quote": {
+        "text": "Although the SRI team will do our best to match students with their preferences, specific faculty or departmental placements are not guaranteed.",
+        "url": "https://bsos.umd.edu/sites/bsos.umd.edu/files/2027%20SRI%20Overview%20and%20Application%20Instructions.docx.pdf"
+      },
+      "hidden_in": "pdf"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "Pick faculty with the title of Professor, since lecturers and postdocs may lack capacity to mentor.",
+      "quote": {
+        "text": "Faculty members who are lecturers, postdoctoral associates, research associates, may be less likely to have the capacity to mentor students in summer research projects.",
+        "url": "https://bsos.umd.edu/sites/bsos.umd.edu/files/2027%20SRI%20Overview%20and%20Application%20Instructions.docx.pdf"
+      },
+      "hidden_in": "pdf"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "An application is complete only when both applications, the personal statements and two letters of recommendation are in.",
+      "quote": {
+        "text": "CAUTION: Your application will be considered complete only after you have submitted both the Big Ten Academic Alliance (BTAA) Summer Research Opportunities Program (SROP) application and the BSOS Summer Research Initiative (SRI) supplemental application, along with all required personal statements and two letters of recommendation and personal statements.",
+        "url": "https://bsos.umd.edu/sites/bsos.umd.edu/files/2027%20SRI%20Overview%20and%20Application%20Instructions.docx.pdf"
+      },
+      "hidden_in": "pdf"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "The supplemental personal statement is at most 1,200 words or two single-spaced pages.",
+      "quote": {
+        "text": "Please limit your supplemental BSOS SRI personal statement to a maximum of 1,200 words (no more than two single-spaced, letter-sized pages, with 1” margins and 12-point font, either Times New Roman or Arial).",
+        "url": "https://bsos.umd.edu/sites/bsos.umd.edu/files/2027%20SRI%20Supplemental%20Application%20Personal%20Statement%20Instructions.docx_0.pdf"
+      },
+      "hidden_in": "pdf"
+    },
+    {
+      "field": "selection",
+      "statement": "Students who tie their interests to specific BSOS faculty research stand out in review.",
+      "quote": {
+        "text": "Important tip - Students who explain how their specific areas of interest relate to the research of specific BSOS faculty tend to stand out more during our review of applications.",
+        "url": "https://bsos.umd.edu/sites/bsos.umd.edu/files/2027%20SRI%20Supplemental%20Application%20Personal%20Statement%20Instructions.docx_0.pdf"
+      },
+      "hidden_in": "pdf"
+    },
+    {
+      "field": "selection",
+      "statement": "Complete applications get priority consideration.",
+      "quote": {
+        "text": "Priority consideration is always given to complete applications.",
+        "url": "https://bsos.umd.edu/sites/bsos.umd.edu/files/2027%20SRI%20Overview%20and%20Application%20Instructions.docx.pdf"
+      },
+      "hidden_in": "pdf"
+    },
+    {
+      "field": "selection",
+      "statement": "The Be the Solution essay on serving diverse or underserved communities is strongly encouraged.",
+      "quote": {
+        "text": "Be the Solution Statement (Strongly Encouraged)",
+        "url": "https://bsos.umd.edu/sites/bsos.umd.edu/files/2027%20SRI%20Supplemental%20Application%20Personal%20Statement%20Instructions.docx_0.pdf"
+      },
+      "hidden_in": "pdf"
+    },
+    {
+      "field": "contact",
+      "statement": "Contact SRI Program Manager Brittney Robinson at brobins7@umd.edu.",
+      "quote": {
+        "text": "For questions about the BSOS SRI Supplemental Application, please contact the SRI Program Manager, Brittney Robinson, at brobins7@umd.edu.",
+        "url": "https://bsos.umd.edu/sites/bsos.umd.edu/files/2027%20SRI%20Overview%20and%20Application%20Instructions.docx.pdf"
+      },
+      "hidden_in": "pdf"
+    }
+  ],
+  "silent": [
+    {
+      "field": "how_money_arrives",
+      "checked": [
+        "https://bsos.umd.edu/sites/bsos.umd.edu/files/2027%20SRI%20Overview%20and%20Application%20Instructions.docx.pdf",
+        "https://bsos.umd.edu/sites/bsos.umd.edu/files/2027%20SRI%20Supplemental%20Application%20Personal%20Statement%20Instructions.docx_0.pdf",
+        "https://bsos.umd.edu/diversity/summer-research-initiative",
+        "https://bsos.umd.edu/sri-application/"
+      ]
+    },
+    {
+      "field": "typical_award",
+      "checked": [
+        "https://bsos.umd.edu/sites/bsos.umd.edu/files/2027%20SRI%20Overview%20and%20Application%20Instructions.docx.pdf",
+        "https://bsos.umd.edu/sites/bsos.umd.edu/files/2027%20SRI%20Supplemental%20Application%20Personal%20Statement%20Instructions.docx_0.pdf",
+        "https://bsos.umd.edu/diversity/summer-research-initiative"
+      ]
+    },
+    {
+      "field": "lead_time",
+      "checked": [
+        "https://bsos.umd.edu/sites/bsos.umd.edu/files/2027%20SRI%20Overview%20and%20Application%20Instructions.docx.pdf",
+        "https://bsos.umd.edu/sites/bsos.umd.edu/files/2027%20SRI%20Supplemental%20Application%20Personal%20Statement%20Instructions.docx_0.pdf",
+        "https://bsos.umd.edu/diversity/summer-research-initiative"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bsos.umd.edu/sites/bsos.umd.edu/files/2027%20SRI%20Overview%20and%20Application%20Instructions.docx.pdf",
+      "result": "used"
+    },
+    {
+      "url": "https://bsos.umd.edu/sites/bsos.umd.edu/files/2027%20SRI%20Supplemental%20Application%20Personal%20Statement%20Instructions.docx_0.pdf",
+      "result": "used"
+    },
+    {
+      "url": "https://bsos.umd.edu/diversity/summer-research-initiative",
+      "result": "used"
+    },
+    {
+      "url": "https://bsos.umd.edu/sri-application/",
+      "result": "read, supplemental application form fields (first-gen, MD resident, class status, etc.), nothing about money"
+    },
+    {
+      "url": "https://bsos.umd.edu/sites/bsos.umd.edu/files/SRI/2024%20SRI%20Closing%20Reception%20Booklet%20FINAL%20(1)%20(1).pdf",
+      "result": "read, 2024 cohort list; names only, not counted"
+    }
+  ],
+  "notes": [
+    "Orientation arrival conflict: PDF \"Saturday, May 30\", page \"Saturday, May 29th\". June 1, 2027 is a Tuesday, so the Saturday before is May 29; the PDF date looks wrong.",
+    "The page lists the 2027 deadline \"February 10, 2027\" twice (SROP and BSOS supplemental); both recorded.",
+    "The page says its research topics \"for the summer of 2025\", a stale line."
+  ],
+  "leads": [
+    {
+      "name": "BSOS Summer Scholars undergraduate research funding",
+      "url": "https://blog.umd.edu/bsos/2024/12/19/bsos-summer-scholars-undergraduate-research-funding-2024/",
+      "why": "a BSOS summer research funding blog; not read, blog"
+    }
+  ]
+}

@@ -1,0 +1,316 @@
+{
+ "fund_id": "sorc_self_generated_revenue",
+ "facts": [
+  {
+   "field": "who_can_apply",
+   "statement": "SORC cannot open an account for a group whose only money is SGR, so you need an existing account to receive it.",
+   "quote": {
+    "text": "SORC cannot create accounts for organizations whose sole funding comes from SGR.",
+    "url": "https://stamp.umd.edu/get_involved/sorc_finance/selfgenerated_revenue"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "who_can_apply",
+   "statement": "If your group has no SORC account, you must work with the department giving you the money to spend it.",
+   "quote": {
+    "text": "Note: If your group does not have an account with SORC Finance, you must work with the department that is allocating the money to spend it.",
+    "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub"
+   },
+   "hidden_in": "google_doc"
+  },
+  {
+   "field": "pays_for",
+   "statement": "Examples of SGR sources: Pepsi grant, Launch UMD, athletic event concessions work, SEE Review Board funding and the Do Good Challenge.",
+   "quote": {
+    "text": "Examples of SGR are: Pepsi Grant UMD Launch Concessions from working at a UMD athletic event SEE Review Board Funding Do Good Challenge",
+    "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub"
+   },
+   "hidden_in": "google_doc"
+  },
+  {
+   "field": "pays_for",
+   "statement": "The SORC page also lists Rise Above grants, University Career Center career fair funding and the Dingman Spark Fund as SGR sources.",
+   "quote": {
+    "text": "Rise Above Grants University Career Center: Fall & Spring Career Fair Funding",
+    "url": "https://stamp.umd.edu/get_involved/sorc_finance/selfgenerated_revenue"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "amount",
+   "statement": "Career fair SGR payments depend on volunteer hours, per group member.",
+   "quote": {
+    "text": "Student groups' USource payments will be based on the number of hours each group member volunteers",
+    "url": "https://stamp.umd.edu/get_involved/sorc_finance/selfgenerated_revenue"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "how_money_arrives",
+   "statement": "Money from a university department can take up to a month to appear in your account, according to the SORC web page.",
+   "quote": {
+    "text": "If a university department is transferring funds to your account, it can take up to a month for the funds to appear in your Workday USource account",
+    "url": "https://stamp.umd.edu/get_involved/sorc_finance/selfgenerated_revenue"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "how_money_arrives",
+   "statement": "The SORC Finance Manual says the same transfer takes up to a week, which conflicts with the web page.",
+   "quote": {
+    "text": "If a university department is transferring funds to your account, it can take up to a week for the funds to appear in your Workday account",
+    "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub"
+   },
+   "hidden_in": "google_doc",
+   "conflicts_with": "Money from a university department can take up to a month to appear in your account, according to the SORC web page."
+  },
+  {
+   "field": "how_money_arrives",
+   "statement": "To speed a transfer, the department emails SORC Finance that it has started it, with a copy of the Workday transfer form.",
+   "quote": {
+    "text": "To expedite access to those funds, the university department can email SORC Finance (sorcfinance@umd.edu) notifying them that the transfer has been initiated.",
+    "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub"
+   },
+   "hidden_in": "google_doc"
+  },
+  {
+   "field": "obligations",
+   "statement": "Every SGR purchase needs SORC approval. Groups must not pay, sign or arrange services on their own with SGR.",
+   "quote": {
+    "text": "Reminder: ALL SGR USE REQUIRES SORC APPROVAL.",
+    "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub"
+   },
+   "hidden_in": "google_doc"
+  },
+  {
+   "field": "obligations",
+   "statement": "You can never withdraw SGR as cash or move SGA money into it.",
+   "quote": {
+    "text": "You can never withdraw funds from your SGR, nor can you transfer SGA funds into your SGR.",
+    "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub"
+   },
+   "hidden_in": "google_doc"
+  },
+  {
+   "field": "obligations",
+   "statement": "Presidents and treasurers of groups that only hold SGR must still complete SPEND Training.",
+   "quote": {
+    "text": "If you are the President or Treasurer of a group that only has SGR (no SGA funds) funds in your account, you are still required to complete the S.P.E.N.D. Training.",
+    "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub"
+   },
+   "hidden_in": "google_doc"
+  },
+  {
+   "field": "obligations",
+   "statement": "Group officers cannot sign contracts that commit university money. A student who does may be personally liable.",
+   "quote": {
+    "text": "NEVER sign any contract/agreement on behalf of your student group when using university funds.",
+    "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub"
+   },
+   "hidden_in": "google_doc"
+  },
+  {
+   "field": "obligations",
+   "statement": "Travel paid from SGR also needs the separate Travel Training and quiz.",
+   "quote": {
+    "text": "If your group received funds for travel-related expenses (Enterprise vehicle rental, DOTS services, Airfare, Train, Hotel/Lodging, or Conference/Event Registration fees), you must complete a separate Travel Training.",
+    "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub"
+   },
+   "hidden_in": "google_doc"
+  },
+  {
+   "field": "pays_for",
+   "statement": "Hotels and lodging can be paid only from SGR, never from SGA money.",
+   "quote": {
+    "text": "Only SGR can be used to pay for hotels and lodging.",
+    "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub"
+   },
+   "hidden_in": "google_doc"
+  },
+  {
+   "field": "lead_time",
+   "statement": "Hotel and lodging requests are due 15 business days before travel.",
+   "quote": {
+    "text": "Hotels/Lodging: 15 business days in advance of travel date",
+    "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub"
+   },
+   "hidden_in": "google_doc"
+  },
+  {
+   "field": "lead_time",
+   "statement": "Contract requests, such as for a DJ or photographer, are due 15 business days before the event.",
+   "quote": {
+    "text": "Contract requests must be submitted no later than fifteen (15) business days prior to the approved even date.",
+    "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub"
+   },
+   "hidden_in": "google_doc"
+  },
+  {
+   "field": "lead_time",
+   "statement": "Payments to a university department (internal service requests) are due 5 business days before the approved date.",
+   "quote": {
+    "text": "Internal Service Request (ISR) – To be used when paying a university department or vendor. ISR requests must be submitted no later than five (5) business days prior to the approved date.",
+    "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub"
+   },
+   "hidden_in": "google_doc"
+  },
+  {
+   "field": "wont_pay_for",
+   "statement": "Even SGR cannot buy computers, subscriptions, hazardous or regulated materials or refrigerated perishable food.",
+   "quote": {
+    "text": "Hazardous materials Regulated materials Computers Subscription services Furniture (can be purchased via separate process due to UMD’s contract with MCE) Perishable items – including food that requires refrigeration",
+    "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub"
+   },
+   "hidden_in": "google_doc"
+  },
+  {
+   "field": "wont_pay_for",
+   "statement": "SGR cannot pay current UMD or Maryland state students or staff as contracted vendors in the same calendar year, unless they run a registered business with its own tax ID.",
+   "quote": {
+    "text": "SORC Finance is unable to pay undergraduate students, graduate students, or professional staff in the University System of Maryland (USM) or employed by the State of Maryland as contracted vendors due to employment and tax implications.",
+    "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub"
+   },
+   "hidden_in": "google_doc"
+  },
+  {
+   "field": "wont_pay_for",
+   "statement": "SGR cannot pay for alcohol or marijuana.",
+   "quote": {
+    "text": "Alcohol/Marijuana Tobacco products Gift cards Donations to charitable organizations",
+    "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub"
+   },
+   "hidden_in": "google_doc"
+  },
+  {
+   "field": "obligations",
+   "statement": "SGR stays in the account for up to three years. A group inactive for three years loses its account and the money moves to the university.",
+   "quote": {
+    "text": "SGR can remain in your organization’s SORC Finance account from year to year, up to three years. Accounts that remain inactive for three years will be closed and any SGR in the account at that time will be transferred to the University.",
+    "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub"
+   },
+   "hidden_in": "google_doc"
+  },
+  {
+   "field": "obligations",
+   "statement": "The SORC web page says the leftover money of a closed account goes to the SORC operating account, not to the university.",
+   "quote": {
+    "text": "However, groups whose accounts remain inactive for three years will be closed and any SGR in the account at that time will be transferred to the SORC operating account.",
+    "url": "https://stamp.umd.edu/get_involved/sorc_finance/selfgenerated_revenue"
+   },
+   "hidden_in": "other_page",
+   "conflicts_with": "SGR stays in the account for up to three years. A group inactive for three years loses its account and the money moves to the university."
+  },
+  {
+   "field": "tax",
+   "statement": "Non-university money, such as ticket sales or restaurant fundraisers, cannot go into a SORC account. Use an outside bank account in the group's name.",
+   "quote": {
+    "text": "Non-university funds cannot be deposited into SORC Finance accounts.",
+    "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub"
+   },
+   "hidden_in": "google_doc"
+  },
+  {
+   "field": "tax",
+   "statement": "UMD is tax-exempt, so purchases with university funds avoid most sales tax.",
+   "quote": {
+    "text": "The university is a tax-exempt organization so purchases made with university funds are exempt from most sales taxes.",
+    "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub"
+   },
+   "hidden_in": "google_doc"
+  },
+  {
+   "field": "tax",
+   "statement": "Registering as a UMD student group does not make your group tax-exempt, and you cannot use the university's tax ID.",
+   "quote": {
+    "text": "No. Registration as a student organization with UMD does not imply tax-exempt status and student organizations are not permitted to use the University’s Tax ID number or non-profit status.",
+    "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub"
+   },
+   "hidden_in": "google_doc"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "SORC accepts a check deposit of outside money only in rare cases, with written approval first.",
+   "quote": {
+    "text": "All check deposits must be approved by the SORC Finance Business Manager or their designee in writing in advance.",
+    "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub"
+   },
+   "hidden_in": "google_doc"
+  },
+  {
+   "field": "obligations",
+   "statement": "If an event is cancelled, the group still owes any costs that cannot be refunded.",
+   "quote": {
+    "text": "Student organizations remain responsible for any expenses incurred due to an event’s cancellation.",
+    "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub"
+   },
+   "hidden_in": "google_doc"
+  },
+  {
+   "field": "obligations",
+   "statement": "A group with a negative balance from unauthorized spending gets no new spending requests processed until it repays SORC.",
+   "quote": {
+    "text": "No spending requests will be processed for an org carrying a negative balance due to unauthorized transactions.",
+    "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub"
+   },
+   "hidden_in": "google_doc"
+  }
+ ],
+ "silent": [
+  {
+   "field": "amount",
+   "checked": [
+    "https://stamp.umd.edu/get_involved/sorc_finance/selfgenerated_revenue",
+    "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub"
+   ]
+  },
+  {
+   "field": "typical_award",
+   "checked": [
+    "https://stamp.umd.edu/get_involved/sorc_finance/selfgenerated_revenue",
+    "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub"
+   ]
+  },
+  {
+   "field": "dates",
+   "checked": [
+    "https://stamp.umd.edu/get_involved/sorc_finance/selfgenerated_revenue",
+    "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub"
+   ]
+  },
+  {
+   "field": "selection",
+   "checked": [
+    "https://stamp.umd.edu/get_involved/sorc_finance/selfgenerated_revenue",
+    "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub"
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://stamp.umd.edu/get_involved/sorc_finance/selfgenerated_revenue",
+   "result": "used"
+  },
+  {
+   "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub",
+   "result": "used"
+  }
+ ],
+ "notes": [
+  "SGR is the group's own money, not a grant; its amounts depend on the source department.",
+  "SGR page and manual disagree on where leftover money of a closed account goes: SORC operating account (page) versus the University (manual).",
+  "Page contact: sorc@umd.edu for transfers; manual: sorcfinance@umd.edu."
+ ],
+ "leads": [
+  {
+   "name": "Rise Above Grants",
+   "url": "https://stamp.umd.edu/get_involved/sorc_finance/selfgenerated_revenue",
+   "why": "named as an SGR source on the SORC page; Tapped may not list it"
+  },
+  {
+   "name": "University Career Center career fair funding",
+   "url": "https://stamp.umd.edu/get_involved/sorc_finance/selfgenerated_revenue",
+   "why": "groups are paid by hours volunteered at career fairs"
+  }
+ ]
+}

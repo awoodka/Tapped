@@ -1,0 +1,224 @@
+{
+  "fund_id": "aadhum_microgrants",
+  "facts": [
+    {
+      "field": "how_to_apply",
+      "statement": "Applications are accepted year-round and reviewed on the first of each month from August through April, so there is no single deadline.",
+      "quote": {
+        "text": "Applications are accepted year-round and reviewed on the first of every month from August through April.",
+        "url": "https://aadhum.umd.edu/programs/microgrants"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "Apply with a project description (250 words), a work plan (250 words) and a timeline (100 words). Images, audio, video or links are optional.",
+      "quote": {
+        "text": "Project Description max. 250 words",
+        "url": "https://aadhum.umd.edu/programs/microgrants"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "The work plan (250 words) should name the campus resources you will use and any collaborators or mentors.",
+      "quote": {
+        "text": "Walk us through your approach, what resources you plan to use on campus (libraries, labs, equipment, etc.), and any collaborators or mentors you're working with.",
+        "url": "https://aadhum.umd.edu/programs/microgrants"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "Your project needs a clear deliverable or outcome, and projects of any size, from a one-day sprint to a semester, are welcome.",
+      "quote": {
+        "text": "What matters most is that your project includes a clear deliverable or outcome.",
+        "url": "https://aadhum.umd.edu/programs/microgrants"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "Projects can be anything from a virtual media installation to a collaborative crafting day.",
+      "quote": {
+        "text": "This could be anything from a virtual media installation to a collaborative crafting day that connects digital and physical art, or a curated collection of sounds, visuals, or research materials for a larger creative piece.",
+        "url": "https://aadhum.umd.edu/programs/microgrants"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "pays_for",
+      "statement": "The money covers the costs of developing the project. The page does not list specific allowed costs.",
+      "quote": {
+        "text": "Microgrant funds are intended to support the costs associated the development of the project.",
+        "url": "https://aadhum.umd.edu/programs/microgrants"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "pays_for",
+      "statement": "You can fund a whole project or just a small part of a larger one.",
+      "quote": {
+        "text": "You can apply to fund an entire project or a small part of a large project.",
+        "url": "https://aadhum.umd.edu/programs/microgrants"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "amount",
+      "statement": "You can apply again for another $500 if each application describes a new stage or deliverable.",
+      "quote": {
+        "text": "If your work continues to grow, you are also welcome to reapply for additional microgrants as long as each application describes a new stage or deliverable.",
+        "url": "https://aadhum.umd.edu/programs/microgrants"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "who_can_apply",
+      "statement": "Any currently enrolled undergraduate or graduate student at a University System of Maryland school, or Morgan State, can apply.",
+      "quote": {
+        "text": "All currently enrolled undergraduate and graduate students at any school in the University System of Maryland",
+        "url": "https://aadhum.umd.edu/programs/microgrants"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "who_can_apply",
+      "statement": "A class or honors thesis project can apply, but it gets no priority.",
+      "quote": {
+        "text": "Yes, but we cannot give priority to projects deriving from class or thesis work.",
+        "url": "https://aadhum.umd.edu/programs/microgrants"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "who_can_apply",
+      "statement": "Team projects can apply, but each award goes to one student, so each collaborator should send a separate application describing their own part.",
+      "quote": {
+        "text": "We recommend that each collaborator submit a separate application outlining their distinct work within the larger project.",
+        "url": "https://aadhum.umd.edu/programs/microgrants"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "selection",
+      "statement": "Projects that clearly explain how they will use the Singh Sandbox Makerspace (3D printers, CNC routers, training) get additional consideration.",
+      "quote": {
+        "text": "Additional consideration will be given to projects that clearly outline how they will use the Singh Sandbox to accomplish their project goals.",
+        "url": "https://aadhum.umd.edu/programs/microgrants"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "obligations",
+      "statement": "AADHum would like to share your work on its website and newsletter, but you own it.",
+      "quote": {
+        "text": "While we would like to be able to share your work across our community, including on our website and newsletter, ultimately anything you create belongs to you.",
+        "url": "https://aadhum.umd.edu/programs/microgrants"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "obligations",
+      "statement": "Projects do not have to finish within the academic year, but you are expected to reach a showable milestone before you graduate.",
+      "quote": {
+        "text": "Projects do not have to be completed within the academic year, but it is expected that students will reach a milestone where they are ready to showcase their work before they graduate.",
+        "url": "https://aadhum.umd.edu/programs/microgrants"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "contact",
+      "statement": "Questions about applying go to aadhum@umd.edu.",
+      "quote": {
+        "text": "Questions about the application process? Contact us at aadhum@umd.edu",
+        "url": "https://aadhum.umd.edu/programs/microgrants"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "In 2023 the program offered up to $250 for projects of up to 3 months with monthly deadlines. The current page says $500 and any timeline, so the 2023 post is out of date.",
+      "quote": {
+        "text": "Students can apply for up to $250 to support digital and/ or experimental projects that are grounded in humanities-based approaches to the study or expression of Black life.",
+        "url": "https://aadhum.umd.edu/news/microgrants"
+      },
+      "hidden_in": "other_page",
+      "source_dated": "Nov 15, 2023"
+    }
+  ],
+  "silent": [
+    {
+      "field": "typical_award",
+      "checked": [
+        "https://aadhum.umd.edu/programs/microgrants",
+        "https://aadhum.umd.edu/news/microgrants"
+      ]
+    },
+    {
+      "field": "how_money_arrives",
+      "checked": [
+        "https://aadhum.umd.edu/programs/microgrants",
+        "https://aadhum.umd.edu/news/microgrants",
+        "https://forms.gle/hSNfEVDNvgWyJMGQ6"
+      ]
+    },
+    {
+      "field": "tax",
+      "checked": [
+        "https://aadhum.umd.edu/programs/microgrants",
+        "https://aadhum.umd.edu/news/microgrants"
+      ]
+    },
+    {
+      "field": "wont_pay_for",
+      "checked": [
+        "https://aadhum.umd.edu/programs/microgrants",
+        "https://aadhum.umd.edu/news/microgrants"
+      ]
+    },
+    {
+      "field": "lead_time",
+      "checked": [
+        "https://aadhum.umd.edu/programs/microgrants",
+        "https://aadhum.umd.edu/news/microgrants"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://aadhum.umd.edu/programs/microgrants",
+      "result": "used"
+    },
+    {
+      "url": "https://aadhum.umd.edu/news/microgrants",
+      "result": "used (2023 launch post, stale)"
+    },
+    {
+      "url": "https://aadhum.umd.edu/news/microgrants-today",
+      "result": "read; reminder only"
+    },
+    {
+      "url": "https://forms.gle/hSNfEVDNvgWyJMGQ6",
+      "result": "blocked: needs sign-in (application form)"
+    },
+    {
+      "url": "https://www.sandbox.umd.edu/",
+      "result": "linked resource, not read in depth"
+    }
+  ],
+  "notes": [
+    "The page says the Start Application button goes to a Google Form that requires sign-in, so its questions are unread.",
+    "Monthly review days fall on the first of the month August through April. The next review days (Jan 1, Feb 1 ... Apr 1, 2027) are not stated with a year on the page.",
+    "A 2023 post says applicants from UMD, all of the USM and Morgan State; current FAQ lists the same schools, including Shady Grove and Hagerstown.",
+    "The page's recipient list shows 17 graduate and 6 undergraduate past recipients; it does not say how many awards are made per round.",
+    "The page does not say who reviews applications."
+  ],
+  "leads": [
+    {
+      "name": "Singh Family Sandbox Makerspace",
+      "url": "https://www.sandbox.umd.edu/",
+      "why": "Makerspace with 3D printers, CNC routers and training that AADHum gives extra consideration for using."
+    }
+  ]
+}
