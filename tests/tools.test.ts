@@ -110,6 +110,7 @@ test("lookup_funds with an id gives the full record: rules with quotes, calendar
   const r = await call("lookup_funds", { fund_ids: ["sga_funding"] });
   const text = r.content[0].text!;
   assert.match(text, /^Records for 1 fund/);
+  assert.match(text, /A fact missing here is one Tapped didn't record, not one the source leaves out: say Tapped's records don't include it and give the fund's URL\. Never say the page or program is silent on it or doesn't allow it\./);
   assert.match(text, /FUND sga_funding: /);
   for (const rule of ds.rules.filter((r) => r.fund_id === "sga_funding")) {
     const { quote } = rule;

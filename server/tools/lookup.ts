@@ -136,7 +136,7 @@ export function lookupFunds(ds: Dataset, ids: readonly string[] | undefined): { 
   });
   const global_rules = ds.rules.filter((r) => r.fund_id === "global");
   const text = [
-    `Records for ${records.length} fund${records.length === 1 ? "" : "s"}, from Tapped's dated, quoted sources. Quote them and give each fact's verified date.`,
+    `Records for ${records.length} fund${records.length === 1 ? "" : "s"}, from Tapped's dated, quoted sources. Quote them and give each fact's verified date. A fact missing here is one Tapped didn't record, not one the source leaves out: say Tapped's records don't include it and give the fund's URL. Never say the page or program is silent on it or doesn't allow it.`,
     ...records.map(recordText),
     ...(global_rules.length ? [`RULES THAT APPLY TO EVERY FUND:\n${global_rules.map(ruleText).join("\n")}`] : []),
   ].join("\n\n");
