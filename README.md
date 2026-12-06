@@ -32,7 +32,19 @@ Tapped sends nothing. The student decides whether to send the email.
 
 The red line "SGA does not reimburse" comes from one sentence on the SGA finance committee's FAQ page. [The rule compiler example](docs/evidence/rule-compiler-example.md) follows that sentence into the rule the engine runs and the test cases that prove it, copied from the committed data.
 
-[The comparison with web search](docs/evidence/tapped-vs-web-2026-12-05/README.md) froze 26 student questions and an answer key before either side ran. On 25 of them, the same model gave a fully right answer 50 of 50 times from Tapped's data and 47 of 50 times with web search. One web-search miss told a student how to sign up for a program with no 2027 cohort posted. The gap is not statistically significant (p ≈ 0.24), and Tapped's side used about 13 times fewer tool calls. Claude Sonnet stood in for ChatGPT on both sides.
+## Compared with web search
+
+Two tests set a model with only Tapped's tools against the same model with web search. Claude Sonnet stood in for ChatGPT on both sides.
+
+[The first test](docs/evidence/tapped-vs-web-2026-12-05/README.md) used 26 questions and an answer key written from Tapped's own data, frozen before either side ran. On 25 of them, Tapped's side gave a fully right answer 50 of 50 times and web search 47 of 50. The gap is not statistically significant (p ≈ 0.24).
+
+[The second test](docs/evidence/independent-questions-2026-12-06/README.md) used 20 questions written by an agent that never saw Tapped's data, graded blind against the official pages. Web search got all 20 right. Tapped got 5 right, mostly because its records lacked the program or the fact asked about, though it used about one tool call per question against six for web search. Data updates since then added four of the five missing programs and the missing facts, and each record now tells the model that a missing fact is a gap in Tapped's records, not on the page. Those fixes have not been tested on fresh questions.
+
+On three real club messages, the job Tapped is built for, the two sides were close. Tapped met 12 of 13 checklist items and web search 11. Tapped caught the Maryland Robotics Center and SORC's ban on perishable food, which web search missed, and it made more small misstatements, 4 against 1.
+
+Tapped does not beat a thorough web search at general UMD funding questions. What it adds is a verdict for each item, decided by code and backed by a quote, before the student buys.
+
+## Real club carts
 
 [Three real UMD club carts](docs/evidence/club-carts-2026-12-06/README.md), from a combat robotics team, a food science club and an XR lab, show the verdicts before and after a data update. The robotics team's LiPo battery now goes red, quoting the SORC Finance Manual's ban on hazardous materials.
 
