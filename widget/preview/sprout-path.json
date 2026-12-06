@@ -140,6 +140,10 @@
   ],
   "listings": [],
   "added": [],
+  "defaulted": {
+   "bought": [],
+   "vendor_country": []
+  },
   "ignored": [
    "team.student_level: no funding rule uses this fact",
    "team.incorporated: no funding rule uses this fact"

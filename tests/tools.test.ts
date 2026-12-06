@@ -246,9 +246,28 @@ test("an unknown team key is dropped, named in ignored and in the text, and chan
 test("a vendor country that is not two letters is dropped and named, so the line asks the builder", async () => {
   const r = await call("plan_funding", { costs: [{ id: "c1", item: "20 PCBs", amount: 48, category: "hardware_parts", vendor_country: "China", bought: false }], team: {} });
   assert.deepEqual(r.structuredContent!.ignored, ['c1 vendor_country "China": not a two-letter country code']);
-  assert.equal(r._meta!.costs[0].vendor_country, null);
-  assert.deepEqual(r.structuredContent!.lines[0].missing.includes("vendor_country"), true);
+  assert.equal(r._meta!.costs[0].vendor_country, "China", "the widget keeps the country as written");
+  const rerun = await call("plan_funding", { costs: r._meta!.costs, team: {} });
+  assert.equal(rerun.structuredContent!.lines[0].missing.includes("vendor_country"), true, "a widget rerun asks again instead of assuming US");
+  assert.deepEqual(r.structuredContent!.lines[0].missing.includes("vendor_country"), true, "a country stated but unreadable is asked, never assumed US");
+  assert.deepEqual(r.structuredContent!.defaulted, { bought: [], vendor_country: [] });
   assert.equal((await call("plan_funding", { costs: [{ item: "x", amount: 1, vendor_country: "cn" }] }))._meta!.costs[0].vendor_country, "CN");
+});
+
+test("an item the user did not say was bought is assumed not bought, from a US seller, and the result says so", async () => {
+  const costs = [
+    { id: "c1", item: "Sensors", amount: 188, category: "hardware_parts", needed_by: "2027-03-15" },
+    { id: "c2", item: "Boards", amount: 212, category: "hardware_parts", vendor_country: "CN", bought: true },
+  ];
+  const r = await call("plan_funding", { costs, team: { enrolled_umd: true, club_route: true }, as_of: "2026-12-05" });
+  const [sensors, boards] = r.structuredContent!.lines;
+  assert.deepEqual(r.structuredContent!.defaulted, { bought: ["c1"], vendor_country: ["c1"] });
+  assert.equal(sensors.verdict, "pass", "sensors no one called bought, from no stated seller, are judged as not bought from a US seller");
+  assert.equal(boards.verdict, "fail", "a stated fact is never overridden by the default");
+  assert.deepEqual(r._meta!.costs.map((c: { bought: boolean | null; vendor_country: string | null }) => [c.bought, c.vendor_country]), [[null, null], [true, "CN"]], "the widget keeps what the user said, so a rerun assumes again");
+  assert.match(r.content[0].text!, /Tapped assumed: not bought yet \(\[c1\]\); sold by a seller in the US \(\[c1\]\)/);
+  const all = await call("plan_funding", { costs: [costs[0]], team: { enrolled_umd: true, club_route: true }, as_of: "2026-12-05" });
+  assert.match(all.content[0].text!, /not bought yet \(every item\)/);
 });
 
 test("plan_funding refuses a category that is not in the list, a malformed date and more than 20 costs", async () => {

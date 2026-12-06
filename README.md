@@ -26,6 +26,8 @@ A line goes grey for one of three reasons, and each reason comes with a next ste
 - **No rule covers the cost.** The card drafts a question to the fund's office.
 - **Official pages disagree.** Tapped records 21 such conflicts. The card shows the conflicting quotes with their dates and drafts an email to the office.
 
+Two facts are assumed instead of asked, because they are almost always true for a plan: an item the student did not say they bought is not bought yet, and a seller with no stated country is in the US. The card lists both under **Assumed**, ChatGPT says so in its reply, and the student can change either one. A seller country that was stated but can't be read, such as "China" written out, is still asked.
+
 Tapped sends nothing. The student decides whether to send the email.
 
 ## One verified result

@@ -1,6 +1,7 @@
 import { z } from "zod";
 import type { CostLine, TeamFact } from "../../schema/types.ts";
 import type { Dataset, Listing, Team } from "../engine/types.ts";
+import type { Defaulted } from "../tool-types.ts";
 
 const date = () => z.string().regex(/^\d{4}-\d{2}-\d{2}$/, "Use YYYY-MM-DD.");
 
@@ -34,8 +35,8 @@ export function planInputSchema(ds: Dataset) {
     vendor_country: z
       .string()
       .nullish()
-      .describe("ISO alpha-2 country of the seller, only if the user or the cart states it. Otherwise null; the builder fixes it in the widget."),
-    bought: z.boolean().nullish().describe("true if already paid for, false if not yet, null if unknown."),
+      .describe("ISO alpha-2 country of the seller, only if the user, the cart or the listing you found states it. When the user names a seller outside the US, such as JLCPCB in China, always give its code, because leaving it out makes Tapped assume a US seller and tell the user so."),
+    bought: z.boolean().nullish().describe("true if already paid for, false if not yet. Leave out if the user did not say: Tapped then assumes not bought yet and tells the user."),
     bought_on: date().nullish().describe("YYYY-MM-DD, only if already bought."),
     needed_by: date().nullish().describe("YYYY-MM-DD the builder needs it by, or null if unknown."),
     added: z.boolean().optional().describe("true only for a part you added because the project needs it and the user did not list it."),
@@ -116,6 +117,23 @@ export function normalizeCosts(raw: PlanInputArgs["costs"], today: string): Norm
   return { value, ignored };
 }
 
+// What Tapped assumes when the user did not say: the item is not bought yet, and its seller is in the US.
+// A country that was stated but could not be read stays unknown, so it is asked, never assumed.
+export function assumeDefaults(costs: CostLine[], raw: PlanInputArgs["costs"]): { costs: CostLine[]; defaulted: Defaulted } {
+  const defaulted: Defaulted = { bought: [], vendor_country: [] };
+  const filled = costs.map((c, i) => {
+    const bought = c.bought ?? (c.bought_on ? null : (defaulted.bought.push(c.id), false));
+    const vendor_country = c.vendor_country ?? (raw[i].vendor_country?.trim() ? null : (defaulted.vendor_country.push(c.id), "US"));
+    return { ...c, bought, vendor_country };
+  });
+  return { costs: filled, defaulted };
+}
+
+// The widget sends its costs back on every rerun, so a country it could not read goes back as written and is asked again, never assumed.
+export function asStated(costs: CostLine[], raw: PlanInputArgs["costs"]): CostLine[] {
+  return costs.map((c, i) => (c.vendor_country === null && raw[i].vendor_country?.trim() ? { ...c, vendor_country: raw[i].vendor_country!.trim() } : c));
+}
+
 export function normalizeListings(raw: PlanInputArgs["listings"], costs: CostLine[]): Normalized<Listing[]> {
   const ignored: string[] = [];
   const perCost = new Map<string, number>();
@@ -171,6 +189,7 @@ export const pathOutputSchema = z.looseObject({
   not_encoded_count: z.number(),
   listings: z.array(anyObject),
   added: z.array(z.string()),
+  defaulted: z.object({ bought: z.array(z.string()), vendor_country: z.array(z.string()) }),
   notes: z.array(anyObject),
   ignored: z.array(z.string()),
 });

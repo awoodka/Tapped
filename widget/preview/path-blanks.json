@@ -33,14 +33,13 @@
     "verdict": "unknown",
     "fund_id": "sga_funding",
     "fund_name": "SGA student group funding",
-    "message": "Missing: Bought already or not, An SGA-recognized student group can file for you, Date you need it, Vendor country.",
+    "message": "Missing: An SGA-recognized student group can file for you, Date you need it, Vendor country.",
     "fix": null,
     "deadline": null,
     "prerequisites": [],
     "rule_ids": [],
     "quote": null,
     "missing": [
-     "bought",
      "club_route",
      "needed_by",
      "vendor_country"
@@ -59,7 +58,7 @@
     "verdict": "unknown",
     "fund_id": "sga_funding",
     "fund_name": "SGA student group funding",
-    "message": "Missing: An SGA-recognized student group can file for you, Date you need it, Vendor country.",
+    "message": "Missing: An SGA-recognized student group can file for you, Date you need it.",
     "fix": null,
     "deadline": null,
     "prerequisites": [],
@@ -67,8 +66,7 @@
     "quote": null,
     "missing": [
      "club_route",
-     "needed_by",
-     "vendor_country"
+     "needed_by"
     ],
     "office_id": "sga_cofa",
     "discrepancy_ids": [],
@@ -119,7 +117,19 @@
   "notes": [],
   "listings": [],
   "added": [],
-  "ignored": []
+  "defaulted": {
+   "bought": [
+    "c1",
+    "c2"
+   ],
+   "vendor_country": [
+    "c1",
+    "c3"
+   ]
+  },
+  "ignored": [
+   "c2 vendor_country \"China\": not a two-letter country code"
+  ]
  },
  "_meta": {
   "costs": [
@@ -137,7 +147,7 @@
     "item": "Robot chassis kit",
     "amount": 900,
     "category": "hardware_parts",
-    "vendor_country": null,
+    "vendor_country": "China",
     "bought": null,
     "needed_by": null
    },
@@ -725,7 +735,7 @@
      "fund_name": "SGA student group funding",
      "verdict": "unknown",
      "label": "needs an answer",
-     "message": "Missing: bought, category, An SGA-recognized student group can file for you, needed_by, vendor_country."
+     "message": "Missing: category, An SGA-recognized student group can file for you, needed_by."
     }
    ],
    "c2": [

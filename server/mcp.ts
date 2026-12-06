@@ -6,7 +6,7 @@ import { checkListings, plan } from "./engine/plan.ts";
 import type { Dataset, Judgment, Team } from "./engine/types.ts";
 import { draftOfficeQuestion } from "./tools/office.ts";
 import { fundIdEnum, lookupFunds, lookupOutputSchema } from "./tools/lookup.ts";
-import { normalizeCosts, normalizeListings, normalizeTeam, pathOutputSchema, planInputSchema, usedTeamFacts } from "./tools/plan-funding.ts";
+import { asStated, assumeDefaults, normalizeCosts, normalizeListings, normalizeTeam, pathOutputSchema, planInputSchema, usedTeamFacts } from "./tools/plan-funding.ts";
 import { freeText, lineText, listingText, outsideText } from "./line-text.ts";
 import type { AlsoChecked, PathContent, Proof, WidgetMeta } from "./tool-types.ts";
 import { widgetHtml } from "./widget-html.ts";
@@ -18,9 +18,9 @@ import { widgetHtml } from "./widget-html.ts";
 const MAP_TILES = "https://tile.openstreetmap.org";
 const WIDGET_UI = { prefersBorder: true, csp: { resourceDomains: [MAP_TILES] } };
 
-export const WIDGET_URI = "ui://tapped/funding-path-v18.html";
-export const WIDGET_SOURCE_HASH = "0ebef6b93a81";
-const OLD_WIDGET_URIS = ["ui://tapped/funding-path-v2.html", "ui://tapped/funding-path-v3.html", "ui://tapped/funding-path-v4.html", "ui://tapped/funding-path-v5.html", "ui://tapped/funding-path-v6.html", "ui://tapped/funding-path-v7.html", "ui://tapped/funding-path-v8.html", "ui://tapped/funding-path-v9.html", "ui://tapped/funding-path-v10.html", "ui://tapped/funding-path-v11.html", "ui://tapped/funding-path-v12.html", "ui://tapped/funding-path-v13.html", "ui://tapped/funding-path-v14.html", "ui://tapped/funding-path-v15.html", "ui://tapped/funding-path-v16.html", "ui://tapped/funding-path-v17.html"];
+export const WIDGET_URI = "ui://tapped/funding-path-v19.html";
+export const WIDGET_SOURCE_HASH = "2edede5193bc";
+const OLD_WIDGET_URIS = ["ui://tapped/funding-path-v2.html", "ui://tapped/funding-path-v3.html", "ui://tapped/funding-path-v4.html", "ui://tapped/funding-path-v5.html", "ui://tapped/funding-path-v6.html", "ui://tapped/funding-path-v7.html", "ui://tapped/funding-path-v8.html", "ui://tapped/funding-path-v9.html", "ui://tapped/funding-path-v10.html", "ui://tapped/funding-path-v11.html", "ui://tapped/funding-path-v12.html", "ui://tapped/funding-path-v13.html", "ui://tapped/funding-path-v14.html", "ui://tapped/funding-path-v15.html", "ui://tapped/funding-path-v16.html", "ui://tapped/funding-path-v17.html", "ui://tapped/funding-path-v18.html"];
 
 // Which tool ran and how it ended, never what the builder typed: no items, amounts, questions or team facts.
 const trace = (tool: string, outcome: string) => console.log(`${new Date().toISOString()} ${tool} ${outcome}`);
@@ -84,12 +84,24 @@ function restText(p: PathContent): string {
   return `No fund Tapped judges pays ${rest.map((l) => `[${l.cost_id}]`).join(", ")}. Tapped also lists ${p.not_encoded_count} funds it does not judge. If the user asked what else could pay, call lookup_funds now for the index. Shortlist up to five funds whose name or summary fits what the project is for or the good it does, such as sustainability, health or education, not only its technology or parts, and call lookup_funds again with their ids. Then name at most two whose full records fit this team and these costs. Quote each record, give its verified date and any timing in it, and say Tapped has not judged it.`;
 }
 
+function defaultedText(p: PathContent): string {
+  const which = (ids: string[]) => (ids.length === p.lines.length ? "every item" : ids.map((id) => `[${id}]`).join(", "));
+  const parts = [
+    ...(p.defaulted.bought.length ? [`not bought yet (${which(p.defaulted.bought)})`] : []),
+    ...(p.defaulted.vendor_country.length ? [`sold by a seller in the US (${which(p.defaulted.vendor_country)})`] : []),
+  ];
+  return parts.length
+    ? `The user did not say, so Tapped assumed: ${parts.join("; ")}. The widget shows these under Assumed. Say so in one sentence, and that the user can change them in the widget or tell you.`
+    : "";
+}
+
 function pathText(p: PathContent): string {
   return [
     `Funding path as of ${p.as_of}, decided by Tapped's rules. $${p.total_covered} of $${p.total} covered.`,
     outsideText(p),
     freeText(p),
     ...p.lines.map(lineText),
+    defaultedText(p),
     ...(p.added.length ? [`You added ${p.added.map((id) => `[${id}]`).join(", ")} to complete the project. The widget marks them Added by ChatGPT; say in your reply which parts you added.`] : []),
     restText(p),
     ...(p.listings.length ? [...p.listings.map(listingText), "The builder sees these listings, with links, in the widget's full screen view. Do not list them again."] : []),
@@ -134,7 +146,8 @@ export function createMcpServer(ctx: ServerContext): McpServer {
       const cleanCosts = normalizeCosts(costs, ctx.today());
       const cleanListings = normalizeListings(listings, cleanCosts.value);
       const cleanTeam = normalizeTeam(teamFacts, team);
-      const input = { costs: cleanCosts.value, team: cleanTeam.value, as_of: as_of ?? ctx.today(), include_outside: include_outside === true };
+      const assumed = assumeDefaults(cleanCosts.value, costs);
+      const input = { costs: assumed.costs, team: cleanTeam.value, as_of: as_of ?? ctx.today(), include_outside: include_outside === true };
       const out = plan(ds, input);
       trace("plan_funding", `${cleanCosts.value.length} costs`);
       const fundName = new Map(ds.funds.map((f) => [f.id, f.name]));
@@ -151,14 +164,15 @@ export function createMcpServer(ctx: ServerContext): McpServer {
       }
       const content: PathContent = {
         ...out.result,
-        listings: checkListings(ds, input, cleanListings.value),
+        listings: checkListings(ds, input, cleanListings.value.map((l) => ({ ...l, seller_country: l.seller_country ?? "US" }))),
         added: cleanCosts.value.filter((_, i) => costs[i].added === true).map((c) => c.id),
+        defaulted: assumed.defaulted,
         ignored: [...cleanCosts.ignored, ...cleanListings.ignored, ...cleanTeam.ignored],
       };
       return {
         content: [{ type: "text", text: pathText(content) }],
         structuredContent: { ...content },
-        _meta: { ...widgetMeta(ctx, teamFacts, cleanCosts.value, cleanTeam.value, also) },
+        _meta: { ...widgetMeta(ctx, teamFacts, asStated(cleanCosts.value, costs), cleanTeam.value, also) },
       };
     },
   );

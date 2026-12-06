@@ -291,6 +291,10 @@
    }
   ],
   "added": [],
+  "defaulted": {
+   "bought": [],
+   "vendor_country": []
+  },
   "ignored": []
  },
  "_meta": {

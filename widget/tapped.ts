@@ -160,10 +160,8 @@ function fieldMissing(c: CostLine, field: string | undefined): boolean {
   switch (field) {
     case "category":
       return c.category == null;
-    case "bought":
-      return c.bought == null;
     case "vendor_country":
-      return !c.vendor_country;
+      return c.vendor_country != null && !/^[A-Z]{2}$/.test(c.vendor_country);
     case "needed_by":
       return c.bought !== true && !c.needed_by;
     default:
@@ -294,11 +292,11 @@ function renderEdit(s: EditState): string {
         <div class="full">
           <label class="f${blank("category")}">Category <select data-i="${i}" data-f="category">${catOptions}</select></label>
           <label class="f${blank("bought")}">Bought <select data-i="${i}" data-f="bought">
-            <option value=""${bought === "" ? " selected" : ""}>Not sure</option>
+            <option value=""${bought === "" ? " selected" : ""}>Not said, assumed not yet</option>
             <option value="no"${bought === "no" ? " selected" : ""}>Not yet</option>
             <option value="yes"${bought === "yes" ? " selected" : ""}>Already bought</option>
           </select></label>
-          <label class="f${blank("vendor_country")}">Vendor country <input data-i="${i}" data-f="vendor_country" size="3" maxlength="2" value="${esc(c.vendor_country ?? "")}"></label>
+          <label class="f${blank("vendor_country")}">Vendor country <input data-i="${i}" data-f="vendor_country" size="3" maxlength="2" placeholder="US" value="${esc(c.vendor_country ?? "")}"></label>
           <label class="f${blank("needed_by")}">Need by <input data-i="${i}" data-f="needed_by" type="date" value="${esc(c.needed_by ?? "")}"></label>
           <button class="x" data-act="del-row" data-i="${i}" title="Remove this line">Remove</button>
         </div>
@@ -596,7 +594,14 @@ function assumptions(s: PathState): string {
     return v === undefined ? [] : [`${esc(f.label)}: ${typeof v === "boolean" ? (v ? "yes" : "no") : esc(ENUM_LABEL[v] ?? v)}`];
   });
   const dates = assumedDates(s);
-  const body = [...facts, ...(dates ? [`Need-by date: ${esc(dates)}`] : [])];
+  const d = s.plan.defaulted ?? { bought: [], vendor_country: [] };
+  const which = (ids: string[]) => esc(ids.length === s.plan.lines.length ? "every item" : andList(ids.map((id) => itemName(s, id))));
+  const body = [
+    ...facts,
+    ...(dates ? [`Need-by date: ${esc(dates)}`] : []),
+    ...(d.bought.length ? [`Not bought yet: ${which(d.bought)}`] : []),
+    ...(d.vendor_country.length ? [`Seller in the US: ${which(d.vendor_country)}`] : []),
+  ];
   return `<div class="assumed small"><b>Assumed</b>${body.length ? body.map((x) => `<div>${x}</div>`).join("") : `<div class="muted">Nothing assumed yet.</div>`}
     <button class="btn ghost" data-act="edit">Edit</button></div>`;
 }

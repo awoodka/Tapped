@@ -448,6 +448,10 @@
    "c6",
    "c7"
   ],
+  "defaulted": {
+   "bought": [],
+   "vendor_country": []
+  },
   "ignored": []
  },
  "_meta": {
