@@ -16,22 +16,26 @@ type PathState = {
   asks: Record<string, OfficeAsk>;
   skipped: Set<string>;
   open: number | null;
+  qfOpen: boolean;
+  splitDates: boolean;
+  assumed: Record<string, string>;
   selected: string | null;
   expanded: string | null;
 };
 // The edit view holds the path it came from, so Cancel and Re-check both land back where the builder was.
 type EditState = { kind: "edit"; draft: Draft; meta: WidgetMeta; busy: boolean; error: string | null; back: PathState | null };
 type State = { kind: "loading" } | EditState | PathState;
-type Carry = { draft: Draft; selected: string | null; expanded: string | null; skipped: Set<string> };
+type Carry = Pick<PathState, "draft" | "selected" | "expanded" | "skipped" | "qfOpen" | "splitDates" | "assumed">;
 
 // One open question the card can ask with a tap. Its key says which answer it fills in.
 type CostField = "bought" | "needed_by" | "vendor_country" | "category";
-type QuestionKey = { kind: "team"; fact: string } | { kind: "cost"; cost_id: string; field: CostField };
+type QuestionKey = { kind: "team"; fact: string } | { kind: "cost"; cost_id: string; field: CostField } | { kind: "dates"; cost_ids: string[] };
 type Reveal = "date" | "country" | "category";
 // A chip. `apply` returns the draft with that one answer set, or null for "Not sure". A reveal chip opens an input first, and its `apply` takes what was typed.
+// `assumes` names the costs whose need-by date this chip fills without the builder answering for each one.
 type Choice =
-  | { label: string; apply: (d: Draft) => Draft | null }
-  | { label: string; reveal: Reveal; apply: (d: Draft, input: string) => Draft };
+  | { label: string; apply: (d: Draft) => Draft | null; assumes?: string[] }
+  | { label: string; reveal: Reveal; apply: (d: Draft, input: string) => Draft; assumes?: string[] };
 interface Question {
   key: QuestionKey;
   prompt: string;
@@ -137,6 +141,9 @@ function fromResult(result: ToolResult, carry?: Carry): State {
     asks: {},
     skipped: carry?.skipped ?? new Set(),
     open: null,
+    qfOpen: carry?.qfOpen ?? false,
+    splitDates: carry?.splitDates ?? false,
+    assumed: Object.fromEntries(Object.entries(carry?.assumed ?? {}).filter(([id, date]) => carry!.draft.costs.find((c) => c.id === id)?.needed_by === date)),
     selected: known(carry?.selected),
     expanded: known(carry?.expanded),
   };
@@ -158,7 +165,7 @@ function fieldMissing(c: CostLine, field: string | undefined): boolean {
   }
 }
 
-const keyId = (k: QuestionKey) => (k.kind === "team" ? `team:${k.fact}` : `cost:${k.cost_id}:${k.field}`);
+const keyId = (k: QuestionKey) => (k.kind === "team" ? `team:${k.fact}` : k.kind === "dates" ? `dates:${k.cost_ids.join(",")}` : `cost:${k.cost_id}:${k.field}`);
 
 function addDays(date: string, n: number): string {
   const [y, m, d] = date.split("-").map(Number);
@@ -167,6 +174,7 @@ function addDays(date: string, n: number): string {
 
 const NOT_SURE: Choice = { label: "Not sure", apply: () => null };
 const setCost = (id: string, patch: Partial<CostLine>) => (d: Draft): Draft => ({ ...d, costs: d.costs.map((c) => (c.id === id ? { ...c, ...patch } : c)) });
+const setDates = (ids: string[], date: string) => (d: Draft): Draft => ({ ...d, costs: d.costs.map((c) => (ids.includes(c.id) ? { ...c, needed_by: date } : c)) });
 const setFact = (fact: string, value: boolean | string) => (d: Draft): Draft => ({ ...d, team: { ...d.team, [fact]: value } });
 
 const ENUM_LABEL: Record<string, string> = { none: "Neither" };
@@ -174,7 +182,7 @@ const NEED_BY_DAYS = [14, 60, 120];
 const COST_FIELDS: CostField[] = ["bought", "needed_by", "vendor_country", "category"];
 
 // What each answer to a cost field asks, and the chips that answer it.
-const COST_ASK: Record<CostField, (l: PlanLine, plan: PathContent) => { prompt: string; choices: Choice[] }> = {
+const COST_ASK: Record<CostField, (l: PlanLine, s: PathState) => { prompt: string; choices: Choice[] }> = {
   bought: (l) => ({
     prompt: `Have you already bought ${l.item}?`,
     choices: [
@@ -183,17 +191,7 @@ const COST_ASK: Record<CostField, (l: PlanLine, plan: PathContent) => { prompt: 
       NOT_SURE,
     ],
   }),
-  needed_by: (l, plan) => ({
-    prompt: `When do you need ${l.item}?`,
-    choices: [
-      ...NEED_BY_DAYS.map((n): Choice => {
-        const date = addDays(plan.as_of, n);
-        return { label: shortDate(date), apply: setCost(l.cost_id, { needed_by: date }) };
-      }),
-      { label: "Pick a date", reveal: "date", apply: (d, input) => setCost(l.cost_id, { needed_by: input })(d) },
-      NOT_SURE,
-    ],
-  }),
+  needed_by: (l, s) => dateAsk([l.cost_id], s),
   vendor_country: (l) => ({
     prompt: `Is the seller of ${l.item} in the US?`,
     choices: [
@@ -207,6 +205,35 @@ const COST_ASK: Record<CostField, (l: PlanLine, plan: PathContent) => { prompt: 
     choices: [{ label: "Choose a category", reveal: "category", apply: (d, input) => setCost(l.cost_id, { category: input })(d) }, NOT_SURE],
   }),
 };
+
+const andList = (names: string[]) => (names.length > 1 ? `${names.slice(0, -1).join(", ")} and ${names[names.length - 1]}` : names[0]);
+const itemName = (s: PathState, id: string) => s.plan.lines.find((l) => l.cost_id === id)?.item ?? id;
+
+// The date another cost already has, so one tap can reuse it: the date most costs share, the earliest on a tie.
+function sharedDate(s: PathState, ids: string[]): { date: string; item: string } | null {
+  const dated = s.draft.costs.filter((c) => c.needed_by && !ids.includes(c.id));
+  if (!dated.length) return null;
+  const count = (d: string) => dated.filter((c) => c.needed_by === d).length;
+  const best = dated.map((c) => c.needed_by!).sort((a, b) => count(b) - count(a) || a.localeCompare(b))[0];
+  return { date: best, item: dated.find((c) => c.needed_by === best)!.item };
+}
+
+// One question for every undated cost in `ids`. Any answer to a group, and "Same as", is an assumption the card shows and the builder can change.
+function dateAsk(ids: string[], s: PathState): { prompt: string; choices: Choice[] } {
+  const names = ids.map((id) => itemName(s, id));
+  const group = ids.length > 1 ? ids : undefined;
+  const same = sharedDate(s, ids);
+  const presets = NEED_BY_DAYS.map((n) => addDays(s.plan.as_of, n)).filter((d) => d !== same?.date);
+  return {
+    prompt: ids.length > 2 ? `When do you need these ${ids.length} items?` : `When do you need ${andList(names)}?`,
+    choices: [
+      ...(same ? [{ label: `Same as ${same.item} (${shortDate(same.date)})`, apply: setDates(ids, same.date), assumes: ids }] : []),
+      ...presets.map((date): Choice => ({ label: shortDate(date), apply: setDates(ids, date), assumes: group })),
+      { label: "Pick a date", reveal: "date", apply: (d, input) => setDates(ids, input)(d), assumes: group },
+      NOT_SURE,
+    ],
+  };
+}
 
 function teamAsk(f: TeamFact): { prompt: string; choices: Choice[] } | null {
   if (f.type === "boolean") {
@@ -223,21 +250,24 @@ function teamAsk(f: TeamFact): { prompt: string; choices: Choice[] } | null {
 
 // The questions that would turn grey lines into answers, in a fixed order: team facts in dataset order,
 // then each cost's blanks, the largest cost first, a cost's own blanks in COST_FIELDS order.
-function openQuestions(plan: PathContent, meta: WidgetMeta): Question[] {
+// Two or more missing need-by dates share one question, asked where the largest of them would be.
+function openQuestions(s: PathState): Question[] {
+  const { plan, meta } = s;
   const team = meta.team_facts.flatMap((f) => {
     const ask = teamAsk(f);
     const decides = plan.lines.filter((l) => l.missing.includes(f.id)).map((l) => l.cost_id);
     return ask && decides.length ? [{ key: { kind: "team", fact: f.id } as const, ...ask, decides }] : [];
   });
-  const cost = [...plan.lines]
-    .sort((a, b) => b.amount - a.amount)
-    .flatMap((l) =>
-      COST_FIELDS.filter((field) => l.missing.includes(field)).map((field) => ({
-        key: { kind: "cost", cost_id: l.cost_id, field } as const,
-        ...COST_ASK[field](l, plan),
-        decides: [l.cost_id],
-      })),
-    );
+  const byAmount = [...plan.lines].sort((a, b) => b.amount - a.amount);
+  const undated = byAmount.filter((l) => l.missing.includes("needed_by")).map((l) => l.cost_id);
+  const grouped = !s.splitDates && undated.length > 1;
+  const cost = byAmount.flatMap((l) =>
+    COST_FIELDS.filter((field) => l.missing.includes(field)).flatMap((field): Question[] => {
+      if (field === "needed_by" && grouped)
+        return l.cost_id === undated[0] ? [{ key: { kind: "dates", cost_ids: undated }, ...dateAsk(undated, s), decides: undated }] : [];
+      return [{ key: { kind: "cost", cost_id: l.cost_id, field }, ...COST_ASK[field](l, s), decides: [l.cost_id] }];
+    }),
+  );
   return [...team, ...cost];
 }
 
@@ -373,7 +403,7 @@ function readLine(l: PlanLine, s: PathState): string {
   const vendor = c.vendor_country
     ? c.vendor ? `${c.vendor}, ${c.vendor_country}` : `Vendor in ${c.vendor_country}`
     : c.vendor ? `Vendor country unknown (${c.vendor})` : "Vendor country unknown";
-  const needBy = c.needed_by ? `Need by ${fmtDate(c.needed_by)}` : "Need-by date unknown";
+  const needBy = c.needed_by ? `Need by ${fmtDate(c.needed_by)}${s.assumed[c.id] === c.needed_by ? " (assumed)" : ""}` : "Need-by date unknown";
   const parts: [string, string][] = [
     ["category", category],
     ["bought", bought],
@@ -489,22 +519,38 @@ function revealInput(kind: Reveal, s: PathState): string {
     .join("")}</select>`;
 }
 
-// Asks the first open question that is not skipped. A category is always a select, so it has no chip to open.
+// Which need-by dates came from one answer for several costs, or from "Same as", with a way back to each cost's own date.
+function assumedNote(s: PathState): string {
+  const byDate = new Map<string, string[]>();
+  for (const [id, date] of Object.entries(s.assumed)) byDate.set(date, [...(byDate.get(date) ?? []), itemName(s, id)]);
+  if (!byDate.size) return "";
+  const parts = [...byDate].map(([date, names]) => `${fmtDate(date)} for ${andList(names)}`).join("; ");
+  return `<div class="qf-assumed small">Need-by date assumed: ${esc(parts)}. <button class="linkbtn" data-act="edit-line" data-line="${esc(Object.keys(s.assumed)[0])}">Change dates</button></div>`;
+}
+
+// Starts closed, with one button, so a card with blanks never opens on a question. Once opened it asks the first open question that is not skipped.
+// A category is always a select, so it has no chip to open.
 function quickFill(s: PathState): string {
-  const all = openQuestions(s.plan, s.meta);
+  const all = openQuestions(s);
   const live = all.filter((q) => !s.skipped.has(keyId(q.key)));
+  const note = assumedNote(s);
   if (!live.length)
-    return all.length ? `<div class="qf-skipped"><button class="linkbtn" data-act="qf-unskip">Show ${plural(all.length, "skipped question", "skipped questions")}</button></div>` : "";
-  const q = live[0];
+    return note + (all.length ? `<div class="qf-skipped"><button class="linkbtn" data-act="qf-unskip">Show ${plural(all.length, "skipped question", "skipped questions")}</button></div>` : "");
   const lines = new Set(live.flatMap((x) => x.decides)).size;
-  const names = q.decides.map((id) => s.plan.lines.find((l) => l.cost_id === id)?.item ?? id);
-  const decides = names.length > 1 ? `${names.slice(0, -1).join(", ")} and ${names[names.length - 1]}` : names[0];
+  if (!s.qfOpen)
+    return `${note}<div class="qf qf-closed" role="group" aria-label="Quick answers">
+    <div class="qf-row"><div class="qf-q">Not enough information yet for ${plural(lines, "line", "lines")}</div>
+    <button class="btn" data-act="qf-start" data-fk="qf-start">Answer ${plural(live.length, "quick question", "quick questions")}</button></div>
+    <div class="qf-sub small muted">Each answer re-checks the rules. Or tell ChatGPT in one sentence.</div>
+  </div>`;
+  const q = live[0];
+  const decides = andList(q.decides.map((id) => itemName(s, id)));
   const off = s.busy ? " disabled" : "";
   const input = (c: Extract<Choice, { reveal: Reveal }>, i: number) =>
     `<div class="qf-reveal">${revealInput(c.reveal, s)}<button class="btn" data-act="qf-ok" data-i="${i}"${off}>OK</button></div>`;
   const chips = q.choices
     .map((c, i) => {
-      if (!("reveal" in c)) return `<button class="chip" data-act="qf-choice" data-i="${i}" data-fk="qf:${i}"${off}>${esc(c.label)}</button>`;
+      if (!("reveal" in c)) return `<button class="chip${c.label.length > 16 ? " wrap" : ""}" data-act="qf-choice" data-i="${i}" data-fk="qf:${i}"${off}>${esc(c.label)}</button>`;
       if (c.reveal === "category") return input(c, i);
       const on = s.open === i;
       return `<button class="chip${on ? " on" : ""}" data-act="qf-choice" data-i="${i}" data-fk="qf:${i}" aria-expanded="${on}"${off}>${esc(c.label)}</button>`;
@@ -512,11 +558,12 @@ function quickFill(s: PathState): string {
     .join("");
   const opened = q.choices[s.open ?? -1];
   const reveal = opened && "reveal" in opened ? input(opened, s.open!) : "";
-  return `<div class="qf" role="group" aria-label="Quick answers">
+  const split = q.key.kind === "dates" ? `<div class="qf-alt"><button class="linkbtn" data-act="qf-split"${off}>Give each item its own date</button></div>` : "";
+  return `${note}<div class="qf" role="group" aria-label="Quick answers">
     <div class="qf-head small muted">${plural(live.length, "quick answer", "quick answers")} can decide ${plural(lines, "more line", "more lines")}</div>
     <div class="qf-q" data-qf-key="${esc(keyId(q.key))}">${esc(q.prompt)}</div>
     <div class="qf-chips">${chips}</div>
-    ${reveal}
+    ${reveal}${split}
     <div class="qf-sub small muted">${s.busy ? "Checking the rules…" : `Decides ${esc(decides)}. Or answer in chat, in one sentence.`}</div>
   </div>`;
 }
@@ -672,15 +719,27 @@ function pathSummary(p: PathContent): string {
 function tellModel(s: PathState) {
   const l = s.plan.lines.find((x) => x.cost_id === s.selected);
   const open = l ? `\nThe builder has this line open: ${l.item} ($${l.amount}): ${l.verdict} via ${l.fund_name ?? "none"}. ${l.message}` : "";
+  const assumed = Object.entries(s.assumed);
+  const note = assumed.length
+    ? `\nThe builder gave one need-by date for several costs, so these dates are assumed: ${assumed.map(([id, d]) => `${itemName(s, id)} ${d}`).join(", ")}. Mention it if a verdict on them depends on the date.`
+    : "";
   try {
-    app.updateModelContext({ content: [{ type: "text", text: pathSummary(s.plan) + open }] }).catch(() => {});
+    app.updateModelContext({ content: [{ type: "text", text: pathSummary(s.plan) + open + note }] }).catch(() => {});
   } catch {}
 }
 
-async function runPlan(draft: Draft) {
+async function runPlan(draft: Draft, assume: Record<string, string> = {}) {
   if (state.kind === "loading") return;
   const from = state.kind === "path" ? state : state.back;
-  const carry: Carry = { draft, selected: from?.selected ?? null, expanded: from?.expanded ?? null, skipped: from?.skipped ?? new Set() };
+  const carry: Carry = {
+    draft,
+    selected: from?.selected ?? null,
+    expanded: from?.expanded ?? null,
+    skipped: from?.skipped ?? new Set(),
+    qfOpen: from?.qfOpen ?? false,
+    splitDates: from?.splitDates ?? false,
+    assumed: { ...from?.assumed, ...assume },
+  };
   set({ ...state, busy: true, error: null });
   try {
     const result = await callTool("plan_funding", { costs: draft.costs, team: draft.team, as_of: draft.as_of });
@@ -810,8 +869,14 @@ function applyAnswer(s: PathState, costId: string) {
 
 // Taps look the question up again, so a stale chip can never apply its answer to a question that has moved on.
 function currentQuestion(s: PathState): Question | undefined {
-  return openQuestions(s.plan, s.meta).find((q) => !s.skipped.has(keyId(q.key)));
+  return openQuestions(s).find((q) => !s.skipped.has(keyId(q.key)));
 }
+
+const assumedBy = (c: Choice, d: Draft): Record<string, string> =>
+  Object.fromEntries((c.assumes ?? []).flatMap((id) => {
+    const date = d.costs.find((x) => x.id === id)?.needed_by;
+    return date ? [[id, date]] : [];
+  }));
 
 function pickChoice(s: PathState, i: number) {
   const q = currentQuestion(s);
@@ -823,7 +888,7 @@ function pickChoice(s: PathState, i: number) {
     return;
   }
   const next = c.apply(s.draft);
-  if (next) runPlan(next);
+  if (next) runPlan(next, assumedBy(c, next));
   else set({ ...s, skipped: new Set(s.skipped).add(keyId(q.key)), open: null });
 }
 
@@ -837,7 +902,8 @@ function submitReveal(s: PathState, i: number) {
     input.focus();
     return;
   }
-  runPlan(c.apply(s.draft, value));
+  const next = c.apply(s.draft, value);
+  runPlan(next, assumedBy(c, next));
 }
 
 root.addEventListener("click", (e) => {
@@ -864,6 +930,10 @@ root.addEventListener("click", (e) => {
   else if (act === "qf-choice" && state.kind === "path") pickChoice(state, Number(el.dataset.i));
   else if (act === "qf-ok" && state.kind === "path") submitReveal(state, Number(el.dataset.i));
   else if (act === "qf-unskip" && state.kind === "path") set({ ...state, skipped: new Set() });
+  else if (act === "qf-start" && state.kind === "path") {
+    set({ ...state, qfOpen: true });
+    root.querySelector<HTMLElement>(".qf .chip, [data-qf-input]")?.focus();
+  } else if (act === "qf-split" && state.kind === "path") set({ ...state, splitDates: true, open: null });
   else if (act === "open" && el.dataset.url) app.openLink({ url: el.dataset.url }).catch(() => window.open(el.dataset.url, "_blank"));
   else if ((act === "edit" || act === "edit-line") && state.kind === "path") {
     set({ kind: "edit", draft: { ...structuredClone(state.draft), as_of: state.plan.as_of }, meta: state.meta, busy: false, error: null, back: state });

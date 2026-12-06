@@ -1,6 +1,7 @@
 [
   {"width": 720},
   {"js": "window.row = t => [...document.querySelectorAll('button.line')].find(r => r.innerText.includes(t))"},
+  {"js": "document.querySelector('[data-act=qf-start]').click()"},
   {"expect": "document.querySelector('.qf-head').innerText === '2 quick answers can decide 2 more lines'"},
   {"js": "[...document.querySelectorAll('.qf .chip')].find(b => b.innerText === 'Not sure').click(); window.busy = [...document.querySelectorAll('.qf .chip')].some(b => b.disabled)"},
   {"expect": "window.busy === false"},
