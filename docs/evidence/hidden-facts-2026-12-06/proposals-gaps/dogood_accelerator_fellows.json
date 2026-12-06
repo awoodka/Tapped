@@ -1,0 +1,40 @@
+{
+  "fund_id": "dogood_accelerator_fellows",
+  "facts": [
+    {
+      "field": "typical_award",
+      "statement": "Fall Fellows receive a $2,000 stipend when they finish the fellowship.",
+      "quote": {
+        "text": "Fall Fellows are required to work 5-hours each week at the Do Good Accelerator and will receive a $2,000 stipend upon successful completion of their fellowship.",
+        "url": "https://dogood.umd.edu/research-impact/projects/accelerator-fellows"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "pays_for",
+      "statement": "The stipend is meant to support the fellow's work during the program.",
+      "quote": {
+        "text": "Selected through a competitive process, each Fellow will also receive a $2,000 stipend to support their work during the program.",
+        "url": "https://dogood.umd.edu/news/26-students-selected-spring-2026-accelerator-fellows"
+      },
+      "hidden_in": "other_page"
+    }
+  ],
+  "silent": [],
+  "pages": [
+    {
+      "url": "https://dogood.umd.edu/research-impact/projects/accelerator-fellows",
+      "result": "used"
+    },
+    {
+      "url": "https://dogood.umd.edu/news/26-students-selected-spring-2026-accelerator-fellows",
+      "result": "used"
+    },
+    {
+      "url": "https://dogood.umd.edu/news/do-good-accelerator-welcomes-fall-2025-cohort-fellows",
+      "result": "used"
+    }
+  ],
+  "notes": [],
+  "leads": []
+}

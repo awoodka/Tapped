@@ -1,0 +1,7 @@
+{
+  "fund_id": "terp_startup_accelerator",
+  "decisions": [
+    { "index": 0, "action": "rewrite", "statement": "At the summer 2024 cohort's Demo Day, the Dingman Center awarded five prizes of $1,000 to $2,000 (September 2024 Smith news).", "merge_as": "condition", "reason": "'on top of the stipend of up to $5,000' is not in the quote; a 2024 source with no newer one on Demo Day prizes, so it is labeled" },
+    { "index": 1, "action": "drop", "reason": "already in Tapped's record: a stipend of up to $5,000; this is a 2023 source on the same point" }
+  ]
+}

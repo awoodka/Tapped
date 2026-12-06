@@ -1,0 +1,57 @@
+{
+  "fund_id": "nasa_human_lander_challenge",
+  "facts": [
+    {
+      "field": "lead_time",
+      "statement": "Finalists are announced in April 2027, about a month after the March 4, 2027 proposal deadline and two months before the June forum.",
+      "quote": {
+        "text": "Up to 12 finalist teams will be announced in April 2027.",
+        "url": "https://hulc.nianet.org/wp-content/uploads/2027-Human-Lander-Challenge-Phase-1-Guidelines.pdf"
+      },
+      "hidden_in": "pdf"
+    }
+  ],
+  "silent": [
+    {
+      "field": "pays_for",
+      "checked": [
+        "https://hulc.nianet.org/wp-content/uploads/2027-Human-Lander-Challenge-Phase-1-Guidelines.pdf",
+        "https://hulc.nianet.org/faqs/",
+        "https://hulc.nianet.org/challenge-details/",
+        "https://hulc.nianet.org/wp-content/uploads/2027-HuLC-Participation-Agreement.pdf",
+        "https://hulc.nianet.org/wp-content/uploads/2027-HuLC-Competition-Flyer.pdf",
+        "https://hulc.nianet.org/resources/"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://hulc.nianet.org/wp-content/uploads/2027-Human-Lander-Challenge-Phase-1-Guidelines.pdf",
+      "result": "used"
+    },
+    {
+      "url": "https://hulc.nianet.org/faqs/",
+      "result": "used"
+    },
+    {
+      "url": "https://hulc.nianet.org/challenge-details/",
+      "result": "used"
+    },
+    {
+      "url": "https://hulc.nianet.org/wp-content/uploads/2027-HuLC-Participation-Agreement.pdf",
+      "result": "used"
+    },
+    {
+      "url": "https://hulc.nianet.org/wp-content/uploads/2027-HuLC-Competition-Flyer.pdf",
+      "result": "used"
+    },
+    {
+      "url": "https://hulc.nianet.org/resources/",
+      "result": "used"
+    }
+  ],
+  "notes": [
+    "The only use rule is that the faculty advisor decides how the $9,000 is allocated, already filed under how_money_arrives."
+  ],
+  "leads": []
+}

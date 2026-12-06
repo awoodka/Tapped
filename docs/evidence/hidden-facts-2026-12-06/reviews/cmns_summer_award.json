@@ -1,0 +1,21 @@
+{
+  "fund_id": "cmns_summer_award",
+  "decisions": [
+    { "index": 0, "action": "rewrite", "statement": "You must be enrolled in a CMNS major, primary or secondary, as of January 1, 2027.", "merge_as": "condition", "reason": "the original added good academic standing, which is a separate quote (fact 1)" },
+    { "index": 1, "action": "keep", "statement": "You must be in good academic standing.", "merge_as": "condition" },
+    { "index": 2, "action": "rewrite", "statement": "Uses can include commuting costs, an airline ticket, registration fees, short course tuition or lab supplies.", "merge_as": "condition", "reason": "the original added research costs and field course or conference travel, which this quote does not list" },
+    { "index": 3, "action": "rewrite", "statement": "Past recipients did research on the College Park campus, traveled internationally to intern at research institutions, or traveled to take short courses or join academic competitions.", "merge_as": "condition", "reason": "the quote says short courses or competitions, not both" },
+    { "index": 4, "action": "rewrite", "statement": "The application is a single Microsoft Word or PDF file.", "merge_as": "condition", "reason": "the quote says nothing about the deadline, which the record's calendar already has" },
+    { "index": 5, "action": "rewrite", "statement": "Include a current resume of at most 2 pages that lists your cumulative GPA.", "merge_as": "condition", "reason": "the quote asks for the cumulative GPA" },
+    { "index": 6, "action": "rewrite", "statement": "Include an application statement of 1,000 words or less on your interests, the summer opportunity and the potential impact of the award.", "merge_as": "condition", "reason": "the original added 'a cost for each use', which this quote does not ask for" },
+    { "index": 7, "action": "rewrite", "statement": "The application asks you to briefly describe any other financial support you have received or are applying for, for this research or educational activity.", "merge_as": "condition", "reason": "kept to the quote's 'describe briefly'" },
+    { "index": 8, "action": "rewrite", "statement": "No letters of recommendation are needed; the review committee may contact your recommenders, and one of them must be a UMD faculty member.", "merge_as": "condition", "reason": "this quote does not say two recommenders; the new part is that no letters are needed" },
+    { "index": 9, "action": "keep", "statement": "Applications are uploaded through Scholarship Universe.", "merge_as": "condition" },
+    { "index": 10, "action": "keep", "statement": "Decisions are expected by March 19, 2027.", "merge_as": "condition" },
+    { "index": 11, "action": "rewrite", "statement": "Applications are reviewed during February.", "merge_as": "condition", "reason": "the original added a committee contacting recommenders, which this quote does not say" },
+    { "index": 12, "action": "rewrite", "statement": "Seven students received the award in 2023 (June 2023 news story).", "merge_as": "condition", "reason": "the original added 'expect a small number of winners'; the source is dated 2023, so the statement says so" },
+    { "index": 13, "action": "drop", "reason": "fact 12 makes the same point from a newer story" },
+    { "index": 14, "action": "keep", "statement": "Questions go to Robert Infantino, CMNS Associate Dean, Undergraduate Education.", "merge_as": "condition" },
+    { "index": 15, "action": "drop", "reason": "already in Tapped's record: strings_attached says recipients present their results" }
+  ]
+}

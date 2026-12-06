@@ -1,0 +1,300 @@
+{
+  "fund_id": "doe_scgsr",
+  "decisions": [
+    {
+      "index": 0,
+      "action": "drop",
+      "reason": "the opening date of a window whose deadline (fact 1) has already passed"
+    },
+    {
+      "index": 1,
+      "action": "rewrite",
+      "statement": "Applications for the 2026 Solicitation 2 cycle were due November 4, 2026. That deadline has passed.",
+      "reason": "the quote gives no time of day; the 5 PM close is fact 5",
+      "merge_as": "calendar",
+      "kind": "deadline",
+      "date": "2026-11-04",
+      "label": "DOE SCGSR 2026 Solicitation 2 applications due"
+    },
+    {
+      "index": 2,
+      "action": "drop",
+      "reason": "offer dates for the closed 2026 Solicitation 2 matter only to students who already applied; cut for the 25-fact cap"
+    },
+    {
+      "index": 3,
+      "action": "drop",
+      "reason": "a start window for the closed 2026 Solicitation 2 that matters only to students who already applied; cut for the 25-fact cap"
+    },
+    {
+      "index": 4,
+      "action": "drop",
+      "reason": "a start window for the closed 2026 Solicitation 2 that matters only to students who already applied; cut for the 25-fact cap"
+    },
+    {
+      "index": 5,
+      "action": "keep",
+      "statement": "The application system closes at 5:00 PM Eastern on the deadline, and nothing is accepted after.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 6,
+      "action": "drop",
+      "reason": "already in Tapped's record (PhD candidacy with a defined thesis project); fact 18 keeps full-time enrollment"
+    },
+    {
+      "index": 7,
+      "action": "rewrite",
+      "statement": "You can't apply if you're seeking a second PhD, if your master's is your terminal degree, or if your master's has no thesis research and doesn't lead to a PhD.",
+      "reason": "the quote limits the no-thesis exclusion to master's programs that don't lead to a PhD",
+      "merge_as": "condition"
+    },
+    {
+      "index": 8,
+      "action": "keep",
+      "statement": "Joint BS/MS, DVM, MBA, MD, MD/PhD, JD and JD/PhD programs are not eligible, and neither are social science programs.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 9,
+      "action": "keep",
+      "statement": "Medical research, or biology on model systems to understand disease or pathogens, is not eligible.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 10,
+      "action": "drop",
+      "reason": "cut for the 25-fact cap"
+    },
+    {
+      "index": 11,
+      "action": "keep",
+      "statement": "You can win more than once as long as all your SCGSR award periods add up to no more than 12 months.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 12,
+      "action": "keep",
+      "statement": "You cannot apply to work at a DOE lab where you are already doing research, but you can apply to a different one.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 13,
+      "action": "drop",
+      "reason": "a narrow case; cut for the 25-fact cap"
+    },
+    {
+      "index": 14,
+      "action": "rewrite",
+      "statement": "If your advisor's current Office of Science grant specifically funds extended travel for students to do thesis research at a DOE lab, you may not be eligible.",
+      "reason": "the quote is about Office of Science grants that specifically fund extended travel, not any DOE grant",
+      "merge_as": "condition"
+    },
+    {
+      "index": 15,
+      "action": "rewrite",
+      "statement": "You're not eligible if you've already accepted a separate non-SCGSR position at the host lab, such as an hourly paid internship or a full-time or temporary job.",
+      "reason": "follows the quote: a position already accepted, of any of the kinds it names",
+      "merge_as": "condition"
+    },
+    {
+      "index": 16,
+      "action": "rewrite",
+      "statement": "Applying to a graduate fellowship program doesn't stop you from applying to SCGSR, as long as you meet the other requirements.",
+      "reason": "the quote answers a question about applying to a fellowship, not holding one",
+      "merge_as": "condition"
+    },
+    {
+      "index": 17,
+      "action": "rewrite",
+      "statement": "Offers can change if the host lab doesn't approve your access to its site before your planned start date.",
+      "reason": "the quote does not mention green-card holders or advise contacting the lab",
+      "merge_as": "condition"
+    },
+    {
+      "index": 18,
+      "action": "keep",
+      "statement": "Part-time graduate students are not eligible.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 19,
+      "action": "rewrite",
+      "statement": "Your monthly stipend depends on your situation, including project length, home location and other federal funding, but normally awardees get the maximum.",
+      "reason": "the quote gives no dollar figure; the $3,600 maximum is already in Tapped's record",
+      "merge_as": "condition"
+    },
+    {
+      "index": 20,
+      "action": "drop",
+      "reason": "repeats fact 19"
+    },
+    {
+      "index": 21,
+      "action": "rewrite",
+      "statement": "After you receive the award, you can apply for more funding for a research visit of up to 6 weeks at select institutions abroad.",
+      "reason": "the quote limits the visit to select institutions",
+      "merge_as": "condition"
+    },
+    {
+      "index": 22,
+      "action": "rewrite",
+      "statement": "SCGSR gives no extra money for supplies, materials or travel while you do the research at the host lab.",
+      "reason": "the original read as a fragment",
+      "merge_as": "condition"
+    },
+    {
+      "index": 23,
+      "action": "rewrite",
+      "statement": "You and your advisor are responsible for any tuition or fees your university requires to keep you enrolled during the award.",
+      "reason": "the quote limits this to fees required to stay enrolled during the award term",
+      "merge_as": "condition"
+    },
+    {
+      "index": 24,
+      "action": "keep",
+      "statement": "You arrange and pay for your own lodging at the host lab.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 25,
+      "action": "keep",
+      "statement": "Travel is reimbursed only if the lab is more than 50 miles from your university, and relocation costs are not covered.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 26,
+      "action": "keep",
+      "statement": "Finding a lab scientist and writing the proposal is the slowest part, so start as early as possible.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 27,
+      "action": "keep",
+      "statement": "You get about a week to accept an offer.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 28,
+      "action": "drop",
+      "reason": "cut for the 25-fact cap"
+    },
+    {
+      "index": 29,
+      "action": "keep",
+      "statement": "The stipend is paid monthly by direct deposit to your bank account, with payment instructions from ORISE after you accept.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 30,
+      "action": "drop",
+      "reason": "cut for the 25-fact cap; the travel limits are already in Tapped's record and fact 25"
+    },
+    {
+      "index": 31,
+      "action": "keep",
+      "statement": "The stipend may be taxable in full or in part, and DOE/ORISE does not withhold taxes, so you handle your own tax payments.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 32,
+      "action": "drop",
+      "reason": "cut for the 25-fact cap; contact ranks last"
+    },
+    {
+      "index": 33,
+      "action": "drop",
+      "reason": "cut for the 25-fact cap; how to apply"
+    },
+    {
+      "index": 34,
+      "action": "drop",
+      "reason": "cut for the 25-fact cap; how to apply"
+    },
+    {
+      "index": 35,
+      "action": "drop",
+      "reason": "cut for the 25-fact cap; how to apply"
+    },
+    {
+      "index": 36,
+      "action": "drop",
+      "reason": "cut for the 25-fact cap; how to apply, and the quote does not say who writes the letters"
+    },
+    {
+      "index": 37,
+      "action": "drop",
+      "reason": "cut for the 25-fact cap; how to apply"
+    },
+    {
+      "index": 38,
+      "action": "drop",
+      "reason": "generic; incomplete applications are never reviewed anywhere"
+    },
+    {
+      "index": 39,
+      "action": "drop",
+      "reason": "the statement goes beyond the quote, which asks only whether the research helps the thesis; cut for the 25-fact cap"
+    },
+    {
+      "index": 40,
+      "action": "drop",
+      "reason": "cut for the 25-fact cap; selection"
+    },
+    {
+      "index": 41,
+      "action": "drop",
+      "reason": "gives a student no odds or anything to act on"
+    },
+    {
+      "index": 42,
+      "action": "drop",
+      "reason": "cut for the 25-fact cap; selection"
+    },
+    {
+      "index": 43,
+      "action": "drop",
+      "reason": "Tapped's summary already gives 3 to 12 months"
+    },
+    {
+      "index": 44,
+      "action": "rewrite",
+      "statement": "You're expected to do your research and keep a full-time schedule at the host lab for the whole award term.",
+      "reason": "the quote says nothing about business hours or trips back to campus",
+      "merge_as": "condition"
+    },
+    {
+      "index": 45,
+      "action": "drop",
+      "reason": "cut for the 25-fact cap"
+    },
+    {
+      "index": 46,
+      "action": "drop",
+      "reason": "cut for the 25-fact cap"
+    },
+    {
+      "index": 47,
+      "action": "drop",
+      "reason": "fact 17 covers site access; cut for the 25-fact cap"
+    },
+    {
+      "index": 48,
+      "action": "rewrite",
+      "statement": "You must disclose your current graduate support and its amount when you apply, and update it when you receive the award.",
+      "reason": "the quote does not mention reporting expenses or double pay",
+      "merge_as": "condition"
+    },
+    {
+      "index": 49,
+      "action": "keep",
+      "statement": "You are not an employee; you remain a graduate student and serve as a guest scientist at the lab.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 50,
+      "action": "drop",
+      "reason": "cut for the 25-fact cap"
+    }
+  ]
+}

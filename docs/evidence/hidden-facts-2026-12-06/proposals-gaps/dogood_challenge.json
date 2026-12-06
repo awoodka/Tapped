@@ -1,0 +1,39 @@
+{
+  "fund_id": "dogood_challenge",
+  "facts": [
+    {
+      "field": "pays_for",
+      "statement": "Challenge prizes are meant to advance the winning team's work.",
+      "quote": {
+        "text": "Individuals and teams with demonstrated impact apply to compete for a share of nearly $40,000 in prizes to advance their work.",
+        "url": "https://dogood.umd.edu/research-impact/projects/do-good-challenge"
+      },
+      "hidden_in": "fund_page"
+    }
+  ],
+  "silent": [
+    {
+      "field": "wont_pay_for",
+      "checked": [
+        "https://dogood.umd.edu/research-impact/projects/do-good-challenge",
+        "https://docs.google.com/forms/d/e/1FAIpQLSfu7BNmJ4iy38D79i0uZgb20wIJF6LVluqyTrHqwXSag4_pqA/viewform"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://dogood.umd.edu/research-impact/projects/do-good-challenge",
+      "result": "used"
+    },
+    {
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfu7BNmJ4iy38D79i0uZgb20wIJF6LVluqyTrHqwXSag4_pqA/viewform",
+      "result": "used"
+    },
+    {
+      "url": "https://drive.google.com/file/d/15enQvjeY1i95Rn1fspSTJXyoiALvvHwV/view?usp=sharing",
+      "result": "blocked: mp4 video"
+    }
+  ],
+  "notes": [],
+  "leads": []
+}

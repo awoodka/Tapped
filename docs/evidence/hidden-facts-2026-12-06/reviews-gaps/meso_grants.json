@@ -1,0 +1,7 @@
+{
+  "fund_id": "meso_grants",
+  "decisions": [
+    { "index": 0, "action": "drop", "reason": "already in Tapped's record (summary: toward events, conferences, competitions and materials)" },
+    { "index": 1, "action": "rewrite", "statement": "The fall 2026 cycle ran August 31 to September 17, 2026. Grantees heard the week of October 5, got funds in mid-October and had to spend them by the end of December.", "merge_as": "condition", "reason": "the window is past and must say so; 'about a month after the deadline' is arithmetic the quote does not state, and the spend-by date was left out" }
+  ]
+}

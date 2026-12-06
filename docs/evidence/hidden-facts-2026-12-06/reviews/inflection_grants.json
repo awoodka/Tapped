@@ -1,0 +1,11 @@
+{
+  "fund_id": "inflection_grants",
+  "decisions": [
+    { "index": 0, "action": "keep", "statement": "The $2,000 comes with community access, regular check-ins, and chances at later Edge City villages and follow-on funding.", "merge_as": "condition" },
+    { "index": 1, "action": "rewrite", "statement": "Inflection Grants looks for people under 25 with unusual backgrounds or perspectives who think differently, see opportunities others miss and could make big changes with support.", "merge_as": "condition", "reason": "the original said 'could do a lot'; the quote says 'could make big changes', and it left out two criteria" },
+    { "index": 2, "action": "rewrite", "statement": "Inflection Grants says it backs people, not plans, looking for those ready to test ideas, gain skills and find their people.", "merge_as": "condition", "reason": "the original softened 'not plans' to 'more than a plan' and repeated the age rule fact 1 gives" },
+    { "index": 3, "action": "drop", "reason": "the quote only thanks three reviewers; it supports neither the five-grantee count nor how selective the program is" },
+    { "index": 4, "action": "keep", "statement": "Email grants@edgecity.live or follow @JoinEdgeCity on Twitter.", "merge_as": "condition" },
+    { "index": 5, "action": "rewrite", "statement": "Grantees also get support from past recipients who can help guide them.", "merge_as": "condition", "reason": "the original said grantees are 'connected to' past recipients; the quote says they receive support from them" }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "fund_id": "gsg_event_funding",
+  "facts": [
+    {
+      "field": "pays_for",
+      "statement": "GSG can fund room reservations, food for attending graduate students, printing, on-campus audio/visual rentals and water or coffee.",
+      "quote": {
+        "text": "Room Reservations, Food (for the graduate students attending), Printing, Audio/Visual rentals on campus, water/coffee",
+        "url": "https://www.gsgumd.org/_files/ugd/af46ec_c8044202488f44e7a7e8e085747b5a01.pdf"
+      },
+      "hidden_in": "pdf"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "The request must include your group's mission and goals, an event description with marketing plan, and a line-item budget.",
+      "quote": {
+        "text": "The EFR must include the group’s mission and goals ☐ A comprehensive event description, marketing plan, goals and, if applicable, any ticket costs or co-sponsorships ☐ Clear budget complete with detailed line items",
+        "url": "https://www.gsgumd.org/_files/ugd/af46ec_c8044202488f44e7a7e8e085747b5a01.pdf"
+      },
+      "hidden_in": "pdf"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "The application is handled online through TerpLink.",
+      "quote": {
+        "text": "The application process is all handled online so that you don't have to walk forms over to our offices.",
+        "url": "https://www.gsgumd.org/funding/process"
+      },
+      "hidden_in": "fund_page"
+    }
+  ],
+  "silent": [
+    {
+      "field": "dates",
+      "checked": [
+        "https://www.gsgumd.org/funding/process",
+        "https://www.gsgumd.org/budget-finance",
+        "https://www.gsgumd.org/_files/ugd/af46ec_c8044202488f44e7a7e8e085747b5a01.pdf",
+        "https://www.gsgumd.org/_files/ugd/af46ec_8986c8185e8440498bddff6bd24c743e.pdf"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://www.gsgumd.org/funding/process",
+      "result": "used"
+    },
+    {
+      "url": "https://www.gsgumd.org/budget-finance",
+      "result": "used"
+    },
+    {
+      "url": "https://www.gsgumd.org/_files/ugd/af46ec_c8044202488f44e7a7e8e085747b5a01.pdf",
+      "result": "used"
+    },
+    {
+      "url": "https://www.gsgumd.org/_files/ugd/af46ec_8986c8185e8440498bddff6bd24c743e.pdf",
+      "result": "used"
+    },
+    {
+      "url": "https://terplink.umd.edu/submitter/form/start/326098",
+      "result": "blocked: sign-in"
+    }
+  ],
+  "notes": [
+    "No dated deadlines. Requests run on rolling lead times (one month or six weeks before the event); the Assembly meets monthly September to May with no year."
+  ],
+  "leads": []
+}

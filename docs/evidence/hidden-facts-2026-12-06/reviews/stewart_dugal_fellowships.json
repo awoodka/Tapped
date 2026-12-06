@@ -1,0 +1,22 @@
+{
+  "fund_id": "stewart_dugal_fellowships",
+  "decisions": [
+    { "index": 0, "action": "rewrite", "statement": "Open to current UMD undergraduate students.", "merge_as": "condition", "reason": "the original added 'only'; the Center's programs page mentions graduate students for its fellowships in general, so the statement stays with the quote's words" },
+    { "index": 1, "action": "rewrite", "statement": "You should have taken part in entrepreneurship-focused classes or events.", "merge_as": "condition", "reason": "the original added 'a strong interest in entrepreneurship', which this quote does not say" },
+    { "index": 2, "action": "keep", "statement": "You must be able to work full-time, 40 hours a week, for an 8-week internship.", "merge_as": "condition" },
+    { "index": 3, "action": "rewrite", "statement": "Students are preferably based in the DC-Maryland-Virginia area during the internship, but the startup makes the final call.", "merge_as": "condition", "reason": "the original said 'who live in'; the quote is about where the student is based during the internship" },
+    { "index": 4, "action": "rewrite", "statement": "If you take vacation days during the 8 weeks, you must make up the missed hours for the company.", "merge_as": "condition", "reason": "the original read badly ('made up as hours owed')" },
+    { "index": 5, "action": "keep", "statement": "Fellows check in regularly with the Dingman team.", "merge_as": "condition" },
+    { "index": 6, "action": "keep", "statement": "Fellows must complete an Entrepreneurship Audit presentation.", "merge_as": "condition" },
+    { "index": 7, "action": "keep", "statement": "Students must attend a mandatory onboarding and social in the spring.", "merge_as": "condition" },
+    { "index": 8, "action": "rewrite", "statement": "If accepted, you find an internship offer on your own or interview with companies in the Dingman Center's network.", "merge_as": "condition", "reason": "the original added the online form, which this quote does not mention, and hid that acceptance comes first" },
+    { "index": 9, "action": "keep", "statement": "The application form is at form.fillout.com/t/poWQmjHFiGus.", "merge_as": "condition" },
+    { "index": 10, "action": "rewrite", "statement": "For the Kathryn Stewart Fellowship, the startup must have raised some angel or VC funding or received $500,000 or more in grants.", "merge_as": "condition", "reason": "the original merged in the five-year and Dugal rules; this quote is only the Stewart funding rule" },
+    { "index": 11, "action": "rewrite", "statement": "For the Dugal Impact Fellowship, the company must be revenue-generating with 5 or more full-time employees.", "merge_as": "condition", "reason": "the original shortened the fund's name to 'Dugal'" },
+    { "index": 12, "action": "rewrite", "statement": "For the Kathryn Stewart Fellowship, the startup must be under five years old, counted from founding (or from first outside capital for 'ramp-ups' or 'speed-ups').", "merge_as": "condition", "reason": "the original added that nonprofits qualify, which this quote does not say, and left out the ramp-up rule" },
+    { "index": 13, "action": "drop", "reason": "already in Tapped's record: the stipend is paid in place of the startup's salary" },
+    { "index": 14, "action": "drop", "reason": "Tapped's record already gives up to $5,000; this donor thank-you line covers only the Stewart Fellowship and the same page says 'up to'" },
+    { "index": 15, "action": "keep", "statement": "Companies verify eligibility by emailing Sadia Alao at salao@umd.edu.", "merge_as": "condition" },
+    { "index": 16, "action": "rewrite", "statement": "The Center's programs page calls the money 'matching funds'; the fellowship page says the stipend is paid in place of the startup's salary.", "merge_as": "condition", "reason": "the two official pages disagree on whether the startup also pays, so the statement names both" }
+  ]
+}

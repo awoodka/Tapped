@@ -1,0 +1,23 @@
+{
+  "fund_id": "sbir_sttr",
+  "facts": [
+    {
+      "field": "pays_for",
+      "statement": "SBIR and STTR money is for developing your technology and charting a path to commercialization.",
+      "quote": {
+        "text": "Through the Small Business Innovation Research (SBIR) and Small Business Technology Transfer (STTR) programs, America’s Seed Fund awards non-dilutive funding to develop your technology and chart a path toward commercialization",
+        "url": "https://www.sbir.gov/about"
+      },
+      "hidden_in": "other_page"
+    }
+  ],
+  "silent": [],
+  "pages": [
+    {
+      "url": "https://www.sbir.gov/about",
+      "result": "used"
+    }
+  ],
+  "notes": [],
+  "leads": []
+}

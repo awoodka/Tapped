@@ -1,0 +1,273 @@
+{
+  "fund_id": "fulbright_us_student",
+  "decisions": [
+    {
+      "index": 0,
+      "action": "rewrite",
+      "statement": "You must be a U.S. citizen or national at the application deadline; permanent residents are not eligible.",
+      "merge_as": "condition",
+      "reason": "kept to the quote; the record's summary does not say that permanent residents are excluded"
+    },
+    {
+      "index": 1,
+      "action": "rewrite",
+      "statement": "You must have a conferred bachelor's degree or equivalent before the grant period starts.",
+      "merge_as": "condition",
+      "reason": "the seniors clause is not in the quote"
+    },
+    {
+      "index": 2,
+      "action": "keep",
+      "statement": "Anyone who holds or will hold a Ph.D. by the national deadline cannot apply.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 3,
+      "action": "rewrite",
+      "statement": "You are not eligible if you lived abroad for five or more of the six years before the national deadline.",
+      "merge_as": "condition",
+      "reason": "the nine-month rule is not in the quote"
+    },
+    {
+      "index": 4,
+      "action": "rewrite",
+      "statement": "Applicants seeking to enroll in a medical degree program abroad are not eligible.",
+      "merge_as": "condition",
+      "reason": "the quote is about who may apply, not what is funded"
+    },
+    {
+      "index": 5,
+      "action": "drop",
+      "reason": "cap: applies only to past Fulbright grantees; the statement also said four cycles where the quote lists three"
+    },
+    {
+      "index": 6,
+      "action": "keep",
+      "statement": "You may apply for only one Fulbright U.S. Student grant per cycle.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 7,
+      "action": "drop",
+      "reason": "cap: narrower than fact 6's one-grant-per-cycle rule"
+    },
+    {
+      "index": 8,
+      "action": "drop",
+      "reason": "the record already says UMD applicants go through the campus process"
+    },
+    {
+      "index": 9,
+      "action": "rewrite",
+      "statement": "If you are no longer enrolled, you may apply through your most recent U.S. school with a Fulbright adviser, if it accepts alumni applications.",
+      "merge_as": "condition",
+      "reason": "the At-Large route is not in the quote"
+    },
+    {
+      "index": 10,
+      "action": "drop",
+      "reason": "cap: State Department and USAID employment is rare for students; 'paid or unpaid' is not in the quote"
+    },
+    {
+      "index": 11,
+      "action": "rewrite",
+      "statement": "Applicants should be in good health, and grantees must submit a satisfactory Medical Certificate of Health from a physician.",
+      "merge_as": "condition",
+      "reason": "the quote says 'should' for applicants, not 'must'"
+    },
+    {
+      "index": 12,
+      "action": "keep",
+      "statement": "The campus deadline is typically 4 to 6 weeks before the national October deadline.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 13,
+      "action": "drop",
+      "reason": "cap: how to apply ranks below the kept facts; revising before the national deadline is not in the quote"
+    },
+    {
+      "index": 14,
+      "action": "drop",
+      "reason": "cap: how to apply ranks below the 25 kept facts"
+    },
+    {
+      "index": 15,
+      "action": "drop",
+      "reason": "cap: how to apply ranks below the 25 kept facts"
+    },
+    {
+      "index": 16,
+      "action": "drop",
+      "reason": "cap: how to apply ranks below the 25 kept facts"
+    },
+    {
+      "index": 17,
+      "action": "drop",
+      "reason": "cap: how to apply ranks below the kept facts; the three short answers are not in the quote"
+    },
+    {
+      "index": 18,
+      "action": "drop",
+      "reason": "cap: how to apply ranks below the 25 kept facts"
+    },
+    {
+      "index": 19,
+      "action": "drop",
+      "reason": "cap: how to apply ranks below the 25 kept facts"
+    },
+    {
+      "index": 20,
+      "action": "drop",
+      "reason": "cap: how to apply ranks below the 25 kept facts"
+    },
+    {
+      "index": 21,
+      "action": "rewrite",
+      "statement": "All Fulbright U.S. Student grants include accident and sickness health benefits, a 24/7 support line and 12 months of non-competitive eligibility for federal hiring.",
+      "merge_as": "condition",
+      "reason": "the stipend is not in this quote; fact 22 covers it"
+    },
+    {
+      "index": 22,
+      "action": "rewrite",
+      "statement": "The stipend is broadly based on the host country's cost of living and may be used for room, board and incidentals.",
+      "merge_as": "condition",
+      "reason": "kept the quote's 'broadly'"
+    },
+    {
+      "index": 23,
+      "action": "rewrite",
+      "statement": "Grants to Post countries also include round-trip travel to the host country and pre-departure or in-country orientations.",
+      "merge_as": "condition",
+      "reason": "the Commission-country part is not in this quote; fact 24 covers it"
+    },
+    {
+      "index": 24,
+      "action": "rewrite",
+      "statement": "Benefits may differ significantly in Commission countries, so check that country's Fulbright Commission website.",
+      "merge_as": "condition",
+      "reason": "reworded to the quote's 'significantly'"
+    },
+    {
+      "index": 25,
+      "action": "rewrite",
+      "statement": "All English Teaching Assistants also get a 60-hour online TESOL Fundamentals course.",
+      "merge_as": "condition",
+      "reason": "'unless already certified' is not in the quote"
+    },
+    {
+      "index": 26,
+      "action": "rewrite",
+      "statement": "Projects that need extensive research support, in-country travel, study materials or equipment should look for extra funding from other sources.",
+      "merge_as": "condition",
+      "reason": "restored study materials and the quote's wording"
+    },
+    {
+      "index": 27,
+      "action": "keep",
+      "statement": "Benefits can be reduced if another grant covers the same thing.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 28,
+      "action": "rewrite",
+      "statement": "Grant numbers depend on federal funding, and the State Department may change countries, award numbers, terms and allowances without notice.",
+      "merge_as": "condition",
+      "reason": "the quote ties appropriations to grant numbers, not funding in general"
+    },
+    {
+      "index": 29,
+      "action": "rewrite",
+      "statement": "Fulbright grants are subject to U.S. income tax, but IIE, the Commissions and the State Department are not required to issue a 1099 or W-2 or to withhold tax.",
+      "merge_as": "condition",
+      "reason": "the quote says 'not required to', and gives no advice to track and report"
+    },
+    {
+      "index": 30,
+      "action": "drop",
+      "reason": "cap: selection; the quote names only proposal quality and feasibility, not the other criteria"
+    },
+    {
+      "index": 31,
+      "action": "drop",
+      "reason": "cap: selection ranks below the 25 kept facts"
+    },
+    {
+      "index": 32,
+      "action": "drop",
+      "reason": "cap: fact 37 already says an offer is contingent"
+    },
+    {
+      "index": 33,
+      "action": "drop",
+      "reason": "cap: selection ranks below the 25 kept facts"
+    },
+    {
+      "index": 34,
+      "action": "drop",
+      "reason": "cap: selection ranks below the 25 kept facts"
+    },
+    {
+      "index": 35,
+      "action": "rewrite",
+      "statement": "Candidates who have not lived or studied in their host country for more than six months (undergraduate study abroad aside) are preferred.",
+      "merge_as": "condition",
+      "reason": "the quote states a preference for, not against; kept in its own direction"
+    },
+    {
+      "index": 36,
+      "action": "drop",
+      "reason": "cap: selection ranks below the 25 kept facts"
+    },
+    {
+      "index": 37,
+      "action": "rewrite",
+      "statement": "A Fulbright offer depends on funding, a host placement, host-country research clearance where needed, medical clearance, a visa if required and all grant documents.",
+      "merge_as": "condition",
+      "reason": "added the quote's 'where applicable' and 'if required'"
+    },
+    {
+      "index": 38,
+      "action": "keep",
+      "statement": "ETAs must finish the TESOL course before orientation.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 39,
+      "action": "rewrite",
+      "statement": "For the 2027-2028 cycle, grants must begin no later than June 1, 2028.",
+      "merge_as": "condition",
+      "reason": "a program start is not one of the calendar kinds"
+    },
+    {
+      "index": 40,
+      "action": "rewrite",
+      "statement": "The 2027-2028 national application closed October 6, 2026.",
+      "merge_as": "calendar",
+      "kind": "deadline",
+      "date": "2026-10-06",
+      "label": "Fulbright 2027-28 national application deadline (passed)",
+      "reason": "the campus-deadline aside is not in this quote"
+    },
+    {
+      "index": 41,
+      "action": "rewrite",
+      "statement": "For the 2027-2028 cycle, semi-finalists are notified by the end of January 2027.",
+      "merge_as": "condition",
+      "reason": "names the cycle; a notification is not one of the calendar kinds"
+    },
+    {
+      "index": 42,
+      "action": "drop",
+      "reason": "cap: contact ranks last"
+    },
+    {
+      "index": 43,
+      "action": "rewrite",
+      "statement": "For taxes, you declare only the grant amount issued during the calendar year, January 1 to December 31.",
+      "merge_as": "condition",
+      "reason": "'taxes are due' goes beyond 'declare'"
+    }
+  ]
+}

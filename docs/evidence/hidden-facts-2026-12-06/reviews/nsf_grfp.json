@@ -1,0 +1,306 @@
+{
+  "fund_id": "nsf_grfp",
+  "decisions": [
+    {
+      "index": 0,
+      "action": "rewrite",
+      "statement": "For the FY2027 competition, Life Sciences applications were due October 19, 2026. That deadline has passed.",
+      "reason": "the quote gives only the date and field; the 8 p.m. time is not in it",
+      "merge_as": "calendar",
+      "kind": "deadline",
+      "date": "2026-10-19",
+      "label": "NSF GRFP FY2027 Life Sciences applications due"
+    },
+    {
+      "index": 1,
+      "action": "rewrite",
+      "statement": "For the FY2027 competition, Computer and Information Science and Engineering, Materials Research, Psychology and Social Sciences applications were due October 20, 2026. That deadline has passed.",
+      "reason": "reads as a sentence and says plainly the date is past",
+      "merge_as": "calendar",
+      "kind": "deadline",
+      "date": "2026-10-20",
+      "label": "NSF GRFP FY2027 CISE, Materials Research, Psychology and Social Sciences due"
+    },
+    {
+      "index": 2,
+      "action": "rewrite",
+      "statement": "For the FY2027 competition, Engineering applications were due October 22, 2026. That deadline has passed.",
+      "reason": "reads as a sentence and says plainly the date is past",
+      "merge_as": "calendar",
+      "kind": "deadline",
+      "date": "2026-10-22",
+      "label": "NSF GRFP FY2027 Engineering applications due"
+    },
+    {
+      "index": 3,
+      "action": "rewrite",
+      "statement": "For the FY2027 competition, Chemistry, Geosciences, Mathematical Sciences, and Physics and Astronomy applications were due October 23, 2026. That deadline has passed.",
+      "reason": "reads as a sentence and says plainly the date is past",
+      "merge_as": "calendar",
+      "kind": "deadline",
+      "date": "2026-10-23",
+      "label": "NSF GRFP FY2027 Chemistry, Geosciences, Math and Physics/Astronomy due"
+    },
+    {
+      "index": 4,
+      "action": "drop",
+      "reason": "cut for the 25-fact cap; the FY2027 deadlines have passed and the four calendar entries already tie each field to its date"
+    },
+    {
+      "index": 5,
+      "action": "drop",
+      "reason": "cut for the 25-fact cap; selection ranks below eligibility, money, dates, tax and obligations"
+    },
+    {
+      "index": 6,
+      "action": "drop",
+      "reason": "cut for the 25-fact cap; selection"
+    },
+    {
+      "index": 7,
+      "action": "drop",
+      "reason": "an earlier round's count, and the quote names no year; cut for the 25-fact cap"
+    },
+    {
+      "index": 8,
+      "action": "drop",
+      "reason": "cut for the 25-fact cap; Honorable Mention carries no money in the quote"
+    },
+    {
+      "index": 9,
+      "action": "drop",
+      "reason": "the quote does not name the criteria the statement lists; cut for the 25-fact cap"
+    },
+    {
+      "index": 10,
+      "action": "drop",
+      "reason": "the statement adds reasons the quote does not give; fact 11 keeps the concrete case"
+    },
+    {
+      "index": 11,
+      "action": "keep",
+      "statement": "An application sent to a field deadline that does not match your research plan and degree program is returned without review.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 12,
+      "action": "drop",
+      "reason": "cut for the 25-fact cap; selection"
+    },
+    {
+      "index": 13,
+      "action": "rewrite",
+      "statement": "NSF anticipates $159,000 per fellowship, pending the availability of funds.",
+      "reason": "the quote does not say the total spans three funded years",
+      "merge_as": "condition"
+    },
+    {
+      "index": 14,
+      "action": "keep",
+      "statement": "The stipend is paid in monthly increments of $3,083, on your school's disbursement schedule.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 15,
+      "action": "rewrite",
+      "statement": "While you hold the fellowship, your school must exempt you from tuition and fees normally charged to similar students, unless those charges are optional or refundable.",
+      "reason": "the quote says the school must exempt you from tuition and fees, not that it pays you",
+      "merge_as": "condition"
+    },
+    {
+      "index": 16,
+      "action": "rewrite",
+      "statement": "Your school is responsible for tuition and required fees above the Cost of Education allowance.",
+      "reason": "the quote gives no dollar figure and does not say \"not you\"",
+      "merge_as": "condition"
+    },
+    {
+      "index": 17,
+      "action": "keep",
+      "statement": "NSF issues no W-2 or 1099 forms for the stipend.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 18,
+      "action": "rewrite",
+      "statement": "The stipend may count as taxable income.",
+      "reason": "the quote does not say who files or pays the tax",
+      "merge_as": "condition"
+    },
+    {
+      "index": 19,
+      "action": "rewrite",
+      "statement": "You must be a U.S. citizen, national or permanent resident by the application deadline and, if offered a fellowship, when you accept it.",
+      "reason": "adds the acceptance-time requirement the quote states; citizenship alone is already in the record",
+      "merge_as": "condition"
+    },
+    {
+      "index": 20,
+      "action": "rewrite",
+      "statement": "Foreign nationals in the U.S. on a student visa, and people still awaiting a green card, are not eligible.",
+      "reason": "the quote names foreign nationals on a student visa, not students on any visa",
+      "merge_as": "condition"
+    },
+    {
+      "index": 21,
+      "action": "rewrite",
+      "statement": "If you already have a master's degree, you are not eligible.",
+      "reason": "the quote covers only a master's degree, not doctoral or terminal degrees or first-year PhD students",
+      "merge_as": "condition"
+    },
+    {
+      "index": 22,
+      "action": "rewrite",
+      "statement": "Seniors, and bachelor's holders never enrolled in a graduate degree program, can apply any number of times before enrolling in one.",
+      "reason": "the quote says nothing about when graduate students may apply",
+      "merge_as": "condition"
+    },
+    {
+      "index": 23,
+      "action": "keep",
+      "statement": "MD/PhD, JD/PhD and other joint professional-science programs are ineligible.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 24,
+      "action": "rewrite",
+      "statement": "Research aimed directly at human disease or health, including its causes, diagnosis, treatment or interventions, is not eligible.",
+      "reason": "the quote has no \"generally\" and no bioengineering exception",
+      "merge_as": "condition"
+    },
+    {
+      "index": 25,
+      "action": "rewrite",
+      "statement": "Research meant to influence, advocate for or bring about specific policies and outcomes is not eligible.",
+      "reason": "the quote does not mention conservation or wildlife management",
+      "merge_as": "condition"
+    },
+    {
+      "index": 26,
+      "action": "drop",
+      "reason": "applies to almost no student; cut for the 25-fact cap"
+    },
+    {
+      "index": 27,
+      "action": "drop",
+      "reason": "cut for the 25-fact cap"
+    },
+    {
+      "index": 28,
+      "action": "drop",
+      "reason": "concerns the school's overhead, not money a student receives"
+    },
+    {
+      "index": 29,
+      "action": "keep",
+      "statement": "There is no service or payback requirement.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 30,
+      "action": "keep",
+      "statement": "You cannot accept the fellowship if you accept or are supported by another federal graduate fellowship.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 31,
+      "action": "rewrite",
+      "statement": "You may be allowed extra pay from an internship, assistantship or traineeship if the money is from a non-federal source or part of a veterans' benefits package.",
+      "reason": "the quote does not say to check school policy or report other federal support",
+      "merge_as": "condition"
+    },
+    {
+      "index": 32,
+      "action": "drop",
+      "reason": "the quote's \"such activities\" depends on text it leaves out, and the no-approval claim is not in it; fact 31 covers extra pay"
+    },
+    {
+      "index": 33,
+      "action": "rewrite",
+      "statement": "If you don't declare your fellowship status by the set deadline, the fellowship is terminated.",
+      "reason": "the quote does not mention an annual activities report",
+      "merge_as": "condition"
+    },
+    {
+      "index": 34,
+      "action": "rewrite",
+      "statement": "If you don't accept the offer and its terms and conditions by the deadline, the offer is revoked and you can't reapply.",
+      "reason": "the quote is about accepting, not declining",
+      "merge_as": "condition"
+    },
+    {
+      "index": 35,
+      "action": "drop",
+      "reason": "cut for the 25-fact cap; obligations kept are the ones that cost money or the award"
+    },
+    {
+      "index": 36,
+      "action": "drop",
+      "reason": "cut for the 25-fact cap"
+    },
+    {
+      "index": 37,
+      "action": "rewrite",
+      "statement": "NSF claims no rights to inventions or writings that might result from the fellowship.",
+      "reason": "the quote does not mention other funders",
+      "merge_as": "condition"
+    },
+    {
+      "index": 38,
+      "action": "rewrite",
+      "statement": "GRFP funds people, not specific projects. Your research plan shows potential and is not a binding commitment.",
+      "reason": "closer to the quote, which says the plan is not binding rather than that you need not complete it",
+      "merge_as": "condition"
+    },
+    {
+      "index": 39,
+      "action": "drop",
+      "reason": "cut for the 25-fact cap"
+    },
+    {
+      "index": 40,
+      "action": "drop",
+      "reason": "cut for the 25-fact cap; how to apply ranks last, and no cycle is open"
+    },
+    {
+      "index": 41,
+      "action": "drop",
+      "reason": "cut for the 25-fact cap; how to apply"
+    },
+    {
+      "index": 42,
+      "action": "drop",
+      "reason": "cut for the 25-fact cap; how to apply"
+    },
+    {
+      "index": 43,
+      "action": "drop",
+      "reason": "cut for the 25-fact cap; how to apply"
+    },
+    {
+      "index": 44,
+      "action": "drop",
+      "reason": "cut for the 25-fact cap; how to apply"
+    },
+    {
+      "index": 45,
+      "action": "drop",
+      "reason": "cut for the 25-fact cap; how to apply"
+    },
+    {
+      "index": 46,
+      "action": "drop",
+      "reason": "cut for the 25-fact cap; gives a student nothing to claim"
+    },
+    {
+      "index": 47,
+      "action": "drop",
+      "reason": "cut for the 25-fact cap; no deadline is live"
+    },
+    {
+      "index": 48,
+      "action": "drop",
+      "reason": "cut for the 25-fact cap; generic help-desk contact"
+    }
+  ]
+}

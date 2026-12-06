@@ -1,0 +1,26 @@
+{
+ "fund_id": "xfoundry_horizons_challenge",
+ "facts": [],
+ "silent": [
+  {
+   "field": "pays_for",
+   "checked": [
+    "https://www.xfoundry.org/horizons-challenge",
+    "https://www.xfoundry.org/xperience"
+   ],
+   "note": "The page says the $2,040 is a single sum split among the whole team and states no limits on how it may be spent."
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.xfoundry.org/horizons-challenge",
+   "result": "used"
+  },
+  {
+   "url": "https://www.xfoundry.org/xperience",
+   "result": "used"
+  }
+ ],
+ "notes": [],
+ "leads": []
+}

@@ -1,0 +1,45 @@
+{
+  "fund_id": "chesapeake_bay_seed_capital_fund",
+  "facts": [
+    {
+      "field": "who_can_apply",
+      "statement": "At least half of your full-time employees must be located in Maryland.",
+      "quote": {
+        "text": "50% of full-time employees must be located in Maryland",
+        "url": "https://cbscf.umd.edu/"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "who_can_apply",
+      "statement": "The company must be seed stage, meaning past prototype and in early commercialization.",
+      "quote": {
+        "text": "Seed stage: companies in early commercialization development stages (i.e., advanced beyond prototype)",
+        "url": "https://cbscf.umd.edu/"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "who_can_apply",
+      "statement": "You must show your solution helps the Chesapeake Bay.",
+      "quote": {
+        "text": "Company can demonstrate a positive impact on the Chesapeake Bay as a result of their solution",
+        "url": "https://cbscf.umd.edu/"
+      },
+      "hidden_in": "fund_page"
+    }
+  ],
+  "silent": [],
+  "pages": [
+    {
+      "url": "https://cbscf.umd.edu/",
+      "result": "used"
+    },
+    {
+      "url": "https://cbscf.umd.edu/cbscf-apply",
+      "result": "used"
+    }
+  ],
+  "notes": [],
+  "leads": []
+}

@@ -1,0 +1,37 @@
+{
+  "fund_id": "meso_grants",
+  "facts": [
+    {
+      "field": "pays_for",
+      "statement": "MESO grants go toward org events, conferences, competitions and materials.",
+      "quote": {
+        "text": "Grants ranging from $200-$10,000 are awarded towards org events, conferences, competitions, and materials.",
+        "url": "https://eng.umd.edu/meso"
+      },
+      "hidden_in": "fund_page"
+    },
+    {
+      "field": "lead_time",
+      "statement": "In the 2026-27 fall cycle applications close September 17, grantees are told the week of October 5, and funds arrive mid-October, about a month after the deadline.",
+      "quote": {
+        "text": "Fall August 31 September 17 Week of October 5 Mid-October End of December",
+        "url": "https://eng.umd.edu/meso"
+      },
+      "hidden_in": "fund_page",
+      "source_dated": "2026-2027 Academic Year table"
+    }
+  ],
+  "silent": [],
+  "pages": [
+    {
+      "url": "https://eng.umd.edu/meso",
+      "result": "used"
+    },
+    {
+      "url": "https://go.umd.edu/MESObudget",
+      "result": "read, budget template only"
+    }
+  ],
+  "notes": [],
+  "leads": []
+}

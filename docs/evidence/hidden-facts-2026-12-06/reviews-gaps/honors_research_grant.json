@@ -1,0 +1,9 @@
+{
+  "fund_id": "honors_research_grant",
+  "decisions": [
+    { "index": 0, "action": "drop", "reason": "the February 26 spring deadline is in Tapped's record and the October 1 fall deadline is first-sweep fact 4; 'Google Form' is not in the quote" },
+    { "index": 1, "action": "drop", "reason": "repeats first-sweep fact 4: the fall 2026 form closed and no longer accepts responses" },
+    { "index": 2, "action": "drop", "reason": "the expiry of a news post is not a condition on the money; the February 26, 2027 deadline is already in Tapped's record" },
+    { "index": 3, "action": "drop", "reason": "already in Tapped's record: admitted to an Honors program and working on an individual Honors thesis" }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "fund_id": "artsamp_student_grants",
+  "decisions": [
+    { "index": 0, "action": "drop", "reason": "already in Tapped's record: money sent to a student account may be taxable and can affect financial aid" },
+    { "index": 1, "action": "drop", "reason": "repeats fact 0 and Tapped's record, from the older spring 2026 page" }
+  ]
+}

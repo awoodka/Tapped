@@ -1,0 +1,8 @@
+{
+  "fund_id": "icssa",
+  "decisions": [
+    { "index": 0, "action": "drop", "reason": "already in Tapped's record: reimburses the registration fee up to $500 for an international conference" },
+    { "index": 1, "action": "drop", "reason": "repeats first-sweep fact 9: the award is adjusted to the actual fee, up to $500" },
+    { "index": 2, "action": "keep", "statement": "Students attending workshops or enrolling in courses are not eligible for the ICSSA.", "merge_as": "condition" }
+  ]
+}

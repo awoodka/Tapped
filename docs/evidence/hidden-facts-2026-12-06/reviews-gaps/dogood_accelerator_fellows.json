@@ -1,0 +1,7 @@
+{
+  "fund_id": "dogood_accelerator_fellows",
+  "decisions": [
+    { "index": 0, "action": "drop", "reason": "already in Tapped's record: Fall Fellows get $2,000 on completion, and the amount evidence is this same sentence" },
+    { "index": 1, "action": "drop", "reason": "states only that the stipend supports the fellow's work, which sets no condition; the spring 2026 $2,000 is first-sweep fact 0" }
+  ]
+}

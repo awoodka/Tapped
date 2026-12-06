@@ -1,0 +1,33 @@
+{
+  "fund_id": "sorc_self_generated_revenue",
+  "decisions": [
+    { "index": 0, "action": "drop", "reason": "already in Tapped's record, which says SORC deposits SGR only into an existing account" },
+    { "index": 1, "action": "keep", "statement": "If your group has no SORC account, you must work with the department giving you the money to spend it.", "merge_as": "condition" },
+    { "index": 2, "action": "keep", "statement": "Examples of SGR sources: Pepsi grant, Launch UMD, athletic event concessions work, SEE Review Board funding and the Do Good Challenge.", "merge_as": "condition" },
+    { "index": 3, "action": "rewrite", "statement": "The SORC SGR page also lists Rise Above Grants and University Career Center fall and spring career fair funding as SGR.", "merge_as": "condition", "reason": "the quote does not name the Dingman Spark Fund" },
+    { "index": 4, "action": "rewrite", "statement": "For University Career Center career fair work, a group's USource payment is based on the hours each member volunteers.", "merge_as": "condition", "reason": "names the program the quote is about (career fairs, per the page) and drops the vague 'per group member'" },
+    { "index": 5, "action": "rewrite", "statement": "The SGR web page says money from a university department can take up to a month to reach your account; the SORC Finance Manual says up to a week.", "merge_as": "condition", "reason": "two official SORC sources disagree, so the statement names both; index 6 merged here" },
+    { "index": 6, "action": "drop", "reason": "merged into index 5, which names both the web page's month and the manual's week" },
+    { "index": 7, "action": "rewrite", "statement": "To speed things up, the department sending the money can email SORC Finance (sorcfinance@umd.edu) that it has started the transfer.", "merge_as": "condition", "reason": "the quote does not mention a copy of the Workday transfer form" },
+    { "index": 8, "action": "rewrite", "statement": "All SGR use requires SORC approval.", "merge_as": "condition", "reason": "the quote does not say groups must not pay, sign or arrange services themselves" },
+    { "index": 9, "action": "rewrite", "statement": "You can never withdraw funds from your SGR, and you can't transfer SGA funds into it.", "merge_as": "condition", "reason": "the quote does not say 'as cash'" },
+    { "index": 10, "action": "keep", "statement": "Presidents and treasurers of groups that only hold SGR must still complete SPEND Training.", "merge_as": "condition" },
+    { "index": 11, "action": "rewrite", "statement": "Never sign a contract or agreement on behalf of your student group when using university funds.", "merge_as": "condition", "reason": "the quote does not mention personal liability" },
+    { "index": 12, "action": "rewrite", "statement": "If your group received funds for travel costs such as vehicle rental, airfare, train, lodging or conference registration, you must complete a separate Travel Training.", "merge_as": "condition", "reason": "the quote says nothing about a quiz or about SGR specifically; it covers any travel funds" },
+    { "index": 13, "action": "drop", "reason": "already in Tapped's record, which says SGR can pay for lodging; SGA's lodging ban is an engine rule in the record" },
+    { "index": 14, "action": "keep", "statement": "Hotel and lodging requests are due 15 business days before travel.", "merge_as": "condition" },
+    { "index": 15, "action": "rewrite", "statement": "Contract requests are due at least 15 business days before the approved event date.", "merge_as": "condition", "reason": "the quote does not name DJs or photographers" },
+    { "index": 16, "action": "rewrite", "statement": "Internal Service Requests, used to pay a university department or vendor, are due at least 5 business days before the approved date.", "merge_as": "condition", "reason": "the original left out vendors, which the quote includes" },
+    { "index": 17, "action": "rewrite", "statement": "SGR can't buy hazardous or regulated materials, subscription services, or perishable items, including food that needs refrigeration.", "merge_as": "condition", "reason": "computers left out: Tapped's record carries an open discrepancy (sga_sorc_computers) where another SORC page says computers are allowed with extra restrictions" },
+    { "index": 18, "action": "rewrite", "statement": "SORC Finance can't pay University System of Maryland students or professional staff, or State of Maryland employees, as contracted vendors.", "merge_as": "condition", "reason": "the quote says nothing about the calendar year or a registered-business exception" },
+    { "index": 19, "action": "drop", "reason": "already in Tapped's record, which bars alcohol, tobacco, gift cards and charity donations; marijuana adds nothing a student needs" },
+    { "index": 20, "action": "rewrite", "statement": "SGR can stay in your SORC account up to three years. An account inactive for three years closes, and its SGR goes to the University (Finance Manual) or the SORC operating account (web page).", "merge_as": "condition", "reason": "the manual and the web page disagree on where leftover SGR goes, so the statement names both; index 21 merged here" },
+    { "index": 21, "action": "drop", "reason": "merged into index 20, which names both destinations" },
+    { "index": 22, "action": "rewrite", "statement": "Non-university funds cannot be deposited into SORC Finance accounts.", "merge_as": "condition", "reason": "the quote gives no examples and no advice about an outside bank account" },
+    { "index": 23, "action": "keep", "statement": "UMD is tax-exempt, so purchases with university funds avoid most sales tax.", "merge_as": "condition" },
+    { "index": 24, "action": "keep", "statement": "Registering as a UMD student group does not make your group tax-exempt, and you cannot use the university's tax ID.", "merge_as": "condition" },
+    { "index": 25, "action": "rewrite", "statement": "Every check deposit must be approved in writing in advance by the SORC Finance Business Manager or their designee.", "merge_as": "condition", "reason": "the quote does not say 'only in rare cases' or 'outside money'" },
+    { "index": 26, "action": "rewrite", "statement": "If an event is cancelled, the group remains responsible for any expenses incurred because of the cancellation.", "merge_as": "condition", "reason": "the quote does not limit this to costs that cannot be refunded" },
+    { "index": 27, "action": "rewrite", "statement": "SORC processes no spending requests for a group carrying a negative balance from unauthorized transactions.", "merge_as": "condition", "reason": "the quote does not say 'until it repays SORC'" }
+  ]
+}

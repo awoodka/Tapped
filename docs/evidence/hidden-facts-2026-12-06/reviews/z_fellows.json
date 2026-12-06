@@ -1,0 +1,20 @@
+{
+  "fund_id": "z_fellows",
+  "decisions": [
+    { "index": 0, "action": "drop", "reason": "Tapped's record already says builders of any age; the rest of the original statement is not in the quote" },
+    { "index": 1, "action": "rewrite", "statement": "Cohorts are mostly virtual, with the last day in person in San Francisco or New York.", "merge_as": "condition", "reason": "the original added 'you can live anywhere', which the quote does not say" },
+    { "index": 2, "action": "keep", "statement": "Most fellows travel to San Francisco or New York for the whole program week.", "merge_as": "condition" },
+    { "index": 3, "action": "rewrite", "statement": "You do not need a company; Z Fellows can help you set one up.", "merge_as": "condition", "reason": "the original added the team and quitting points, which this quote does not cover" },
+    { "index": 4, "action": "keep", "statement": "Students do not have to leave school or quit a job.", "merge_as": "condition" },
+    { "index": 5, "action": "keep", "statement": "You can apply alone or with co-founders.", "merge_as": "condition" },
+    { "index": 6, "action": "keep", "statement": "One application covers the whole team. Mention your co-founder in it.", "merge_as": "condition" },
+    { "index": 7, "action": "keep", "statement": "Applications are reviewed on a rolling basis with no deadline. You are considered for the next cohort.", "merge_as": "condition" },
+    { "index": 8, "action": "keep", "statement": "Cohorts run about every other month in 2026.", "merge_as": "condition" },
+    { "index": 9, "action": "keep", "statement": "If you were rejected before, you can reapply right away.", "merge_as": "condition" },
+    { "index": 10, "action": "rewrite", "statement": "Each one-week cohort brings together ten builders with founders of billion-dollar companies.", "merge_as": "condition", "reason": "the original added 'small group'; the quote gives only the number" },
+    { "index": 11, "action": "drop", "reason": "already in Tapped's record: the optional $10,000 investment that converts at the next priced round" },
+    { "index": 12, "action": "rewrite", "statement": "The application form asks for your birthday, your phone number and whether you are technical.", "merge_as": "condition", "reason": "the original added school or work and 100-word answers, which this quote does not show" },
+    { "index": 13, "action": "rewrite", "statement": "In the optional one-minute video, talk about yourselves and do not show a demo of your product.", "merge_as": "condition", "reason": "the original said the video is 'requested'; the form marks it optional and the quote is about what to say in it" },
+    { "index": 14, "action": "rewrite", "statement": "You can text Cory, the founder, at 650-505-9984.", "merge_as": "condition", "reason": "the original left out the number the quote gives" }
+  ]
+}

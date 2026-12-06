@@ -1,0 +1,8 @@
+{
+  "fund_id": "solo_grants",
+  "decisions": [
+    { "index": 0, "action": "drop", "reason": "already in Tapped's record: the payout quote is this same sentence (about ten days, wired the same week)" },
+    { "index": 1, "action": "drop", "reason": "generic: 'we read everything and reply by email' gives a student nothing to act on; 'before any interview and decision' is not in the quote" },
+    { "index": 2, "action": "rewrite", "statement": "Solo Grant takes applications on a rolling basis.", "merge_as": "condition", "reason": "'no deadline to wait for' is not in the quote; the 15-minute interview is first-sweep fact 4" }
+  ]
+}

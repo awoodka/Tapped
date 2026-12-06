@@ -1,0 +1,38 @@
+{
+ "fund_id": "aadhum_microgrants",
+ "facts": [],
+ "silent": [
+  {
+   "field": "dates",
+   "checked": [
+    "https://aadhum.umd.edu/programs/microgrants",
+    "https://aadhum.umd.edu/news/microgrants",
+    "https://aadhum.umd.edu/news/microgrants-today",
+    "https://forms.gle/hSNfEVDNvgWyJMGQ6"
+   ],
+   "note": "Applications are accepted year-round and reviewed on the first of every month from August through April, with no year stated. The 2023 launch post says deadlines fall on the first of each month and names 10/1/23 as the first, which is past."
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://aadhum.umd.edu/programs/microgrants",
+   "result": "used"
+  },
+  {
+   "url": "https://aadhum.umd.edu/news/microgrants",
+   "result": "used"
+  },
+  {
+   "url": "https://aadhum.umd.edu/news/microgrants-today",
+   "result": "used"
+  },
+  {
+   "url": "https://forms.gle/hSNfEVDNvgWyJMGQ6",
+   "result": "blocked: Google Form renders empty"
+  }
+ ],
+ "notes": [
+  "Review day without a year: 'reviewed on the first of every month from August through April'. The 2023 launch post (Nov 15, 2023) says students can apply for up to $250, which differs from the $500 on the current program page."
+ ],
+ "leads": []
+}

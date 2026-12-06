@@ -1,0 +1,27 @@
+{
+  "fund_id": "fearless_founders_seed_funding",
+  "facts": [
+    {
+      "field": "lead_time",
+      "statement": "Seed funding comes only after you finish the New Venture Practicum course, so plan on a full semester first.",
+      "quote": {
+        "text": "Upon completion of the program, students from the New Venture Practicum class will be eligible for seed funding and are strongly encouraged to apply for our Terp Startup summer accelerator.",
+        "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/new-venture-practicum"
+      },
+      "hidden_in": "other_page"
+    }
+  ],
+  "silent": [],
+  "pages": [
+    {
+      "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/new-venture-practicum",
+      "result": "used"
+    },
+    {
+      "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs",
+      "result": "used"
+    }
+  ],
+  "notes": [],
+  "leads": []
+}

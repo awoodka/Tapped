@@ -1,0 +1,24 @@
+{
+  "fund_id": "hatchery",
+  "decisions": [
+    { "index": 0, "action": "rewrite", "statement": "Hatchery applications usually open about two weeks before the start of the fall semester.", "merge_as": "condition", "reason": "the quote gives no fall 2027 estimate" },
+    { "index": 1, "action": "drop", "reason": "the quote is a sentence fragment from a list and supports no statement on its own" },
+    { "index": 2, "action": "rewrite", "statement": "Having other funding does not stop a team from joining the Hatchery.", "merge_as": "condition", "reason": "the quote says nothing about reapplying" },
+    { "index": 3, "action": "rewrite", "statement": "The apply page says at least one member must be a current degree-seeking UMD student; others can be current students or last spring's UMD graduates. The FAQ says one must study Computer Science.", "merge_as": "condition", "reason": "the FAQ disagrees, so the statement names both; 'only one' misread 'at least one'" },
+    { "index": 4, "action": "drop", "reason": "already in Tapped's record as discrepancy hatchery_cs_requirement, and named in index 3" },
+    { "index": 5, "action": "rewrite", "statement": "For teams with non-UMD members, the review weighs things like distance from campus, whether the member is a founder, and whether they hold an F-1 visa, because of building access limits.", "merge_as": "condition", "reason": "the quote says these are considered, including but not limited to, not that teams are judged on them alone" },
+    { "index": 6, "action": "drop", "reason": "already in Tapped's record as discrepancy hatchery_tech_only" },
+    { "index": 7, "action": "rewrite", "statement": "The founding team should have the skills to build its product itself rather than outsource it.", "merge_as": "condition", "reason": "the quote does not mention a technical co-founder" },
+    { "index": 8, "action": "rewrite", "statement": "Teams are selected on the basis of an idea that targets interesting problems with focus and passion.", "merge_as": "condition", "reason": "the four-team limit is already in Tapped's record as discrepancy hatchery_team_count against the five 2026-27 teams" },
+    { "index": 9, "action": "drop", "reason": "already in Tapped's record as discrepancies hatchery_team_count and hatchery_latest_cohort" },
+    { "index": 10, "action": "rewrite", "statement": "If you reapply, progress made since your last application is a strong signal to the Hatchery.", "merge_as": "condition", "reason": "the quote does not itself say reapplying is welcome" },
+    { "index": 11, "action": "rewrite", "statement": "If you've already done another accelerator, program or competition, the Hatchery may expect a higher level of progress.", "merge_as": "condition", "reason": "the quote says may expect, and includes programs" },
+    { "index": 12, "action": "rewrite", "statement": "The Hatchery looks for teams that can work the entire academic year and contribute to the community of Hatchery teams.", "merge_as": "condition", "reason": "the quote says looking for, not must" },
+    { "index": 13, "action": "drop", "reason": "already in Tapped's record (teams must engage in Hatchery programs and events); the quote does not mention the workspace" },
+    { "index": 14, "action": "rewrite", "statement": "The grant covers business-related expenses, not personnel. It cannot pay salary or payroll for yourself.", "merge_as": "condition", "reason": "adds the quote's explicit ban on paying yourself" },
+    { "index": 15, "action": "rewrite", "statement": "The Hatchery suggests you pick your favorite idea and apply with that one.", "merge_as": "condition", "reason": "the quote advises against two applications; it does not forbid them" },
+    { "index": 16, "action": "drop", "reason": "the quote ('No. If you don't trust us...') never mentions NDAs, so it cannot support the statement on its own" },
+    { "index": 17, "action": "rewrite", "statement": "The Hatchery's Program Director is Maria Johnson.", "merge_as": "condition", "reason": "the quote gives no room number" },
+    { "index": 18, "action": "drop", "reason": "already in Tapped's record (annual spring showcase); the quote does not say spring, and its four startups conflicts with the five 2026-27 teams" }
+  ]
+}

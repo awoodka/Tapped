@@ -1,0 +1,31 @@
+{
+  "fund_id": "aspire",
+  "decisions": [
+    { "index": 0, "action": "rewrite", "statement": "Each student may submit one application per term.", "merge_as": "condition", "reason": "continuing projects are not in this quote; fact 23 covers them" },
+    { "index": 1, "action": "drop", "reason": "already in Tapped's record: at most two ASPIRE awards per student" },
+    { "index": 2, "action": "drop", "reason": "already in Tapped's record: a Clark School faculty or staff mentor is required; emailing faculty directly is not in this quote" },
+    { "index": 3, "action": "rewrite", "statement": "The FAQ says no to doing ASPIRE and an REU in the same summer; summer scholars may not have a major simultaneous time commitment to another program.", "merge_as": "condition", "reason": "the quote is the FAQ's answer to the REU question; the statement now says the rule the answer gives" },
+    { "index": 4, "action": "drop", "reason": "the quote only says '3 files'; fact 11 names the files and where to send them" },
+    { "index": 5, "action": "rewrite", "statement": "Name your files with your last name first.", "merge_as": "condition", "reason": "the example file names are not in the quote" },
+    { "index": 6, "action": "keep", "statement": "Include honors, awards and publications on your resume.", "merge_as": "condition" },
+    { "index": 7, "action": "rewrite", "statement": "The student form asks you to attach a sheet on how the project relates to your educational objectives and your view of its potential industry impact.", "merge_as": "condition", "reason": "'typed' and 'a signature' are not in the quote" },
+    { "index": 8, "action": "drop", "reason": "the quote is a blank form field; it states no rule about foreign nationals, and UID, credits and GPA are not in it" },
+    { "index": 9, "action": "keep", "statement": "The mentor fills out the Project Description Form and it must be typed.", "merge_as": "condition" },
+    { "index": 10, "action": "drop", "reason": "the quote is only a blank name field; it does not support a signature or an account to charge" },
+    { "index": 11, "action": "rewrite", "statement": "Email the Student Application Form, your resume and the Project Description Form to Joseph Naft at jnaft@umd.edu.", "merge_as": "condition", "reason": "names the three items the quote lists" },
+    { "index": 12, "action": "rewrite", "statement": "Applications are judged on the project's educational value to you, your qualifications, the benefits of any related ASPIRE project and the amount of matching funds offered.", "merge_as": "condition", "reason": "the last criterion is the amount of matching funds offered, not a 'mentor match'" },
+    { "index": 13, "action": "keep", "statement": "Matching funds beyond the minimum make an application stronger.", "merge_as": "condition" },
+    { "index": 14, "action": "drop", "reason": "already in Tapped's record: a GPA under 3.0 may be accepted in terms where the budget allows" },
+    { "index": 15, "action": "drop", "reason": "already in Tapped's record: strings_attached quotes this same sentence" },
+    { "index": 16, "action": "keep", "statement": "The match is a minimum of $300 for fall or spring or $1,000 for a summer.", "merge_as": "condition" },
+    { "index": 17, "action": "rewrite", "statement": "At the end of each term, you submit a project report approved by your mentor.", "merge_as": "condition", "reason": "reworded for a student; the poster part is fact 19" },
+    { "index": 18, "action": "keep", "statement": "The project report is due the last day of classes (or the end of summer term).", "merge_as": "condition" },
+    { "index": 19, "action": "keep", "statement": "Scholars who have not graduated are encouraged to present a poster at Undergraduate Research Day in April.", "merge_as": "condition" },
+    { "index": 20, "action": "drop", "reason": "fact 3 states the same no-conflicting-commitment rule for summer scholars" },
+    { "index": 21, "action": "rewrite", "statement": "Funds are credited to your university student account through the financial aid office.", "merge_as": "condition", "reason": "kept to the quote's words; the account is in the summary, the financial aid route is new" },
+    { "index": 22, "action": "drop", "reason": "fact 21 already says awards go through the financial aid office" },
+    { "index": 23, "action": "rewrite", "statement": "To continue a project next term, submit a new application; continuing projects are not renewed automatically.", "merge_as": "condition", "reason": "the original turned the quote's two facts into a cause and effect" },
+    { "index": 24, "action": "drop", "reason": "contact: the record's office already gives jnaft@umd.edu, and fact 11 names Joseph Naft" },
+    { "index": 25, "action": "drop", "reason": "contact: the record's office already gives jnaft@umd.edu" }
+  ]
+}

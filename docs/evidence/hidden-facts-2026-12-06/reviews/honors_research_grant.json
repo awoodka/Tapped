@@ -1,0 +1,12 @@
+{
+  "fund_id": "honors_research_grant",
+  "decisions": [
+    { "index": 0, "action": "keep", "statement": "Selection is based on academic merit, quality of supporting materials and financial need.", "merge_as": "condition" },
+    { "index": 1, "action": "drop", "reason": "already in Tapped's record: the summary says up to $500 each semester and the amount evidence is this same sentence; fact 0 already tells the student it is competitive" },
+    { "index": 2, "action": "drop", "reason": "already in Tapped's record: the summary names conference travel and equipment unique to the thesis project" },
+    { "index": 3, "action": "drop", "reason": "already in Tapped's record: strings_attached says the student must be admitted to an Honors program" },
+    { "index": 4, "action": "rewrite", "statement": "The fall 2026 application was due October 1, 2026, and that form no longer accepts responses.", "merge_as": "calendar", "kind": "deadline", "date": "2026-10-01", "label": "Honors Research Grant fall 2026 applications due", "reason": "the original added a February 26 spring deadline the quote does not state" },
+    { "index": 5, "action": "drop", "reason": "contact: the record's office already gives honors@umd.edu" },
+    { "index": 6, "action": "drop", "reason": "already in Tapped's record: strings_attached says recipients hand in their final thesis and have their name, title and abstract posted" }
+  ]
+}

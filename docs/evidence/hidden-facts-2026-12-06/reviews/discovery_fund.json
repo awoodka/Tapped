@@ -1,0 +1,19 @@
+{
+  "fund_id": "discovery_fund",
+  "decisions": [
+    { "index": 0, "action": "rewrite", "statement": "The Discovery Fund was formed to help technology companies created or sponsored by UMD develop and locate in Prince George's County.", "merge_as": "condition", "reason": "the quote says the fund encourages location in the county, not that companies already locate there" },
+    { "index": 1, "action": "rewrite", "statement": "The fund looks for companies seeking to raise less than $1,000,000.", "merge_as": "condition", "reason": "listed as a criterion the fund looks for, not a must" },
+    { "index": 2, "action": "rewrite", "statement": "The fund looks for companies with a valuation or valuation cap under $10,000,000.", "merge_as": "condition", "reason": "listed as a criterion the fund looks for, not a must" },
+    { "index": 3, "action": "rewrite", "statement": "The fund looks for seed-stage companies in beta, launch or early commercialization.", "merge_as": "condition", "reason": "listed as a criterion the fund looks for, not a must" },
+    { "index": 4, "action": "rewrite", "statement": "The fund looks for companies that have already developed defensible technology.", "merge_as": "condition", "reason": "the quote says companies will have developed it; the statement dropped that" },
+    { "index": 5, "action": "rewrite", "statement": "The fund looks for clear milestones, funding included, with a reasonable chance of being met.", "merge_as": "condition", "reason": "listed as a criterion the fund looks for, not a must" },
+    { "index": 6, "action": "rewrite", "statement": "The fund looks for evidence a company is on the path to product-market fit.", "merge_as": "condition", "reason": "listed as a criterion the fund looks for, not a must" },
+    { "index": 7, "action": "rewrite", "statement": "Projects must also bring significant strategic benefit to Prince George's County's tech ecosystem, help recruit and retain companies there, and have a path to sustainability.", "merge_as": "condition", "reason": "restored 'significant' and the county for recruiting" },
+    { "index": 8, "action": "rewrite", "statement": "The fund looks for economic benefit to the region, such as jobs.", "merge_as": "condition", "reason": "listed as a criterion the fund looks for, not a must" },
+    { "index": 9, "action": "drop", "reason": "the quote names only one field and says the list is not limited, so it cannot support the list of fields in the statement" },
+    { "index": 10, "action": "rewrite", "statement": "The university gives the Discovery Fund up to $1 million a year.", "merge_as": "condition", "reason": "the yearly-ceiling consequence is not in the quote" },
+    { "index": 11, "action": "rewrite", "statement": "Grants are up to $75,000 a year, and a company can re-apply each year.", "merge_as": "condition", "reason": "reworded to read plainly" },
+    { "index": 12, "action": "rewrite", "statement": "Applications are accepted on a rolling basis.", "merge_as": "condition", "reason": "'so there is no deadline' is not in the quote" },
+    { "index": 13, "action": "rewrite", "statement": "The fund's managing director is Stan Smith in the Office of Innovation.", "merge_as": "condition", "reason": "the email is not in the quote" }
+  ]
+}

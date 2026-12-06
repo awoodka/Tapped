@@ -2,7 +2,7 @@
 
 Tapped exists to do the digging a UMD student builder would otherwise do: open the finance manual, the bylaws PDF, the application form and the FAQ, and find the rule that decides whether they get the money. This sweep measured how much of that information was still left unread, and collected it with exact quotes.
 
-None of it is in Tapped's live data yet. Each fact is a proposal waiting to be merged.
+A second model reviewed every fact against its quote, and the facts that survived were merged into `data/` as drop 19. See [Review and merge](#review-and-merge).
 
 ## What ran
 
@@ -41,6 +41,32 @@ None of it is in Tapped's live data yet. Each fact is a proposal waiting to be m
 - **207 cells** were checked and no official source states the fact, so Tapped can say the office doesn't publish it.
 - **99 cells** weren't addressed. Some are already in Tapped, such as an amount, and the rest still need a look.
 
+## Review and merge
+
+The checker proves a quote is on its page. It doesn't prove the plain-English statement reads the quote right. So every fact went through a second review before merging.
+
+1. **Closing the unaddressed cells.** Two more agents took the 68 cells that the first sweep left open and Tapped didn't already cover (`results/gap-cells.json`). They closed each one with a quoted fact or a record of the pages that say nothing (`proposals-gaps/`). That added 74 facts, every quote verified live.
+2. **Review.** Eight reviewers on a different model from the authors followed `scripts/REVIEW.md`. For each of the 1,251 facts they chose keep, rewrite or drop, and wrote the statement a student will read (`reviews/`, `reviews-gaps/`). `scripts/check-reviews.mjs` checks every file.
+3. **Conflicts.** Some statements named two official sources that disagree but carried one quote. `conflicts.json` turns those into discrepancies with one quote per side, and restates four statements to what their quotes say.
+4. **Merge.** `scripts/merge.ts` writes `pipeline/funds/sweep_2026_12_06.json` and its sources log from the reviews. A fragment's new `extras` field appends the conditions to funds defined elsewhere. Future dates on listed funds become calendar entries, and past dates stay conditions that say they are past. Nothing touches rules, amounts or the fund index, so no verdict changes.
+
+| Measure | Count |
+| --- | --- |
+| Facts reviewed | 1,251 |
+| Kept as written | 299 |
+| Rewritten because the statement claimed more than its quote, or read badly | 549 |
+| Dropped (duplicate, generic, unsupported, older than a newer source, or over the per-fund cap) | 403 |
+| Conditions merged, on 54 funds | 820 |
+| Calendar entries merged | 8 |
+| Conflicts between official sources, now shown with both quotes | 10 |
+| Quotes rechecked after the merge | 1,187 |
+
+Two of every three statements that survived needed rewording. Examples of what the reviewers caught:
+- **NSF GRFP.** The statement said a master's, doctoral or terminal degree makes you ineligible, even in your first year of a PhD. The quote says only: "If you have a master's degree, you are not eligible."
+- **SBIR.** The statement added that a full-time student or employee elsewhere generally can't lead. The quote only requires the principal investigator's primary employment to be with the company at award and during the project.
+
+The review also caught a wrong fact already in Tapped. Self-Generated Revenue was described as fundraising and sales money, and its own page defines it as money from a campus department. That was fixed in drop 18.
+
 ## Facts a student would have to dig for
 
 | Fund | What a student would miss | Where it lives |
@@ -64,12 +90,13 @@ Each row's exact quote and URL is in that fund's proposal file.
 
 ## What this doesn't show
 
-- **None of this is live.** ChatGPT can't answer with these facts until they are merged into `pipeline/funds/` and the server reloads.
-- **The checker proves the quote, not the reading.** It confirms each sentence is on the page. It doesn't confirm that the plain-English statement reads the sentence right. I checked the 14 rows above by hand, and 2 of the agents' statements claimed more than their quotes, so the table uses what the quote supports. The proposal files still hold the original wording. Each fact needs that review before it merges.
+- **It goes live only on a server restart.** The facts are in `data/` from drop 19, and ChatGPT sees them after the product server reloads.
+- **Full records got bigger.** The fund index is unchanged at 7,977 bytes. One fund's full record grew from 20 KB to 38 KB (SGA), and a five-fund lookup is bigger still.
+- **One review per fact.** Each statement was checked once, by one reviewer. A scan for numbers a statement states and its quote doesn't still flags year and cycle labels taken from the page, such as "fall 2026", which the rubric asks for. The proposal files keep the authors' original wording.
 - **Some facts are low value.** They restate page text or give a contact line, and they're counted here anyway. So 1,107 is an upper bound on what's worth merging.
 - **The agents assigned the "where it lives" labels.** The checker doesn't check them.
 - **We haven't tested whether web search finds these.** The blind test found two rules web search missed, but these new facts haven't been put to a web-search agent.
-- **The sweep found a wrong verdict.** With a needed-by date, Tapped's engine marks a 3D-printed part green under SGA, which contradicts the August 2026 manual. The fix needs a category change and an SGA rule, so it waits for Alex.
+- **The sweep found a wrong verdict, now fixed.** Tapped's engine marked a 3D-printed part green under SGA, which the August 2026 manual bans. Drop 17 added a `three_d_printing` category and the SGA rule.
 
 ## Rerun
 
@@ -81,4 +108,6 @@ node scripts/unread-links.mjs                  # rewrites results/unread-links.j
 node scripts/record.mjs <fund_id>              # what Tapped has for one fund
 node scripts/verify-proposals.ts [fund_id ...] # re-checks every proposed quote live
 node scripts/tally.mjs                         # counts and results/coverage-grid.txt
+node scripts/check-reviews.mjs                 # checks reviews/ against proposals/
+node scripts/merge.ts                          # regenerates pipeline/funds/sweep_2026_12_06.* from the reviews
 ```

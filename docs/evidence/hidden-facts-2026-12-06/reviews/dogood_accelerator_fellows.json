@@ -1,0 +1,15 @@
+{
+  "fund_id": "dogood_accelerator_fellows",
+  "decisions": [
+    { "index": 0, "action": "keep", "statement": "Spring 2026 Fellows each received a $2,000 stipend.", "merge_as": "condition" },
+    { "index": 1, "action": "rewrite", "statement": "Summer 2026 Fellows received a $4,000 stipend.", "merge_as": "condition", "reason": "the quote makes no comparison with the fall or spring amount" },
+    { "index": 2, "action": "rewrite", "statement": "Summer 2026 Fellows spent 16 hours a week for 8 weeks on 1:1 coaching, independent project work and workshops.", "merge_as": "condition", "reason": "the quote says nothing about the fall hours" },
+    { "index": 3, "action": "rewrite", "statement": "The fall 2025 program received a record 74 applications.", "merge_as": "condition", "reason": "the quote does not state the 24 fellows; index 4 carries that" },
+    { "index": 4, "action": "rewrite", "statement": "The Fall 2025 cohort accepted 24 fellows.", "merge_as": "condition", "reason": "the quote does not state the 74 applications; index 3 carries that" },
+    { "index": 5, "action": "rewrite", "statement": "The Spring 2026 cohort had 26 students, who spent 8 weeks in 1:1 coaching and independent project work.", "merge_as": "condition", "reason": "the quote does not say the 26 were picked through a competitive process" },
+    { "index": 6, "action": "rewrite", "statement": "The program runs for 8 weeks in the fall, spring and summer semesters.", "merge_as": "condition", "reason": "the quote names the semesters; it does not promise an application window in each" },
+    { "index": 7, "action": "keep", "statement": "The ideal fellow is already carrying out the project and affecting the community.", "merge_as": "condition" },
+    { "index": 8, "action": "drop", "reason": "already in Tapped's record (stipend paid on completion)" },
+    { "index": 9, "action": "keep", "statement": "Questions go to Kisha McNeill, Do Good Accelerator Manager, kisham@umd.edu.", "merge_as": "condition" }
+  ]
+}

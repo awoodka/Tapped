@@ -1,0 +1,21 @@
+{
+  "fund_id": "bsos_experience_funds",
+  "decisions": [
+    { "index": 0, "action": "drop", "reason": "already in Tapped's record: the fund is for students whose financial need keeps them from the experience" },
+    { "index": 1, "action": "keep", "statement": "Unpaid experiences at not-for-profit, government or educational organizations are preferred over for-profit companies.", "merge_as": "condition" },
+    { "index": 2, "action": "rewrite", "statement": "New experiences are preferred, such as starting a new internship rather than continuing a position from a previous semester or summer.", "merge_as": "condition", "reason": "tightened to the quote's own example" },
+    { "index": 3, "action": "rewrite", "statement": "The selection committee is more likely to fund experiences related to BSOS fields than extracurricular activities or a second major in another college (Fall 2023 tips).", "merge_as": "condition", "reason": "the source is the Fall 2023 tips doc, so the statement says so" },
+    { "index": 4, "action": "rewrite", "statement": "The selection committee wants to see how your experience relates to your academics and future career plans (Fall 2023 tips).", "merge_as": "condition", "reason": "the quote says what the committee wants to see; source dated Fall 2023" },
+    { "index": 5, "action": "rewrite", "statement": "List estimated costs such as metro fees, gas and parking by multiplying daily or weekly costs by the length of your experience (Fall 2023 tips).", "merge_as": "condition", "reason": "the original added 'specific, reasonable' estimates, which the quote does not say; source dated Fall 2023" },
+    { "index": 6, "action": "rewrite", "statement": "Be thrifty when estimating expenses; the selection committee appreciates attempts to find reasonably priced plane tickets and professional clothing (Fall 2023 tips).", "merge_as": "condition", "reason": "the quote credits attempts to find low prices, not finding them; source dated Fall 2023" },
+    { "index": 7, "action": "drop", "reason": "generic application advice; the quote only says to keep to word counts, and the 'have someone review it' half is not in the quote" },
+    { "index": 8, "action": "keep", "statement": "A complete application answers every question and includes a budget for expenses.", "merge_as": "condition" },
+    { "index": 9, "action": "keep", "statement": "Applications are submitted through Scholarship Universe.", "merge_as": "condition" },
+    { "index": 10, "action": "keep", "statement": "You can apply for more than one experience in a cycle but can receive money for only one.", "merge_as": "condition" },
+    { "index": 11, "action": "rewrite", "statement": "For a summer experience, submit your application by April 15 for consideration.", "merge_as": "condition", "reason": "kept the quote's 'for consideration'; the page gives no year, so it stays a condition" },
+    { "index": 12, "action": "drop", "reason": "already in Tapped's record: priority for direct costs" },
+    { "index": 13, "action": "rewrite", "statement": "It can cover software, technology or materials that are essential to the experience and not provided by the employer or the University.", "merge_as": "condition", "reason": "the original left out the quote's 'essential to the experience' limit" },
+    { "index": 14, "action": "rewrite", "statement": "To fund a research project or a research conference presentation, consider the BSOS Undergraduate Research Award, which requires matching funds from your department or advisor.", "merge_as": "condition", "reason": "the quote says 'consider', not 'apply instead'" },
+    { "index": 15, "action": "drop", "reason": "contact: the record's office already gives bsos-scholarships@umd.edu" }
+  ]
+}

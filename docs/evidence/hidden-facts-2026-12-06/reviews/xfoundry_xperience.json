@@ -1,0 +1,18 @@
+{
+  "fund_id": "xfoundry_xperience",
+  "decisions": [
+    { "index": 0, "action": "rewrite", "statement": "Before You Share entrants must be at sophomore standing or above, including grad study, at a US or Canadian university, or have graduated from one in the past 24 months.", "merge_as": "condition", "reason": "the quote is from the Before You Share page, so the statement names that competition" },
+    { "index": 1, "action": "rewrite", "statement": "Before You Share entrants must be 18 or older at registration.", "merge_as": "condition", "reason": "the quote is from the Before You Share page, so the statement names that competition" },
+    { "index": 2, "action": "drop", "reason": "already in Tapped's record: teams of 3 to 6 students from at least three disciplines" },
+    { "index": 3, "action": "rewrite", "statement": "The Before You Share SAFE is conditional, not a cash prize. It needs the six-month Xcelerate program, a signed fund commitment, diligence, incorporation, enough IP rights and signed investment papers.", "merge_as": "condition", "reason": "the original left out the signed investment documents the quote also requires, and did not name the competition" },
+    { "index": 4, "action": "drop", "reason": "already in Tapped's record: the summary and a recorded discrepancy give both the $1M and $2M figures" },
+    { "index": 5, "action": "rewrite", "statement": "As a team, expect to spend 20 to 40 hours a week on the project in total.", "merge_as": "condition", "reason": "the original added heavier weeks before sprints and gates, which this quote does not say" },
+    { "index": 6, "action": "rewrite", "statement": "Before You Share teams must also meet all required milestones, retention and paid-demand standards, and product safeguards.", "merge_as": "condition", "reason": "the original added scoring weights that are not in the quote" },
+    { "index": 7, "action": "rewrite", "statement": "In Before You Share, if no team qualifies, no winner is named.", "merge_as": "condition", "reason": "the original added 'only one qualifying winner', which the quote does not say" },
+    { "index": 8, "action": "rewrite", "statement": "The winning team receives up to six months of executive, legal, technical and pitch support to get ready for investment.", "merge_as": "condition", "reason": "the original invented specifics (mentors, company formation, founder equity) the quote does not give" },
+    { "index": 9, "action": "rewrite", "statement": "Through ConneXions, xFoundry's student community, you register for programs, form teams and access exclusive resources.", "merge_as": "condition", "reason": "the original called ConneXions a portal that helps you form a team; the page calls it a community where you form teams" },
+    { "index": 10, "action": "rewrite", "statement": "You do not need a team to join; you can join an existing team or create your own.", "merge_as": "condition", "reason": "the original added 'no business or technical background is needed', which this quote does not say" },
+    { "index": 11, "action": "rewrite", "statement": "Xponential independently evaluates each opportunity and makes all investment decisions.", "merge_as": "condition", "reason": "the original added an investor panel and readiness standards; the quote names Xponential as the decision maker" },
+    { "index": 12, "action": "keep", "statement": "Email info@xfoundry.org.", "merge_as": "condition" }
+  ]
+}

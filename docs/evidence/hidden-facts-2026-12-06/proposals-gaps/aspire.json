@@ -1,0 +1,50 @@
+{
+ "fund_id": "aspire",
+ "facts": [
+  {
+   "field": "typical_award",
+   "statement": "ASPIRE pays a flat $1,200 for a semester or $4,000 for the summer.",
+   "quote": {
+    "text": "$1,200 Per Semester $4,000 For The Summer",
+    "url": "https://aspire.umd.edu/"
+   },
+   "hidden_in": "fund_page"
+  }
+ ],
+ "silent": [
+  {
+   "field": "pays_for",
+   "checked": [
+    "https://aspire.umd.edu/",
+    "https://cdn.prod.website-files.com/6aa3a09a3ce07e483fc435d2/6abd28402dbfdf50bcbb5537_StudentAppForm%2009232026.pdf",
+    "https://cdn.prod.website-files.com/6aa3a09a3ce07e483fc435d2/6abd2840c9883dfaa2282640_Mentor%20APIRE%20Form_2026.pdf",
+    "https://cdn.prod.website-files.com/6aa3a09a3ce07e483fc435d2/6aa3a09a3ce07e483fc4365b_ProjDescForm202412.pdf"
+   ],
+   "note": "The award is a scholarship credited to the student account for doing the research. No page says what the money may be spent on."
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://aspire.umd.edu/",
+   "result": "used"
+  },
+  {
+   "url": "https://cdn.prod.website-files.com/6aa3a09a3ce07e483fc435d2/6abd28402dbfdf50bcbb5537_StudentAppForm%2009232026.pdf",
+   "result": "used"
+  },
+  {
+   "url": "https://cdn.prod.website-files.com/6aa3a09a3ce07e483fc435d2/6abd2840c9883dfaa2282640_Mentor%20APIRE%20Form_2026.pdf",
+   "result": "used"
+  },
+  {
+   "url": "https://cdn.prod.website-files.com/6aa3a09a3ce07e483fc435d2/6aa3a09a3ce07e483fc4365b_ProjDescForm202412.pdf",
+   "result": "used"
+  },
+  {
+   "url": "https://aspire.umd.edu/forms",
+   "result": "404"
+  }
+ ],
+ "notes": [],
+ "leads": []
+}

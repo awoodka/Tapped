@@ -1,0 +1,16 @@
+{
+  "fund_id": "solo_grants",
+  "decisions": [
+    { "index": 0, "action": "rewrite", "statement": "It does not pay for salaries, runway, pitch decks, a nicer logo, conference travel or market research.", "merge_as": "condition", "reason": "the original read badly ('besides salaries and runway')" },
+    { "index": 1, "action": "rewrite", "statement": "It funds hardware, software, research, creative work and community building.", "merge_as": "condition", "reason": "the original added that any budgeted line counts if it moves the build, which the quote does not say" },
+    { "index": 2, "action": "rewrite", "statement": "It is open to anyone, any age, anywhere in the world, especially people who can't easily cover the cost of the build themselves.", "merge_as": "condition", "reason": "the original said 'any nationality'; the quote says anywhere in the world" },
+    { "index": 3, "action": "drop", "reason": "Tapped's record already says it weighs need, and fact 2 says it is for people who can't cover the build themselves" },
+    { "index": 4, "action": "rewrite", "statement": "The application form takes about five minutes, with no deck and no warm intro needed.", "merge_as": "condition", "reason": "the original added a 15-minute interview, which this quote does not mention" },
+    { "index": 5, "action": "rewrite", "statement": "Reviewers favor lean, well-researched budgets and often increase funding to cover unforeseen challenges, so you don't lose by asking for exactly what you need.", "merge_as": "condition", "reason": "the original added 'itemized' and softened 'often increase' to 'may raise'" },
+    { "index": 6, "action": "rewrite", "statement": "If you reach the interview, reviewers already lean toward funding you.", "merge_as": "condition", "reason": "the original was vaguer than the quote" },
+    { "index": 7, "action": "keep", "statement": "Applying again is allowed, but new applicants get priority.", "merge_as": "condition" },
+    { "index": 8, "action": "keep", "statement": "The only expectation is that the money goes into the build.", "merge_as": "condition" },
+    { "index": 9, "action": "rewrite", "statement": "Grantees get some perks, like hosting credits, and an invite to a space where builders swap feedback, spare parts and introductions.", "merge_as": "condition", "reason": "the original called hosting credits community perks; the quote lists the perks and the builder space separately" },
+    { "index": 10, "action": "keep", "statement": "Email kai@solofounders.com with inquiries.", "merge_as": "condition" }
+  ]
+}

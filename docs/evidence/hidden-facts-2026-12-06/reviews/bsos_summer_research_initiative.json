@@ -1,0 +1,29 @@
+{
+  "fund_id": "bsos_summer_research_initiative",
+  "decisions": [
+    { "index": 0, "action": "keep", "statement": "You must be a US citizen or permanent resident.", "merge_as": "condition" },
+    { "index": 1, "action": "keep", "statement": "You must be enrolled full-time at an accredited four-year school, and junior or senior status by fall 2027 is preferred.", "merge_as": "condition" },
+    { "index": 2, "action": "keep", "statement": "You need a cumulative GPA of 3.0 or better.", "merge_as": "condition" },
+    { "index": 3, "action": "rewrite", "statement": "You will need to have taken a basic statistics or research methodology course.", "merge_as": "condition", "reason": "the quote says 'will have taken', so a course still in progress may count; 'need to have taken' read as already done" },
+    { "index": 4, "action": "rewrite", "statement": "You must show interest in graduate study in a behavioral or social science field, and students interested in doctoral training are preferred.", "merge_as": "condition", "reason": "the original compared PhD to master's plans, which the quote does not do, and dropped the graduate-study requirement" },
+    { "index": 5, "action": "rewrite", "statement": "For placements in Hearing and Speech Sciences, highest priority goes to applicants who intend to pursue a PhD rather than the clinical MA or AuD.", "merge_as": "condition", "reason": "students seek placements in the department; they do not apply to it" },
+    { "index": 6, "action": "rewrite", "statement": "Letters of recommendation are due March 1, 2027, through the BTAA SROP application portal.", "merge_as": "calendar", "kind": "cutoff", "date": "2027-03-01", "label": "BSOS SRI recommendation letters due", "reason": "the original added 'February 10 is encouraged', which the quote does not say" },
+    { "index": 7, "action": "drop", "reason": "already in Tapped's record: strings_attached quotes this same line and the calendar has February 10, 2027" },
+    { "index": 8, "action": "keep", "statement": "The program runs Tuesday, June 1 to Friday, July 23, 2027.", "merge_as": "condition" },
+    { "index": 9, "action": "drop", "reason": "fact 8 already gives the end date" },
+    { "index": 10, "action": "keep", "statement": "The program is full-time, 40 hours a week for eight weeks.", "merge_as": "condition" },
+    { "index": 11, "action": "keep", "statement": "You must live in the university housing the program provides and join all activities.", "merge_as": "condition" },
+    { "index": 12, "action": "keep", "statement": "You should not take summer classes or hold a job that interferes with the program.", "merge_as": "condition" },
+    { "index": 13, "action": "rewrite", "statement": "Students live in on-campus group housing provided by the program and get group dinners Monday through Friday at the SRI lodging.", "merge_as": "condition", "reason": "housing and round-trip travel are already in the record; the dinners and on-campus group housing are the new part" },
+    { "index": 14, "action": "rewrite", "statement": "The $4,000 stipend is before taxes.", "merge_as": "condition", "reason": "the original added 'expect taxes to apply', a consequence the quote does not state" },
+    { "index": 15, "action": "rewrite", "statement": "In the BTAA SROP application portal, you must select the University of Maryland so BSOS can see your application.", "merge_as": "condition", "reason": "the quote supports only selecting UMD in the portal; applying twice is already in the record and the order is not in the quote" },
+    { "index": 16, "action": "rewrite", "statement": "The SRI team tries to match your preferences, but specific faculty or department placements are not guaranteed.", "merge_as": "condition", "reason": "the quote says nothing about ranking three departments or three mentors" },
+    { "index": 17, "action": "rewrite", "statement": "Faculty who are lecturers, postdoctoral associates or research associates may be less likely to have capacity to mentor summer research.", "merge_as": "condition", "reason": "the original added advice to pick faculty titled Professor, which the quote does not give" },
+    { "index": 18, "action": "keep", "statement": "An application is complete only when both applications, the personal statements and two letters of recommendation are in.", "merge_as": "condition" },
+    { "index": 19, "action": "keep", "statement": "The supplemental personal statement is at most 1,200 words or two single-spaced pages.", "merge_as": "condition" },
+    { "index": 20, "action": "rewrite", "statement": "Students who explain how their interests relate to the research of specific BSOS faculty tend to stand out in review.", "merge_as": "condition", "reason": "the quote says 'tend to stand out'" },
+    { "index": 21, "action": "keep", "statement": "Complete applications get priority consideration.", "merge_as": "condition" },
+    { "index": 22, "action": "rewrite", "statement": "The Be the Solution Statement is strongly encouraged.", "merge_as": "condition", "reason": "the quote is only a heading; the original's 'diverse or underserved communities' is one suggested topic on the page, not what the statement is" },
+    { "index": 23, "action": "drop", "reason": "contact: the record's office already gives brobins7@umd.edu" }
+  ]
+}

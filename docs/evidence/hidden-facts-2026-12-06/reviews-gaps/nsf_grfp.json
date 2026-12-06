@@ -1,0 +1,9 @@
+{
+  "fund_id": "nsf_grfp",
+  "decisions": [
+    { "index": 0, "action": "drop", "reason": "already in Tapped's record: $37,000 stipend and $16,000 allowance to the school in place of tuition and fees" },
+    { "index": 1, "action": "drop", "reason": "a purpose statement that sets no condition; first-sweep fact 38 already says GRFP funds people, not projects" },
+    { "index": 2, "action": "rewrite", "statement": "The GRFP solicitation notes that NSF's FASED awards fund special assistance or equipment so people with disabilities can work on NSF-supported projects.", "merge_as": "condition", "reason": "the technician funding for family medical leave is in a different sentence, not this quote" },
+    { "index": 3, "action": "drop", "reason": "repeats first-sweep fact 16, which cites this same sentence: the school covers tuition and fees above the allowance" }
+  ]
+}

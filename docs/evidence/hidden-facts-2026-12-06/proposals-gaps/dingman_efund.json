@@ -1,0 +1,58 @@
+{
+  "fund_id": "dingman_efund",
+  "facts": [
+    {
+      "field": "how_to_apply",
+      "statement": "The E-Fund application needs a business or idea description, a project plan with timeline, the amount requested, and a budget that adds up to that amount.",
+      "quote": {
+        "text": "Provide a budget for the project. The total dollar amount listed in the project budget should equal the dollar amount that you are requesting.",
+        "url": "https://drive.google.com/uc?export=download&id=1od10OfTLHvcW6TqAPE8hYO6N8H9o7YYy"
+      },
+      "hidden_in": "google_doc",
+      "source_dated": "undated Drive PDF, E-Fund Application Instructions"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "The application form itself is on the Dingman Center's webpage, and you list your funding request and budget in it.",
+      "quote": {
+        "text": "You will need the following information to complete the application:",
+        "url": "https://drive.google.com/uc?export=download&id=1od10OfTLHvcW6TqAPE8hYO6N8H9o7YYy"
+      },
+      "hidden_in": "google_doc"
+    }
+  ],
+  "silent": [
+    {
+      "field": "typical_award",
+      "checked": [
+        "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+        "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs",
+        "https://drive.google.com/uc?export=download&id=1od10OfTLHvcW6TqAPE8hYO6N8H9o7YYy",
+        "https://dingmanblog.com/category/e-fund/",
+        "http://dingman.umd.edu/dl/efund"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+      "result": "used"
+    },
+    {
+      "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs",
+      "result": "used"
+    },
+    {
+      "url": "https://drive.google.com/uc?export=download&id=1od10OfTLHvcW6TqAPE8hYO6N8H9o7YYy",
+      "result": "used: E-Fund Application Instructions, the 'read the requirements' link"
+    },
+    {
+      "url": "http://dingman.umd.edu/dl/efund",
+      "result": "blocked: HTTP 404 / JavaScript portal"
+    }
+  ],
+  "notes": [
+    "The Instructions say the cap is $1,000 per student or business over their time at UMD and that awards over $500 may need a preliminary meeting, but no typical amount."
+  ],
+  "leads": []
+}

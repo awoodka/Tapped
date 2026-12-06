@@ -1,0 +1,63 @@
+{
+ "fund_id": "icssa",
+ "facts": [
+  {
+   "field": "pays_for",
+   "statement": "The ICSSA pays the conference registration fee, up to $500, for an international conference.",
+   "quote": {
+    "text": "The ICSSA pays the registration fee (up to $500) for international conferences.",
+    "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants/goldhaber-icssa-reimbursement"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "pays_for",
+   "statement": "If the actual registration fee differs from the amount in your award letter, the ICSSA can be adjusted, up to $500.",
+   "quote": {
+    "text": "If the actual registration fee is different than the amount stated in the award letter, then the ICSSA can be adjusted (up to $500).",
+    "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants/goldhaber-icssa-reimbursement"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "wont_pay_for",
+   "statement": "Students attending workshops or enrolling in courses are not eligible for the ICSSA.",
+   "quote": {
+    "text": "ICSSA: The ICSSA supports students who have been accepted to present their research at an international professional conference. The ICSSA will reimburse the student for the cost of the conference registration. The award maximum is $500. Students attending workshops or enrolling in courses are not eligible.",
+    "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants"
+   },
+   "hidden_in": "fund_page"
+  }
+ ],
+ "silent": [
+  {
+   "field": "dates",
+   "checked": [
+    "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants",
+    "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants/goldhaber-icssa-reimbursement",
+    "https://docs.google.com/document/d/1kyWVV3JJuF420gK8lZwfzDlApohpVWzVgkdqXbFIpCc/export?format=txt"
+   ],
+   "note": "The Graduate School Spring 2027 deadlines table lists the International Conference Student Support award with a \"Rolling deadline\", and the travel grants page says applications must be submitted before the travel dates. No calendar date is published."
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants",
+   "result": "used"
+  },
+  {
+   "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants/goldhaber-icssa-reimbursement",
+   "result": "used"
+  },
+  {
+   "url": "https://docs.google.com/document/d/1kyWVV3JJuF420gK8lZwfzDlApohpVWzVgkdqXbFIpCc/export?format=txt",
+   "result": "used"
+  },
+  {
+   "url": "https://umdsurvey.umd.edu/jfe/form/SV_bskFW12EuMJZ6EC",
+   "result": "blocked: Qualtrics form renders empty"
+  }
+ ],
+ "notes": [],
+ "leads": []
+}

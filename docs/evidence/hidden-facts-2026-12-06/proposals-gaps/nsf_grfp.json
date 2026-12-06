@@ -1,0 +1,70 @@
+{
+ "fund_id": "nsf_grfp",
+ "facts": [
+  {
+   "field": "pays_for",
+   "statement": "The $16,000 Cost of Education allowance goes to your school in place of all tuition and mandatory fees, and the $37,000 stipend goes to you through the school.",
+   "quote": {
+    "text": "Each Fellowship provides three years of support over a five-year Fellowship period. For each of the three years of support, NSF provides a $37,000 stipend and a $16,000 Cost of Education allowance provided to the institution of higher education (IHE) in lieu of all tuition and mandatory fees for each Fellow using the support in a Fellowship year.",
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program"
+   },
+   "hidden_in": "fund_page"
+  },
+  {
+   "field": "pays_for",
+   "statement": "The stated purpose is to support graduate education and training so Fellows are free to pursue their own research ideas.",
+   "quote": {
+    "text": "The purpose of GRFP is to recruit talented individuals into science and engineering and provide support for graduate education and training to allow Fellows freedom to pursue their own research ideas.",
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "pays_for",
+   "statement": "Fellows with disabilities can apply for extra funding for special assistance or equipment, and institutions can request extra funding for a technician when a Fellow is on approved family medical leave.",
+   "quote": {
+    "text": "Facilitation Awards for Scientists and Engineers with Disabilities (FASED) provide funding for special assistance or equipment to enable persons with disabilities to work on NSF-supported projects as described in Chapter II.F of the PAPPG.",
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation"
+   },
+   "hidden_in": "other_page"
+  },
+  {
+   "field": "pays_for",
+   "statement": "If your school charges more than the $16,000 allowance in required tuition and fees, the school covers the difference, not you.",
+   "quote": {
+    "text": "The awardee institution is responsible for tuition and required fees in excess of the Cost of Education allowance.",
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation"
+   },
+   "hidden_in": "other_page"
+  }
+ ],
+ "silent": [],
+ "pages": [
+  {
+   "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program",
+   "result": "used"
+  },
+  {
+   "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation",
+   "result": "used"
+  },
+  {
+   "url": "https://www.nsf.gov/funding/initiatives/grfp/applicants/faq",
+   "result": "used"
+  },
+  {
+   "url": "https://www.nsf.gov/funding/information/faq-additional-faq-nsf-graduate-research-fellowship-program",
+   "result": "used"
+  },
+  {
+   "url": "https://nsf-gov-resources.nsf.gov/files/nsf25033.pdf",
+   "result": "used"
+  },
+  {
+   "url": "https://www.nsf.gov/policies/document/graduate-research-fellowship-program-grfp-administrative",
+   "result": "used"
+  }
+ ],
+ "notes": [],
+ "leads": []
+}

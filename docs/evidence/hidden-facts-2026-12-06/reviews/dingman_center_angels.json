@@ -1,0 +1,25 @@
+{
+  "fund_id": "dingman_center_angels",
+  "decisions": [
+    { "index": 0, "action": "rewrite", "statement": "Applications are accepted on a rolling basis.", "merge_as": "condition", "reason": "the original said 'all year, not in a window'; the quote only says rolling basis" },
+    { "index": 1, "action": "drop", "reason": "fact 3 lists the same application parts and more" },
+    { "index": 2, "action": "keep", "statement": "Applications go through Gust.", "merge_as": "condition" },
+    { "index": 3, "action": "keep", "statement": "A complete application includes a pitch deck, an executive summary on Gust and completed financials.", "merge_as": "condition" },
+    { "index": 4, "action": "keep", "statement": "The company should be in the mid-Atlantic, with preference for Maryland, D.C., Virginia or Delaware.", "merge_as": "condition" },
+    { "index": 5, "action": "rewrite", "statement": "The group generally wants applicants to have a fully developed product or service and a current sales pipeline and revenue stream.", "merge_as": "condition", "reason": "the original said 'apply only if'; the page lists these under 'generally you should apply when'" },
+    { "index": 6, "action": "rewrite", "statement": "The group generally wants a market growing at least 20% a year or worth $500 million or more, with a shown strategy to win market share.", "merge_as": "condition", "reason": "the original dropped '$500mm+' to '$500 million' and left out the market-share strategy" },
+    { "index": 7, "action": "keep", "statement": "The group expects a pre-money valuation or cap under $15 million.", "merge_as": "condition" },
+    { "index": 8, "action": "rewrite", "statement": "The group generally wants companies raising $100,000 to $1 million in Series A preferred stock or a convertible note, or $1 million or more with a lead investor and term sheet.", "merge_as": "condition", "reason": "the page lists these ranges under 'generally you should apply when', not as a firm rule" },
+    { "index": 9, "action": "rewrite", "statement": "Dingman Center Angels invites up to three companies to present at its pitch events.", "merge_as": "condition", "reason": "the original added 'monthly meeting' and 'only a few'; the quote gives only the up-to-three limit" },
+    { "index": 10, "action": "drop", "reason": "fact 9 already says only a few companies get to present, and gives the number" },
+    { "index": 11, "action": "rewrite", "statement": "Each investor decides which companies to invest in and how much.", "merge_as": "condition", "reason": "the original added 'the group does not invest together', which the quote does not say" },
+    { "index": 12, "action": "keep", "statement": "You pitch for 10 minutes and answer questions for 10 more.", "merge_as": "condition" },
+    { "index": 13, "action": "keep", "statement": "Companies that present are asked to stay in touch so the Center can update investors on progress.", "merge_as": "condition" },
+    { "index": 14, "action": "rewrite", "statement": "Dingman Center Angels does not sign non-disclosure agreements (NDAs).", "merge_as": "condition", "reason": "the original added advice about hiding secrets that the quote does not give" },
+    { "index": 15, "action": "keep", "statement": "The group suggests getting a warm introduction from a member.", "merge_as": "condition" },
+    { "index": 16, "action": "rewrite", "statement": "The group's Key Questions to Consider ask how much you are raising, when you expect to close the round, and your target pre-money and post-money valuations.", "merge_as": "condition", "reason": "the original turned the document's questions into advice ('be ready to')" },
+    { "index": 17, "action": "rewrite", "statement": "The Key Questions also ask for financial projections with their key drivers and assumptions, your funding history and your current monthly burn rate.", "merge_as": "condition", "reason": "the original turned the document's questions into advice and left out drivers and assumptions" },
+    { "index": 18, "action": "rewrite", "statement": "Investors fill out indication-of-interest forms, which are compiled and sent to the entrepreneurs as a follow-up.", "merge_as": "condition", "reason": "the original called the forms feedback; the quote says they are sent as a follow-up" },
+    { "index": 19, "action": "rewrite", "statement": "The pitch aims to spark investor interest in a follow-up due diligence meeting.", "merge_as": "condition", "reason": "the original added 'not an immediate investment', which the quote does not say" }
+  ]
+}

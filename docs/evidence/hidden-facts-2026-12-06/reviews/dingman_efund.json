@@ -1,0 +1,8 @@
+{
+  "fund_id": "dingman_efund",
+  "decisions": [
+    { "index": 0, "action": "drop", "reason": "2023 blog post; the newer official resources page gives the $250 to $1,000 range already in Tapped's record" },
+    { "index": 1, "action": "drop", "reason": "2023 blog post; the newer official resources page gives the $250 to $1,000 range already in Tapped's record" },
+    { "index": 2, "action": "rewrite", "statement": "One E-Fund team spent its award on equipment, QuickBooks and Jobber subscriptions, marketing and advertising, and its Google profile (2023 Dingman blog).", "merge_as": "condition", "reason": "the original said 'past recipients' and 'Google business profile'; the quote is one team's spending in a 2023 post" }
+  ]
+}

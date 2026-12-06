@@ -654,5 +654,125 @@
       "page_title": "sgafinancecommittee@umd.edu",
       "verified_on": "2026-12-05"
     }
+  },
+  {
+    "id": "sweep_bsos_summer_research_initiative_cutoff_2027_03_01",
+    "fund_ids": [
+      "bsos_summer_research_initiative"
+    ],
+    "kind": "cutoff",
+    "label": "BSOS SRI recommendation letters due",
+    "date": "2027-03-01",
+    "quote": {
+      "text": "March 1, 2027: Deadline for letters of recommendation submitted through the BTAA SROP application portal.",
+      "url": "https://bsos.umd.edu/sites/bsos.umd.edu/files/2027%20SRI%20Overview%20and%20Application%20Instructions.docx.pdf",
+      "page_title": "2027 SRI Overview and Application Instructions.docx",
+      "verified_on": "2026-12-06"
+    }
+  },
+  {
+    "id": "sweep_nasa_human_lander_challenge_cutoff_2027_06_01",
+    "fund_ids": [
+      "nasa_human_lander_challenge"
+    ],
+    "kind": "cutoff",
+    "label": "NASA HuLC finalist technical papers due",
+    "date": "2027-06-01",
+    "quote": {
+      "text": "June 1, 2027 Deadline to Submit a Technical Paper",
+      "url": "https://hulc.nianet.org/challenge-details/",
+      "page_title": "Challenge Details – HuLC",
+      "verified_on": "2026-12-06"
+    }
+  },
+  {
+    "id": "sweep_nasa_human_lander_challenge_cutoff_2027_05_20",
+    "fund_ids": [
+      "nasa_human_lander_challenge"
+    ],
+    "kind": "cutoff",
+    "label": "NASA HuLC Forum registration and payment due",
+    "date": "2027-05-20",
+    "quote": {
+      "text": "May 20, 2027 June 1, 2027 June 17, 2027 June 21-24, 2027 Deadline to Register and Pay for the HuLC Forum",
+      "url": "https://hulc.nianet.org/wp-content/uploads/2027-Human-Lander-Challenge-Phase-1-Guidelines.pdf",
+      "page_title": "2027 HUMAN LANDER CHALLENGE PHASE 1 GUIDELINES",
+      "verified_on": "2026-12-06"
+    }
+  },
+  {
+    "id": "sweep_venturewell_eteam_window_opens_2027_02_22",
+    "fund_ids": [
+      "venturewell_eteam"
+    ],
+    "kind": "window_opens",
+    "label": "VentureWell E-Team Summer 2027 applications open",
+    "date": "2027-02-22",
+    "quote": {
+      "text": "Summer 2027 Applications open: February 22, 2027",
+      "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/",
+      "page_title": "E-Team Program Frequently Asked Questions - VentureWell",
+      "verified_on": "2026-12-06"
+    }
+  },
+  {
+    "id": "sweep_venturewell_eteam_deadline_2027_04_25",
+    "fund_ids": [
+      "venturewell_eteam"
+    ],
+    "kind": "deadline",
+    "label": "VentureWell E-Team Summer 2027 deadline to apply",
+    "date": "2027-04-25",
+    "quote": {
+      "text": "Deadline to apply: April 25, 2027",
+      "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/",
+      "page_title": "E-Team Program Frequently Asked Questions - VentureWell",
+      "verified_on": "2026-12-06"
+    }
+  },
+  {
+    "id": "sweep_venturewell_eteam_window_opens_2027_07_26",
+    "fund_ids": [
+      "venturewell_eteam"
+    ],
+    "kind": "window_opens",
+    "label": "VentureWell E-Team Winter 2028 applications open",
+    "date": "2027-07-26",
+    "quote": {
+      "text": "Winter 2028 Applications open: July 26, 2027",
+      "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/",
+      "page_title": "E-Team Program Frequently Asked Questions - VentureWell",
+      "verified_on": "2026-12-06"
+    }
+  },
+  {
+    "id": "sweep_venturewell_eteam_deadline_2027_09_26",
+    "fund_ids": [
+      "venturewell_eteam"
+    ],
+    "kind": "deadline",
+    "label": "VentureWell E-Team Winter 2028 deadline to apply",
+    "date": "2027-09-26",
+    "quote": {
+      "text": "Deadline to apply: September 26, 2027",
+      "url": "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/",
+      "page_title": "E-Team Program Frequently Asked Questions - VentureWell",
+      "verified_on": "2026-12-06"
+    }
+  },
+  {
+    "id": "sweep_xfoundry_horizons_challenge_deadline_2026_12_19",
+    "fund_ids": [
+      "xfoundry_horizons_challenge"
+    ],
+    "kind": "deadline",
+    "label": "Horizons Challenge II cohort A submissions due",
+    "date": "2026-12-19",
+    "quote": {
+      "text": "Submission deadline Dec 19, 2026",
+      "url": "https://www.xfoundry.org/horizons-challenge",
+      "page_title": "Horizons Challenge | xFoundry",
+      "verified_on": "2026-12-06"
+    }
   }
 ]

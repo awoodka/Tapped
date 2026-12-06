@@ -9,9 +9,16 @@ export interface Evidence {
   quote: Quote;
 }
 
+// Conditions for a fund defined in another fragment, appended to its strings_attached by the build.
+export interface FundExtras {
+  fund_id: string;
+  strings_attached: NonNullable<Fund["strings_attached"]>;
+}
+
 export interface Fragment {
   offices?: Office[];
   funds?: Fund[];
+  extras?: FundExtras[];
   rules?: Rule[];
   calendar?: CalendarEntry[];
   discrepancies?: Discrepancy[];

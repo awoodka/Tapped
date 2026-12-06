@@ -1,0 +1,52 @@
+{
+ "fund_id": "sadat_arts_justice_peace",
+ "facts": [],
+ "silent": [
+  {
+   "field": "pays_for",
+   "checked": [
+    "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition",
+    "https://arts.umd.edu/2025-award-winners-sadat-arts-justice-and-peace-competition",
+    "https://docs.google.com/forms/d/e/1FAIpQLSeMqqAsBSIcjQD-eKGvrd1ADTARX0-LxItWhybUrT5Zpm37nA/viewform",
+    "https://docs.google.com/forms/d/e/1FAIpQLSchecgWcN1ZmSQmrntmcLmzbVOMzheUdZucMXfgh-HBVy2R7Q/viewform"
+   ],
+   "note": "The prizes are cash awards and no page limits how the winner may spend them."
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition",
+   "result": "used"
+  },
+  {
+   "url": "https://arts.umd.edu/2025-award-winners-sadat-arts-justice-and-peace-competition",
+   "result": "used"
+  },
+  {
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeMqqAsBSIcjQD-eKGvrd1ADTARX0-LxItWhybUrT5Zpm37nA/viewform",
+   "result": "used"
+  },
+  {
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSchecgWcN1ZmSQmrntmcLmzbVOMzheUdZucMXfgh-HBVy2R7Q/viewform",
+   "result": "used"
+  },
+  {
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdoaWErtc7ipRawOBRovv3ttU0wfiCHp-aECL6bXuHyJXLfMA/viewform",
+   "result": "blocked: could not be read (HTTP 404 from the checker)"
+  },
+  {
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeQDQzovW8Or0Mu7MTZGezXxHLwlFBhXRRyzatqbLzrZdkazQ/viewform",
+   "result": "blocked: could not be read (HTTP 404 from the checker)"
+  },
+  {
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScjwLIg_S0YCHOTLom0fSi-scd1yxP3tKv8-pmZJ9a4VZwz4g/viewform",
+   "result": "blocked: could not be read (HTTP 404 from the checker)"
+  },
+  {
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeyY4pFBqcEJiLAKPSgh1KcDZigvbU1iSr487wlvQggZp0rzw/viewform",
+   "result": "blocked: could not be read (HTTP 404 from the checker)"
+  }
+ ],
+ "notes": [],
+ "leads": []
+}

@@ -1,0 +1,8 @@
+{
+  "fund_id": "launch_umd",
+  "decisions": [
+    { "index": 0, "action": "drop", "reason": "already in Tapped's record: open to UMD College Park students, faculty and staff for University-based projects, not independent ventures" },
+    { "index": 1, "action": "drop", "reason": "already in Tapped's record: affiliated with an academic unit or a recognized student group, teams of at least six" },
+    { "index": 2, "action": "drop", "reason": "already in Tapped's record: projects, programs, events, research and service initiatives" }
+  ]
+}

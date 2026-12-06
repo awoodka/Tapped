@@ -1,0 +1,13 @@
+{
+  "fund_id": "terp_startup_accelerator",
+  "decisions": [
+    { "index": 0, "action": "keep", "statement": "You may apply without finishing Dingman Jumpstart or New Venture Practicum if you have done initial customer discovery.", "merge_as": "condition" },
+    { "index": 1, "action": "rewrite", "statement": "Candidates include student entrepreneurs who reached New Venture Practicum milestones by building an MVP and acquiring initial customers.", "merge_as": "condition", "reason": "the original made it the program's only target; the page lists it as one kind of candidate" },
+    { "index": 2, "action": "keep", "statement": "Besides the stipend you get venture mentors, workshops and a co-working space.", "merge_as": "condition" },
+    { "index": 3, "action": "rewrite", "statement": "By the end, students should have made substantial progress on their product or service, secured or grown initial customers and partners, and be able to make a go/no-go decision.", "merge_as": "condition", "reason": "the original said students make the go/no-go decision; the quote says they should be able to" },
+    { "index": 4, "action": "rewrite", "statement": "Participants can apply to keep receiving resources and non-dilutive funding during the academic year as a Terp Startup Fellow.", "merge_as": "condition", "reason": "the original said 'more' funding and 'graduates'; the quote says a continuation of resources and funding" },
+    { "index": 5, "action": "rewrite", "statement": "The accelerator's contact phone number is (301) 405-9545.", "merge_as": "condition", "reason": "the original did not say whose phone it is" },
+    { "index": 6, "action": "rewrite", "statement": "The 2023 cohort was selected from an applicant pool of 35 UMD student venture teams (2023 Smith news).", "merge_as": "condition", "reason": "the original added 12 teams and 'about 1 in 3', which this quote does not state" },
+    { "index": 7, "action": "rewrite", "statement": "The Center draws accelerator participants from its other academic-year startup programs and its annual Pitch Dingman Competition (2024 Smith news).", "merge_as": "condition", "reason": "the original added 'mainly' and 'others can apply' and did not mark the 2024 source" }
+  ]
+}

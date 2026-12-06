@@ -25,7 +25,14 @@ for (const o of fragments.flatMap((f) => f.offices ?? [])) {
 const write = (file: string, value: unknown) => writeFileSync(join(DATA, file), JSON.stringify(value, null, 2) + "\n");
 mkdirSync(join(DATA, "tests"), { recursive: true });
 write("offices.json", [...offices.values()]);
-write("funds.json", fragments.flatMap((f) => f.funds ?? []));
+const funds = fragments.flatMap((f) => f.funds ?? []);
+const fundById = new Map(funds.map((f) => [f.id, f]));
+for (const x of fragments.flatMap((f) => f.extras ?? [])) {
+  const fund = fundById.get(x.fund_id);
+  if (!fund) throw new Error(`extras name unknown fund ${x.fund_id}`);
+  fund.strings_attached = [...(fund.strings_attached ?? []), ...x.strings_attached];
+}
+write("funds.json", funds);
 write("rules.json", fragments.flatMap((f) => f.rules ?? []));
 write("calendar.json", fragments.flatMap((f) => f.calendar ?? []));
 write("discrepancies.json", fragments.flatMap((f) => f.discrepancies ?? []));

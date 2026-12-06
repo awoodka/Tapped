@@ -1,0 +1,27 @@
+{
+  "fund_id": "dingman_spark_fund",
+  "facts": [
+    {
+      "field": "pays_for",
+      "statement": "Spark Fund money typically goes to student-group event needs such as room reservations, catering, equipment and marketing.",
+      "quote": {
+        "text": "Funding typically goes towards event needs such as room reservation, catering, equipment needs, marketing, etc.",
+        "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving"
+      },
+      "hidden_in": "fund_page"
+    }
+  ],
+  "silent": [],
+  "pages": [
+    {
+      "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+      "result": "used"
+    },
+    {
+      "url": "https://dingman.umd.edu/dl/sparkfund",
+      "result": "blocked: HTTP 404"
+    }
+  ],
+  "notes": [],
+  "leads": []
+}

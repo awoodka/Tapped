@@ -1,0 +1,10 @@
+{
+  "fund_id": "xfoundry_xperience",
+  "decisions": [
+    { "index": 0, "action": "rewrite", "statement": "A previous Xperience winner, Team DefenX from the School Safety Xperience, had a prize of a $250K SAFE investment opportunity.", "merge_as": "condition", "reason": "the page lists it under 'Previous Winners' with no date, so 'most recent' is not supported" },
+    { "index": 1, "action": "drop", "reason": "already in Tapped's record: the summary gives up to $2M on one page and up to $1M on another" },
+    { "index": 2, "action": "drop", "reason": "repeats first-sweep fact 4 and Tapped's record: up to $1M on Before You Share versus up to $2M on Xperience" },
+    { "index": 3, "action": "drop", "reason": "repeats first-sweep fact 3, which cites the same note: a proposed, conditional investment, not a cash prize" },
+    { "index": 4, "action": "drop", "reason": "the quote only dates the page's figures to May 2026; it does not state the $350K raised" }
+  ]
+}

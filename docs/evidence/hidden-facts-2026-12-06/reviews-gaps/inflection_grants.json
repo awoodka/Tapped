@@ -1,0 +1,11 @@
+{
+  "fund_id": "inflection_grants",
+  "decisions": [
+    { "index": 0, "action": "drop", "reason": "repeats first-sweep fact 1 (unusual backgrounds, different thinking, under 25); the quote lists who they look for, not who the grant is limited to" },
+    { "index": 1, "action": "drop", "reason": "already in Tapped's record: the cash is meant for personal growth such as learning, research, building and art" },
+    { "index": 2, "action": "drop", "reason": "already in Tapped's record: cash grant meant for personal growth" },
+    { "index": 3, "action": "drop", "reason": "already in Tapped's record (summary: reviewed on a rolling basis); the Apply button is not in the quote" },
+    { "index": 4, "action": "drop", "reason": "already in Tapped's record: under 25 and $2,000 or less" },
+    { "index": 5, "action": "drop", "reason": "the June 2025 post is about the fall 2025 cohort, now past; the current site says rolling review, already in Tapped's record; 'seasonal windows' is a guess" }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "fund_id": "dogood_challenge",
+  "decisions": [
+    { "index": 0, "action": "keep", "statement": "Judges pick winners on the issue, the idea, the impact and the potential shown in the pitch and Q&A.", "merge_as": "condition" },
+    { "index": 1, "action": "rewrite", "statement": "At every stage, competitors are judged on the breadth and depth of their social impact.", "merge_as": "condition", "reason": "the quote covers every stage, not just written applications, and says nothing about who goes on to pitch" },
+    { "index": 2, "action": "keep", "statement": "The Do Good Institute can include or exclude any team for any reason.", "merge_as": "condition" },
+    { "index": 3, "action": "rewrite", "statement": "Past finalists have been well into the implementation phase and already seeing significant, measurable impact from their work.", "merge_as": "condition", "reason": "the quote does not point idea-stage teams to other programs" },
+    { "index": 4, "action": "rewrite", "statement": "At the Finals, the top two or three semi-finalist teams give a lightning pitch for a $1,000 or $750 prize chosen by the audience.", "merge_as": "condition", "reason": "the quote says the top two or three semi-finalists, not some" },
+    { "index": 5, "action": "rewrite", "statement": "Judges award first ($10,000), second ($5,000) and third ($2,500) place prizes in each track. Audience members vote to award additional Audience Choice prizes.", "merge_as": "condition", "reason": "the quote does not say there are two tracks" },
+    { "index": 6, "action": "keep", "statement": "For-profit and nonprofit teams can apply, and the team does not need to be a registered student organization.", "merge_as": "condition" },
+    { "index": 7, "action": "rewrite", "statement": "Non-students may be members of the team, but the Primary Applicant must meet the eligibility rules for individual applicants.", "merge_as": "condition", "reason": "the quote does not say the applicant must pitch or name the enrollment rule itself" },
+    { "index": 8, "action": "rewrite", "statement": "Teams that competed before may reapply if they were not a 1st place winner in the last seven years.", "merge_as": "condition", "reason": "the quote only permits non-winners; it does not say how a 1st place team is barred" },
+    { "index": 9, "action": "rewrite", "statement": "Student organizations that are chapters, projects or subsidiaries of an existing nonprofit or organization must apply to the Leaders track.", "merge_as": "condition", "reason": "the quote does not define the Founders and Leaders tracks" },
+    { "index": 10, "action": "keep", "statement": "Only one extra applicant can be added besides the Primary Applicant.", "merge_as": "condition" },
+    { "index": 11, "action": "rewrite", "statement": "If your team advances, the Primary Applicant and any Secondary Applicant must attend and pitch in person at the Semi-Finals and the Finals.", "merge_as": "condition", "reason": "the quote applies only if selected to advance and also binds the Secondary Applicant" },
+    { "index": 12, "action": "keep", "statement": "Finalists get a coach and should expect at least three coaching meetings before the Finals.", "merge_as": "condition" },
+    { "index": 13, "action": "keep", "statement": "Do Good can use and publish anything you submit or present, including names, majors, photos, videos and testimonials.", "merge_as": "condition" },
+    { "index": 14, "action": "drop", "reason": "already in Tapped's record (prize paperwork condition cites this same sentence)" },
+    { "index": 15, "action": "rewrite", "statement": "Applicants are notified on February 19, 2027.", "merge_as": "condition", "reason": "matches the quote's wording" },
+    { "index": 16, "action": "keep", "statement": "Semi-finalists pitch on March 5, 2027 at the Do Good Accelerator.", "merge_as": "condition" },
+    { "index": 17, "action": "rewrite", "statement": "Finalists are notified on March 10, 2027.", "merge_as": "condition", "reason": "reads better" },
+    { "index": 18, "action": "rewrite", "statement": "The Do Good Challenge Finals are April 27, 2027 at Riggs Alumni Center.", "merge_as": "condition", "reason": "the quote gives no coaching dates" },
+    { "index": 19, "action": "rewrite", "statement": "For specific questions, application feedback or to see how your work fits the Challenge, you can schedule a 1:1 information call with the Program Coordinator.", "merge_as": "condition", "reason": "the quote says nothing about the portal or the February 15, 2027 deadline" },
+    { "index": 20, "action": "rewrite", "statement": "Catherine Curtis, program coordinator at the Do Good Institute, manages the Do Good Challenge.", "merge_as": "condition", "reason": "the quote does not give the dogoodchallenge@umd.edu address" },
+    { "index": 21, "action": "drop", "reason": "describes the Finals audience, not a condition on the money; the quote also never mentions deans, donors or a rehearsal" }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+ "fund_id": "honors_research_grant",
+ "facts": [
+  {
+   "field": "how_to_apply",
+   "statement": "Applications are due October 1 for fall and February 26 for spring, and each is submitted through an \"Apply now\" Google Form.",
+   "quote": {
+    "text": "Application Deadlines: October 1 (Fall) February 26 (Spring) Apply now",
+    "url": "https://honors.umd.edu/2026/09/apply-for-an-honors-research-grant/"
+   },
+   "hidden_in": "other_page",
+   "source_dated": "September 15, 2026"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "The fall 2026 application form has already closed, so the next one to use is the spring form due February 26, 2027.",
+   "quote": {
+    "text": "The form Honors Research Grant Fall 2026: Due Oct. 1 is no longer accepting responses.",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLScQeeTdtJugJ6seFgcbsUt275TTZUrr3h7KQuCvLvEfyO45cg/closedform"
+   },
+   "hidden_in": "form"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "The Honors College announcement for the spring round stays posted until February 26, 2027.",
+   "quote": {
+    "text": "Post expires at 11:59 pm on Friday, February 26, 2027.",
+    "url": "https://honors.umd.edu/2026/09/apply-for-an-honors-research-grant/"
+   },
+   "hidden_in": "other_page",
+   "source_dated": "September 15, 2026"
+  },
+  {
+   "field": "how_to_apply",
+   "statement": "Applicants must be admitted to a college or departmental Honors program and be working on a research project that leads to an individual Honors thesis.",
+   "quote": {
+    "text": "To qualify, students must be admitted to a college or departmental Honors program. They must be actively engaged in a research project that leads to an individual Honors thesis.",
+    "url": "https://honors.umd.edu/current-students/grants-awards/"
+   },
+   "hidden_in": "fund_page"
+  }
+ ],
+ "silent": [],
+ "pages": [
+  {
+   "url": "https://honors.umd.edu/current-students/grants-awards/",
+   "result": "used"
+  },
+  {
+   "url": "https://honors.umd.edu/2026/09/apply-for-an-honors-research-grant/",
+   "result": "used"
+  },
+  {
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScQeeTdtJugJ6seFgcbsUt275TTZUrr3h7KQuCvLvEfyO45cg/closedform",
+   "result": "used (fall form closed)"
+  },
+  {
+   "url": "https://forms.gle/J77s2HEC2gdVUood6",
+   "result": "blocked: forms.gle short link redirects to a closed form"
+  },
+  {
+   "url": "https://honors.umd.edu/faqs/",
+   "result": "read, no mention of the grant"
+  }
+ ],
+ "notes": [
+  "The spring form was not located; the Apply now link on the September 15, 2026 post goes to the fall form, now closed."
+ ],
+ "leads": []
+}
