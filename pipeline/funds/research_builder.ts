@@ -257,4 +257,11 @@ export default {
       ],
     },
   ],
+  evidence: [
+    {"fund_id":"medici_project","fields":["amount_min"],"quote":{"text":"As part of 1517 Medici Project, you and your collaborators will be granted a minimum $1K stipend to further your project.","url":"https://1517fund.com/medici","page_title":"1517 Fund, Medici Project","verified_on":"2026-12-05"}},
+    {"fund_id":"inflection_grants","fields":["amount_min","amount_max"],"quote":{"text":"If you’re under 25 and $2,000 or less can meaningfully change your life, we want to hear from you.","url":"https://www.inflectiongrants.com/","page_title":"Inflection Grants","verified_on":"2026-12-05"}},
+    {"fund_id":"awesome_foundation_dc","fields":["amount_min","amount_max"],"quote":{"text":"Have an idea to make DC more awesome? Watch this grant applicant guide, read our example grant guide, and apply for a $1,000 grant!","url":"https://www.awesomefoundation.org/en/chapters/dc","page_title":"Washington, DC - The Awesome Foundation","verified_on":"2026-12-05"}},
+    {"fund_id":"z_fellows","fields":["amount_max"],"quote":{"text":"Do you take equity in my company? It's up to you. You can participate without money or we can give you a $10,000 investment at a $1B valuation cap. You can tell your friends your company is worth $1B ;). This $10,000 investment will convert into stock at your next priced round.","url":"https://www.zfellows.com/","page_title":"Z Fellows | Get Fast-Tracked into Silicon Valley","verified_on":"2026-12-05"}},
+    {"fund_id":"xfoundry_horizons_challenge","fields":["amount_max"],"quote":{"text":"Does the $2,040 prize go to each individual team member or is it a single sum to be split among the entire team? The $2,040 prize is a single sum split amongst the entire team.","url":"https://www.xfoundry.org/horizons-challenge","page_title":"Horizons Challenge | xFoundry","verified_on":"2026-12-05"}},
+  ],
 } satisfies Fragment;

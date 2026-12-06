@@ -246,4 +246,10 @@ export default {
       ],
     },
   ],
+  evidence: [
+    {"fund_id":"cmns_summer_award","fields":["amount_min","amount_max"],"quote":{"text":"Award recipients will receive between $500 and $2,000 each.","url":"https://cmns.umd.edu/undergraduate/current-students/scholarships/undergraduate-summer-research-travel-and-educational","page_title":"Undergraduate Summer Research, Travel, and Educational Enrichment Award","verified_on":"2026-12-05"}},
+    {"fund_id":"honors_research_grant","fields":["amount_max"],"quote":{"text":"A limited number of grants of up to $500 are available to Honors students each semester.","url":"https://honors.umd.edu/current-students/grants-awards/","page_title":"Grants & Awards, Honors College","verified_on":"2026-12-05"}},
+    {"fund_id":"aspire","fields":["amount_min","amount_max"],"quote":{"text":"Award $1,200 per semester $4,000 per summer Credited to your university student account","url":"https://aspire.umd.edu/","page_title":"ASPIRE Program","verified_on":"2026-12-05"}},
+    {"fund_id":"goldwater_scholarship","fields":["amount_max"],"quote":{"text":"Award Amount: Each scholarship covers eligible expenses for undergraduate tuition, fees, books, and room and board, up to a maximum of $7,500 annually.","url":"https://scholarships.umd.edu/goldwater-scholarship","page_title":"Goldwater Scholarship, UMD National Scholarships Office","verified_on":"2026-12-05"}},
+  ],
 } satisfies Fragment;

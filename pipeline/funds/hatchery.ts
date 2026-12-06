@@ -90,4 +90,7 @@ export default {
       ],
     },
   ],
+  evidence: [
+    {"fund_id":"hatchery","fields":["amount_max"],"quote":{"text":"We offer grants up to $10,000 per team per year. We do not take equity for the grants and, as such, they are not an investment.","url":"https://www.hatchery.umd.edu/faqs","page_title":"Community — Hatchery UMD","verified_on":"2026-12-05"}},
+  ],
 } satisfies Fragment;

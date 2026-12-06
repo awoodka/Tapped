@@ -53,4 +53,7 @@ export default {
     { id: "efund_travel_not_named", rule_id: "efund_covers_listed_uses", as_of: AS_OF, cost: costLine("c1", "Summer in SF", { amount: 2400, category: "travel" }), team: {}, expected: "unknown" },
     { id: "efund_no_category", rule_id: "efund_covers_listed_uses", as_of: AS_OF, cost: costLine("c1", "Something from a receipt", { category: null }), team: {}, expected: "unknown" },
   ],
+  evidence: [
+    {"fund_id":"dingman_efund","fields":["amount_min","amount_max"],"quote":{"text":"Grants range from $250-$1000.","url":"https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving","page_title":"Dingman-Lamone Center Resources & Giving | Robert H. Smith School of Business","verified_on":"2026-12-05"}},
+  ],
 } satisfies Fragment;

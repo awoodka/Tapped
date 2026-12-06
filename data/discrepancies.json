@@ -192,6 +192,31 @@
     ]
   },
   {
+    "id": "listed_sbir_phase1_ceiling",
+    "topic": "The largest SBIR or STTR Phase I award",
+    "fund_id": "sbir_sttr",
+    "claims": [
+      {
+        "value": "$50,000 to $323,000, per the SBIR Apply page",
+        "quote": {
+          "text": "Award Amounts: $50,000-$323,000",
+          "url": "https://www.sbir.gov/apply",
+          "page_title": "Apply | SBIR",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "value": "Up to $335,937 without SBA approval as of October 16, 2026, per the SBIR About page",
+        "quote": {
+          "text": "As of October 16, 2026, agencies may issue a Phase I award (including modifications) up to $335,937 and a Phase II award (including modifications) up to $2,239,578 without seeking SBA approval.",
+          "url": "https://www.sbir.gov/about",
+          "page_title": "About | SBIR",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ]
+  },
+  {
     "id": "listed_dorm_room_fund_check",
     "topic": "What a Dorm Room Fund investment looks like",
     "fund_id": "dorm_room_fund",

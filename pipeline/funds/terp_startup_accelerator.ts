@@ -96,4 +96,7 @@ export default {
       ],
     },
   ],
+  evidence: [
+    {"fund_id":"terp_startup_accelerator","fields":["amount_max"],"quote":{"text":"Currently enrolled and matriculating student entrepreneurs are eligible to participate in the Dingman-Lamone Center's Terp Startup Accelerator, where student entrepreneurs can receive a stipend of up to $5,000 to work on their business for eight weeks over the summer. Additionally, student entrepreneurs who advance in our Pitch Dingman Competition may compete for a share of $150,000 in total funding. All funding is non-dilutive.","url":"https://innovate.umd.edu/students","page_title":"Students | University of Maryland Innovation Gateway","verified_on":"2026-12-05"}},
+  ],
 } satisfies Fragment;

@@ -67,4 +67,7 @@ export default {
     { id: "solo_stipend", rule_id: "solo_excludes_pay", as_of: AS_OF, cost: costLine("c1", "Paying myself for the summer", { amount: 1000, category: "living_stipend" }), team: {}, expected: "fail" },
     { id: "solo_subscription_not_named", rule_id: "solo_excludes_pay", as_of: AS_OF, cost: costLine("c1", "Figma seat", { amount: 15, category: "software_subscription" }), team: {}, expected: "unknown" },
   ],
+  evidence: [
+    {"fund_id":"solo_grants","fields":["amount_min","amount_max"],"quote":{"text":"We cut a belief check — $100 to $1,000 — for the parts, compute, and materials that turn a passion project into the first version that works.","url":"https://sologrants.com/guide/solo-grant","page_title":"Solo Grant — $100–$1,000 | Solo Grants Guide","verified_on":"2026-12-05"}},
+  ],
 } satisfies Fragment;

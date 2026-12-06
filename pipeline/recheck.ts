@@ -1,6 +1,7 @@
 import { readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import type { CalendarEntry, Discrepancy, Fund, Quote, Rule } from "../schema/types.ts";
+import type { Evidence } from "./lib/author.ts";
 import { DATA } from "./lib/paths.ts";
 import { fetchPage, pageContains, type Page } from "./lib/source.ts";
 
@@ -21,6 +22,7 @@ const quotes: { where: string; quote: Quote }[] = [
   ...read<Rule>("rules.json").map((r) => ({ where: `rule ${r.id}`, quote: r.quote })),
   ...read<CalendarEntry>("calendar.json").map((e) => ({ where: `calendar ${e.id}`, quote: e.quote })),
   ...read<Discrepancy>("discrepancies.json").flatMap((d) => d.claims.map((c, i) => ({ where: `discrepancy ${d.id} claim ${i + 1}`, quote: c.quote }))),
+  ...read<Evidence>("evidence.json").map((e) => ({ where: `evidence ${e.fund_id} ${e.fields.join("+")}`, quote: e.quote })),
   ...read<Fund>("funds.json").flatMap((f) => [
     ...(f.payout?.quote ? [{ where: `fund ${f.id} payout`, quote: f.payout.quote }] : []),
     ...(f.strings_attached ?? []).flatMap((s, i) => (s.quote ? [{ where: `fund ${f.id} strings_attached ${i + 1}`, quote: s.quote }] : [])),

@@ -137,4 +137,7 @@ export default {
     { id: "pitch_student_enrolled", rule_id: "pitch_requires_current_student", as_of: AS_OF, cost: costLine("c1", "Hosting, 6 months", { amount: 360, category: "hosting_cloud" }), team: ENROLLED, expected: "unknown" },
     { id: "pitch_student_unknown", rule_id: "pitch_requires_current_student", as_of: AS_OF, cost: summerInSF("c1", "travel"), team: {}, expected: "unknown" },
   ],
+  evidence: [
+    {"fund_id":"pitch_dingman","fields":["amount_min","amount_max"],"quote":{"text":"Grand Prize: $25,000 2nd Place: $10,000 3rd Place: $5,000 Audience Choice: $1000 Tom's Industrious Entrepreneur Award: $1000 Semifinalist Prize: $500","url":"https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition","page_title":"Pitch Dingman Competition | Robert H. Smith School of Business","verified_on":"2026-12-05"}},
+  ],
 } satisfies Fragment;

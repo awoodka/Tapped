@@ -1,5 +1,14 @@
 import type { CalendarEntry, CostLine, Discrepancy, Fund, Office, Quote, Rule, RuleCase } from "../../schema/types.ts";
 
+export type EvidenceField = "amount_min" | "amount_max";
+
+// A quote that states the value of one or more of a fund's fields, so a number on a fund can be traced to its page and rechecked.
+export interface Evidence {
+  fund_id: string;
+  fields: EvidenceField[];
+  quote: Quote;
+}
+
 export interface Fragment {
   offices?: Office[];
   funds?: Fund[];
@@ -7,6 +16,7 @@ export interface Fragment {
   calendar?: CalendarEntry[];
   discrepancies?: Discrepancy[];
   cases?: RuleCase[];
+  evidence?: Evidence[];
 }
 
 export const page =

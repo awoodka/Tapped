@@ -21,6 +21,13 @@ Tapped tells a UMD student whether a fund pays for a cost. Every verdict traces 
    - If the sentence is ambiguous, leave the rule out and log why. Use `confidence: "conflicting"` only when official pages disagree, with a matching entry in `discrepancies`.
    - Never stretch a sentence to make a green verdict. No rule means unknown, and unknown is a fine answer.
 4. Record dollar amounts and dates only when the page states them. Watch for stale pages, such as a heading that says one year and dates that say another, as on the SORC page. Log every inconsistency.
+   - Every `amount_min` and `amount_max` needs an entry in the fragment's `evidence`: the fund id, the fields it backs, and a quote that states the number. `pipeline/validate` fails an amount that no evidence quote states, and `pipeline/recheck` checks evidence quotes like any other.
+   - When pages disagree on a fact, decide which value to record in this order:
+     1. The fund's own page beats any other page.
+     2. Among pages of equal standing, a page with a stated date beats an undated one, and the newer date wins.
+     3. If that still leaves two values, record neither. Leave the field blank and say why in the `.sources.md`.
+
+     Whatever wins, add a `discrepancies` entry with every claim and its quote, so a student can see the disagreement.
 5. Calendar entries: `window_opens` and `deadline` (the last day to apply), `cutoff` and `closure`. Every entry needs its own quote that contains the date.
    - The engine treats a fund with no calendar entries as rolling, meaning open every day. Leave a fund without entries only when a page says it is rolling or ad hoc.
    - A fund with yearly windows needs the most recent stated window recorded even if it is past, so the engine reads it as closed until a new window is posted.
@@ -39,6 +46,6 @@ Tapped tells a UMD student whether a fund pays for a cost. Every verdict traces 
 
 ## Done means
 
-- `pipeline/validate` exits 0. It typechecks, builds `data/` and runs every case through the reference engine.
+- `pipeline/validate` exits 0. It typechecks, builds `data/`, runs every case through the reference engine, and checks that every amount has evidence and every calendar quote states its date.
 - `pipeline/recheck` (live, not `--cached`) reports every quote matched.
 - You committed only your two files on your branch.

@@ -3,6 +3,8 @@ import { join } from "node:path";
 import { Ajv } from "ajv";
 import { createGenerator } from "ts-json-schema-generator";
 import type { CalendarEntry, Category, Discrepancy, Fund, Office, Quote, Rule, RuleCase, TeamFact } from "../schema/types.ts";
+import type { Evidence, EvidenceField } from "./lib/author.ts";
+import { mentionsAmount, mentionsDay } from "./lib/mentions.ts";
 import { DATA, ROOT } from "./lib/paths.ts";
 import { fires, judge, leadTimeFrom, missingInput } from "./lib/verdict.ts";
 
@@ -126,6 +128,30 @@ for (const e of calendar) {
   checkDate(where, "end", e.end, range);
   if (e.start && e.end && e.start > e.end) fail(where, "start is after end");
   checkQuote(where, e.quote);
+  for (const k of ["date", "start", "end"] as const) {
+    const day = e[k];
+    if (isDate(day) && !mentionsDay(e.quote.text, day!)) fail(where, `quote does not state the ${k} ${day}`);
+  }
+}
+
+const AMOUNT_FIELDS: readonly EvidenceField[] = ["amount_min", "amount_max"];
+const evidence: Evidence[] = existsSync(join(DATA, "evidence.json")) ? JSON.parse(readFileSync(join(DATA, "evidence.json"), "utf8")) : (fail("evidence.json", "missing"), []);
+evidence.forEach((e, i) => {
+  const where = `evidence[${i}] ${e.fund_id}`;
+  const fund = fundById.get(e.fund_id);
+  if (!fund) fail(where, `fund_id ${e.fund_id} does not exist`);
+  if (!e.fields.length || e.fields.some((k) => !AMOUNT_FIELDS.includes(k))) fail(where, `fields must be one or more of ${AMOUNT_FIELDS.join(", ")}`);
+  checkQuote(where, e.quote);
+  for (const k of e.fields) {
+    const n = fund?.[k];
+    if (n === undefined) fail(where, `backs ${k}, but the fund has no ${k}`);
+    else if (!mentionsAmount(e.quote.text, n)) fail(where, `quote does not state ${k} ${n}`);
+  }
+});
+for (const f of funds) {
+  for (const k of AMOUNT_FIELDS) {
+    if (f[k] !== undefined && !evidence.some((e) => e.fund_id === f.id && e.fields.includes(k))) fail(`fund ${f.id}`, `${k} ${f[k]} has no evidence quote that states it`);
+  }
 }
 
 for (const d of discrepancies) {
@@ -180,7 +206,7 @@ for (const f of funds.filter((f) => f.status === "encoded")) {
 }
 
 const encoded = funds.filter((f) => f.status === "encoded").length;
-const summary = `${funds.length} funds (${encoded} encoded, ${funds.length - encoded} listed), ${rules.length} rules, ${cases.length} cases, ${calendar.length} calendar entries, ${discrepancies.length} discrepancies, ${offices.length} offices`;
+const summary = `${funds.length} funds (${encoded} encoded, ${funds.length - encoded} listed), ${rules.length} rules, ${cases.length} cases, ${calendar.length} calendar entries, ${discrepancies.length} discrepancies, ${evidence.length} evidence quotes, ${offices.length} offices`;
 if (problems.length) {
   console.error(problems.map((p) => `  FAIL ${p}`).join("\n"));
   console.error(`\npipeline/validate: ${problems.length} problem(s). ${summary}`);

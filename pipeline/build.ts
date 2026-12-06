@@ -29,6 +29,7 @@ write("funds.json", fragments.flatMap((f) => f.funds ?? []));
 write("rules.json", fragments.flatMap((f) => f.rules ?? []));
 write("calendar.json", fragments.flatMap((f) => f.calendar ?? []));
 write("discrepancies.json", fragments.flatMap((f) => f.discrepancies ?? []));
+write("evidence.json", fragments.flatMap((f) => f.evidence ?? []));
 write("tests/rule_cases.json", fragments.flatMap((f) => f.cases ?? []));
 
 const logs = names

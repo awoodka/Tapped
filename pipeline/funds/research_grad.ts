@@ -272,4 +272,9 @@ export default {
       quote: SUMMER("NOMINATION DEADLINE: Noon, Wednesday, March 3, 2027."),
     },
   ],
+  evidence: [
+    {"fund_id":"gs_summer_research_fellowship","fields":["amount_max"],"quote":{"text":"The Fellowship stipend of $5,000 is shared on a $2,500 / $2,500 basis by the Graduate School and the program making a nomination.","url":"https://gradschool.umd.edu/funding/student-fellowships-awards/gs-summer-fellowships","page_title":"Summer Research Fellowship | The Graduate School","verified_on":"2026-12-05"}},
+    {"fund_id":"goldhaber_travel_grant","fields":["amount_max"],"quote":{"text":"The Goldhaber will provide a match of up to $250, $400, or $600 (depending on the location of the conference).","url":"https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants","page_title":"Graduate School Travel Grants | The Graduate School","verified_on":"2026-12-05"}},
+    {"fund_id":"icssa","fields":["amount_max"],"quote":{"text":"The ICSSA will reimburse the student for the cost of the conference registration. The award maximum is $500.","url":"https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants","page_title":"Graduate School Travel Grants | The Graduate School","verified_on":"2026-12-05"}},
+  ],
 } satisfies Fragment;

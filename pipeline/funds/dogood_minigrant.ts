@@ -103,4 +103,7 @@ export default {
       ],
     },
   ],
+  evidence: [
+    {"fund_id":"dogood_minigrant","fields":["amount_max"],"quote":{"text":"Receive $500 to support your efforts to do good on or off campus!","url":"https://dogood.umd.edu/research-impact/projects/mini-grants","page_title":"Mini-Grants | Do Good Institute","verified_on":"2026-12-05"}},
+  ],
 } satisfies Fragment;

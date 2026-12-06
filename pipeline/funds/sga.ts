@@ -223,4 +223,7 @@ export default {
     { id: "sga_food_note_food", rule_id: "sga_note_food_caps", as_of: AS_OF, cost: costLine("c1", "Catering for demo night", { amount: 300, category: "food" }), team: CLUB, expected: "unknown" },
     { id: "sga_food_note_not_food", rule_id: "sga_note_food_caps", as_of: AS_OF, cost: sensors("c1"), team: CLUB, expected: "pass" },
   ],
+  evidence: [
+    {"fund_id":"sga_funding","fields":["amount_max"],"quote":{"text":"Groups are Capped at receiving $60,000 per academic year.","url":"https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf","page_title":"Finance Manual Support Document","verified_on":"2026-12-05"}},
+  ],
 } satisfies Fragment;

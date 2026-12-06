@@ -198,4 +198,11 @@ export default {
       quote: SADAT("Feb 15, 2027 Deadline to apply"),
     },
   ],
+  evidence: [
+    {"fund_id":"vital_signs_mini_grants","fields":["amount_min","amount_max"],"quote":{"text":"Five (5) mini-grants of $500-$1,000 USD each will be awarded to individual UMD student artists and UMD student organizations who are creating artistic and creative projects that explore Black life and vitality.","url":"https://theclarice.umd.edu/vital-signs-mini-grants/creative-arts-for-black-lives","page_title":"Vital Signs Mini-Grants: Creative Arts for Black Lives, The Clarice Smith Performing Arts Center","verified_on":"2026-12-05"}},
+    {"fund_id":"aadhum_microgrants","fields":["amount_min","amount_max"],"quote":{"text":"African American Digital and Experimental Humanities (AADHum) is excited to offer $500 microgrants to support student creativity at the intersections of Black study, art, and technology.","url":"https://aadhum.umd.edu/programs/microgrants","page_title":"Microgrants, AADHum","verified_on":"2026-12-05"}},
+    {"fund_id":"artsamp_student_grants","fields":["amount_max"],"quote":{"text":"Up to $2,000","url":"https://arts.umd.edu/create/opportunities/artsamp-grants","page_title":"ArtsAMP Grants, Arts for All","verified_on":"2026-12-05"}},
+    {"fund_id":"sadat_arts_justice_peace","fields":["amount_min"],"quote":{"text":"Honorable Mention Prize of $250","url":"https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition","page_title":"2027 Sadat Arts for Justice and Peace Competition, Arts for All","verified_on":"2026-12-05"}},
+    {"fund_id":"sadat_arts_justice_peace","fields":["amount_max"],"quote":{"text":"1st Place Prize of $2,500","url":"https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition","page_title":"2027 Sadat Arts for Justice and Peace Competition, Arts for All","verified_on":"2026-12-05"}},
+  ],
 } satisfies Fragment;

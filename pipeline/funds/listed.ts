@@ -14,6 +14,8 @@ const FELLOWSHIPS = page(
 );
 const STUDENTS = page("https://innovate.umd.edu/students", "Students | University of Maryland Innovation Gateway", ON);
 const SUSTAINABILITY = page("https://innovate.umd.edu/resources/sustainability-fund", "Sustainability Fund | University of Maryland Innovation Gateway", ON);
+const SBIR_APPLY = page("https://www.sbir.gov/apply", "Apply | SBIR", ON);
+const SBIR_ABOUT = page("https://www.sbir.gov/about", "About | SBIR", ON);
 const DISCOVERY = page("https://innovate.umd.edu/resources/discoveryfund", "Discovery Fund | University of Maryland Innovation Gateway", ON);
 const CBSCF = page("https://cbscf.umd.edu/", "Chesapeake Bay Seed Capital Fund", ON);
 const MIPS = page("https://mips.umd.edu/", "Maryland Industrial Partnerships (MIPS): Home", ON);
@@ -332,6 +334,20 @@ export default {
   ],
   discrepancies: [
     {
+      id: "listed_sbir_phase1_ceiling",
+      topic: "The largest SBIR or STTR Phase I award",
+      fund_id: "sbir_sttr",
+      claims: [
+        { value: "$50,000 to $323,000, per the SBIR Apply page", quote: SBIR_APPLY("Award Amounts: $50,000-$323,000") },
+        {
+          value: "Up to $335,937 without SBA approval as of October 16, 2026, per the SBIR About page",
+          quote: SBIR_ABOUT(
+            "As of October 16, 2026, agencies may issue a Phase I award (including modifications) up to $335,937 and a Phase II award (including modifications) up to $2,239,578 without seeking SBA approval.",
+          ),
+        },
+      ],
+    },
+    {
       id: "listed_dorm_room_fund_check",
       topic: "What a Dorm Room Fund investment looks like",
       fund_id: "dorm_room_fund",
@@ -362,5 +378,19 @@ export default {
         },
       ],
     },
+  ],
+  evidence: [
+    {"fund_id":"dingman_center_angels","fields":["amount_min","amount_max"],"quote":{"text":"Typically, DCA invests between $100,000 and $250,000 in growth seed/early-stage companies and will often participate in syndicates with other local angel groups and VC’s for capital raises up to $2 million.","url":"https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/dingman-center-angels","page_title":"Dingman Center Angels","verified_on":"2026-12-05"}},
+    {"fund_id":"stewart_dugal_fellowships","fields":["amount_max"],"quote":{"text":"The Dingman-Lamone Center will offer assistance in identifying companies for internship opportunities, and provide up to a $5,000 stipend in place of a salary offered by the startup.","url":"https://www.rhsmith.umd.edu/centers-initiatives/dingman-center/initiatives-programs/stewart-dugal-fellowships","page_title":"Kathryn Stewart and Dugal Impact Fellowships","verified_on":"2026-12-05"}},
+    {"fund_id":"discovery_fund","fields":["amount_max"],"quote":{"text":"Initial investment: Up to $150,000; all-in including follow on investment(s) of up to $300,000","url":"https://innovate.umd.edu/resources/discoveryfund","page_title":"Discovery Fund, UMD Innovation Gateway","verified_on":"2026-12-05"}},
+    {"fund_id":"chesapeake_bay_seed_capital_fund","fields":["amount_max"],"quote":{"text":"Initial Investment Up to $150,000 all-in including follow-on investment(s) of up to $300,000","url":"https://cbscf.umd.edu/","page_title":"Chesapeake Bay Seed Capital Fund","verified_on":"2026-12-05"}},
+    {"fund_id":"mtech_impact_seed_fund","fields":["amount_min","amount_max"],"quote":{"text":"The Impact Seed Fund offers grants, in $500 to $5,000 increments, to students in Idea Factory's programs who present business plans for new companies that benefit society.","url":"https://ideafactory.umd.edu/learning/impact-seed-fund","page_title":"Impact Seed Fund, Idea Factory","verified_on":"2026-12-05"}},
+    {"fund_id":"mips","fields":["amount_max"],"quote":{"text":"MIPS contributes up to $100,000 per phase ($90,000 for start-ups); no cap on overall project size","url":"https://mips.umd.edu/","page_title":"Maryland Industrial Partnerships (MIPS)","verified_on":"2026-12-05"}},
+    {"fund_id":"dogood_challenge","fields":["amount_max"],"quote":{"text":"Each of the three finalist teams in each track compete for a $10,000 first place prize, a $5,000 second place award, and a $2,500 third place prize.","url":"https://dogood.umd.edu/research-impact/projects/do-good-challenge","page_title":"Do Good Challenge, Do Good Institute","verified_on":"2026-12-05"}},
+    {"fund_id":"dogood_accelerator_fellows","fields":["amount_min","amount_max"],"quote":{"text":"Fall Fellows are required to work 5-hours each week at the Do Good Accelerator and will receive a $2,000 stipend upon successful completion of their fellowship.","url":"https://dogood.umd.edu/research-impact/projects/accelerator-fellows","page_title":"Accelerator Fellows | Do Good Institute","verified_on":"2026-12-05"}},
+    {"fund_id":"spire","fields":["amount_min","amount_max"],"quote":{"text":"The program provides an award of $3,000.","url":"https://our.umd.edu/spire","page_title":"SPIRE, Office of Undergraduate Research","verified_on":"2026-12-05"}},
+    {"fund_id":"venturewell_eteam","fields":["amount_max"],"quote":{"text":"Unlock up to $25,000 to launch your venture. Our grants are competitive, recognized nationally as a source of non-dilutive funding, and empower innovators to explore commercialization.","url":"https://venturewell.org/e-team-program/","page_title":"E-Team Program, VentureWell","verified_on":"2026-12-05"}},
+    {"fund_id":"nasa_human_lander_challenge","fields":["amount_max"],"quote":{"text":"Up to 12 teams will be selected to receive a $9,000 prize and advance to Phase 2, which includes a final design review at the HuLC Forum in Huntsville, Alabama in June 2027.","url":"https://hulc.nianet.org/","page_title":"HuLC, NASA's Human Lander Challenge","verified_on":"2026-12-05"}},
+    {"fund_id":"dorm_room_fund","fields":["amount_min","amount_max"],"quote":{"text":"We invest for 3% of your company, less than half of what most accelerators and early-stage programs take. Check sizes range from $90K to $500K, and we are often the first money in.","url":"https://www.dormroomfund.com/how","page_title":"Dorm Room Fund | How we work","verified_on":"2026-12-05"}},
   ],
 } satisfies Fragment;

@@ -1,0 +1,448 @@
+[
+  {
+    "fund_id": "dingman_efund",
+    "fields": [
+      "amount_min",
+      "amount_max"
+    ],
+    "quote": {
+      "text": "Grants range from $250-$1000.",
+      "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+      "page_title": "Dingman-Lamone Center Resources & Giving | Robert H. Smith School of Business",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "fund_id": "dogood_minigrant",
+    "fields": [
+      "amount_max"
+    ],
+    "quote": {
+      "text": "Receive $500 to support your efforts to do good on or off campus!",
+      "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
+      "page_title": "Mini-Grants | Do Good Institute",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "fund_id": "hatchery",
+    "fields": [
+      "amount_max"
+    ],
+    "quote": {
+      "text": "We offer grants up to $10,000 per team per year. We do not take equity for the grants and, as such, they are not an investment.",
+      "url": "https://www.hatchery.umd.edu/faqs",
+      "page_title": "Community — Hatchery UMD",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "fund_id": "dingman_center_angels",
+    "fields": [
+      "amount_min",
+      "amount_max"
+    ],
+    "quote": {
+      "text": "Typically, DCA invests between $100,000 and $250,000 in growth seed/early-stage companies and will often participate in syndicates with other local angel groups and VC’s for capital raises up to $2 million.",
+      "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/dingman-center-angels",
+      "page_title": "Dingman Center Angels",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "fund_id": "stewart_dugal_fellowships",
+    "fields": [
+      "amount_max"
+    ],
+    "quote": {
+      "text": "The Dingman-Lamone Center will offer assistance in identifying companies for internship opportunities, and provide up to a $5,000 stipend in place of a salary offered by the startup.",
+      "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-center/initiatives-programs/stewart-dugal-fellowships",
+      "page_title": "Kathryn Stewart and Dugal Impact Fellowships",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "fund_id": "discovery_fund",
+    "fields": [
+      "amount_max"
+    ],
+    "quote": {
+      "text": "Initial investment: Up to $150,000; all-in including follow on investment(s) of up to $300,000",
+      "url": "https://innovate.umd.edu/resources/discoveryfund",
+      "page_title": "Discovery Fund, UMD Innovation Gateway",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "fund_id": "chesapeake_bay_seed_capital_fund",
+    "fields": [
+      "amount_max"
+    ],
+    "quote": {
+      "text": "Initial Investment Up to $150,000 all-in including follow-on investment(s) of up to $300,000",
+      "url": "https://cbscf.umd.edu/",
+      "page_title": "Chesapeake Bay Seed Capital Fund",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "fund_id": "mtech_impact_seed_fund",
+    "fields": [
+      "amount_min",
+      "amount_max"
+    ],
+    "quote": {
+      "text": "The Impact Seed Fund offers grants, in $500 to $5,000 increments, to students in Idea Factory's programs who present business plans for new companies that benefit society.",
+      "url": "https://ideafactory.umd.edu/learning/impact-seed-fund",
+      "page_title": "Impact Seed Fund, Idea Factory",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "fund_id": "mips",
+    "fields": [
+      "amount_max"
+    ],
+    "quote": {
+      "text": "MIPS contributes up to $100,000 per phase ($90,000 for start-ups); no cap on overall project size",
+      "url": "https://mips.umd.edu/",
+      "page_title": "Maryland Industrial Partnerships (MIPS)",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "fund_id": "dogood_challenge",
+    "fields": [
+      "amount_max"
+    ],
+    "quote": {
+      "text": "Each of the three finalist teams in each track compete for a $10,000 first place prize, a $5,000 second place award, and a $2,500 third place prize.",
+      "url": "https://dogood.umd.edu/research-impact/projects/do-good-challenge",
+      "page_title": "Do Good Challenge, Do Good Institute",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "fund_id": "dogood_accelerator_fellows",
+    "fields": [
+      "amount_min",
+      "amount_max"
+    ],
+    "quote": {
+      "text": "Fall Fellows are required to work 5-hours each week at the Do Good Accelerator and will receive a $2,000 stipend upon successful completion of their fellowship.",
+      "url": "https://dogood.umd.edu/research-impact/projects/accelerator-fellows",
+      "page_title": "Accelerator Fellows | Do Good Institute",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "fund_id": "spire",
+    "fields": [
+      "amount_min",
+      "amount_max"
+    ],
+    "quote": {
+      "text": "The program provides an award of $3,000.",
+      "url": "https://our.umd.edu/spire",
+      "page_title": "SPIRE, Office of Undergraduate Research",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "fund_id": "venturewell_eteam",
+    "fields": [
+      "amount_max"
+    ],
+    "quote": {
+      "text": "Unlock up to $25,000 to launch your venture. Our grants are competitive, recognized nationally as a source of non-dilutive funding, and empower innovators to explore commercialization.",
+      "url": "https://venturewell.org/e-team-program/",
+      "page_title": "E-Team Program, VentureWell",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "fund_id": "nasa_human_lander_challenge",
+    "fields": [
+      "amount_max"
+    ],
+    "quote": {
+      "text": "Up to 12 teams will be selected to receive a $9,000 prize and advance to Phase 2, which includes a final design review at the HuLC Forum in Huntsville, Alabama in June 2027.",
+      "url": "https://hulc.nianet.org/",
+      "page_title": "HuLC, NASA's Human Lander Challenge",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "fund_id": "dorm_room_fund",
+    "fields": [
+      "amount_min",
+      "amount_max"
+    ],
+    "quote": {
+      "text": "We invest for 3% of your company, less than half of what most accelerators and early-stage programs take. Check sizes range from $90K to $500K, and we are often the first money in.",
+      "url": "https://www.dormroomfund.com/how",
+      "page_title": "Dorm Room Fund | How we work",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "fund_id": "pitch_dingman",
+    "fields": [
+      "amount_min",
+      "amount_max"
+    ],
+    "quote": {
+      "text": "Grand Prize: $25,000 2nd Place: $10,000 3rd Place: $5,000 Audience Choice: $1000 Tom's Industrious Entrepreneur Award: $1000 Semifinalist Prize: $500",
+      "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition",
+      "page_title": "Pitch Dingman Competition | Robert H. Smith School of Business",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "fund_id": "medici_project",
+    "fields": [
+      "amount_min"
+    ],
+    "quote": {
+      "text": "As part of 1517 Medici Project, you and your collaborators will be granted a minimum $1K stipend to further your project.",
+      "url": "https://1517fund.com/medici",
+      "page_title": "1517 Fund, Medici Project",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "fund_id": "inflection_grants",
+    "fields": [
+      "amount_min",
+      "amount_max"
+    ],
+    "quote": {
+      "text": "If you’re under 25 and $2,000 or less can meaningfully change your life, we want to hear from you.",
+      "url": "https://www.inflectiongrants.com/",
+      "page_title": "Inflection Grants",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "fund_id": "awesome_foundation_dc",
+    "fields": [
+      "amount_min",
+      "amount_max"
+    ],
+    "quote": {
+      "text": "Have an idea to make DC more awesome? Watch this grant applicant guide, read our example grant guide, and apply for a $1,000 grant!",
+      "url": "https://www.awesomefoundation.org/en/chapters/dc",
+      "page_title": "Washington, DC - The Awesome Foundation",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "fund_id": "z_fellows",
+    "fields": [
+      "amount_max"
+    ],
+    "quote": {
+      "text": "Do you take equity in my company? It's up to you. You can participate without money or we can give you a $10,000 investment at a $1B valuation cap. You can tell your friends your company is worth $1B ;). This $10,000 investment will convert into stock at your next priced round.",
+      "url": "https://www.zfellows.com/",
+      "page_title": "Z Fellows | Get Fast-Tracked into Silicon Valley",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "fund_id": "xfoundry_horizons_challenge",
+    "fields": [
+      "amount_max"
+    ],
+    "quote": {
+      "text": "Does the $2,040 prize go to each individual team member or is it a single sum to be split among the entire team? The $2,040 prize is a single sum split amongst the entire team.",
+      "url": "https://www.xfoundry.org/horizons-challenge",
+      "page_title": "Horizons Challenge | xFoundry",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "fund_id": "cmns_summer_award",
+    "fields": [
+      "amount_min",
+      "amount_max"
+    ],
+    "quote": {
+      "text": "Award recipients will receive between $500 and $2,000 each.",
+      "url": "https://cmns.umd.edu/undergraduate/current-students/scholarships/undergraduate-summer-research-travel-and-educational",
+      "page_title": "Undergraduate Summer Research, Travel, and Educational Enrichment Award",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "fund_id": "honors_research_grant",
+    "fields": [
+      "amount_max"
+    ],
+    "quote": {
+      "text": "A limited number of grants of up to $500 are available to Honors students each semester.",
+      "url": "https://honors.umd.edu/current-students/grants-awards/",
+      "page_title": "Grants & Awards, Honors College",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "fund_id": "aspire",
+    "fields": [
+      "amount_min",
+      "amount_max"
+    ],
+    "quote": {
+      "text": "Award $1,200 per semester $4,000 per summer Credited to your university student account",
+      "url": "https://aspire.umd.edu/",
+      "page_title": "ASPIRE Program",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "fund_id": "goldwater_scholarship",
+    "fields": [
+      "amount_max"
+    ],
+    "quote": {
+      "text": "Award Amount: Each scholarship covers eligible expenses for undergraduate tuition, fees, books, and room and board, up to a maximum of $7,500 annually.",
+      "url": "https://scholarships.umd.edu/goldwater-scholarship",
+      "page_title": "Goldwater Scholarship, UMD National Scholarships Office",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "fund_id": "vital_signs_mini_grants",
+    "fields": [
+      "amount_min",
+      "amount_max"
+    ],
+    "quote": {
+      "text": "Five (5) mini-grants of $500-$1,000 USD each will be awarded to individual UMD student artists and UMD student organizations who are creating artistic and creative projects that explore Black life and vitality.",
+      "url": "https://theclarice.umd.edu/vital-signs-mini-grants/creative-arts-for-black-lives",
+      "page_title": "Vital Signs Mini-Grants: Creative Arts for Black Lives, The Clarice Smith Performing Arts Center",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "fund_id": "aadhum_microgrants",
+    "fields": [
+      "amount_min",
+      "amount_max"
+    ],
+    "quote": {
+      "text": "African American Digital and Experimental Humanities (AADHum) is excited to offer $500 microgrants to support student creativity at the intersections of Black study, art, and technology.",
+      "url": "https://aadhum.umd.edu/programs/microgrants",
+      "page_title": "Microgrants, AADHum",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "fund_id": "artsamp_student_grants",
+    "fields": [
+      "amount_max"
+    ],
+    "quote": {
+      "text": "Up to $2,000",
+      "url": "https://arts.umd.edu/create/opportunities/artsamp-grants",
+      "page_title": "ArtsAMP Grants, Arts for All",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "fund_id": "sadat_arts_justice_peace",
+    "fields": [
+      "amount_min"
+    ],
+    "quote": {
+      "text": "Honorable Mention Prize of $250",
+      "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition",
+      "page_title": "2027 Sadat Arts for Justice and Peace Competition, Arts for All",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "fund_id": "sadat_arts_justice_peace",
+    "fields": [
+      "amount_max"
+    ],
+    "quote": {
+      "text": "1st Place Prize of $2,500",
+      "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition",
+      "page_title": "2027 Sadat Arts for Justice and Peace Competition, Arts for All",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "fund_id": "gs_summer_research_fellowship",
+    "fields": [
+      "amount_max"
+    ],
+    "quote": {
+      "text": "The Fellowship stipend of $5,000 is shared on a $2,500 / $2,500 basis by the Graduate School and the program making a nomination.",
+      "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/gs-summer-fellowships",
+      "page_title": "Summer Research Fellowship | The Graduate School",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "fund_id": "goldhaber_travel_grant",
+    "fields": [
+      "amount_max"
+    ],
+    "quote": {
+      "text": "The Goldhaber will provide a match of up to $250, $400, or $600 (depending on the location of the conference).",
+      "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants",
+      "page_title": "Graduate School Travel Grants | The Graduate School",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "fund_id": "icssa",
+    "fields": [
+      "amount_max"
+    ],
+    "quote": {
+      "text": "The ICSSA will reimburse the student for the cost of the conference registration. The award maximum is $500.",
+      "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants",
+      "page_title": "Graduate School Travel Grants | The Graduate School",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "fund_id": "sga_funding",
+    "fields": [
+      "amount_max"
+    ],
+    "quote": {
+      "text": "Groups are Capped at receiving $60,000 per academic year.",
+      "url": "https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf",
+      "page_title": "Finance Manual Support Document",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "fund_id": "solo_grants",
+    "fields": [
+      "amount_min",
+      "amount_max"
+    ],
+    "quote": {
+      "text": "We cut a belief check — $100 to $1,000 — for the parts, compute, and materials that turn a passion project into the first version that works.",
+      "url": "https://sologrants.com/guide/solo-grant",
+      "page_title": "Solo Grant — $100–$1,000 | Solo Grants Guide",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "fund_id": "terp_startup_accelerator",
+    "fields": [
+      "amount_max"
+    ],
+    "quote": {
+      "text": "Currently enrolled and matriculating student entrepreneurs are eligible to participate in the Dingman-Lamone Center's Terp Startup Accelerator, where student entrepreneurs can receive a stipend of up to $5,000 to work on their business for eight weeks over the summer. Additionally, student entrepreneurs who advance in our Pitch Dingman Competition may compete for a share of $150,000 in total funding. All funding is non-dilutive.",
+      "url": "https://innovate.umd.edu/students",
+      "page_title": "Students | University of Maryland Innovation Gateway",
+      "verified_on": "2026-12-05"
+    }
+  }
+]
