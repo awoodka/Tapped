@@ -56,7 +56,7 @@ interface FundScope {
 const splitFunds = (ds: Dataset): FundScope => ({ umd: ds.funds.filter(isUmd), outside: ds.funds.filter(isOutside) });
 
 // The gates an outside fund must pass before its rules are read. A missing answer blocks, like a no.
-export function outsideGate(cost: CostLine, fund: Fund): string | null {
+function outsideGate(cost: CostLine, fund: Fund): string | null {
   if (cost.bought === true) return "This item is already bought. Tapped offers funds from outside UMD only for items not yet bought.";
   if (cost.bought == null) return "Tapped can't tell whether this item is already bought. It offers funds from outside UMD only for items not yet bought.";
   if (fund.amount_max != null && cost.amount > fund.amount_max) {
