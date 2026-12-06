@@ -39,6 +39,7 @@ export default {
         ),
       },
       strings_attached: [
+        { text: "Past grantees commonly spent it on event materials, marketing, venue rentals, speakers, transportation, food and refreshments, printing, equipment and research incentives.", quote: MINI("Common expenses of past grantees include: materials and supplies for events or service projects, marketing and outreach costs, venue rentals, guest speaker or facilitator fees, transportation, food and refreshments, printing, technology or equipment needed for program delivery, and incentives for research participants.") },
         {
           text: "Funds cannot pay students' personal educational costs (tuition, textbooks, personal computers or other supplies), business meals or entertainment, salaries or wages, or direct donations to another organization.",
           quote: MINI(NOT_ALLOWED),

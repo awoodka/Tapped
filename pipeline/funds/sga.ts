@@ -6,6 +6,7 @@ const FAQ = page("https://umdsgafinance.weebly.com/faqs.html", "FAQs - UNIVERSIT
 const FUNDING_MANUAL = page("https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/mobilebasic", "Manual: SGA Funding Process", ON);
 const SORC_MANUAL = page("https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub", "SORC Finance Manual 2026-2027", ON);
 const SORC_PURCHASES = page("https://stamp.umd.edu/get_involved/student_org_resource_center_sorc/finance_support/purchase_requests", "Purchase Requests | Adele H. Stamp Student Union", ON);
+const SGR = page("https://stamp.umd.edu/get_involved/sorc_finance/selfgenerated_revenue", "Self-Generated Revenue | Adele H. Stamp Student Union", ON);
 const SORC = page("https://stamp.umd.edu/get_involved/student_org_resource_center_sorc/sorc_finance", "SORC Finance | Adele H. Stamp Student Union", ON);
 const calendar = (range: string) =>
   page(`https://calendar.google.com/calendar/htmlembed?src=sgafinancecommittee%40umd.edu&ctz=America/New_York&mode=AGENDA&dates=${range}`, "sgafinancecommittee@umd.edu", ON);
@@ -24,7 +25,7 @@ const sensors = (id: string, fields = {}) => costLine(id, "Sensors and enclosure
 export default {
   offices: [
     { id: "sga_cofa", name: "SGA Committee on Financial Affairs", email: "SGAfinancecommittee@umd.edu", url: "https://umdsgafinance.weebly.com/faqs.html", fund_ids: ["sga_funding"] },
-    { id: "sorc_finance", name: "SORC Finance (Student Org Resource Center)", email: "sorcfinance@umd.edu", url: "https://stamp.umd.edu/get_involved/student_org_resource_center_sorc/sorc_finance", fund_ids: [] },
+    { id: "sorc_finance", name: "SORC Finance (Student Org Resource Center)", email: "sorcfinance@umd.edu", url: "https://stamp.umd.edu/get_involved/student_org_resource_center_sorc/sorc_finance", fund_ids: ["sorc_self_generated_revenue"] },
   ],
   funds: [
     {
@@ -51,6 +52,24 @@ export default {
           text: "UMD College Park undergraduates must be the primary beneficiaries.",
           quote: FAQ("The primary beneficiaries must be University of Maryland, College Park undergraduate students. At least 51% of the primary beneficiaries must be undergraduate students."),
         },
+      ],
+      verified_on: ON,
+    },
+    {
+      id: "sorc_self_generated_revenue",
+      name: "Self-Generated Revenue (SGR)",
+      office_id: "sorc_finance",
+      level: "umd",
+      kind: "club_funding",
+      status: "listed",
+      listed_reason: "Your group's own money held by SORC Finance (fundraising, sales, or transfers from campus departments), not a grant, and it needs an existing SORC account.",
+      takes_equity: false,
+      summary: "A student group's own money held by SORC Finance. It can pay for things SGA won't, such as food, items for resale, member t-shirts and lodging.",
+      url: "https://stamp.umd.edu/get_involved/sorc_finance/selfgenerated_revenue",
+      strings_attached: [
+        { text: "Not bound by SGA's restrictions or caps. It can buy food, items the group will sell, giveaways such as member t-shirts, and lodging.", quote: SGR("SGR is not subject to SGA restrictions or caps. Some examples of items that are prohibited by SGA but can be purchased with SGR are: Food Items that will be sold by the group Items that are considered giveaways and/or of personal benefit such as t-shirts for individual members, promotional items, etc. Lodging") },
+        { text: "It still can't buy alcohol, tobacco, gift cards or donations to charities.", quote: SGR("SGR is subject to State of Maryland and university restrictions. Prohibited items include (but are not limited to): Alcohol Tobacco products Gift cards Donations to charitable organizations") },
+        { text: "SORC deposits SGR only into an existing account, which a group has if it got SGA funding in the last 2 years.", quote: SORC_MANUAL("SGR is deposited into your WorkDay account, only if one already exists. A student organization would already have an account if they have received funding from SGA within the last 2 years.") },
       ],
       verified_on: ON,
     },
@@ -180,6 +199,15 @@ export default {
       quote: SORC_MANUAL("Purchase requests must be submitted no later than ten (10) business days prior to the date of need."),
     },
     {
+      id: "sga_note_food_caps",
+      fund_id: "sga_funding",
+      effect: "notes",
+      condition: { type: "category_in", categories: ["food"] },
+      message: "SGA funds food only when it is essential to the group's mission and program, capped at $10 per UMD undergraduate. The group's own SGR money can pay otherwise.",
+      confidence: "confirmed",
+      quote: FUNDING_MANUAL("Food is not funded unless essential to the mission and program of the group $10 per UMD undergraduate student"),
+    },
+    {
       id: "sga_note_group_benefit",
       fund_id: "sga_funding",
       effect: "notes",
@@ -187,17 +215,6 @@ export default {
       message: "The purchase has to serve the group's program. Items only for individual members are not funded.",
       confidence: "confirmed",
       quote: MANUAL("Free items, giveaways, non-uniform wearing apparel, products/services that are only for the material benefit of individuals are not funded. (2E)"),
-    },
-    {
-      id: "sga_note_food_caps",
-      fund_id: "sga_funding",
-      effect: "notes",
-      condition: { type: "category_in", categories: ["food"] },
-      message: "Food is capped at $15 breakfast, $18 lunch and $30 dinner per expected UMD undergrad.",
-      confidence: "confirmed",
-      quote: MANUAL(
-        "Based on University per diem guidelines ○ Breakfast: $15 per anticipated UMD undergraduate attendance ○ Lunch: $18 per anticipated UMD undergraduate attendance ○ Dinner: $30 per anticipated UMD undergraduate attendance",
-      ),
     },
   ],
   calendar: [
@@ -210,6 +227,15 @@ export default {
     { id: "sga_april_deadline_2027", fund_ids: ["sga_funding"], kind: "deadline", label: "SGA April funding application: last open day", date: "2027-04-14", quote: APR("Wed Apr 14, 2027 Spring 3 & Beginning FY28") },
   ],
   discrepancies: [
+    {
+      id: "sga_food_cap",
+      topic: "SGA's cap on food",
+      fund_id: "sga_funding",
+      claims: [
+        { value: "$10 per UMD undergraduate student (Funding Manual, revised August 2026)", quote: FUNDING_MANUAL("Food is not funded unless essential to the mission and program of the group $10 per UMD undergraduate student") },
+        { value: "$15 breakfast, $18 lunch, $30 dinner per anticipated UMD undergraduate (Finance Manual Support Document, undated)", quote: MANUAL("Based on University per diem guidelines ○ Breakfast: $15 per anticipated UMD undergraduate attendance ○ Lunch: $18 per anticipated UMD undergraduate attendance ○ Dinner: $30 per anticipated UMD undergraduate attendance") },
+      ],
+    },
     {
       id: "sga_sorc_computers",
       topic: "Whether SORC Finance will buy computers for a student group",

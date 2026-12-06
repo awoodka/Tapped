@@ -317,7 +317,9 @@
     "name": "SORC Finance (Student Org Resource Center)",
     "email": "sorcfinance@umd.edu",
     "url": "https://stamp.umd.edu/get_involved/student_org_resource_center_sorc/sorc_finance",
-    "fund_ids": []
+    "fund_ids": [
+      "sorc_self_generated_revenue"
+    ]
   },
   {
     "id": "solo_founders",

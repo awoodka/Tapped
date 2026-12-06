@@ -387,6 +387,31 @@
     ]
   },
   {
+    "id": "sga_food_cap",
+    "topic": "SGA's cap on food",
+    "fund_id": "sga_funding",
+    "claims": [
+      {
+        "value": "$10 per UMD undergraduate student (Funding Manual, revised August 2026)",
+        "quote": {
+          "text": "Food is not funded unless essential to the mission and program of the group $10 per UMD undergraduate student",
+          "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/mobilebasic",
+          "page_title": "Manual: SGA Funding Process",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "value": "$15 breakfast, $18 lunch, $30 dinner per anticipated UMD undergraduate (Finance Manual Support Document, undated)",
+        "quote": {
+          "text": "Based on University per diem guidelines ○ Breakfast: $15 per anticipated UMD undergraduate attendance ○ Lunch: $18 per anticipated UMD undergraduate attendance ○ Dinner: $30 per anticipated UMD undergraduate attendance",
+          "url": "https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf",
+          "page_title": "Finance Manual Support Document",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ]
+  },
+  {
     "id": "sga_sorc_computers",
     "topic": "Whether SORC Finance will buy computers for a student group",
     "fund_id": "sga_funding",
