@@ -153,6 +153,22 @@ export default {
       url: "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition",
       strings_attached: [
         {
+          text: "Visual art: only declared Studio Arts or Immersive Media Design majors, or students now taking an Art Department course, may enter.",
+          quote: SADAT("Be an undergraduate or graduate student that is a declared Studio Arts or Immersive Media Design major OR currently enrolled in a Department of Arts course."),
+        },
+        {
+          text: "Poetry: only declared English majors, Creative Writing minors, students in an English creative writing class, or Jiménez-Porter Writers' House members may enter.",
+          quote: SADAT("Be a declared English major (undergraduate or graduate, including MFAs, MAs and PhDs), a declared Creative Writing minor, be currently enrolled in an English Department creative writing class or a current member of the Jiménez-Porter Writers’ House."),
+        },
+        {
+          text: "Film: only students affiliated with a listed film or video academic program or student club may enter.",
+          quote: SADAT("Be an undergraduate or graduate student who has affiliation with one of the academic programs or the recognized student clubs that focus on film and video production."),
+        },
+        {
+          text: "Music composition: only students enrolled in a UMD School of Music degree program may enter.",
+          quote: SADAT("Be an undergraduate or graduate student currently enrolled in a degree program in the UMD School of Music"),
+        },
+        {
           text: "The first-place visual artwork is kept for the Sadat permanent collection.",
           quote: SADAT("Artwork awarded First Place will be kept and added to the Sadat Art for Justice and Peace Permanent Collection."),
         },

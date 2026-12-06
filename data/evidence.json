@@ -261,6 +261,32 @@
     }
   },
   {
+    "fund_id": "bsos_summer_research_initiative",
+    "fields": [
+      "amount_min",
+      "amount_max"
+    ],
+    "quote": {
+      "text": "Students in the Summer Research Initiative (SRI) will receive a $4,000 stipend (before taxes) to support their participation in the program.",
+      "url": "https://bsos.umd.edu/diversity/summer-research-initiative",
+      "page_title": "Summer Research Initiative | The College of Behavioral and Social Sciences",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "fund_id": "clark_lsurf_urp",
+    "fields": [
+      "amount_min",
+      "amount_max"
+    ],
+    "quote": {
+      "text": "Summer: Students will be given a $6,000 (taxable) stipend for research.",
+      "url": "https://eng.umd.edu/cmse/student-programs/lsamp/research",
+      "page_title": "Undergraduate Research Program | A. James Clark School of Engineering, University of Maryland",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
     "fund_id": "cmns_summer_award",
     "fields": [
       "amount_min",

@@ -904,6 +904,103 @@
     "verified_on": "2026-12-05"
   },
   {
+    "id": "bsos_summer_research_initiative",
+    "name": "BSOS Summer Research Initiative",
+    "office_id": "bsos_sri",
+    "level": "umd",
+    "kind": "stipend",
+    "status": "listed",
+    "listed_reason": "Pays a $4,000 stipend plus housing and travel for eight weeks of summer research in the social and behavioral sciences, for rising juniors and seniors, with preference for students headed to doctoral programs.",
+    "amount_min": 4000,
+    "amount_max": 4000,
+    "takes_equity": false,
+    "summary": "An eight-week summer research program in UMD's College of Behavioral and Social Sciences, open to undergraduates at any U.S. college, that pays a $4,000 stipend and covers housing and travel.",
+    "url": "https://bsos.umd.edu/diversity/summer-research-initiative",
+    "strings_attached": [
+      {
+        "text": "Open to undergraduates at any U.S. college or university, including UMD.",
+        "quote": {
+          "text": "The Summer Research Initiative (SRI) is open to all undergraduate students who are currently enrolled in colleges and universities in the United States and the United States territories.",
+          "url": "https://bsos.umd.edu/diversity/summer-research-initiative",
+          "page_title": "Summer Research Initiative | The College of Behavioral and Social Sciences",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "Meant for rising juniors and seniors preparing for graduate school.",
+        "quote": {
+          "text": "The program offers rising juniors and seniors the opportunity to develop research skills, learn about doctoral education, and strengthen their preparation for graduate school.",
+          "url": "https://bsos.umd.edu/diversity/summer-research-initiative",
+          "page_title": "Summer Research Initiative | The College of Behavioral and Social Sciences",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "You apply twice by February 10, 2027: the Big Ten SROP application and the BSOS supplemental application.",
+        "quote": {
+          "text": "February 10, 2027: The Big Ten Academic Alliance (BTAA) Summer Research Opportunities Program (SROP) application and transcript.",
+          "url": "https://bsos.umd.edu/diversity/summer-research-initiative",
+          "page_title": "Summer Research Initiative | The College of Behavioral and Social Sciences",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "The program also covers housing and round-trip travel to College Park.",
+        "quote": {
+          "text": "The SRI will also cover housing, expenses related program activities, round trip travel to and from College Park.",
+          "url": "https://bsos.umd.edu/diversity/summer-research-initiative",
+          "page_title": "Summer Research Initiative | The College of Behavioral and Social Sciences",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ],
+    "verified_on": "2026-12-05"
+  },
+  {
+    "id": "clark_lsurf_urp",
+    "name": "LSURF Undergraduate Research Program (summer)",
+    "office_id": "clark_lsurf",
+    "level": "umd",
+    "kind": "stipend",
+    "status": "listed",
+    "listed_reason": "Pays a $6,000 summer research stipend, but for 2027 only engineering majors who are U.S. citizens or permanent residents can apply, and you must line up your own faculty advisor.",
+    "amount_min": 6000,
+    "amount_max": 6000,
+    "takes_equity": false,
+    "summary": "A Clark School summer research program, June 7 to August 14, 2027, that pays a $6,000 taxable stipend to students doing a research project with a professor they find themselves.",
+    "url": "https://eng.umd.edu/cmse/student-programs/lsamp/research",
+    "strings_attached": [
+      {
+        "text": "For the 2027 cycle, only engineering majors can apply.",
+        "quote": {
+          "text": "Consequently, eligibility is currently restricted to Engineering majors only.",
+          "url": "https://eng.umd.edu/cmse/student-programs/lsamp/research",
+          "page_title": "Undergraduate Research Program | A. James Clark School of Engineering, University of Maryland",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "Applicants must be U.S. citizens or permanent residents with at least a 2.8 cumulative GPA.",
+        "quote": {
+          "text": "U.S. Citizen or U.S. Permanent Resident Minimum cumulative GPA of 2.8",
+          "url": "https://eng.umd.edu/cmse/student-programs/lsamp/research",
+          "page_title": "Undergraduate Research Program | A. James Clark School of Engineering, University of Maryland",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "You must find your own faculty research advisor; the program does not match you.",
+        "quote": {
+          "text": "All applicants are expected to identify and secure a research position with a professor. The URP does not match students with research advisors.",
+          "url": "https://eng.umd.edu/cmse/student-programs/lsamp/research",
+          "page_title": "Undergraduate Research Program | A. James Clark School of Engineering, University of Maryland",
+          "verified_on": "2026-12-05"
+        }
+      }
+    ],
+    "verified_on": "2026-12-05"
+  },
+  {
     "id": "arhu_grad_travel_award",
     "name": "ARHU Graduate Student Travel Award",
     "office_id": "arhu",
@@ -1157,6 +1254,42 @@
     "summary": "An annual Arts for All and Anwar Sadat Chair competition where UMD students submit visual art, poetry, film or music on the 2027 theme, The American Dream, for cash prizes of $250 to $2,500.",
     "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition",
     "strings_attached": [
+      {
+        "text": "Visual art: only declared Studio Arts or Immersive Media Design majors, or students now taking an Art Department course, may enter.",
+        "quote": {
+          "text": "Be an undergraduate or graduate student that is a declared Studio Arts or Immersive Media Design major OR currently enrolled in a Department of Arts course.",
+          "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition",
+          "page_title": "2027 Sadat Arts for Justice and Peace Competition | Arts for All",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "Poetry: only declared English majors, Creative Writing minors, students in an English creative writing class, or Jiménez-Porter Writers' House members may enter.",
+        "quote": {
+          "text": "Be a declared English major (undergraduate or graduate, including MFAs, MAs and PhDs), a declared Creative Writing minor, be currently enrolled in an English Department creative writing class or a current member of the Jiménez-Porter Writers’ House.",
+          "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition",
+          "page_title": "2027 Sadat Arts for Justice and Peace Competition | Arts for All",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "Film: only students affiliated with a listed film or video academic program or student club may enter.",
+        "quote": {
+          "text": "Be an undergraduate or graduate student who has affiliation with one of the academic programs or the recognized student clubs that focus on film and video production.",
+          "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition",
+          "page_title": "2027 Sadat Arts for Justice and Peace Competition | Arts for All",
+          "verified_on": "2026-12-05"
+        }
+      },
+      {
+        "text": "Music composition: only students enrolled in a UMD School of Music degree program may enter.",
+        "quote": {
+          "text": "Be an undergraduate or graduate student currently enrolled in a degree program in the UMD School of Music",
+          "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition",
+          "page_title": "2027 Sadat Arts for Justice and Peace Competition | Arts for All",
+          "verified_on": "2026-12-05"
+        }
+      },
       {
         "text": "The first-place visual artwork is kept for the Sadat permanent collection.",
         "quote": {

@@ -211,6 +211,24 @@
     ]
   },
   {
+    "id": "bsos_sri",
+    "name": "BSOS Summer Research Initiative, College of Behavioral and Social Sciences",
+    "email": "brobins7@umd.edu",
+    "url": "https://bsos.umd.edu/diversity/summer-research-initiative",
+    "fund_ids": [
+      "bsos_summer_research_initiative"
+    ]
+  },
+  {
+    "id": "clark_lsurf",
+    "name": "LSURF Undergraduate Research Program, A. James Clark School of Engineering",
+    "email": "lsamp@umd.edu",
+    "url": "https://eng.umd.edu/cmse/student-programs/lsamp/research",
+    "fund_ids": [
+      "clark_lsurf_urp"
+    ]
+  },
+  {
     "id": "vital_signs",
     "name": "Vital Signs Mini-Grants, The Clarice Smith Performing Arts Center",
     "email": "vitalsigns-theclarice@umd.edu",

@@ -296,6 +296,51 @@
     }
   },
   {
+    "id": "bsos_sri_deadline_2027_02_10",
+    "fund_ids": [
+      "bsos_summer_research_initiative"
+    ],
+    "kind": "deadline",
+    "label": "BSOS Summer Research Initiative supplemental application due",
+    "date": "2027-02-10",
+    "quote": {
+      "text": "February 10, 2027: The University of Maryland Behavioral and Social Sciences (BSOS) Summer Research Initiative (SRI) supplemental application.",
+      "url": "https://bsos.umd.edu/diversity/summer-research-initiative",
+      "page_title": "Summer Research Initiative | The College of Behavioral and Social Sciences",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "lsurf_opens_2027_03_08",
+    "fund_ids": [
+      "clark_lsurf_urp"
+    ],
+    "kind": "window_opens",
+    "label": "LSURF summer research applications open",
+    "date": "2027-03-08",
+    "quote": {
+      "text": "Summer URP Application Opens: March 8th, 2027",
+      "url": "https://eng.umd.edu/cmse/student-programs/lsamp/research",
+      "page_title": "Undergraduate Research Program | A. James Clark School of Engineering, University of Maryland",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "lsurf_deadline_2027_04_17",
+    "fund_ids": [
+      "clark_lsurf_urp"
+    ],
+    "kind": "deadline",
+    "label": "LSURF summer research application deadline",
+    "date": "2027-04-17",
+    "quote": {
+      "text": "Application Deadline: April 17th, 2027",
+      "url": "https://eng.umd.edu/cmse/student-programs/lsamp/research",
+      "page_title": "Undergraduate Research Program | A. James Clark School of Engineering, University of Maryland",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
     "id": "cmns_summer_award_deadline_2027",
     "fund_ids": [
       "cmns_summer_award"
