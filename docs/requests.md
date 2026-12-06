@@ -55,7 +55,7 @@ kind: "window_opens" | "window_closes" | "deadline" | "cutoff" | "closure" | "ro
 ## 5. Judge funds from outside UMD apart from UMD funds
 
 - **From:** data agent, 2026-12-05
-- **Status:** engine and widget built on main (product agent, 2026-12-05), items 1 to 6. With main's data, where Solo Grants is listed, the output is unchanged. Solo Grants shows only once `solo-grants-encoded` is merged and the live server restarts, and the restart waits for Alex to see the result. Measured on that branch's data: the demo cart stays $548 on Dec 5 and $360 on Feb 15, and Sensors carries Solo Grants as an outside option.
+- **Status:** accepted by Alex, 2026-12-05. Live on main from 408eee3. engine and widget built on main (product agent, 2026-12-05), items 1 to 6. With main's data, where Solo Grants is listed, the output is unchanged. Solo Grants shows only once `solo-grants-encoded` is merged and the live server restarts, and the restart waits for Alex to see the result. Measured on that branch's data: the demo cart stays $548 on Dec 5 and $360 on Feb 15, and Sensors carries Solo Grants as an outside option.
 
 **What Alex asked for.** Solo Grants is a $100 to $1,000 microgrant that one person applies for, from outside UMD. Alex wants it in Tapped, kept apart from the UMD funds.
 
