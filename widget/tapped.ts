@@ -513,7 +513,7 @@ function quickFill(s: PathState): string {
   const opened = q.choices[s.open ?? -1];
   const reveal = opened && "reveal" in opened ? input(opened, s.open!) : "";
   return `<div class="qf" role="group" aria-label="Quick answers">
-    <div class="qf-head small muted">${plural(live.length, "quick answer", "quick answers")} can decide ${plural(lines, "more line", "more lines")} <span class="nw">· 1 of ${live.length}</span></div>
+    <div class="qf-head small muted">${plural(live.length, "quick answer", "quick answers")} can decide ${plural(lines, "more line", "more lines")}</div>
     <div class="qf-q" data-qf-key="${esc(keyId(q.key))}">${esc(q.prompt)}</div>
     <div class="qf-chips">${chips}</div>
     ${reveal}

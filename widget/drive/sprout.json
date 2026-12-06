@@ -2,7 +2,7 @@
   {"width": 1180},
   {"js": "window.row = t => [...document.querySelectorAll('button.line')].find(r => r.innerText.includes(t))"},
   {"expect": "document.body.dataset.layout === 'inline' && document.querySelectorAll('button.line').length === 4"},
-  {"expect": "document.querySelector('.qf-q').innerText === 'When do you need 3D-printed cases?' && document.querySelector('.qf-head').innerText === '1 quick answer can decide 1 more line · 1 of 1'"},
+  {"expect": "document.querySelector('.qf-q').innerText === 'When do you need 3D-printed cases?' && document.querySelector('.qf-head').innerText === '1 quick answer can decide 1 more line'"},
   {"expect": "[...document.querySelectorAll('.qf .chip')].map(b => b.innerText).join() === 'Dec 19,Feb 3,Apr 4,Pick a date,Not sure'"},
   {"shot": "sprout-chips"},
   {"js": "row('20 PCBs').click()", "wait": 300},
