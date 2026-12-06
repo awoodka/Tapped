@@ -105,8 +105,10 @@ body[data-layout="wide"] #root,body[data-layout="narrow"] #root{max-width:none;p
 .path .answer .btn{min-height:40px}
 .qf{display:flex;flex-direction:column;gap:8px;background:var(--field);border:1px solid var(--hair);border-radius:12px;padding:12px}
 .qf-head{font-variant-numeric:tabular-nums}
+.nw{white-space:nowrap}
 .qf-q{font-weight:600;font-size:15px;line-height:1.4}
 .qf-chips,.qf-reveal{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.qf-chips>.qf-reveal{flex:1 1 18rem}
 .chip{min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:999px;background:var(--bg);color:var(--ink);font-weight:500;white-space:nowrap}
 .chip.on{border-color:var(--purple-line);background:var(--purple-bg);color:var(--purple-ink)}
 .chip:disabled{opacity:.5;cursor:progress}

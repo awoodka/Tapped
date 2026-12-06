@@ -489,7 +489,7 @@ function revealInput(kind: Reveal, s: PathState): string {
     .join("")}</select>`;
 }
 
-// The first open question that is not skipped, with the counts the header shows. A category is always a select, so it has no chip to open.
+// Asks the first open question that is not skipped. A category is always a select, so it has no chip to open.
 function quickFill(s: PathState): string {
   const all = openQuestions(s.plan, s.meta);
   const live = all.filter((q) => !s.skipped.has(keyId(q.key)));
@@ -500,21 +500,20 @@ function quickFill(s: PathState): string {
   const names = q.decides.map((id) => s.plan.lines.find((l) => l.cost_id === id)?.item ?? id);
   const decides = names.length > 1 ? `${names.slice(0, -1).join(", ")} and ${names[names.length - 1]}` : names[0];
   const off = s.busy ? " disabled" : "";
+  const input = (c: Extract<Choice, { reveal: Reveal }>, i: number) =>
+    `<div class="qf-reveal">${revealInput(c.reveal, s)}<button class="btn" data-act="qf-ok" data-i="${i}"${off}>OK</button></div>`;
   const chips = q.choices
     .map((c, i) => {
-      if ("reveal" in c && c.reveal === "category") return "";
-      const on = "reveal" in c && s.open === i;
-      return `<button class="chip${on ? " on" : ""}" data-act="qf-choice" data-i="${i}" data-fk="qf:${i}"${"reveal" in c ? ` aria-expanded="${on}"` : ""}${off}>${esc(c.label)}</button>`;
+      if (!("reveal" in c)) return `<button class="chip" data-act="qf-choice" data-i="${i}" data-fk="qf:${i}"${off}>${esc(c.label)}</button>`;
+      if (c.reveal === "category") return input(c, i);
+      const on = s.open === i;
+      return `<button class="chip${on ? " on" : ""}" data-act="qf-choice" data-i="${i}" data-fk="qf:${i}" aria-expanded="${on}"${off}>${esc(c.label)}</button>`;
     })
     .join("");
-  const at = q.choices.findIndex((c, i) => "reveal" in c && (c.reveal === "category" || s.open === i));
-  const open = at >= 0 ? q.choices[at] : null;
-  const reveal =
-    open && "reveal" in open
-      ? `<div class="qf-reveal">${revealInput(open.reveal, s)}<button class="btn" data-act="qf-ok" data-i="${at}"${off}>OK</button></div>`
-      : "";
+  const opened = q.choices[s.open ?? -1];
+  const reveal = opened && "reveal" in opened ? input(opened, s.open!) : "";
   return `<div class="qf" role="group" aria-label="Quick answers">
-    <div class="qf-head small muted">${plural(live.length, "quick answer", "quick answers")} can decide ${plural(lines, "more line", "more lines")} · 1 of ${live.length}</div>
+    <div class="qf-head small muted">${plural(live.length, "quick answer", "quick answers")} can decide ${plural(lines, "more line", "more lines")} <span class="nw">· 1 of ${live.length}</span></div>
     <div class="qf-q" data-qf-key="${esc(keyId(q.key))}">${esc(q.prompt)}</div>
     <div class="qf-chips">${chips}</div>
     ${reveal}

@@ -1,0 +1,1073 @@
+{
+ "structuredContent": {
+  "as_of": "2026-12-05",
+  "lines": [
+   {
+    "cost_id": "c1",
+    "item": "Soldering station",
+    "amount": 320,
+    "verdict": "unknown",
+    "fund_id": "dingman_efund",
+    "fund_name": "Dingman E-Fund",
+    "message": "Missing: Cost category.",
+    "fix": null,
+    "deadline": null,
+    "prerequisites": [],
+    "rule_ids": [],
+    "quote": null,
+    "missing": [
+     "category"
+    ],
+    "office_id": "dingman",
+    "discrepancy_ids": []
+   },
+   {
+    "cost_id": "c2",
+    "item": "Robot chassis kit",
+    "amount": 900,
+    "verdict": "unknown",
+    "fund_id": "sga_funding",
+    "fund_name": "SGA student group funding",
+    "message": "Missing: Bought already or not, An SGA-recognized student group can file for you, Date you need it, Vendor country.",
+    "fix": null,
+    "deadline": null,
+    "prerequisites": [],
+    "rule_ids": [],
+    "quote": null,
+    "missing": [
+     "bought",
+     "club_route",
+     "needed_by",
+     "vendor_country"
+    ],
+    "office_id": "sga_cofa",
+    "discrepancy_ids": []
+   },
+   {
+    "cost_id": "c3",
+    "item": "Test rig sensors",
+    "amount": 150,
+    "verdict": "unknown",
+    "fund_id": "sga_funding",
+    "fund_name": "SGA student group funding",
+    "message": "Missing: An SGA-recognized student group can file for you, Date you need it, Vendor country.",
+    "fix": null,
+    "deadline": null,
+    "prerequisites": [],
+    "rule_ids": [],
+    "quote": null,
+    "missing": [
+     "club_route",
+     "needed_by",
+     "vendor_country"
+    ],
+    "office_id": "sga_cofa",
+    "discrepancy_ids": []
+   },
+   {
+    "cost_id": "c4",
+    "item": "Demo day banner",
+    "amount": 80,
+    "verdict": "fail",
+    "fund_id": "sga_funding",
+    "fund_name": "SGA student group funding",
+    "message": "Needed too soon. SGA pays only for dates at least 30 days after a budget deadline.",
+    "fix": "Move the purchase to at least 30 days after the next SGA budget deadline.",
+    "deadline": null,
+    "prerequisites": [],
+    "rule_ids": [
+     "sga_lead_time_30"
+    ],
+    "quote": {
+     "text": "Funding requests of $1,500.00 or less must have a date of payment/ program at least 30 days after the budget deadline. Funding requests over $1,500.00 must have a date of program at least 60 days after the budget deadline.",
+     "url": "https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf",
+     "verified_on": "2026-12-05"
+    },
+    "missing": [],
+    "office_id": "sga_cofa",
+    "discrepancy_ids": []
+   }
+  ],
+  "do_this_first": {
+   "step": "Ask Dingman-Lamone Center for Entrepreneurship about Soldering station",
+   "date": null
+  },
+  "total": 1450,
+  "total_covered": 0,
+  "takes_equity": false,
+  "not_encoded_count": 40,
+  "notes": [],
+  "ignored": []
+ },
+ "_meta": {
+  "costs": [
+   {
+    "id": "c1",
+    "item": "Soldering station",
+    "amount": 320,
+    "category": null,
+    "vendor_country": null,
+    "bought": null,
+    "needed_by": null
+   },
+   {
+    "id": "c2",
+    "item": "Robot chassis kit",
+    "amount": 900,
+    "category": "hardware_parts",
+    "vendor_country": null,
+    "bought": null,
+    "needed_by": null
+   },
+   {
+    "id": "c3",
+    "item": "Test rig sensors",
+    "amount": 150,
+    "category": "hardware_parts",
+    "vendor_country": null,
+    "bought": false,
+    "needed_by": null
+   },
+   {
+    "id": "c4",
+    "item": "Demo day banner",
+    "amount": 80,
+    "category": null,
+    "vendor_country": "US",
+    "bought": false,
+    "needed_by": "2027-03-01"
+   }
+  ],
+  "team": {},
+  "categories": [
+   {
+    "id": "hardware_parts",
+    "label": "Hardware parts and electronics"
+   },
+   {
+    "id": "equipment",
+    "label": "Equipment and tools"
+   },
+   {
+    "id": "software_subscription",
+    "label": "Software subscriptions"
+   },
+   {
+    "id": "hosting_cloud",
+    "label": "Hosting and cloud services"
+   },
+   {
+    "id": "domain",
+    "label": "Domain names"
+   },
+   {
+    "id": "prototyping_fabrication",
+    "label": "Prototyping and fabrication services"
+   },
+   {
+    "id": "incorporation_legal",
+    "label": "Incorporation and legal"
+   },
+   {
+    "id": "travel",
+    "label": "Travel"
+   },
+   {
+    "id": "lodging",
+    "label": "Lodging"
+   },
+   {
+    "id": "food",
+    "label": "Food"
+   },
+   {
+    "id": "event_costs",
+    "label": "Event costs"
+   },
+   {
+    "id": "marketing",
+    "label": "Marketing and printing"
+   },
+   {
+    "id": "living_stipend",
+    "label": "Living stipend or pay"
+   },
+   {
+    "id": "other",
+    "label": "Other"
+   }
+  ],
+  "team_facts": [
+   {
+    "id": "enrolled_umd",
+    "type": "boolean",
+    "label": "Enrolled at UMD College Park",
+    "question": "Are you currently enrolled at UMD College Park?"
+   },
+   {
+    "id": "club_route",
+    "type": "boolean",
+    "label": "An SGA-recognized student group can file for you",
+    "question": "Is there an SGA-recognized student group, with you or a teammate as an officer, that could request this for you?"
+   },
+   {
+    "id": "international_student",
+    "type": "boolean",
+    "label": "International student on the team",
+    "question": "Is anyone on the team an international student?"
+   },
+   {
+    "id": "visa_type",
+    "type": "enum",
+    "options": [
+     "F-1",
+     "J-1",
+     "none"
+    ],
+    "label": "Visa type",
+    "question": "If you are an international student, are you on an F-1 or a J-1 visa?"
+   }
+  ],
+  "funds": {
+   "dingman_efund": {
+    "name": "Dingman E-Fund",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+    "office_id": "dingman"
+   },
+   "dogood_minigrant": {
+    "name": "Do Good Mini-Grant",
+    "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
+    "office_id": "dogood"
+   },
+   "hatchery": {
+    "name": "Mokhtarzada Hatchery",
+    "url": "https://www.hatchery.umd.edu/apply",
+    "office_id": "hatchery"
+   },
+   "dingman_spark_fund": {
+    "name": "Dingman Spark Fund",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+    "office_id": "dingman"
+   },
+   "dingman_center_angels": {
+    "name": "Dingman Center Angels",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/dingman-center-angels",
+    "office_id": "dingman"
+   },
+   "stewart_dugal_fellowships": {
+    "name": "Kathryn Stewart and Dugal Impact Fellowships",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-center/initiatives-programs/stewart-dugal-fellowships",
+    "office_id": "dingman"
+   },
+   "fearless_founders_seed_funding": {
+    "name": "Fearless Founders seed funding",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/new-venture-practicum",
+    "office_id": "dingman"
+   },
+   "umd_sustainability_fund": {
+    "name": "University Sustainability Fund",
+    "url": "https://sustainability.umd.edu/sustainability-fund",
+    "office_id": "umd_sustainability"
+   },
+   "discovery_fund": {
+    "name": "Discovery Fund",
+    "url": "https://innovate.umd.edu/resources/discoveryfund",
+    "office_id": "umd_innovation"
+   },
+   "chesapeake_bay_seed_capital_fund": {
+    "name": "Chesapeake Bay Seed Capital Fund",
+    "url": "https://cbscf.umd.edu/",
+    "office_id": "cbscf"
+   },
+   "mtech_impact_seed_fund": {
+    "name": "Mtech Impact Seed Fund",
+    "url": "https://ideafactory.umd.edu/learning/impact-seed-fund",
+    "office_id": "mtech"
+   },
+   "mips": {
+    "name": "Maryland Industrial Partnerships (MIPS)",
+    "url": "https://mips.umd.edu/",
+    "office_id": "mips"
+   },
+   "dogood_challenge": {
+    "name": "Do Good Challenge",
+    "url": "https://dogood.umd.edu/research-impact/projects/do-good-challenge",
+    "office_id": "dogood"
+   },
+   "dogood_accelerator_fellows": {
+    "name": "Do Good Accelerator Fellows",
+    "url": "https://dogood.umd.edu/research-impact/projects/accelerator-fellows",
+    "office_id": "dogood"
+   },
+   "spire": {
+    "name": "SPIRE summer research award",
+    "url": "https://our.umd.edu/spire",
+    "office_id": "our"
+   },
+   "sbir_sttr": {
+    "name": "SBIR and STTR (America's Seed Fund)",
+    "url": "https://www.sbir.gov/",
+    "office_id": "sba_sbir"
+   },
+   "venturewell_eteam": {
+    "name": "VentureWell E-Team Program",
+    "url": "https://venturewell.org/e-team-program/",
+    "office_id": "venturewell"
+   },
+   "nasa_human_lander_challenge": {
+    "name": "NASA Human Lander Challenge",
+    "url": "https://hulc.nianet.org/",
+    "office_id": "nasa_hulc"
+   },
+   "dorm_room_fund": {
+    "name": "Dorm Room Fund",
+    "url": "https://www.dormroomfund.com/",
+    "office_id": "dorm_room_fund"
+   },
+   "pitch_dingman": {
+    "name": "Pitch Dingman Competition",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition",
+    "office_id": "dingman"
+   },
+   "medici_project": {
+    "name": "1517 Medici Project",
+    "url": "https://1517fund.com/medici",
+    "office_id": "fund_1517"
+   },
+   "inflection_grants": {
+    "name": "Inflection Grants",
+    "url": "https://www.inflectiongrants.com/",
+    "office_id": "inflection_grants"
+   },
+   "awesome_foundation_dc": {
+    "name": "Awesome Foundation Washington, DC chapter",
+    "url": "https://www.awesomefoundation.org/en/chapters/dc",
+    "office_id": "awesome_foundation_dc"
+   },
+   "z_fellows": {
+    "name": "Z Fellows",
+    "url": "https://www.zfellows.com/",
+    "office_id": "z_fellows"
+   },
+   "xfoundry_xperience": {
+    "name": "xFoundry Xperience",
+    "url": "https://www.xfoundry.org/xperience",
+    "office_id": "xfoundry"
+   },
+   "xfoundry_horizons_challenge": {
+    "name": "xFoundry Horizons Challenge",
+    "url": "https://www.xfoundry.org/horizons-challenge",
+    "office_id": "xfoundry"
+   },
+   "cmns_summer_award": {
+    "name": "CMNS Alumni Network summer research, travel and enrichment award",
+    "url": "https://cmns.umd.edu/undergraduate/current-students/scholarships/undergraduate-summer-research-travel-and-educational",
+    "office_id": "cmns"
+   },
+   "honors_research_grant": {
+    "name": "Honors Research Grant",
+    "url": "https://honors.umd.edu/current-students/grants-awards/",
+    "office_id": "umd_honors"
+   },
+   "aspire": {
+    "name": "ASPIRE paid engineering research scholarship",
+    "url": "https://aspire.umd.edu/",
+    "office_id": "clark_aspire"
+   },
+   "arhu_grad_travel_award": {
+    "name": "ARHU Graduate Student Travel Award",
+    "url": "https://arhu.umd.edu/academics/graduate-studies/fellowships-grants-awards",
+    "office_id": "arhu"
+   },
+   "goldwater_scholarship": {
+    "name": "Goldwater Scholarship",
+    "url": "https://scholarships.umd.edu/goldwater-scholarship",
+    "office_id": "umd_nso"
+   },
+   "fulbright_us_student": {
+    "name": "Fulbright US Student Program",
+    "url": "https://scholarships.umd.edu/fulbright-us-student-program",
+    "office_id": "umd_nso"
+   },
+   "vital_signs_mini_grants": {
+    "name": "Vital Signs Mini-Grants: Creative Arts for Black Lives",
+    "url": "https://theclarice.umd.edu/vital-signs-mini-grants/creative-arts-for-black-lives",
+    "office_id": "vital_signs"
+   },
+   "aadhum_microgrants": {
+    "name": "AADHum Microgrants",
+    "url": "https://aadhum.umd.edu/programs/microgrants",
+    "office_id": "aadhum"
+   },
+   "artsamp_student_grants": {
+    "name": "ArtsAMP student grants",
+    "url": "https://arts.umd.edu/create/opportunities/artsamp-grants",
+    "office_id": "arts_for_all"
+   },
+   "sadat_arts_justice_peace": {
+    "name": "2027 Sadat Arts for Justice and Peace Competition",
+    "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition",
+    "office_id": "arts_for_all"
+   },
+   "gs_summer_research_fellowship": {
+    "name": "Graduate School Summer Research Fellowship",
+    "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/gs-summer-fellowships",
+    "office_id": "umd_grad_school"
+   },
+   "goldhaber_travel_grant": {
+    "name": "Goldhaber Travel Grant",
+    "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants",
+    "office_id": "umd_grad_school"
+   },
+   "icssa": {
+    "name": "International Conference Student Support Award (ICSSA)",
+    "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants",
+    "office_id": "umd_grad_school"
+   },
+   "nsf_grfp": {
+    "name": "NSF Graduate Research Fellowship Program (GRFP)",
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program",
+    "office_id": "nsf_grfp"
+   },
+   "doe_scgsr": {
+    "name": "DOE Office of Science Graduate Student Research (SCGSR) Program",
+    "url": "https://science.osti.gov/wdts/scgsr",
+    "office_id": "doe_scgsr"
+   },
+   "sga_funding": {
+    "name": "SGA student group funding",
+    "url": "https://umdsgafinance.weebly.com/",
+    "office_id": "sga_cofa"
+   },
+   "solo_grants": {
+    "name": "Solo Grant",
+    "url": "https://sologrants.com/guide/solo-grant",
+    "office_id": "solo_founders"
+   },
+   "terp_startup_accelerator": {
+    "name": "Terp Startup Accelerator",
+    "url": "https://innovate.umd.edu/resources/terpstartupaccelerator",
+    "office_id": "dingman"
+   }
+  },
+  "offices": {
+   "dingman": {
+    "name": "Dingman-Lamone Center for Entrepreneurship",
+    "email": "rhsmith-dingman@umd.edu"
+   },
+   "dogood": {
+    "name": "Do Good Institute",
+    "email": "dogood@umd.edu"
+   },
+   "hatchery": {
+    "name": "Mokhtarzada Hatchery",
+    "email": "hatchery@umd.edu"
+   },
+   "umd_sustainability": {
+    "name": "UMD Office of Sustainability",
+    "email": "sustainability@umd.edu"
+   },
+   "umd_innovation": {
+    "name": "UMD Office of Innovation (Innovation Gateway)",
+    "email": "innovate@umd.edu"
+   },
+   "cbscf": {
+    "name": "Chesapeake Bay Seed Capital Fund",
+    "email": "cbscf@umd.edu"
+   },
+   "mtech": {
+    "name": "Maryland Technology Enterprise Institute (Mtech), Idea Factory",
+    "email": "mtecheducation@umd.edu"
+   },
+   "mips": {
+    "name": "Maryland Industrial Partnerships (MIPS)",
+    "email": "mips@umd.edu"
+   },
+   "our": {
+    "name": "Office of Undergraduate Research",
+    "email": "our-office@umd.edu"
+   },
+   "sba_sbir": {
+    "name": "America's Seed Fund (SBIR and STTR), U.S. Small Business Administration",
+    "email": null
+   },
+   "venturewell": {
+    "name": "VentureWell",
+    "email": null
+   },
+   "nasa_hulc": {
+    "name": "NASA Human Lander Challenge (National Institute of Aerospace)",
+    "email": "HuLC@nianet.org"
+   },
+   "dorm_room_fund": {
+    "name": "Dorm Room Fund",
+    "email": null
+   },
+   "fund_1517": {
+    "name": "1517 Fund",
+    "email": "info@1517fund.com"
+   },
+   "inflection_grants": {
+    "name": "Inflection Grants",
+    "email": "grants@edgecity.live"
+   },
+   "awesome_foundation_dc": {
+    "name": "Awesome Foundation Washington, DC chapter",
+    "email": null
+   },
+   "z_fellows": {
+    "name": "Z Fellows",
+    "email": null
+   },
+   "xfoundry": {
+    "name": "xFoundry",
+    "email": "info@xfoundry.org"
+   },
+   "cmns": {
+    "name": "College of Computer, Mathematical, and Natural Sciences (CMNS)",
+    "email": null
+   },
+   "umd_honors": {
+    "name": "University of Maryland Honors College",
+    "email": "honors@umd.edu"
+   },
+   "clark_aspire": {
+    "name": "ASPIRE Program, A. James Clark School of Engineering",
+    "email": "jnaft@umd.edu"
+   },
+   "arhu": {
+    "name": "College of Arts and Humanities (ARHU)",
+    "email": "myuen@umd.edu"
+   },
+   "umd_nso": {
+    "name": "UMD National Scholarships Office",
+    "email": "scholarships@umd.edu"
+   },
+   "vital_signs": {
+    "name": "Vital Signs Mini-Grants, The Clarice Smith Performing Arts Center",
+    "email": "vitalsigns-theclarice@umd.edu"
+   },
+   "aadhum": {
+    "name": "African American Digital & Experimental Humanities (AADHum)",
+    "email": "aadhum@umd.edu"
+   },
+   "arts_for_all": {
+    "name": "Arts for All",
+    "email": "arts@umd.edu"
+   },
+   "umd_grad_school": {
+    "name": "UMD Graduate School",
+    "email": "gradschool@umd.edu"
+   },
+   "nsf_grfp": {
+    "name": "NSF Graduate Research Fellowship Program (GRFP), U.S. National Science Foundation",
+    "email": "grfp@nsf.gov"
+   },
+   "doe_scgsr": {
+    "name": "DOE Office of Science Graduate Student Research (SCGSR) Program",
+    "email": "sc.scgsr@doe.gov"
+   },
+   "sga_cofa": {
+    "name": "SGA Committee on Financial Affairs",
+    "email": "SGAfinancecommittee@umd.edu"
+   },
+   "sorc_finance": {
+    "name": "SORC Finance (Student Org Resource Center)",
+    "email": "sorcfinance@umd.edu"
+   },
+   "solo_founders": {
+    "name": "Solo Grants, a Solo Founders program",
+    "email": "kai@solofounders.com"
+   }
+  },
+  "discrepancies": {
+   "campus_winter_closure_end": {
+    "topic": "Last day of the 2026-27 UMD winter closure",
+    "claims": [
+     {
+      "value": "Closed through Friday, January 1, 2027",
+      "quote": {
+       "text": "Winter Break, University Closed 12/25/2026 - 1/1/2027",
+       "url": "https://exst.umd.edu/incoming-current-visiting-students/winter-session/winter-session-academic-financial-calendars",
+       "page_title": "Academic and Financial Deadlines | University of Maryland Extended Studies",
+       "verified_on": "2026-12-05"
+      }
+     },
+     {
+      "value": "Closed through January 3, with the year printed as 2026",
+      "quote": {
+       "text": "Winter Break - University closed Start Date: 12-25-2026 End Date: 01-03-2026",
+       "url": "https://registrar.umd.edu/node/136603",
+       "page_title": "Winter Break | Office of the University Registrar",
+       "verified_on": "2026-12-05"
+      }
+     },
+     {
+      "value": "Closed through Sunday, January 3, 2027",
+      "quote": {
+       "text": "The university will be closed from Friday, December 25, 2026–Sunday, January 3, 2027 so please contact your service desk during those times with urgent matters.",
+       "url": "https://reslife.umd.edu/moving-breaks/winter-break",
+       "page_title": "Winter Break | Department of Resident Life | Division of Student Affairs",
+       "verified_on": "2026-12-05"
+      }
+     }
+    ]
+   },
+   "dogood_challenge_total": {
+    "topic": "Do Good Challenge total prize money",
+    "claims": [
+     {
+      "value": "More than $20,000, per the Innovate UMD Fund It page",
+      "quote": {
+       "text": "The Challenge culminates in a Finals event where six teams pitch their project or venture and the impact they've made for the chance to win a share of more than $20,000.",
+       "url": "https://innovate.umd.edu/fund-it",
+       "page_title": "Fund It | University of Maryland Innovation Gateway",
+       "verified_on": "2026-12-05"
+      }
+     },
+     {
+      "value": "Nearly $40,000, per the Do Good Challenge page program details",
+      "quote": {
+       "text": "Individuals and teams with demonstrated impact apply to compete for a share of nearly $40,000 in prizes to advance their work.",
+       "url": "https://dogood.umd.edu/research-impact/projects/do-good-challenge",
+       "page_title": "Do Good Challenge | Do Good Institute",
+       "verified_on": "2026-12-05"
+      }
+     },
+     {
+      "value": "A total of $40,000, per the Do Good Challenge page FAQ",
+      "quote": {
+       "text": "This year, a total of $40,000 will be awarded during the Do Good Challenge!",
+       "url": "https://dogood.umd.edu/research-impact/projects/do-good-challenge",
+       "page_title": "Do Good Challenge | Do Good Institute",
+       "verified_on": "2026-12-05"
+      }
+     }
+    ]
+   },
+   "dogood_minigrant_contact": {
+    "topic": "Who to contact about Mini-Grants",
+    "claims": [
+     {
+      "value": "Juliana White, jwhite41@umd.edu, per the Mini-Grants page",
+      "quote": {
+       "text": "We encourage you to reach out to Program Coordinator, Juliana White (jwhite41@umd.edu) to request support or consult the Disbursement 101 Guide.",
+       "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
+       "page_title": "Mini-Grants | Do Good Institute",
+       "verified_on": "2026-12-05"
+      }
+     },
+     {
+      "value": "Catherine Curtis, ccurtis5@umd.edu, per the Do Good Institute Contact page",
+      "quote": {
+       "text": "Mini-Grants ccurtis5@umd.edu [Catherine Curtis]",
+       "url": "https://dogood.umd.edu/contact-dgi",
+       "page_title": "Contact | Do Good Institute",
+       "verified_on": "2026-12-05"
+      }
+     }
+    ]
+   },
+   "hatchery_cs_requirement": {
+    "topic": "Whether a team member must study Computer Science",
+    "claims": [
+     {
+      "value": "At least one team member must be a UMD Computer Science student",
+      "quote": {
+       "text": "Do all of my team members have to be current UMD students? No. At least one team member must be a Computer Science student at the University of Maryland.",
+       "url": "https://www.hatchery.umd.edu/faqs",
+       "page_title": "Community — Hatchery UMD",
+       "verified_on": "2026-12-05"
+      }
+     },
+     {
+      "value": "At least one team member must be a current degree-seeking UMD student, in any major",
+      "quote": {
+       "text": "At least one team member must be a current degree-seeking student at the University of Maryland.",
+       "url": "https://www.hatchery.umd.edu/apply",
+       "page_title": "Community — Hatchery UMD",
+       "verified_on": "2026-12-05"
+      }
+     }
+    ]
+   },
+   "hatchery_tech_only": {
+    "topic": "Whether the Hatchery funds only tech startups",
+    "claims": [
+     {
+      "value": "Only tech startups, with a broad definition of tech",
+      "quote": {
+       "text": "Do you only fund tech startups? Yes, but we have a broad definition of “tech.”",
+       "url": "https://www.hatchery.umd.edu/faqs",
+       "page_title": "Community — Hatchery UMD",
+       "verified_on": "2026-12-05"
+      }
+     },
+     {
+      "value": "Technology companies get preference",
+      "quote": {
+       "text": "Preference will be given to technology companies.",
+       "url": "https://www.hatchery.umd.edu/apply",
+       "page_title": "Community — Hatchery UMD",
+       "verified_on": "2026-12-05"
+      }
+     }
+    ]
+   },
+   "hatchery_team_count": {
+    "topic": "How many teams the Hatchery selects each year",
+    "claims": [
+     {
+      "value": "A maximum of four teams a year",
+      "quote": {
+       "text": "A maximum of four teams are selected to join the Hatchery each year.",
+       "url": "https://www.hatchery.umd.edu/about-hatchery",
+       "page_title": "About — Hatchery UMD",
+       "verified_on": "2026-12-05"
+      }
+     },
+     {
+      "value": "Five teams selected for 2026-2027",
+      "quote": {
+       "text": "The University of Maryland’s Department of Computer Science has selected five student teams, Pinloop, NexFlow, Shelf, Simulace and PulseFi, for the 2026-2027 academic year of the Mokhtarzada Hatchery Program.",
+       "url": "https://www.hatchery.umd.edu/news/umd-cs-announces-hatchery-teams-for-2026-2027",
+       "page_title": "UMD CS Announces Hatchery Teams for 2026-2027 — Hatchery UMD",
+       "verified_on": "2026-12-05"
+      }
+     }
+    ]
+   },
+   "hatchery_latest_cohort": {
+    "topic": "Which cohort is the most recent",
+    "claims": [
+     {
+      "value": "The most recent cohort joined in Fall 2025 (2025-2026)",
+      "quote": {
+       "text": "The most recent cohort of student startups joined the Mokhtarzada Hatchery in Fall 2025. Application rounds for 2025-2026 is now closed.",
+       "url": "https://www.hatchery.umd.edu/about-hatchery",
+       "page_title": "About — Hatchery UMD",
+       "verified_on": "2026-12-05"
+      }
+     },
+     {
+      "value": "Teams were selected for 2026-2027",
+      "quote": {
+       "text": "The University of Maryland’s Department of Computer Science has selected five student teams, Pinloop, NexFlow, Shelf, Simulace and PulseFi, for the 2026-2027 academic year of the Mokhtarzada Hatchery Program.",
+       "url": "https://www.hatchery.umd.edu/news/umd-cs-announces-hatchery-teams-for-2026-2027",
+       "page_title": "UMD CS Announces Hatchery Teams for 2026-2027 — Hatchery UMD",
+       "verified_on": "2026-12-05"
+      }
+     }
+    ]
+   },
+   "listed_dorm_room_fund_check": {
+    "topic": "What a Dorm Room Fund investment looks like",
+    "claims": [
+     {
+      "value": "A $40,000 SAFE, per the UMD Innovation Gateway students page",
+      "quote": {
+       "text": "Our standard investment is a $40,000 SAFE.",
+       "url": "https://innovate.umd.edu/students",
+       "page_title": "Students | University of Maryland Innovation Gateway",
+       "verified_on": "2026-12-05"
+      }
+     },
+     {
+      "value": "3% of the company for checks of $90K to $500K, per Dorm Room Fund",
+      "quote": {
+       "text": "We invest for 3% of your company, less than half of what most accelerators and early-stage programs take. Check sizes range from $90K to $500K, and we are often the first money in.",
+       "url": "https://www.dormroomfund.com/how",
+       "page_title": "Dorm Room Fund | How we work",
+       "verified_on": "2026-12-05"
+      }
+     }
+    ]
+   },
+   "listed_sustainability_fund_annual_amount": {
+    "topic": "How much the University Sustainability Fund awards each year",
+    "claims": [
+     {
+      "value": "More than $300,000 annually, per the UMD Innovation Gateway students page",
+      "quote": {
+       "text": "Sustainability Fund provides more than $300,000 annually for projects that improve environmental performance of campus operations, create opportunities for UMD students to learn about and develop skills for sustainability, and/or involve research that meets the Fund criteria.",
+       "url": "https://innovate.umd.edu/students",
+       "page_title": "Students | University of Maryland Innovation Gateway",
+       "verified_on": "2026-12-05"
+      }
+     },
+     {
+      "value": "Approximately $800,000 each fiscal year, per the UMD Innovation Gateway Sustainability Fund page",
+      "quote": {
+       "text": "Approximately $800,000 is available each fiscal year in the Sustainability Fund, so consider any ideas or initiatives you'd like to propose.",
+       "url": "https://innovate.umd.edu/resources/sustainability-fund",
+       "page_title": "Sustainability Fund | University of Maryland Innovation Gateway",
+       "verified_on": "2026-12-05"
+      }
+     }
+    ]
+   },
+   "pitch_dingman_total_prize_pool": {
+    "topic": "Pitch Dingman total prize pool",
+    "claims": [
+     {
+      "value": "$30,000",
+      "quote": {
+       "text": "Additionally, student entrepreneurs who advance in our Pitch Dingman Competition may compete for a share of $30,000 in total funding.",
+       "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+       "page_title": "Dingman-Lamone Center Resources & Giving | Robert H. Smith School of Business",
+       "verified_on": "2026-12-05"
+      }
+     },
+     {
+      "value": "Over $100,000",
+      "quote": {
+       "text": "Students compete for their share of a prize pool over $100,000 in cash prizes, as well as exclusive mentoring, software, and more.",
+       "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition",
+       "page_title": "Pitch Dingman Competition | Robert H. Smith School of Business",
+       "verified_on": "2026-12-05"
+      }
+     },
+     {
+      "value": "More than $150,000",
+      "quote": {
+       "text": "Pitch Dingman Competition is an annual business competition where University of Maryland students can compete for more than $150,000 in non-dilutive funding.",
+       "url": "https://innovate.umd.edu/students",
+       "page_title": "Students | University of Maryland Innovation Gateway",
+       "verified_on": "2026-12-05"
+      }
+     },
+     {
+      "value": "Over $170,000",
+      "quote": {
+       "text": "Ever growing, the Pitch Dingman Competition has more prizes available than ever before– a pool of over $170,000 in cash prizes, as well as AWS credits and more.",
+       "url": "https://innovate.umd.edu/resources/pitch-dingman",
+       "page_title": "Pitch Dingman Competition | University of Maryland Innovation Gateway",
+       "verified_on": "2026-12-05"
+      }
+     }
+    ]
+   },
+   "builder_xfoundry_safe_amount": {
+    "topic": "How large the xFoundry Xperience SAFE investment is",
+    "claims": [
+     {
+      "value": "Up to $2M, per the xFoundry Xperience page",
+      "quote": {
+       "text": "Up to $2M SAFE investment",
+       "url": "https://www.xfoundry.org/xperience",
+       "page_title": "Xperience | xFoundry",
+       "verified_on": "2026-12-05"
+      }
+     },
+     {
+      "value": "Up to $1M for Before You Share Xperience, per the xFoundry University of Maryland page",
+      "quote": {
+       "text": "Build a digital product that helps people recover the sources and missing context behind digital content. Teams of 3–6 students from 3+ disciplines compete for up to a $1M proposed SAFE investment from Xponential Venture Fund.",
+       "url": "https://www.xfoundry.org/partners/university-of-maryland",
+       "page_title": "University of Maryland | xFoundry",
+       "verified_on": "2026-12-05"
+      }
+     },
+     {
+      "value": "$250K for the 2025 School Safety Xperience winner, per the xFoundry Xperience page",
+      "quote": {
+       "text": "Prize $250K SAFE investment opportunity",
+       "url": "https://www.xfoundry.org/xperience",
+       "page_title": "Xperience | xFoundry",
+       "verified_on": "2026-12-05"
+      }
+     },
+     {
+      "value": "$250,000 won by the 2025 School Safety Xperience winner, per The Diamondback",
+      "quote": {
+       "text": "A team of 12 University of Maryland students won $250,000 Thursday after placing first in a competition to design artificial intelligence software that automatically reports school shootings to authorities.",
+       "url": "https://dbknews.com/2025/09/12/umd-defenx-school-shootings-ai-toold/",
+       "page_title": "UMD students awarded $250,000 for school shooting detection AI tool",
+       "verified_on": "2026-12-05"
+      }
+     }
+    ]
+   },
+   "college_aspire_spring_2027_deadline": {
+    "topic": "When ASPIRE Spring 2027 applications are due",
+    "claims": [
+     {
+      "value": "4:00 p.m. on February 10, 2027, per the page's submission card",
+      "quote": {
+       "text": "Deadline 4:00 p.m. February 10, 2027 (Spring 2027)",
+       "url": "https://aspire.umd.edu/",
+       "page_title": "ASPIRE Program",
+       "verified_on": "2026-12-05"
+      }
+     },
+     {
+      "value": "To be confirmed, per the same page's deadlines table",
+      "quote": {
+       "text": "Spring 2027 To be confirmed To be confirmed Last day of classes",
+       "url": "https://aspire.umd.edu/",
+       "page_title": "ASPIRE Program",
+       "verified_on": "2026-12-05"
+      }
+     }
+    ]
+   },
+   "sga_product_screenshots": {
+    "topic": "Whether SGA accepts screenshots as product documentation",
+    "claims": [
+     {
+      "value": "Uncropped screenshots are accepted",
+      "quote": {
+       "text": "For products: ○ Uncropped screenshot of email/webpage/document/invoice/quote/estimate authored by the product provider and ○ Direct URL to the product (when available)",
+       "url": "https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf",
+       "page_title": "Finance Manual Support Document",
+       "verified_on": "2026-12-05"
+      }
+     },
+     {
+      "value": "Screenshots are not accepted; save webpages as PDFs",
+      "quote": {
+       "text": "Screenshots are not accepted; webpages should be saved and submitted as PDFs.",
+       "url": "https://umdsgafinance.weebly.com/faqs.html",
+       "page_title": "FAQs - UNIVERSITY OF MARYLAND SGA COMMITTEE ON FINANCIAL AFFAIRS",
+       "verified_on": "2026-12-05"
+      }
+     }
+    ]
+   },
+   "sorc_winter_dates_year": {
+    "topic": "Which winter break the SORC end-of-semester dates are for",
+    "claims": [
+     {
+      "value": "Fall 2026, per the section heading",
+      "quote": {
+       "text": "Fall 2026 End-of-Semester Updates",
+       "url": "https://stamp.umd.edu/get_involved/student_org_resource_center_sorc/sorc_finance",
+       "page_title": "SORC Finance | Adele H. Stamp Student Union",
+       "verified_on": "2026-12-05"
+      }
+     },
+     {
+      "value": "Winter 2025 to 2026, per the closure dates",
+      "quote": {
+       "text": "December 24, 2025 through January 1, 2026 – The University is closed.",
+       "url": "https://stamp.umd.edu/get_involved/student_org_resource_center_sorc/sorc_finance",
+       "page_title": "SORC Finance | Adele H. Stamp Student Union",
+       "verified_on": "2026-12-05"
+      }
+     }
+    ]
+   },
+   "tsa_stipend_per_team_or_student": {
+    "topic": "Whether the Terp Startup Accelerator stipend of up to $5,000 goes to each venture team or to each student",
+    "claims": [
+     {
+      "value": "Each student venture team receives up to $5,000 (2023 cohort announcement)",
+      "quote": {
+       "text": "Each student venture team will also receive a stipend of up to $5,000 and a dedicated advisor to help them grow their businesses.",
+       "url": "https://www.rhsmith.umd.edu/news/dingman-center-announces-its-terp-startup-accelerator-2023-cohort",
+       "page_title": "The Dingman Center Announces Its Terp Startup Accelerator 2023 Cohort | Robert H. Smith School of Business",
+       "verified_on": "2026-12-05"
+      }
+     },
+     {
+      "value": "Worded as each student entrepreneur receiving up to $5,000 (current resources page)",
+      "quote": {
+       "text": "Currently enrolled and matriculating student entrepreneurs are eligible to participate in our Terp Startup Accelerator, where they receive a stipend of up to $5,000 to work on their business for eight weeks over the summer.",
+       "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+       "page_title": "Dingman-Lamone Center Resources & Giving | Robert H. Smith School of Business",
+       "verified_on": "2026-12-05"
+      }
+     }
+    ]
+   },
+   "tsa_eligibility_wording": {
+    "topic": "Who can join the Terp Startup Accelerator",
+    "claims": [
+     {
+      "value": "Currently enrolled and matriculating student entrepreneurs are eligible",
+      "quote": {
+       "text": "Currently enrolled and matriculating student entrepreneurs are eligible to participate in our Terp Startup Accelerator, where they receive a stipend of up to $5,000 to work on their business for eight weeks over the summer.",
+       "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+       "page_title": "Dingman-Lamone Center Resources & Giving | Robert H. Smith School of Business",
+       "verified_on": "2026-12-05"
+      }
+     },
+     {
+      "value": "Applicants who skipped Dingman's earlier programs must have done initial customer discovery",
+      "quote": {
+       "text": "Students who have not completed Dingman Jumpstart or New Venture Practicum may apply. These students must have conducted initial customer discovery.",
+       "url": "https://innovate.umd.edu/resources/terpstartupaccelerator",
+       "page_title": "Terp Startup Accelerator | University of Maryland Innovation Gateway",
+       "verified_on": "2026-12-05"
+      }
+     }
+    ]
+   }
+  },
+  "also_checked": {
+   "c1": [
+    {
+     "fund_name": "Pitch Dingman Competition",
+     "verdict": "unknown",
+     "label": "needs an answer",
+     "message": "Missing: Enrolled at UMD College Park."
+    },
+    {
+     "fund_name": "SGA student group funding",
+     "verdict": "unknown",
+     "label": "needs an answer",
+     "message": "Missing: bought, category, An SGA-recognized student group can file for you, needed_by, vendor_country."
+    }
+   ],
+   "c2": [
+    {
+     "fund_name": "Dingman E-Fund",
+     "verdict": "unknown",
+     "label": "no rule for this",
+     "message": "No encoded rule covers this cost yet."
+    },
+    {
+     "fund_name": "Pitch Dingman Competition",
+     "verdict": "unknown",
+     "label": "needs an answer",
+     "message": "Missing: Enrolled at UMD College Park."
+    }
+   ],
+   "c3": [
+    {
+     "fund_name": "Dingman E-Fund",
+     "verdict": "unknown",
+     "label": "no rule for this",
+     "message": "No encoded rule covers this cost yet."
+    },
+    {
+     "fund_name": "Pitch Dingman Competition",
+     "verdict": "unknown",
+     "label": "needs an answer",
+     "message": "Missing: Enrolled at UMD College Park."
+    }
+   ],
+   "c4": [
+    {
+     "fund_name": "Dingman E-Fund",
+     "verdict": "unknown",
+     "label": "needs an answer",
+     "message": "Missing: category."
+    },
+    {
+     "fund_name": "Pitch Dingman Competition",
+     "verdict": "unknown",
+     "label": "needs an answer",
+     "message": "Missing: Enrolled at UMD College Park."
+    }
+   ]
+  },
+  "proof": {
+   "rules": 19,
+   "rule_cases": 50,
+   "rule_cases_passing": 50,
+   "funds_encoded": 4,
+   "funds_listed": 40
+  }
+ }
+}
