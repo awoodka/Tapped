@@ -5,7 +5,7 @@ import type { CostLine } from "../schema/types.ts";
 import { plan } from "./engine/plan.ts";
 import type { Dataset, Judgment, Team } from "./engine/types.ts";
 import { draftOfficeQuestion } from "./tools/office.ts";
-import { askSources } from "./tools/sources.ts";
+import { fundIdEnum, lookupFunds, lookupOutputSchema } from "./tools/lookup.ts";
 import { lineText } from "./line-text.ts";
 import type { AlsoChecked, PathContent, Proof, WidgetMeta } from "./tool-types.ts";
 import { widgetHtml } from "./widget-html.ts";
@@ -190,24 +190,21 @@ export function createMcpServer(ctx: ServerContext): McpServer {
   );
 
   server.registerTool(
-    "ask_sources",
+    "lookup_funds",
     {
-      title: "Ask Tapped's sources",
+      title: "Look up funds",
       description:
-        "Use for any factual question about UMD, Maryland or federal funding for student builders. Answer only from the returned entries and show their quotes. If found is false, say this is not in Tapped's data and offer ask_office. Do not browse the web or use prior knowledge for these facts. Never use it to decide whether a cost is covered or to build a plan: for costs, call plan_funding.",
+        "Use this when the user describes a project idea and asks where to look for funding, asks any question about a UMD, Maryland or federal fund for student builders, or needs to contact a fund's office. Call it with no fund_ids to get the index of every fund, then call it again with the ids that fit to get their full records. Answer only from the returned records, quote them, and give each fact's verified date. If the records don't answer the question or two sources conflict, write a short email to the office listed in the record, quoting the sources, for the user to send. Do not use this to decide whether specific costs are covered; call plan_funding for that. Do not answer these questions from the web or from memory.",
       inputSchema: z.object({
-        question: z.string().min(2),
-        fund_id: z.string().optional().describe("Limit the search to one fund id."),
+        fund_ids: z.array(fundIdEnum(ds)).max(5).optional().describe("Fund ids from the index, at most 5. Leave out to get the index of every fund."),
       }),
+      outputSchema: lookupOutputSchema,
       annotations: readOnly,
     },
-    async ({ question, fund_id }) => {
-      const answer = askSources(ds, question, fund_id);
-      trace("ask_sources", `found ${answer.found}`);
-      const text = answer.found
-        ? answer.entries.map((e) => `${e.title}: ${e.text}${e.quotes[0] ? ` Quote: "${e.quotes[0].text}" (${e.quotes[0].url})` : ""}`).join("\n")
-        : "Not in Tapped's data. Offer to draft a question to the office with ask_office.";
-      return { content: [{ type: "text", text }], structuredContent: { ...answer } };
+    async ({ fund_ids }) => {
+      const { text, data } = lookupFunds(ds, fund_ids);
+      trace("lookup_funds", data.mode === "index" ? "index" : `${data.records.length} records`);
+      return { content: [{ type: "text", text }], structuredContent: { ...data } };
     },
   );
 
