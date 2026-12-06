@@ -1,166 +1,217 @@
-# npm test and npm run typecheck on commit b42ac45 (code unchanged by the evidence commit), 2026-12-05 21:33 EST
+# npm test and npm run typecheck on commit a092cff (code unchanged by the evidence commit), 2026-12-06 00:36 EST
 # $ npm test
 npm notice run test
 npm notice run node --test ../tests/*.test.ts
-✔ a covered cost goes green on the fund with the soonest deadline, quoting its rule (1.604333ms)
-✔ the soonest deadline wins over fund order (0.186667ms)
-✔ missing input is grey and names each missing fact by its label (0.25525ms)
-✔ needed_by is only required when the lead-time rule's amount gate applies (0.131042ms)
-✔ a conflicting rule turns its fund grey for every cost, but a failing rule still fails (0.173208ms)
-✔ moving as_of past a deadline reroutes a green line to the fund still open (0.180375ms)
-✔ moving as_of past a deadline turns a green line red when no other fund passes (0.13125ms)
-✔ a window that opens after the cost is needed is closed (0.121375ms)
-✔ a cutoff is not an application deadline and never closes a window (0.154709ms)
-✔ amount_max is one budget shared across costs, assigned by deadline with no partial coverage (0.307ms)
-✔ not_combined_with bans a second fund across the whole plan (0.145166ms)
-✔ not_combined_with applies in both directions (0.114583ms)
-✔ notes follow the funds the plan uses and never change a verdict (0.119917ms)
-✔ listed funds are counted but never judged (0.185292ms)
-✔ identical input and as_of give identical output (0.317791ms)
-✔ a quoted rule that rules out this cost outranks another fund's near miss (0.198167ms)
-✔ a fund whose sources conflict outranks another fund's near miss, so the line is grey (0.081167ms)
-✔ a quoted rule that rules out this cost still outranks a fund whose sources conflict (0.055458ms)
-✔ a fund that covers this kind of cost and needs one answer outranks a fund whose sources disagree (0.054ms)
-✔ a fund that needs an answer but doesn't cover this kind of cost ranks below another fund's near miss (0.058125ms)
-✔ a rule that already fails the cost wins over an input the builder hasn't given (0.03675ms)
-✔ lead time counts from the fund's next deadline, not from as_of (0.080083ms)
-✔ a fund from outside UMD is never judged: no verdict, total, first step, equity flag, note or judgment changes (0.421083ms)
-✔ an encoded fund from outside UMD does not use up a UMD fund's cap or trigger its not_combined ban (0.070459ms)
-✔ the fixtures load (8.748625ms)
-✔ a date that does not exist names the file and field (3.641041ms)
-✔ a rule for an unknown fund names the file and field (2.412916ms)
-✔ a shortened quote with an ellipsis is rejected (8.402667ms)
-✔ the real data dir loads when all seven files are present (6.235791ms)
-﹣ rule case global_nra_prize_intl (1.362958ms) # global notes rule: no fund judges it, so there is no per-fund verdict
-﹣ rule case global_nra_prize_not_intl (0.078167ms) # global notes rule: no fund judges it, so there is no per-fund verdict
-﹣ rule case global_f1_startup_f1 (0.044208ms) # global notes rule: no fund judges it, so there is no per-fund verdict
-﹣ rule case global_f1_startup_j1 (0.042084ms) # global notes rule: no fund judges it, so there is no per-fund verdict
-﹣ rule case global_f1_startup_none (0.050834ms) # global notes rule: no fund judges it, so there is no per-fund verdict
-﹣ rule case global_1099_us_team (0.03875ms) # global notes rule: no fund judges it, so there is no per-fund verdict
-﹣ rule case global_1099_intl_team (0.041959ms) # global notes rule: no fund judges it, so there is no per-fund verdict
-﹣ rule case global_backup_us_team (0.029417ms) # global notes rule: no fund judges it, so there is no per-fund verdict
-﹣ rule case global_backup_intl_team (0.045875ms) # global notes rule: no fund judges it, so there is no per-fund verdict
-✔ rule case efund_hosting (0.359125ms)
-✔ rule case efund_equipment (0.060084ms)
-✔ rule case efund_incorporation (0.041875ms)
-✔ rule case efund_parts_not_named (0.04ms)
-✔ rule case efund_travel_not_named (0.031625ms)
-✔ rule case efund_no_category (0.035292ms)
-✔ rule case pitch_sf_travel (0.082916ms)
-✔ rule case pitch_sf_stipend (0.037ms)
-✔ rule case pitch_pool_already_bought (0.037584ms)
-✔ rule case pitch_pool_not_enrolled (0.037875ms)
-✔ rule case pitch_student_not_enrolled (0.032208ms)
-✔ rule case pitch_student_enrolled (0.031084ms)
-✔ rule case pitch_student_unknown (0.032084ms)
-✔ rule case sga_reimb_bought (0.051458ms)
-✔ rule case sga_reimb_not_bought (0.110084ms)
-✔ rule case sga_reimb_bought_no_date (0.030542ms)
-✔ rule case sga_reimb_unknown_bought (0.038709ms)
-✔ rule case sga_vendor_non_us (0.02825ms)
-✔ rule case sga_vendor_us (0.042583ms)
-✔ rule case sga_vendor_unknown (0.0355ms)
-✔ rule case sga_group_none (0.028542ms)
-✔ rule case sga_group_yes (0.041583ms)
-✔ rule case sga_group_unknown (0.03925ms)
-✔ rule case sga_lead30_too_soon (0.030958ms)
-✔ rule case sga_lead30_enough (0.033541ms)
-✔ rule case sga_lead30_before_deadline_plus_30 (0.035ms)
-✔ rule case sga_lead30_no_date (0.031667ms)
-✔ rule case sga_lead60_big_too_soon (0.033541ms)
-✔ rule case sga_lead60_big_enough (0.049042ms)
-✔ rule case sga_lead60_small_skips (0.032959ms)
-✔ rule case sga_software_excluded (0.029459ms)
-✔ rule case sga_software_not_software (0.043042ms)
-✔ rule case sga_covers_electronics (0.033334ms)
-✔ rule case sga_covers_tools (0.04125ms)
-✔ rule case sga_covers_not_hosting (0.037375ms)
-✔ rule case sga_covers_no_category (0.030708ms)
-✔ rule case sga_cap_note_hardware (0.037916ms)
-✔ rule case sga_cap_note_marketing (0.033375ms)
-✔ rule case sga_benefit_note_pass (0.0315ms)
-✔ rule case sga_benefit_note_fail (0.031916ms)
-✔ rule case sga_food_note_food (0.061125ms)
-✔ rule case sga_food_note_not_food (0.03325ms)
-✔ rule case solo_parts (0.023417ms)
-✔ rule case solo_pcb_run (0.021208ms)
-✔ rule case solo_hosting_not_named (0.023042ms)
-✔ rule case solo_laptop_not_named (0.02125ms)
-✔ rule case solo_travel_not_named (0.024ms)
-✔ rule case solo_no_category (0.019917ms)
-✔ rule case solo_stipend (0.01925ms)
-✔ rule case solo_subscription_not_named (0.026417ms)
-2026-12-06T02:33:36.625Z plan_funding 4 costs
-2026-12-06T02:33:36.641Z plan_funding 4 costs
-2026-12-06T02:33:36.650Z lookup_funds index
-2026-12-06T02:33:36.652Z lookup_funds index
-2026-12-06T02:33:36.655Z lookup_funds index
-2026-12-06T02:33:36.657Z lookup_funds 1 records
-2026-12-06T02:33:36.658Z lookup_funds 1 records
-2026-12-06T02:33:36.659Z lookup_funds 1 records
-2026-12-06T02:33:36.661Z lookup_funds 1 records
-2026-12-06T02:33:36.663Z lookup_funds index
-2026-12-06T02:33:36.667Z lookup_funds 5 records
-2026-12-06T02:33:36.668Z lookup_funds 5 records
-2026-12-06T02:33:36.668Z lookup_funds 5 records
-2026-12-06T02:33:36.669Z lookup_funds 5 records
-2026-12-06T02:33:36.669Z lookup_funds 5 records
-2026-12-06T02:33:36.670Z lookup_funds 5 records
-2026-12-06T02:33:36.670Z lookup_funds 5 records
-2026-12-06T02:33:36.671Z lookup_funds 5 records
-2026-12-06T02:33:36.671Z lookup_funds 4 records
-2026-12-06T02:33:36.674Z plan_funding 4 costs
-2026-12-06T02:33:36.675Z plan_funding 4 costs
-2026-12-06T02:33:36.676Z plan_funding 1 costs
-2026-12-06T02:33:36.677Z plan_funding 4 costs
-2026-12-06T02:33:36.678Z plan_funding 4 costs
-2026-12-06T02:33:36.679Z plan_funding 1 costs
-2026-12-06T02:33:36.680Z plan_funding 1 costs
-2026-12-06T02:33:36.681Z plan_funding 20 costs
-2026-12-06T02:33:36.685Z plan_funding 1 costs
-2026-12-06T02:33:36.686Z plan_funding 1 costs
-2026-12-06T02:33:36.687Z plan_funding 1 costs
-2026-12-06T02:33:36.687Z plan_funding 1 costs
-2026-12-06T02:33:36.689Z plan_funding 1 costs
-2026-12-06T02:33:36.691Z plan_funding 1 costs
-2026-12-06T02:33:36.691Z plan_funding 4 costs
-✔ plan_funding shows the path on the first call, with no confirm step and no token (30.3835ms)
-✔ the text for the model gives each line's cost id, verdict, rule and verified date (2.099ms)
-✔ ask_office is for the widget only: app visibility, and the widget may call it (3.675083ms)
-✔ plan_funding stays visible to the model and the widget (1.760084ms)
-✔ lookup_funds with no ids returns one line per fund, under 8 KB, sorted by level then id (3.242ms)
-✔ the index marks which funds Tapped judges and which are listed only (2.1665ms)
-✔ the index still fits the limit when twenty more funds are added (2.936334ms)
-✔ lookup_funds with an id gives the full record: rules with quotes, calendar, office and every quote (1.686792ms)
-✔ a listed fund's record says it has no rules and keeps its quoted equity answer (0.89775ms)
-✔ a fund with disagreeing sources returns the discrepancy with every claim and its quote (0.967042ms)
-✔ lookup_funds rejects an unknown id and more than five ids, and returns each record once (3.598167ms)
-✔ the model sees plan_funding and lookup_funds, and ask_sources and check_line are gone (2.92575ms)
-✔ lookup_funds returns every fund's record without an error, and declares its output schema (6.960125ms)
-✔ plan_funding comes back with no error for the demo cart, and its structuredContent passes the output schema (1.2335ms)
-✔ plan_funding comes back with no error for the Sprout cart, and its structuredContent passes the output schema (1.116958ms)
-✔ plan_funding comes back with no error for one item, and its structuredContent passes the output schema (0.818542ms)
-✔ plan_funding comes back with no error for an empty team, and its structuredContent passes the output schema (1.0025ms)
-✔ plan_funding comes back with no error for no team at all, and its structuredContent passes the output schema (0.912959ms)
-✔ plan_funding comes back with no error for an unknown team key, and its structuredContent passes the output schema (0.808292ms)
-✔ plan_funding comes back with no error for null for an unknown fact, vendor and date, and its structuredContent passes the output schema (0.766708ms)
-✔ plan_funding comes back with no error for twenty costs, and its structuredContent passes the output schema (1.577125ms)
-✔ the team schema holds exactly the facts some rule reads, computed from the rules (3.023875ms)
-✔ an unknown team key is dropped, named in ignored and in the text, and changes no verdict (1.756875ms)
-✔ a vendor country that is not two letters is dropped and named, so the line asks the builder (1.316458ms)
-✔ plan_funding refuses a category that is not in the list, a malformed date and more than 20 costs (2.528792ms)
-✔ the widget gets only the team facts some rule reads (0.678417ms)
-✔ the Sprout cart's PCB line from a Chinese vendor fails SGA's U.S.-vendor rule, and the cart gives it no way around (0.91675ms)
-✔ the server tells the model what Tapped is for and which tool does what (0.312291ms)
-✔ the widget address changes whenever the widget source changes (1.063583ms)
-ℹ tests 117
+✔ a covered cost goes green on the fund with the soonest deadline, quoting its rule (1.718958ms)
+✔ the soonest deadline wins over fund order (0.173916ms)
+✔ missing input is grey and names each missing fact by its label (0.266708ms)
+✔ needed_by is only required when the lead-time rule's amount gate applies (0.132291ms)
+✔ a conflicting rule turns its fund grey for every cost, but a failing rule still fails (0.181583ms)
+✔ moving as_of past a deadline reroutes a green line to the fund still open (0.192333ms)
+✔ moving as_of past a deadline turns a green line red when no other fund passes (0.130166ms)
+✔ a window that opens after the cost is needed is closed (0.078208ms)
+✔ a cutoff is not an application deadline and never closes a window (0.150125ms)
+✔ amount_max is one budget shared across costs, assigned by deadline with no partial coverage (0.310625ms)
+✔ not_combined_with bans a second fund across the whole plan (0.137125ms)
+✔ not_combined_with applies in both directions (0.111458ms)
+✔ notes follow the funds the plan uses and never change a verdict (0.118416ms)
+✔ listed funds are counted but never judged (0.187791ms)
+✔ identical input and as_of give identical output (0.32075ms)
+✔ a quoted rule that rules out this cost outranks another fund's near miss (0.12975ms)
+✔ a fund whose sources conflict outranks another fund's near miss, so the line is grey (0.0875ms)
+✔ a quoted rule that rules out this cost still outranks a fund whose sources conflict (0.077959ms)
+✔ a fund that covers this kind of cost and needs one answer outranks a fund whose sources disagree (0.071375ms)
+✔ a fund that needs an answer but doesn't cover this kind of cost ranks below another fund's near miss (0.134083ms)
+✔ a rule that already fails the cost wins over an input the builder hasn't given (0.0655ms)
+✔ lead time counts from the fund's next deadline, not from as_of (0.10075ms)
+✔ a fund from outside UMD is never judged: no verdict, total, first step, equity flag, note or judgment changes (0.48575ms)
+✔ an encoded fund from outside UMD does not use up a UMD fund's cap or trigger its not_combined ban (0.073708ms)
+✔ the fixtures load (7.489875ms)
+✔ a date that does not exist names the file and field (4.828708ms)
+✔ a rule for an unknown fund names the file and field (5.857167ms)
+✔ a shortened quote with an ellipsis is rejected (6.89925ms)
+✔ the real data dir loads when all seven files are present (11.434792ms)
+﹣ rule case global_nra_prize_intl (1.537083ms) # global notes rule: no fund judges it, so there is no per-fund verdict
+﹣ rule case global_nra_prize_not_intl (0.153167ms) # global notes rule: no fund judges it, so there is no per-fund verdict
+﹣ rule case global_f1_startup_f1 (0.063292ms) # global notes rule: no fund judges it, so there is no per-fund verdict
+﹣ rule case global_f1_startup_j1 (0.049042ms) # global notes rule: no fund judges it, so there is no per-fund verdict
+﹣ rule case global_f1_startup_none (0.043792ms) # global notes rule: no fund judges it, so there is no per-fund verdict
+﹣ rule case global_1099_us_team (0.03425ms) # global notes rule: no fund judges it, so there is no per-fund verdict
+﹣ rule case global_1099_intl_team (0.031959ms) # global notes rule: no fund judges it, so there is no per-fund verdict
+﹣ rule case global_backup_us_team (0.028792ms) # global notes rule: no fund judges it, so there is no per-fund verdict
+﹣ rule case global_backup_intl_team (0.053ms) # global notes rule: no fund judges it, so there is no per-fund verdict
+✔ rule case efund_hosting (0.375958ms)
+✔ rule case efund_equipment (0.0655ms)
+✔ rule case efund_incorporation (0.046667ms)
+✔ rule case efund_parts_not_named (0.037667ms)
+✔ rule case efund_travel_not_named (0.036292ms)
+✔ rule case efund_no_category (0.035125ms)
+✔ rule case efund_laptop (0.034042ms)
+✔ rule case efund_startup_yes (0.02875ms)
+✔ rule case efund_startup_club (0.031417ms)
+✔ rule case efund_startup_unanswered (0.045167ms)
+✔ rule case pitch_sf_travel (0.0665ms)
+✔ rule case pitch_sf_stipend (0.032291ms)
+✔ rule case pitch_pool_already_bought (0.028167ms)
+✔ rule case pitch_pool_not_enrolled (0.025792ms)
+✔ rule case pitch_student_not_enrolled (0.028708ms)
+✔ rule case pitch_student_enrolled (0.034209ms)
+✔ rule case pitch_student_unknown (0.029708ms)
+✔ rule case sga_reimb_bought (0.048958ms)
+✔ rule case sga_reimb_not_bought (0.133458ms)
+✔ rule case sga_reimb_bought_no_date (0.0485ms)
+✔ rule case sga_reimb_unknown_bought (0.047625ms)
+✔ rule case sga_vendor_non_us (0.032083ms)
+✔ rule case sga_vendor_us (0.0355ms)
+✔ rule case sga_vendor_unknown (0.030167ms)
+✔ rule case sga_group_none (0.02375ms)
+✔ rule case sga_group_yes (0.043208ms)
+✔ rule case sga_group_unknown (0.031458ms)
+✔ rule case sga_lead30_too_soon (0.031958ms)
+✔ rule case sga_lead30_enough (0.038208ms)
+✔ rule case sga_lead30_before_deadline_plus_30 (0.028ms)
+✔ rule case sga_lead30_no_date (0.036916ms)
+✔ rule case sga_lead60_big_too_soon (0.023792ms)
+✔ rule case sga_lead60_big_enough (0.0355ms)
+✔ rule case sga_lead60_small_skips (0.029375ms)
+✔ rule case sga_software_excluded (0.033375ms)
+✔ rule case sga_software_not_software (0.025583ms)
+✔ rule case sga_covers_electronics (0.024542ms)
+✔ rule case sga_covers_tools (0.026542ms)
+✔ rule case sga_covers_not_hosting (0.032ms)
+✔ rule case sga_covers_no_category (0.023708ms)
+✔ rule case sga_cap_note_hardware (0.025208ms)
+✔ rule case sga_cap_note_marketing (0.026792ms)
+✔ rule case sga_hazard_lipo (0.027166ms)
+✔ rule case sga_hazard_not_hazard (0.025334ms)
+✔ rule case sga_perishable_milk (0.020375ms)
+✔ rule case sga_perishable_not_perishable (0.031959ms)
+✔ rule case sga_computer_note_headset (0.025334ms)
+✔ rule case sga_computer_note_tools (0.024375ms)
+✔ rule case sga_purchase_note_parts (0.030917ms)
+✔ rule case sga_purchase_note_food (0.02725ms)
+✔ rule case sga_benefit_note_pass (0.027792ms)
+✔ rule case sga_benefit_note_fail (0.031625ms)
+✔ rule case sga_food_note_food (0.022125ms)
+✔ rule case sga_food_note_not_food (0.021334ms)
+✔ rule case solo_parts (0.023209ms)
+✔ rule case solo_lipo_battery (0.019042ms)
+✔ rule case solo_pcb_run (0.019667ms)
+✔ rule case solo_hosting_not_named (0.02175ms)
+✔ rule case solo_laptop_not_named (0.521834ms)
+✔ rule case solo_travel_not_named (8.82975ms)
+✔ rule case solo_no_category (0.056583ms)
+✔ rule case solo_stipend (0.029292ms)
+✔ rule case solo_subscription_not_named (0.023542ms)
+2026-12-06T05:36:05.166Z plan_funding 4 costs
+2026-12-06T05:36:05.181Z plan_funding 4 costs
+2026-12-06T05:36:05.189Z lookup_funds index
+2026-12-06T05:36:05.192Z lookup_funds index
+2026-12-06T05:36:05.194Z lookup_funds index
+2026-12-06T05:36:05.196Z lookup_funds index
+2026-12-06T05:36:05.199Z lookup_funds index
+2026-12-06T05:36:05.200Z lookup_funds 1 records
+2026-12-06T05:36:05.201Z lookup_funds 1 records
+2026-12-06T05:36:05.202Z lookup_funds 1 records
+2026-12-06T05:36:05.204Z lookup_funds 1 records
+2026-12-06T05:36:05.206Z lookup_funds index
+2026-12-06T05:36:05.208Z lookup_funds 5 records
+2026-12-06T05:36:05.209Z lookup_funds 5 records
+2026-12-06T05:36:05.209Z lookup_funds 5 records
+2026-12-06T05:36:05.210Z lookup_funds 5 records
+2026-12-06T05:36:05.211Z lookup_funds 5 records
+2026-12-06T05:36:05.211Z lookup_funds 5 records
+2026-12-06T05:36:05.212Z lookup_funds 5 records
+2026-12-06T05:36:05.213Z lookup_funds 5 records
+2026-12-06T05:36:05.213Z lookup_funds 5 records
+2026-12-06T05:36:05.214Z lookup_funds 4 records
+2026-12-06T05:36:05.216Z plan_funding 4 costs
+2026-12-06T05:36:05.217Z plan_funding 4 costs
+2026-12-06T05:36:05.218Z plan_funding 1 costs
+2026-12-06T05:36:05.220Z plan_funding 4 costs
+2026-12-06T05:36:05.221Z plan_funding 4 costs
+2026-12-06T05:36:05.222Z plan_funding 1 costs
+2026-12-06T05:36:05.223Z plan_funding 1 costs
+2026-12-06T05:36:05.224Z plan_funding 20 costs
+2026-12-06T05:36:05.226Z plan_funding 1 costs
+2026-12-06T05:36:05.227Z plan_funding 1 costs
+2026-12-06T05:36:05.228Z plan_funding 1 costs
+2026-12-06T05:36:05.228Z plan_funding 1 costs
+2026-12-06T05:36:05.230Z plan_funding 1 costs
+2026-12-06T05:36:05.231Z plan_funding 1 costs
+2026-12-06T05:36:05.232Z plan_funding 4 costs
+2026-12-06T05:36:05.233Z ask_office drafted
+2026-12-06T05:36:05.235Z ask_office drafted
+2026-12-06T05:36:05.235Z ask_office drafted
+2026-12-06T05:36:05.236Z ask_office drafted
+2026-12-06T05:36:05.236Z ask_office drafted
+2026-12-06T05:36:05.237Z ask_office drafted
+2026-12-06T05:36:05.237Z ask_office drafted
+2026-12-06T05:36:05.237Z ask_office drafted
+2026-12-06T05:36:05.238Z ask_office drafted
+2026-12-06T05:36:05.238Z ask_office drafted
+2026-12-06T05:36:05.238Z ask_office drafted
+2026-12-06T05:36:05.239Z ask_office drafted
+2026-12-06T05:36:05.239Z ask_office drafted
+2026-12-06T05:36:05.239Z ask_office drafted
+2026-12-06T05:36:05.240Z ask_office drafted
+2026-12-06T05:36:05.240Z ask_office drafted
+2026-12-06T05:36:05.241Z ask_office drafted
+2026-12-06T05:36:05.241Z ask_office drafted
+2026-12-06T05:36:05.241Z ask_office drafted
+2026-12-06T05:36:05.242Z lookup_funds 5 records
+2026-12-06T05:36:05.243Z lookup_funds 5 records
+2026-12-06T05:36:05.243Z lookup_funds 5 records
+2026-12-06T05:36:05.244Z lookup_funds 5 records
+2026-12-06T05:36:05.244Z lookup_funds 5 records
+2026-12-06T05:36:05.245Z lookup_funds 5 records
+2026-12-06T05:36:05.245Z lookup_funds 5 records
+2026-12-06T05:36:05.246Z lookup_funds 2 records
+2026-12-06T05:36:05.246Z lookup_funds 1 records
+2026-12-06T05:36:05.246Z lookup_funds 1 records
+2026-12-06T05:36:05.247Z plan_funding 4 costs
+✔ plan_funding shows the path on the first call, with no confirm step and no token (28.5985ms)
+✔ the text for the model gives each line's cost id, verdict, rule and verified date (1.819333ms)
+✔ ask_office is for the widget only: app visibility, and the widget may call it (3.461584ms)
+✔ plan_funding stays visible to the model and the widget (1.568958ms)
+✔ lookup_funds with no ids returns one line per fund, under 8 KB, sorted by level then id (3.2885ms)
+✔ the index marks which funds Tapped judges and which are listed only (2.173375ms)
+✔ each index line names the fund's kind after its level, in words (2.215167ms)
+✔ the index preamble explains every status its lines use (1.919959ms)
+✔ the index still fits the limit when twenty more funds are added (2.661666ms)
+✔ lookup_funds with an id gives the full record: rules with quotes, calendar, office and every quote (1.576042ms)
+✔ a listed fund's record says it has no rules and keeps its quoted equity answer (0.801167ms)
+✔ a fund with disagreeing sources returns the discrepancy with every claim and its quote (0.753667ms)
+✔ lookup_funds rejects an unknown id and more than five ids, and returns each record once (4.176958ms)
+✔ the model sees plan_funding and lookup_funds, and ask_sources and check_line are gone (1.186333ms)
+✔ lookup_funds returns every fund's record without an error, and declares its output schema (7.447542ms)
+✔ plan_funding comes back with no error for the demo cart, and its structuredContent passes the output schema (1.247ms)
+✔ plan_funding comes back with no error for the Sprout cart, and its structuredContent passes the output schema (1.031167ms)
+✔ plan_funding comes back with no error for one item, and its structuredContent passes the output schema (0.898833ms)
+✔ plan_funding comes back with no error for an empty team, and its structuredContent passes the output schema (2.41425ms)
+✔ plan_funding comes back with no error for no team at all, and its structuredContent passes the output schema (0.875042ms)
+✔ plan_funding comes back with no error for an unknown team key, and its structuredContent passes the output schema (0.709209ms)
+✔ plan_funding comes back with no error for null for an unknown fact, vendor and date, and its structuredContent passes the output schema (0.722208ms)
+✔ plan_funding comes back with no error for twenty costs, and its structuredContent passes the output schema (1.449792ms)
+✔ the team schema holds exactly the facts some rule reads, computed from the rules (1.050125ms)
+✔ an unknown team key is dropped, named in ignored and in the text, and changes no verdict (1.578083ms)
+✔ a vendor country that is not two letters is dropped and named, so the line asks the builder (1.2205ms)
+✔ plan_funding refuses a category that is not in the list, a malformed date and more than 20 costs (2.470292ms)
+✔ the widget gets only the team facts some rule reads (0.601334ms)
+✔ the Sprout cart's PCB line from a Chinese vendor fails SGA's U.S.-vendor rule, and the cart gives it no way around (0.857959ms)
+✔ the server tells the model what Tapped is for and which tool does what (0.289583ms)
+✔ an office email keeps every disagreement's topic exactly as written, names and acronyms included (8.693416ms)
+✔ a full record gives the quote behind every amount, and an amount Tapped doesn't state gets none (5.263334ms)
+✔ a grey line never asks a question whose answer couldn't let its fund pay for that cost (2.315958ms)
+✔ the widget address changes whenever the widget source changes (1.627958ms)
+ℹ tests 135
 ℹ suites 0
-ℹ pass 108
+ℹ pass 126
 ℹ fail 0
 ℹ cancelled 0
 ℹ skipped 9
 ℹ todo 0
-ℹ duration_ms 330.8855
+ℹ duration_ms 307.25775
 
 # $ npm run typecheck
 npm notice run typecheck
