@@ -142,3 +142,14 @@ Outside options show only passes, so `solo_excludes_pay` surfaces only through `
 With prizes out of verdicts, "Summer in SF" changes from Pitch Dingman's "UMD pages disagree on Pitch Dingman's total prize pool" to "No encoded rule covers this cost yet". That is why item 2 keeps Pitch Dingman visible.
 
 **Data agent's part.** Check `kind` and `takes_equity` on all 44 funds against their pages before this ships, since they will decide what counts. A desk check of every summary on 2026-12-05 found no wrong kind. The 6 funds that take equity are exactly the 6 of kind `investment`.
+
+## 8. Show the quote behind each amount in a fund's full record
+
+- **From:** data agent, 2026-12-05
+- **Status:** proposed. Not needed for the video.
+
+**What happened.** In the Tapped-versus-web comparison (`docs/evidence/tapped-vs-web-2026-12-05/`), three stand-in runs answered student questions from `lookup_funds` full records. Asked whether SGA caps a group's yearly funding, all three saw `Amount: up to $60,000` and declined to call it a cap, because nothing in the record said what the number was. One wrote "that figure has no quoted source". The quote existed in `data/evidence.json`: "Groups are Capped at receiving $60,000 per academic year." A model given every other fact with its quote treats the one unquoted number as untrusted.
+
+**Proposed change.** In the full record from `lookup_funds`, print each amount's evidence quote under the `Amount:` line in the same `Source: "…" (title, url, verified date)` form the record already uses for payout and strings attached. `data/evidence.json` holds one entry per fund with `fund_id`, `fields` (`amount_min`, `amount_max` or both) and `quote`. Every fund with an amount has one, and `pipeline/validate` fails any amount without one. The index stays as it is.
+
+**What it does not change.** Verdicts, totals, the widget and the index. No file under `data/` or `schema/` changes. SGA's cap itself is now blank with a three-claim discrepancy (drop 11), so this request is about every other amount.
