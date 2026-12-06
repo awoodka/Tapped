@@ -110,7 +110,7 @@ function recordText({ fund: f, rules, calendar, office, discrepancies }: FundRec
   }
   lines.push(office ? `Office: ${office.name}. Email: ${office.email ?? "none on file"}. ${office.url}` : "Office: none on file.");
   for (const d of discrepancies) {
-    lines.push(`Sources disagree on ${d.topic}:`, ...d.claims.map((c) => `- ${c.value}\n  Source: ${source(c.quote)}`));
+    lines.push(`Sources disagree: ${d.topic}`, ...d.claims.map((c) => `- ${c.value}\n  Source: ${source(c.quote)}`));
   }
   return lines.join("\n");
 }

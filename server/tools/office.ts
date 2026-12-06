@@ -31,7 +31,7 @@ export function draftOfficeQuestion(ds: Dataset, input: AskOfficeInput): OfficeD
       quotes.push({ text: c.quote.text, url: c.quote.url, verified_on: c.quote.verified_on });
       return `- "${c.quote.text}" (${c.quote.page_title}, ${c.quote.url})`;
     });
-    paragraphs.push(`I found pages that seem to disagree about ${discrepancy.topic.toLowerCase()}:\n${lines.join("\n")}`);
+    paragraphs.push(`I found pages that seem to disagree about this:\n${discrepancy.topic}\n${lines.join("\n")}`);
     paragraphs.push("Which one is current, and does it apply to a cost like mine?");
   } else {
     paragraphs.push(fund ? `Could ${fund.name} pay for this, and if so, what do I need to do before buying it?` : "Is there a fund that could pay for this, and what should I do before buying it?");
