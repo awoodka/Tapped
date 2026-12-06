@@ -23,8 +23,7 @@
     },
     "missing": [],
     "office_id": "sga_cofa",
-    "discrepancy_ids": [],
-    "outside": []
+    "discrepancy_ids": []
    },
    {
     "cost_id": "c2",
@@ -43,26 +42,7 @@
      "needed_by"
     ],
     "office_id": "sga_cofa",
-    "discrepancy_ids": [],
-    "outside": [
-     {
-      "fund_id": "solo_grants",
-      "fund_name": "Solo Grant",
-      "rule_ids": [
-       "solo_covers_build_costs"
-      ],
-      "message": "Solo Grant names this use: parts, PCBs and materials for a build.",
-      "quote": {
-       "text": "Whatever moves the build forward. Parts, compute, PCBs, materials, reagents, or the one tool that finally finishes the prototype.",
-       "url": "https://sologrants.com/",
-       "verified_on": "2026-12-05"
-      },
-      "amount_min": 100,
-      "amount_max": 1000,
-      "deadline": null,
-      "office_id": "solo_founders"
-     }
-    ]
+    "discrepancy_ids": []
    },
    {
     "cost_id": "c3",
@@ -81,26 +61,7 @@
      "needed_by"
     ],
     "office_id": "sga_cofa",
-    "discrepancy_ids": [],
-    "outside": [
-     {
-      "fund_id": "solo_grants",
-      "fund_name": "Solo Grant",
-      "rule_ids": [
-       "solo_covers_build_costs"
-      ],
-      "message": "Solo Grant names this use: parts, PCBs and materials for a build.",
-      "quote": {
-       "text": "Whatever moves the build forward. Parts, compute, PCBs, materials, reagents, or the one tool that finally finishes the prototype.",
-       "url": "https://sologrants.com/",
-       "verified_on": "2026-12-05"
-      },
-      "amount_min": 100,
-      "amount_max": 1000,
-      "deadline": null,
-      "office_id": "solo_founders"
-     }
-    ]
+    "discrepancy_ids": []
    },
    {
     "cost_id": "c4",
@@ -123,8 +84,7 @@
     },
     "missing": [],
     "office_id": "dingman",
-    "discrepancy_ids": [],
-    "outside": []
+    "discrepancy_ids": []
    }
   ],
   "do_this_first": {

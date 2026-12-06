@@ -50,18 +50,6 @@ export interface QuoteRef {
   verified_on: string;
 }
 
-export interface OutsideOption {
-  fund_id: string;
-  fund_name: string;
-  rule_ids: string[];
-  message: string;
-  quote: QuoteRef | null;
-  amount_min: number | null;
-  amount_max: number | null;
-  deadline: { date: string; label: string } | null;
-  office_id: string | null;
-}
-
 export interface PlanLine {
   cost_id: string;
   item: string;
@@ -78,7 +66,6 @@ export interface PlanLine {
   missing: string[];
   office_id: string | null;
   discrepancy_ids: string[];
-  outside: OutsideOption[];
 }
 
 export interface PlanNote {
@@ -96,12 +83,6 @@ export interface PlanResult {
   takes_equity: boolean;
   not_encoded_count: number;
   notes: PlanNote[];
-}
-
-export interface CheckLineResult {
-  line: PlanLine;
-  judgments: Judgment[];
-  outside_umd: boolean;
 }
 
 export interface PlanOutput {

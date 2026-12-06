@@ -2,7 +2,7 @@ import type { CostLine, Fund, Quote, Rule } from "../../schema/types.ts";
 import { holds, missingInputs, specOf, type CostInput } from "./conditions.ts";
 import { assertIsoDate } from "./dates.ts";
 import { conditionContext, judge } from "./judge.ts";
-import type { CheckLineResult, Dataset, Judgment, OutsideOption, PlanInput, PlanLine, PlanNote, PlanOutput, QuoteRef, Team, Window } from "./types.ts";
+import type { Dataset, Judgment, PlanInput, PlanLine, PlanNote, PlanOutput, QuoteRef, Team, Window } from "./types.ts";
 import { nextWindow } from "./windows.ts";
 
 export const NO_WINDOW_MESSAGE = "No open window before you need it.";
@@ -44,26 +44,8 @@ function compareDeadlines(a: Deadline, b: Deadline): number {
   return a.date < b.date ? -1 : a.date > b.date ? 1 : 0;
 }
 
+// Only UMD funds that are encoded decide a verdict or a total. Every other fund is listed or looked up, never judged.
 const isUmd = (f: Fund) => f.status === "encoded" && f.level === "umd";
-const isOutside = (f: Fund) => f.status === "encoded" && f.level !== "umd";
-
-// UMD funds decide every verdict and total. Encoded funds from anywhere else are only ever offered beside a line.
-interface FundScope {
-  umd: Fund[];
-  outside: Fund[];
-}
-
-const splitFunds = (ds: Dataset): FundScope => ({ umd: ds.funds.filter(isUmd), outside: ds.funds.filter(isOutside) });
-
-// The gates an outside fund must pass before its rules are read. A missing answer blocks, like a no.
-function outsideGate(cost: CostLine, fund: Fund): string | null {
-  if (cost.bought === true) return "This item is already bought. Tapped offers funds from outside UMD only for items not yet bought.";
-  if (cost.bought == null) return "Tapped can't tell whether this item is already bought. It offers funds from outside UMD only for items not yet bought.";
-  if (fund.amount_max != null && cost.amount > fund.amount_max) {
-    return `This item costs ${usd(cost.amount)}, over ${fund.name}'s ${usd(fund.amount_max)} maximum per application.`;
-  }
-  return null;
-}
 
 // A pass with no open window is a fail. The deadline comes back only with a pass.
 function judgeInWindow(ds: Dataset, cost: CostLine, fund: Fund, team: Team, as_of: string): { j: Judgment; deadline: Deadline } {
@@ -72,27 +54,6 @@ function judgeInWindow(ds: Dataset, cost: CostLine, fund: Fund, team: Team, as_o
   const w = nextWindow(ds, fund, as_of, cost.needed_by ?? null);
   if (!w.open) return { j: { verdict: "fail", fund_id: fund.id, reason: "no_window", entry: w.closed_by }, deadline: null };
   return { j, deadline: w.deadline };
-}
-
-function outsideOptionsFor(ds: Dataset, funds: Fund[], cost: CostLine, team: Team, as_of: string): OutsideOption[] {
-  return funds.flatMap((fund): OutsideOption[] => {
-    if (outsideGate(cost, fund)) return [];
-    const { j, deadline } = judgeInWindow(ds, cost, fund, team, as_of);
-    if (j.verdict !== "pass") return [];
-    return [
-      {
-        fund_id: fund.id,
-        fund_name: fund.name,
-        rule_ids: [j.rule.id],
-        message: j.rule.message,
-        quote: quoteRef(j.rule.quote),
-        amount_min: fund.amount_min ?? null,
-        amount_max: fund.amount_max ?? null,
-        deadline: deadline && { date: deadline.date, label: deadline.label },
-        office_id: fund.office_id,
-      },
-    ];
-  });
 }
 
 function banningRule(ds: Dataset, fund_id: string, used: ReadonlySet<string>): Rule | null {
@@ -153,7 +114,7 @@ function missingLabel(ds: Dataset, name: string): string {
   return ds.team_facts.find((f) => f.id === name)?.label ?? name;
 }
 
-function lineFor(ds: Dataset, cost: CostLine, j: Judgment, deadline: Deadline, outside: OutsideOption[]): PlanLine {
+function lineFor(ds: Dataset, cost: CostLine, j: Judgment, deadline: Deadline): PlanLine {
   const fund = byId(ds.funds, j.fund_id, "fund");
   const base: PlanLine = {
     cost_id: cost.id,
@@ -172,7 +133,6 @@ function lineFor(ds: Dataset, cost: CostLine, j: Judgment, deadline: Deadline, o
     office_id: fund.office_id,
     discrepancy_ids:
       j.reason === "conflicting" ? ds.discrepancies.filter((d) => d.fund_id === fund.id).map((d) => d.id) : [],
-    outside,
   };
   switch (j.reason) {
     case "covered":
@@ -207,7 +167,7 @@ function lineFor(ds: Dataset, cost: CostLine, j: Judgment, deadline: Deadline, o
   }
 }
 
-function unjudgedLine(cost: CostLine, outside: OutsideOption[]): PlanLine {
+function unjudgedLine(cost: CostLine): PlanLine {
   return {
     cost_id: cost.id,
     item: cost.item,
@@ -224,7 +184,6 @@ function unjudgedLine(cost: CostLine, outside: OutsideOption[]): PlanLine {
     missing: [],
     office_id: null,
     discrepancy_ids: [],
-    outside,
   };
 }
 
@@ -238,10 +197,10 @@ function assertInput({ costs, as_of }: PlanInput) {
   }
 }
 
-function run(ds: Dataset, input: PlanInput, scope: FundScope): PlanOutput {
+export function plan(ds: Dataset, input: PlanInput): PlanOutput {
   assertInput(input);
   const { costs, team, as_of } = input;
-  const funds = scope.umd;
+  const funds = ds.funds.filter(isUmd);
 
   const candidates: Candidate[] = [];
   const judgments: Judgment[][] = costs.map((cost, ci) =>
@@ -280,14 +239,13 @@ function run(ds: Dataset, input: PlanInput, scope: FundScope): PlanOutput {
   }
 
   const lines = costs.map((cost, ci): PlanLine => {
-    const outside = outsideOptionsFor(ds, scope.outside, cost, team, as_of);
     const a = assigned[ci];
-    if (a) return lineFor(ds, cost, judgments[ci][a.fi], a.deadline, outside);
+    if (a) return lineFor(ds, cost, judgments[ci][a.fi], a.deadline);
     const score = (j: Judgment) =>
       rank(j, j.reason === "missing_input" && coversThisCost(ds, j.fund_id, cost, team, as_of));
     let pick: Judgment | null = null;
     for (const j of judgments[ci]) if (pick === null || score(j) < score(pick)) pick = j;
-    return pick ? lineFor(ds, cost, pick, null, outside) : unjudgedLine(cost, outside);
+    return pick ? lineFor(ds, cost, pick, null) : unjudgedLine(cost);
   });
 
   return {
@@ -356,31 +314,4 @@ function notesFor(
       return pool.some((cost) => applies(r, cost));
     })
     .map((r) => ({ rule_id: r.id, message: r.message, quote: quoteRef(r.quote) }));
-}
-
-export function plan(ds: Dataset, input: PlanInput): PlanOutput {
-  return run(ds, input, splitFunds(ds));
-}
-
-function checkOutside(ds: Dataset, cost: CostLine, fund: Fund, team: Team, as_of: string): CheckLineResult {
-  assertInput({ costs: [cost], team, as_of });
-  const blocked = outsideGate(cost, fund);
-  if (blocked) {
-    const line = { ...unjudgedLine(cost, []), fund_id: fund.id, fund_name: fund.name, message: blocked, office_id: fund.office_id };
-    return { line, judgments: [], outside_umd: true };
-  }
-  const { j, deadline } = judgeInWindow(ds, cost, fund, team, as_of);
-  return { line: lineFor(ds, cost, j, deadline, []), judgments: [j], outside_umd: true };
-}
-
-export function checkLine(
-  ds: Dataset,
-  args: { cost: CostLine; team: Team; as_of: string; fund_id?: string },
-): CheckLineResult {
-  const target = args.fund_id === undefined ? null : byId(ds.funds, args.fund_id, "fund");
-  if (target && isOutside(target)) return checkOutside(ds, args.cost, target, args.team, args.as_of);
-  const { umd, outside } = splitFunds(ds);
-  const scope: FundScope = target ? { umd: umd.filter((f) => f.id === target.id), outside: [] } : { umd, outside };
-  const out = run(ds, { costs: [args.cost], team: args.team, as_of: args.as_of }, scope);
-  return { line: out.result.lines[0], judgments: out.judgments[args.cost.id], outside_umd: false };
 }
