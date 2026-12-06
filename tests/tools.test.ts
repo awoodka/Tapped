@@ -91,6 +91,12 @@ test("each index line names the fund's kind after its level, in words", async ()
   assert.ok(lines.some((l) => l.split(" | ")[3] === "club funding"));
 });
 
+test("the index preamble explains every status its lines use", async () => {
+  const { r, lines } = await indexOf();
+  const preamble = r.content[0].text!.split("\n")[0];
+  for (const status of new Set(lines.map((l) => l.split(" | ")[5]))) assert.ok(preamble.includes(`'${status}'`), status);
+});
+
 test("the index still fits the limit when twenty more funds are added", async () => {
   const more = ds.funds.slice(0, 20).map((f) => ({ ...f, id: `extra_${f.id}` }));
   const grown: ServerContext = { ...ctx, ds: { ...ds, funds: [...ds.funds, ...more] } };

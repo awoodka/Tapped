@@ -61,7 +61,7 @@ function cutToBytes(text: string, max: number): string {
 const indexLine = (e: IndexEntry) => [e.id, e.name, e.level, e.kind, e.amount, e.status, e.summary].join(" | ");
 
 const INDEX_HEADER =
-  "Tapped fund index. One line per fund: id | name | level | kind | amount | status | summary. 'judged by Tapped' funds have rules that plan_funding applies; 'listed only' funds have no rules. Call lookup_funds again with fund_ids (up to 5) for full records.";
+  "Tapped fund index. One line per fund: id | name | level | kind | amount | status | summary. 'judged by Tapped' funds have rules that plan_funding applies; 'listed only' funds have no rules; 'rules on file, not judged' funds are outside UMD, so plan_funding does not use their rules. Call lookup_funds again with fund_ids (up to 5) for full records.";
 
 function buildIndex(ds: Dataset): IndexEntry[] {
   const entries = sortedFunds(ds).map((f) => ({ id: f.id, name: f.name, level: LEVEL_LABEL[f.level], kind: kindText(f), amount: amountText(f), status: statusText(f), summary: f.summary }));
