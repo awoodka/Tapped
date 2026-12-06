@@ -1,0 +1,10 @@
+{
+  "as_of": "2026-12-05",
+  "team": {},
+  "costs": [
+    { "id": "c1", "item": "Soldering station", "amount": 320, "category": null, "bought": null, "vendor_country": null, "needed_by": null },
+    { "id": "c2", "item": "Robot chassis kit", "amount": 900, "category": "hardware_parts", "bought": null, "vendor_country": null, "needed_by": null },
+    { "id": "c3", "item": "Test rig sensors", "amount": 150, "category": "hardware_parts", "bought": false, "vendor_country": null, "needed_by": null },
+    { "id": "c4", "item": "Demo day banner", "amount": 80, "category": null, "bought": false, "vendor_country": "US", "needed_by": "2027-03-01" }
+  ]
+}

@@ -1,11 +1,11 @@
 import { App } from "@modelcontextprotocol/ext-apps";
-import type { CostLine, Verdict } from "../schema/types.ts";
+import type { CostLine, TeamFact, Verdict } from "../schema/types.ts";
 import type { PlanLine, Team } from "../server/engine/types.ts";
 import { lineText } from "../server/line-text.ts";
 import type { OfficeDraft, PathContent, WidgetMeta } from "../server/tool-types.ts";
 
 type Draft = { costs: CostLine[]; team: Team; as_of: string };
-type Question = { status: "loading" } | { status: "ready"; draft: OfficeDraft } | { status: "error"; message: string };
+type OfficeAsk = { status: "loading" } | { status: "ready"; draft: OfficeDraft } | { status: "error"; message: string };
 type PathState = {
   kind: "path";
   draft: Draft;
@@ -13,14 +13,31 @@ type PathState = {
   plan: PathContent;
   busy: boolean;
   error: string | null;
-  questions: Record<string, Question>;
+  asks: Record<string, OfficeAsk>;
+  skipped: Set<string>;
+  open: number | null;
   selected: string | null;
   expanded: string | null;
 };
 // The edit view holds the path it came from, so Cancel and Re-check both land back where the builder was.
 type EditState = { kind: "edit"; draft: Draft; meta: WidgetMeta; busy: boolean; error: string | null; back: PathState | null };
 type State = { kind: "loading" } | EditState | PathState;
-type Carry = { draft: Draft; selected: string | null; expanded: string | null };
+type Carry = { draft: Draft; selected: string | null; expanded: string | null; skipped: Set<string> };
+
+// One open question the card can ask with a tap. Its key says which answer it fills in.
+type CostField = "bought" | "needed_by" | "vendor_country" | "category";
+type QuestionKey = { kind: "team"; fact: string } | { kind: "cost"; cost_id: string; field: CostField };
+type Reveal = "date" | "country" | "category";
+// A chip. `apply` returns the draft with that one answer set, or null for "Not sure". A reveal chip opens an input first, and its `apply` takes what was typed.
+type Choice =
+  | { label: string; apply: (d: Draft) => Draft | null }
+  | { label: string; reveal: Reveal; apply: (d: Draft, input: string) => Draft };
+interface Question {
+  key: QuestionKey;
+  prompt: string;
+  choices: Choice[];
+  decides: string[];
+}
 
 // What the host lets this widget show. Written only from the host context, from the preview override,
 // and from the host's answer to a fullscreen request. The layout is derived from it, never stored.
@@ -117,7 +134,9 @@ function fromResult(result: ToolResult, carry?: Carry): State {
     plan,
     busy: false,
     error: null,
-    questions: {},
+    asks: {},
+    skipped: carry?.skipped ?? new Set(),
+    open: null,
     selected: known(carry?.selected),
     expanded: known(carry?.expanded),
   };
@@ -137,6 +156,89 @@ function fieldMissing(c: CostLine, field: string | undefined): boolean {
     default:
       return false;
   }
+}
+
+const keyId = (k: QuestionKey) => (k.kind === "team" ? `team:${k.fact}` : `cost:${k.cost_id}:${k.field}`);
+
+function addDays(date: string, n: number): string {
+  const [y, m, d] = date.split("-").map(Number);
+  return new Date(Date.UTC(y, m - 1, d + n)).toISOString().slice(0, 10);
+}
+
+const NOT_SURE: Choice = { label: "Not sure", apply: () => null };
+const setCost = (id: string, patch: Partial<CostLine>) => (d: Draft): Draft => ({ ...d, costs: d.costs.map((c) => (c.id === id ? { ...c, ...patch } : c)) });
+const setFact = (fact: string, value: boolean | string) => (d: Draft): Draft => ({ ...d, team: { ...d.team, [fact]: value } });
+
+const ENUM_LABEL: Record<string, string> = { none: "Neither" };
+const NEED_BY_DAYS = [14, 60, 120];
+const COST_FIELDS: CostField[] = ["bought", "needed_by", "vendor_country", "category"];
+
+// What each answer to a cost field asks, and the chips that answer it.
+const COST_ASK: Record<CostField, (l: PlanLine, plan: PathContent) => { prompt: string; choices: Choice[] }> = {
+  bought: (l) => ({
+    prompt: `Have you already bought ${l.item}?`,
+    choices: [
+      { label: "Not yet", apply: setCost(l.cost_id, { bought: false }) },
+      { label: "Already bought", apply: setCost(l.cost_id, { bought: true }) },
+      NOT_SURE,
+    ],
+  }),
+  needed_by: (l, plan) => ({
+    prompt: `When do you need ${l.item}?`,
+    choices: [
+      ...NEED_BY_DAYS.map((n): Choice => {
+        const date = addDays(plan.as_of, n);
+        return { label: shortDate(date), apply: setCost(l.cost_id, { needed_by: date }) };
+      }),
+      { label: "Pick a date", reveal: "date", apply: (d, input) => setCost(l.cost_id, { needed_by: input })(d) },
+      NOT_SURE,
+    ],
+  }),
+  vendor_country: (l) => ({
+    prompt: `Is the seller of ${l.item} in the US?`,
+    choices: [
+      { label: "US", apply: setCost(l.cost_id, { vendor_country: "US" }) },
+      { label: "Outside the US", reveal: "country", apply: (d, input) => setCost(l.cost_id, { vendor_country: input.toUpperCase() })(d) },
+      NOT_SURE,
+    ],
+  }),
+  category: (l) => ({
+    prompt: `What kind of cost is ${l.item}?`,
+    choices: [{ label: "Choose a category", reveal: "category", apply: (d, input) => setCost(l.cost_id, { category: input })(d) }, NOT_SURE],
+  }),
+};
+
+function teamAsk(f: TeamFact): { prompt: string; choices: Choice[] } | null {
+  if (f.type === "boolean") {
+    return {
+      prompt: f.question,
+      choices: [{ label: "Yes", apply: setFact(f.id, true) }, { label: "No", apply: setFact(f.id, false) }, NOT_SURE],
+    };
+  }
+  if (f.type === "enum") {
+    return { prompt: f.question, choices: [...(f.options ?? []).map((o): Choice => ({ label: ENUM_LABEL[o] ?? o, apply: setFact(f.id, o) })), NOT_SURE] };
+  }
+  return null;
+}
+
+// The questions that would turn grey lines into answers, in a fixed order: team facts in dataset order,
+// then each cost's blanks, the largest cost first, a cost's own blanks in COST_FIELDS order.
+function openQuestions(plan: PathContent, meta: WidgetMeta): Question[] {
+  const team = meta.team_facts.flatMap((f) => {
+    const ask = teamAsk(f);
+    const decides = plan.lines.filter((l) => l.missing.includes(f.id)).map((l) => l.cost_id);
+    return ask && decides.length ? [{ key: { kind: "team", fact: f.id } as const, ...ask, decides }] : [];
+  });
+  const cost = [...plan.lines]
+    .sort((a, b) => b.amount - a.amount)
+    .flatMap((l) =>
+      COST_FIELDS.filter((field) => l.missing.includes(field)).map((field) => ({
+        key: { kind: "cost", cost_id: l.cost_id, field } as const,
+        ...COST_ASK[field](l, plan),
+        decides: [l.cost_id],
+      })),
+    );
+  return [...team, ...cost];
 }
 
 function renderEdit(s: EditState): string {
@@ -240,7 +342,7 @@ function primaryFor(l: PlanLine, s: PathState): Primary | null {
   if (l.missing.length) return { act: "answer", label: "Update", attrs: line, disabled: s.busy };
   const office = officeOf(l, s);
   if (office) {
-    const q = s.questions[l.cost_id];
+    const q = s.asks[l.cost_id];
     if (q?.status === "ready") return { act: "copy", label: "Copy the draft", attrs: line, disabled: false };
     return { act: "ask", label: `Draft question to ${office.name}`, attrs: line, disabled: q?.status === "loading" };
   }
@@ -250,7 +352,7 @@ function primaryFor(l: PlanLine, s: PathState): Primary | null {
 function askBlock(l: PlanLine, s: PathState, owned: Primary["act"] | null): string {
   const office = officeOf(l, s);
   if (!canDraft(l, s) || !office) return "";
-  const q = s.questions[l.cost_id];
+  const q = s.asks[l.cost_id];
   const line = esc(l.cost_id);
   const button = owned ? "" : `<div><button class="btn ghost" data-act="ask" data-line="${line}">Draft question to ${esc(office.name)}</button></div>`;
   if (!q) return button;
@@ -371,6 +473,54 @@ function totalAndBar(p: PathContent): string {
     )}%"></i><i class="r" style="width:${share(red)}%"></i><i class="u" style="width:${share(grey)}%"></i></div>`;
 }
 
+const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
+const REVEAL_VALID: Record<Reveal, (v: string) => boolean> = {
+  date: (v) => /^\d{4}-\d{2}-\d{2}$/.test(v),
+  country: (v) => /^[A-Za-z]{2}$/.test(v),
+  category: (v) => v !== "",
+};
+
+function revealInput(kind: Reveal, s: PathState): string {
+  if (kind === "date") return `<input type="date" data-qf-input data-fk="qf-input" aria-label="Date you need it">`;
+  if (kind === "country")
+    return `<input data-qf-input data-fk="qf-input" maxlength="2" size="3" placeholder="CN" autocomplete="off" autocapitalize="characters" aria-label="Two-letter country code of the seller">`;
+  return `<select data-qf-input data-fk="qf-input" aria-label="Category"><option value="">Choose one</option>${s.meta.categories
+    .map((k) => `<option value="${esc(k.id)}">${esc(k.label)}</option>`)
+    .join("")}</select>`;
+}
+
+// Asks the first open question that is not skipped. A category is always a select, so it has no chip to open.
+function quickFill(s: PathState): string {
+  const all = openQuestions(s.plan, s.meta);
+  const live = all.filter((q) => !s.skipped.has(keyId(q.key)));
+  if (!live.length)
+    return all.length ? `<div class="qf-skipped"><button class="linkbtn" data-act="qf-unskip">Show ${plural(all.length, "skipped question", "skipped questions")}</button></div>` : "";
+  const q = live[0];
+  const lines = new Set(live.flatMap((x) => x.decides)).size;
+  const names = q.decides.map((id) => s.plan.lines.find((l) => l.cost_id === id)?.item ?? id);
+  const decides = names.length > 1 ? `${names.slice(0, -1).join(", ")} and ${names[names.length - 1]}` : names[0];
+  const off = s.busy ? " disabled" : "";
+  const input = (c: Extract<Choice, { reveal: Reveal }>, i: number) =>
+    `<div class="qf-reveal">${revealInput(c.reveal, s)}<button class="btn" data-act="qf-ok" data-i="${i}"${off}>OK</button></div>`;
+  const chips = q.choices
+    .map((c, i) => {
+      if (!("reveal" in c)) return `<button class="chip" data-act="qf-choice" data-i="${i}" data-fk="qf:${i}"${off}>${esc(c.label)}</button>`;
+      if (c.reveal === "category") return input(c, i);
+      const on = s.open === i;
+      return `<button class="chip${on ? " on" : ""}" data-act="qf-choice" data-i="${i}" data-fk="qf:${i}" aria-expanded="${on}"${off}>${esc(c.label)}</button>`;
+    })
+    .join("");
+  const opened = q.choices[s.open ?? -1];
+  const reveal = opened && "reveal" in opened ? input(opened, s.open!) : "";
+  return `<div class="qf" role="group" aria-label="Quick answers">
+    <div class="qf-head small muted">${plural(live.length, "quick answer", "quick answers")} can decide ${plural(lines, "more line", "more lines")}</div>
+    <div class="qf-q" data-qf-key="${esc(keyId(q.key))}">${esc(q.prompt)}</div>
+    <div class="qf-chips">${chips}</div>
+    ${reveal}
+    <div class="qf-sub small muted">${s.busy ? "Checking the rules…" : `Decides ${esc(decides)}. Or answer in chat, in one sentence.`}</div>
+  </div>`;
+}
+
 function dateControl(p: PathContent, s: PathState, labelled: boolean): string {
   return `<div class="date">${labelled ? `<span class="muted">As of</span>` : ""}
     <button data-act="month" data-dir="-1" data-fk="month-" aria-label="One month earlier"${s.busy ? " disabled" : ""}>‹</button>
@@ -419,6 +569,7 @@ function inlineCard(s: PathState): string {
     ${header(p)}
     ${firstStep(p)}
     ${totalAndBar(p)}
+    ${quickFill(s)}
     ${errBox(s)}
     <div class="lines">${rows}${more > 0 ? `<button class="more" data-act="more">+${more} more</button>` : ""}</div>
     ${fullscreen ? "" : notes(p)}
@@ -435,6 +586,7 @@ function listPane(s: PathState, selectedId: string | null): string {
   return `${header(p)}
     ${firstStep(p)}
     ${totalAndBar(p)}
+    ${quickFill(s)}
     ${dateControl(p, s, true)}
     ${errBox(s)}
     <div class="lines">${p.lines.map((l) => lineRow(l, s, l.cost_id === selectedId)).join("")}</div>
@@ -528,7 +680,7 @@ function tellModel(s: PathState) {
 async function runPlan(draft: Draft) {
   if (state.kind === "loading") return;
   const from = state.kind === "path" ? state : state.back;
-  const carry: Carry = { draft, selected: from?.selected ?? null, expanded: from?.expanded ?? null };
+  const carry: Carry = { draft, selected: from?.selected ?? null, expanded: from?.expanded ?? null, skipped: from?.skipped ?? new Set() };
   set({ ...state, busy: true, error: null });
   try {
     const result = await callTool("plan_funding", { costs: draft.costs, team: draft.team, as_of: draft.as_of });
@@ -593,7 +745,7 @@ async function askOffice(costId: string) {
   const s = state;
   const line = s.plan.lines.find((l) => l.cost_id === costId);
   if (!line) return;
-  s.questions[costId] = { status: "loading" };
+  s.asks[costId] = { status: "loading" };
   render();
   try {
     const result = await callTool("ask_office", {
@@ -604,9 +756,9 @@ async function askOffice(costId: string) {
       context: line.message,
     });
     const draft = result.structuredContent as OfficeDraft | undefined;
-    s.questions[costId] = draft?.body ? { status: "ready", draft } : { status: "error", message: "Could not draft the question." };
+    s.asks[costId] = draft?.body ? { status: "ready", draft } : { status: "error", message: "Could not draft the question." };
   } catch (error) {
-    s.questions[costId] = { status: "error", message: error instanceof Error ? error.message : String(error) };
+    s.asks[costId] = { status: "error", message: error instanceof Error ? error.message : String(error) };
   }
   if (state === s) {
     render();
@@ -616,7 +768,7 @@ async function askOffice(costId: string) {
 
 async function copyDraft(costId: string, button: HTMLElement) {
   if (state.kind !== "path") return;
-  const q = state.questions[costId];
+  const q = state.asks[costId];
   if (!q || q.status !== "ready") return;
   const text = `To: ${q.draft.to ?? ""}\nSubject: ${q.draft.subject}\n\n${q.draft.body}`;
   try {
@@ -656,6 +808,38 @@ function applyAnswer(s: PathState, costId: string) {
   if (changed) runPlan(draft);
 }
 
+// Taps look the question up again, so a stale chip can never apply its answer to a question that has moved on.
+function currentQuestion(s: PathState): Question | undefined {
+  return openQuestions(s.plan, s.meta).find((q) => !s.skipped.has(keyId(q.key)));
+}
+
+function pickChoice(s: PathState, i: number) {
+  const q = currentQuestion(s);
+  const c = q?.choices[i];
+  if (!q || !c) return;
+  if ("reveal" in c) {
+    set({ ...s, open: s.open === i ? null : i });
+    root.querySelector<HTMLElement>("[data-qf-input]")?.focus();
+    return;
+  }
+  const next = c.apply(s.draft);
+  if (next) runPlan(next);
+  else set({ ...s, skipped: new Set(s.skipped).add(keyId(q.key)), open: null });
+}
+
+function submitReveal(s: PathState, i: number) {
+  const c = currentQuestion(s)?.choices[i];
+  const input = root.querySelector<HTMLInputElement | HTMLSelectElement>("[data-qf-input]");
+  if (!c || !("reveal" in c) || !input) return;
+  const value = input.value.trim();
+  if (!REVEAL_VALID[c.reveal](value)) {
+    input.setAttribute("aria-invalid", "true");
+    input.focus();
+    return;
+  }
+  runPlan(c.apply(s.draft, value));
+}
+
 root.addEventListener("click", (e) => {
   const el = (e.target as HTMLElement).closest<HTMLElement>("[data-act]");
   if (!el) return;
@@ -677,6 +861,9 @@ root.addEventListener("click", (e) => {
   else if (act === "ask") askOffice(el.dataset.line!);
   else if (act === "answer" && state.kind === "path") applyAnswer(state, el.dataset.line!);
   else if (act === "copy") copyDraft(el.dataset.line!, el);
+  else if (act === "qf-choice" && state.kind === "path") pickChoice(state, Number(el.dataset.i));
+  else if (act === "qf-ok" && state.kind === "path") submitReveal(state, Number(el.dataset.i));
+  else if (act === "qf-unskip" && state.kind === "path") set({ ...state, skipped: new Set() });
   else if (act === "open" && el.dataset.url) app.openLink({ url: el.dataset.url }).catch(() => window.open(el.dataset.url, "_blank"));
   else if ((act === "edit" || act === "edit-line") && state.kind === "path") {
     set({ kind: "edit", draft: { ...structuredClone(state.draft), as_of: state.plan.as_of }, meta: state.meta, busy: false, error: null, back: state });
@@ -689,6 +876,10 @@ root.addEventListener("click", (e) => {
     state.draft.costs.splice(Number(el.dataset.i), 1);
     render();
   }
+});
+
+root.addEventListener("keydown", (e) => {
+  if (e.key === "Enter" && (e.target as HTMLElement).matches("[data-qf-input]")) root.querySelector<HTMLElement>("[data-act=qf-ok]")?.click();
 });
 
 root.addEventListener("change", (e) => {

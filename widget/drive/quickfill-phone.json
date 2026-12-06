@@ -1,0 +1,17 @@
+[
+  {"width": 390},
+  {"js": "window.row = t => [...document.querySelectorAll('button.line')].find(r => r.innerText.includes(t))"},
+  {"expect": "document.body.dataset.layout === 'inline' && !!document.querySelector('.qf')"},
+  {"expect": "document.querySelector('.qf-head').innerText === '2 quick answers can decide 2 more lines'"},
+  {"expect": "document.querySelector('.cov').nextElementSibling.classList.contains('qf')"},
+  {"expect": "[...document.querySelectorAll('.qf .chip')].every(b => b.tagName === 'BUTTON' && b.getBoundingClientRect().height >= 44 && b.getBoundingClientRect().width >= 44)"},
+  {"expect": "[...document.querySelectorAll('#root *')].every(e => e.getBoundingClientRect().right <= 390.5) && document.documentElement.scrollWidth <= 390"},
+  {"shot": "qf-phone-start"},
+  {"js": "document.querySelector('.qf .chip').click()"},
+  {"expect": "document.querySelector('.qf-q').innerText.startsWith('Is there an SGA-recognized student group')"},
+  {"expect": "[...document.querySelectorAll('#root *')].every(e => e.getBoundingClientRect().right <= 390.5) && document.documentElement.scrollWidth <= 390"},
+  {"shot": "qf-phone-after-first"},
+  {"js": "document.querySelector('.qf .chip').click()"},
+  {"expect": "document.querySelector('.total').innerText.includes('$548 of $3,160') && !document.querySelector('.qf, .qf-skipped')"},
+  {"expect": "document.body.dataset.layout === 'inline' && [...document.querySelectorAll('button.line, .more, [data-act=all], [data-act=month], [data-act=edit]')].every(b => b.getBoundingClientRect().height >= 44)"}
+]
