@@ -1,0 +1,17 @@
+{
+  "fund_id": "launch_umd",
+  "decisions": [
+    {
+      "index": 0,
+      "action": "rewrite",
+      "statement": "Launch UMD reviews applications on an ongoing basis.",
+      "merge_as": "condition",
+      "reason": "the original added 'so there is no deadline'; the quote says only that review is ongoing"
+    },
+    {
+      "index": 1,
+      "action": "drop",
+      "reason": "Tapped's record already gives launchumd@umd.edu as the address to apply."
+    }
+  ]
+}

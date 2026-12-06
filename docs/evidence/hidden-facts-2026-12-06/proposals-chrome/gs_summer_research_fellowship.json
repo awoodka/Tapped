@@ -1,0 +1,43 @@
+{
+  "fund_id": "gs_summer_research_fellowship",
+  "facts": [
+    {
+      "field": "obligations",
+      "statement": "The end-of-fellowship report asks for 1 to 2 paragraphs on what you accomplished.",
+      "quote": {
+        "text": "Please describe what you accomplished while on fellowship. (1-2 paragraphs)",
+        "url": "https://forms.gle/gUEEsijaNyEUU66G9"
+      },
+      "hidden_in": "form"
+    },
+    {
+      "field": "obligations",
+      "statement": "The report also asks for 1 to 2 paragraphs on the next stage of your work.",
+      "quote": {
+        "text": "Briefly indicate the next stage of your work.  (1- 2 paragraphs)",
+        "url": "https://forms.gle/gUEEsijaNyEUU66G9"
+      },
+      "hidden_in": "form"
+    },
+    {
+      "field": "obligations",
+      "statement": "If you have graduated, the report asks whether you found a job and where.",
+      "quote": {
+        "text": "If you have graduated, please let us know if you have been able to secure employment.  And if so, where are you now?",
+        "url": "https://forms.gle/gUEEsijaNyEUU66G9"
+      },
+      "hidden_in": "form"
+    }
+  ],
+  "silent": [],
+  "pages": [
+    {
+      "url": "https://forms.gle/gUEEsijaNyEUU66G9",
+      "result": "read in Chrome; this is the Fellowship Report Form for all Graduate School fellowships, not an application"
+    }
+  ],
+  "notes": [
+    "The form covers the Wylie/Lee Thornton, Summer Research, Summer Internship, IGRF, Flagship, President's and McNair fellowships."
+  ],
+  "yearless_dates": []
+}

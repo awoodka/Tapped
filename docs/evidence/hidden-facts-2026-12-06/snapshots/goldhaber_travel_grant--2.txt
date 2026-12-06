@@ -1,0 +1,22 @@
+url: https://umdsurvey.umd.edu/jfe/form/SV_42C1T4qAZh0ISLI
+final_url: https://umdsurvey.umd.edu/jfe/form/SV_42C1T4qAZh0ISLI
+title: Qualtrics Survey | Qualtrics Experience Management
+read_on: 2026-12-06
+via: Chrome, document.body.innerText
+updated_signal: none
+---
+Page Loaded
+This Acceptance Form is used by students who have been awarded a Graduate School Travel Grant (the Jacob K. Goldhaber Travel Grant and the International Conference Student Support Award (ICSSA)).   Please proceed to indicate your acceptance decision for your award.
+
+If you have questions, please contact Robyn Kotzker at rkotzker@umd.edu.
+Applicant Information
+First Name	
+Last Name	
+Department	
+Email	
+Conference Name
+Conference Start Date (mm/dd/yyyy)
+Please indicate the award you recieved.
+Jacob K. Goldhaber Travel Grant
+International Conference Student Support Award (ICSSA)
+Powered by Qualtrics

@@ -1,0 +1,34 @@
+url: https://airtable.com/apppJIzH7YAuwIKh5/pagqSl4Frw7tWFEWn/form
+final_url: https://airtable.com/apppJIzH7YAuwIKh5/pagqSl4Frw7tWFEWn/form
+title: Launch UMD Application - Airtable
+read_on: 2026-12-06
+via: Chrome, document.body.innerText
+updated_signal: none
+---
+Launch UMD Application
+
+Thank you for your interest in the University of Maryland’s crowdfunding platform, Launch UMD. This application will evaluate your project's suitability for Launch and a 30-day fundraising campaign. Applications are reviewed on an ongoing basis. If you have any questions regarding your application or the review process, please email launchumd@umd.edu.
+
+Name of Project
+Project Description
+Project Lead Type
+Project Lead Name
+Project Lead Email Address
+Project Lead Phone Number
+Unit
+Goal
+Format: $
+Foundation Account
+Start Date
+Date format: mm/dd/yyyy
+End Date
+Date format: mm/dd/yyyy
+Do you intend to work with your department fundraiser on this project?
+Advisor Name
+
+Fill in at least one field before submitting.
+
+Clear form
+Submit
+|
+Do not submit passwords through this form. Report malicious form

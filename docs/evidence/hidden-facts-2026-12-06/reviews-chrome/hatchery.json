@@ -1,0 +1,12 @@
+{
+  "fund_id": "hatchery",
+  "decisions": [
+    {
+      "index": 0,
+      "action": "rewrite",
+      "statement": "Email the Hatchery at hatchery@umd.edu. It is in Room 2237 of the Brendan Iribe Center.",
+      "merge_as": "condition",
+      "reason": "reworded to read plainly; same content"
+    }
+  ]
+}

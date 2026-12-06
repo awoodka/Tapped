@@ -1,0 +1,38 @@
+{
+  "fund_id": "dogood_minigrant",
+  "decisions": [
+    {
+      "index": 0,
+      "action": "keep",
+      "statement": "The Mini-Grants program is open to currently enrolled UMD students.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 1,
+      "action": "rewrite",
+      "statement": "Before applying, the Do Good Institute encourages you to watch its Mini-Grants Virtual Information Session.",
+      "merge_as": "condition",
+      "reason": "the original said the Institute asks you to watch it; the quote only encourages it"
+    },
+    {
+      "index": 2,
+      "action": "drop",
+      "reason": "Tapped's payout record already lists all three disbursement options, with timing and prerequisites."
+    },
+    {
+      "index": 3,
+      "action": "drop",
+      "reason": "Generic certification, taken from the application form still headed with Spring 2022 deadlines. Current sources already cover grantee obligations."
+    },
+    {
+      "index": 4,
+      "action": "drop",
+      "reason": "Spring 2022 cycle. The current Mini-Grants page covers dates (fall only; the fall 2026 window is recorded)."
+    },
+    {
+      "index": 5,
+      "action": "drop",
+      "reason": "Contact from the Spring 2022 form. Current sources name the contact (Tapped records Juliana White and Catherine Curtis)."
+    }
+  ]
+}

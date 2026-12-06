@@ -1,0 +1,25 @@
+{
+  "fund_id": "hatchery",
+  "facts": [
+    {
+      "field": "contact",
+      "statement": "Hatchery email is hatchery@umd.edu, and the office is Room 2237 in the Iribe Center.",
+      "quote": {
+        "text": "Mokhtarzada Hatchery (Room 2237) Brendan Iribe Center for Computer Science and Engineering University of Maryland College Park, MD 20742 hatchery@umd.edu",
+        "url": "https://innovate.umd.edu/resources/hatchery"
+      },
+      "hidden_in": "form"
+    }
+  ],
+  "silent": [],
+  "pages": [
+    {
+      "url": "https://innovate.umd.edu/resources/hatchery",
+      "result": "read in Chrome"
+    }
+  ],
+  "notes": [
+    "Page text otherwise matches facts Tapped already has ($10,000 per team per year, four teams, fall applications)."
+  ],
+  "yearless_dates": []
+}

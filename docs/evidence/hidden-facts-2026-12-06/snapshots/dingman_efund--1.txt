@@ -1,0 +1,33 @@
+url: https://dingman.umd.edu
+final_url: https://dingman.umd.edu/
+title: Home
+read_on: 2026-12-06
+via: Chrome, document.body.innerText
+updated_signal: none
+---
+Toggle sidebar
+Home
+Activities
+Connect
+Advising
+Resources
+Ventures
+Log in
+Sign up
+FAQs / Help
+Question? Concern? Kudos?
+This is the Dingman-Lamone Center Portal
+
+The Dingman-Lamone Center for Entrepreneurship is an award-winning hub for entrepreneurship that is committed to creating an equitable and inclusive community to educate, empower and equip students with the business skills needed to be an entrepreneur and the resources necessary to make their business ideas a reality.
+
+We empower student entrepreneurs at UMD!
+
+Not Sure Where to Start?
+Speak with an Advisor
+Alumni? Click Here.
+First time here? Join our entrepreneurial community.
+
+Launch your idea and grow your entrepreneurial skillset!
+
+Join now!
+Log in!

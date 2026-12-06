@@ -1,0 +1,58 @@
+{
+  "fund_id": "goldhaber_travel_grant",
+  "facts": [
+    {
+      "field": "how_to_apply",
+      "statement": "If you want both the Goldhaber and the ICSSA, submit one application and then use the form again for the other award.",
+      "quote": {
+        "text": "For which award are you applying?  (if applying for both awards, submit one application then use this form again to submit the other one)",
+        "url": "https://umdsurvey.umd.edu/jfe/form/SV_bskFW12EuMJZ6EC"
+      },
+      "hidden_in": "form"
+    },
+    {
+      "field": "contact",
+      "statement": "Acceptance form questions go to Robyn Kotzker (rkotzker@umd.edu).",
+      "quote": {
+        "text": "If you have questions, please contact Robyn Kotzker at rkotzker@umd.edu.",
+        "url": "https://umdsurvey.umd.edu/jfe/form/SV_42C1T4qAZh0ISLI"
+      },
+      "hidden_in": "form"
+    },
+    {
+      "field": "how_money_arrives",
+      "statement": "A department must file one reimbursement request per student and per award.",
+      "quote": {
+        "text": "Please submit a separate request for each student and for each award.",
+        "url": "https://umdsurvey.umd.edu/jfe/form/SV_0SyU7ETCRgRNZWu"
+      },
+      "hidden_in": "form"
+    },
+    {
+      "field": "how_money_arrives",
+      "statement": "The department's reimbursement goes to a State USource number. Grant account numbers are not accepted.",
+      "quote": {
+        "text": "State USource Number to Reimburse (Grant account numbers are not accepted)",
+        "url": "https://umdsurvey.umd.edu/jfe/form/SV_0SyU7ETCRgRNZWu"
+      },
+      "hidden_in": "form"
+    }
+  ],
+  "silent": [],
+  "pages": [
+    {
+      "url": "https://umdsurvey.umd.edu/jfe/form/SV_bskFW12EuMJZ6EC",
+      "result": "read in Chrome; application cover form, only the first questions render"
+    },
+    {
+      "url": "https://umdsurvey.umd.edu/jfe/form/SV_42C1T4qAZh0ISLI",
+      "result": "read in Chrome"
+    },
+    {
+      "url": "https://umdsurvey.umd.edu/jfe/form/SV_0SyU7ETCRgRNZWu",
+      "result": "read in Chrome"
+    }
+  ],
+  "notes": [],
+  "yearless_dates": []
+}

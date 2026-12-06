@@ -1,0 +1,35 @@
+{
+  "fund_id": "dingman_center_angels",
+  "facts": [
+    {
+      "field": "selection",
+      "statement": "The Gust profile says the group expects a pre-money valuation under $5M.",
+      "quote": {
+        "text": "Pre-money valuation expectations are less than $5M",
+        "url": "https://gust.com/organizations/dingman-center-angels"
+      },
+      "hidden_in": "other_site",
+      "conflicts_with": "The group expects a pre-money valuation or cap under $15 million."
+    },
+    {
+      "field": "selection",
+      "statement": "The Gust profile says the group has 113 members.",
+      "quote": {
+        "text": "Angel Group · 113 Members · College Park, MD, USA · ACA",
+        "url": "https://gust.com/organizations/dingman-center-angels"
+      },
+      "hidden_in": "other_site"
+    }
+  ],
+  "silent": [],
+  "pages": [
+    {
+      "url": "https://gust.com/organizations/dingman-center-angels",
+      "result": "read in Chrome; no 'last updated' on the page"
+    }
+  ],
+  "notes": [
+    "The two valuation figures disagree: Gust says under $5M, the Center's page says under $15 million."
+  ],
+  "yearless_dates": []
+}

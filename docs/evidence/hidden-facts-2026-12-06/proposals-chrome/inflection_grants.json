@@ -1,0 +1,49 @@
+{
+  "fund_id": "inflection_grants",
+  "facts": [
+    {
+      "field": "who_can_apply",
+      "statement": "Inflection Grants are for people under 25.",
+      "quote": {
+        "text": "Birthday (note that Inflection Grants are for those under 25 y/o)",
+        "url": "https://edgecity.notion.site/354d45cdfc59804480eecf3ed847633c?pvs=105"
+      },
+      "hidden_in": "form"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "The application asks where your project is now and what done looks like in the next 4 to 8 weeks.",
+      "quote": {
+        "text": "Where is the project right now, and what does done look like in the next 4-8 weeks?",
+        "url": "https://edgecity.notion.site/354d45cdfc59804480eecf3ed847633c?pvs=105"
+      },
+      "hidden_in": "form"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "The application asks what the $2,000 will let you do that you can't do without it.",
+      "quote": {
+        "text": "What specifically will the $2,000 let you do that you can't do without it?",
+        "url": "https://edgecity.notion.site/354d45cdfc59804480eecf3ed847633c?pvs=105"
+      },
+      "hidden_in": "form"
+    }
+  ],
+  "silent": [],
+  "pages": [
+    {
+      "url": "https://edgecity.notion.site/Inflection-Grants-187d45cdfc5980779d53dee3fc7fe23e",
+      "result": "blocked: Notion says 'This page couldn’t be found' (no access or deleted)"
+    },
+    {
+      "url": "https://edgecity.notion.site/354d45cdfc59804480eecf3ed847633c?pvs=105",
+      "result": "read in Chrome; Notion form"
+    },
+    {
+      "url": "https://airtable.com/appci7xgbOZKP1u37/pagoGa7QCJGmmcEUz/form",
+      "result": "read in Chrome; mentor sign-up form, not for grantees"
+    }
+  ],
+  "notes": [],
+  "yearless_dates": []
+}

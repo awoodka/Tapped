@@ -1,0 +1,19 @@
+{
+  "fund_id": "artsamp_student_grants",
+  "facts": [],
+  "silent": [],
+  "pages": [
+    {
+      "url": "https://arts.umd.edu/fall-2025-artsamp-grants-students",
+      "result": "blocked: 404 page not found"
+    },
+    {
+      "url": "https://arts.umd.edu/spring-2025-artsamp-grants-students",
+      "result": "blocked: 404 page not found"
+    }
+  ],
+  "notes": [
+    "Both URLs return 404 in Chrome."
+  ],
+  "yearless_dates": []
+}

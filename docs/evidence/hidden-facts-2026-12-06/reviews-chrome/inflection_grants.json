@@ -1,0 +1,22 @@
+{
+  "fund_id": "inflection_grants",
+  "decisions": [
+    {
+      "index": 0,
+      "action": "drop",
+      "reason": "Already in Tapped's record. The summary and a condition both say under 25."
+    },
+    {
+      "index": 1,
+      "action": "keep",
+      "statement": "The application asks where your project is now and what done looks like in the next 4 to 8 weeks.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 2,
+      "action": "keep",
+      "statement": "The application asks what the $2,000 will let you do that you can't do without it.",
+      "merge_as": "condition"
+    }
+  ]
+}

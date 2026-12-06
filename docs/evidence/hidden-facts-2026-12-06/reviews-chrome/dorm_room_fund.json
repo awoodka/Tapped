@@ -1,0 +1,37 @@
+{
+  "fund_id": "dorm_room_fund",
+  "decisions": [
+    {
+      "index": 0,
+      "action": "rewrite",
+      "statement": "Dorm Room Fund only invests in companies where at least one founder is a student, a recent graduate or on a gap year.",
+      "merge_as": "condition",
+      "reason": "the original added a 24 to 36 month window the quote doesn't state; the form itself says 24-36 months in one question and under 24 months in another"
+    },
+    {
+      "index": 1,
+      "action": "keep",
+      "statement": "The company must be incorporated in the US, or plan to be.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 2,
+      "action": "keep",
+      "statement": "The application takes about 20 minutes, and the fund typically follows up within a few weeks.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 3,
+      "action": "rewrite",
+      "statement": "If invited to pitch, a company based in Maryland pitches to Dorm Room Fund's Philadelphia team.",
+      "merge_as": "condition",
+      "reason": "the original implied every Maryland company pitches; the form's question ('If invited to pitch, which team...') limits it to invited companies"
+    },
+    {
+      "index": 4,
+      "action": "keep",
+      "statement": "A pitch deck is optional.",
+      "merge_as": "condition"
+    }
+  ]
+}

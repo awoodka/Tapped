@@ -1,0 +1,32 @@
+{
+  "fund_id": "launch_umd",
+  "facts": [
+    {
+      "field": "how_to_apply",
+      "statement": "Launch UMD reviews applications on an ongoing basis, so there is no deadline.",
+      "quote": {
+        "text": "Applications are reviewed on an ongoing basis.",
+        "url": "https://airtable.com/apppJIzH7YAuwIKh5/pagqSl4Frw7tWFEWn/form"
+      },
+      "hidden_in": "form"
+    },
+    {
+      "field": "contact",
+      "statement": "Questions about an application or its review go to launchumd@umd.edu.",
+      "quote": {
+        "text": "If you have any questions regarding your application or the review process, please email launchumd@umd.edu.",
+        "url": "https://airtable.com/apppJIzH7YAuwIKh5/pagqSl4Frw7tWFEWn/form"
+      },
+      "hidden_in": "form"
+    }
+  ],
+  "silent": [],
+  "pages": [
+    {
+      "url": "https://airtable.com/apppJIzH7YAuwIKh5/pagqSl4Frw7tWFEWn/form",
+      "result": "read in Chrome"
+    }
+  ],
+  "notes": [],
+  "yearless_dates": []
+}
