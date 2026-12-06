@@ -513,7 +513,8 @@ async function runPlan(draft: Draft) {
 
 async function requestFullscreen(): Promise<string> {
   if (preview) return display.canFullscreen ? "fullscreen" : "inline";
-  return (await app.requestDisplayMode({ mode: "fullscreen" })).mode;
+  // A host that never answers would leave the tap dead, so after 3 seconds the row opens in place.
+  return (await app.requestDisplayMode({ mode: "fullscreen" }, { timeout: 3000 })).mode;
 }
 
 // The host refused fullscreen, so the detail opens under its row instead.
