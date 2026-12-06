@@ -64,7 +64,7 @@ test("lookup_funds with no ids returns one line per fund, under 8 KB, sorted by 
   assert.equal(lines.length, ds.funds.length);
   const levelLabel: Record<string, string> = { UMD: "umd", Maryland: "state", Federal: "federal", External: "external" };
   const keys = lines.map((l) => {
-    const [id, , level] = l.split(" | ");
+    const [id, , level] = l.split("|");
     return { id, level: LEVELS.indexOf(levelLabel[level]) };
   });
   const sorted = [...keys].sort((a, b) => a.level - b.level || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
@@ -76,25 +76,25 @@ test("lookup_funds with no ids returns one line per fund, under 8 KB, sorted by 
 
 test("the index marks which funds Tapped judges and which are listed only", async () => {
   const { lines } = await indexOf();
-  const line = (id: string) => lines.find((l) => l.startsWith(`${id} | `))!;
-  assert.match(line("dingman_efund"), /^dingman_efund \| Dingman E-Fund \| UMD \| grant \| \$250 to \$1,000 \| judged by Tapped \| /);
-  assert.match(line("hatchery"), / \| listed only \| /);
-  assert.match(line("solo_grants"), / \| External \| .* \| rules on file, not judged \| /);
+  const line = (id: string) => lines.find((l) => l.startsWith(`${id}|`))!;
+  assert.match(line("dingman_efund"), /^dingman_efund\|Dingman E-Fund\|UMD\|grant\|\$250 to \$1,000\|judged by Tapped\|\S/);
+  assert.match(line("hatchery"), /\|listed only\|\S/);
+  assert.match(line("solo_grants"), /\|External\|.*\|rules on file, not judged\|\S/);
 });
 
 test("each index line names the fund's kind after its level, in words", async () => {
   const { lines } = await indexOf();
   for (const f of ds.funds) {
-    const kind = lines.find((l) => l.startsWith(`${f.id} | `))!.split(" | ")[3];
+    const kind = lines.find((l) => l.startsWith(`${f.id}|`))!.split("|")[3];
     assert.equal(kind, f.kind.replace(/_/g, " "), f.id);
   }
-  assert.ok(lines.some((l) => l.split(" | ")[3] === "club funding"));
+  assert.ok(lines.some((l) => l.split("|")[3] === "club funding"));
 });
 
 test("the index preamble explains every status its lines use", async () => {
   const { r, lines } = await indexOf();
   const preamble = r.content[0].text!.split("\n")[0];
-  for (const status of new Set(lines.map((l) => l.split(" | ")[5]))) assert.ok(preamble.includes(`'${status}'`), status);
+  for (const status of new Set(lines.map((l) => l.split("|")[5]))) assert.ok(preamble.includes(`'${status}'`), status);
 });
 
 test("the index still fits the limit when twenty more funds are added", async () => {
@@ -271,4 +271,21 @@ test("an office email keeps every disagreement's topic exactly as written, names
     const body = (r.structuredContent as { body: string }).body;
     assert.ok(body.includes(`disagree about this:\n${d.topic}\n- "`), `${d.id}: ${body.split("\n").find((l) => l.includes("disagree"))}`);
   }
+});
+
+test("a full record gives the quote behind every amount, and an amount Tapped doesn't state gets none", async () => {
+  const quoted = [...new Set(ds.evidence.map((e) => e.fund_id))];
+  assert.ok(quoted.length >= 30);
+  for (let i = 0; i < quoted.length; i += 5) {
+    const text = (await call("lookup_funds", { fund_ids: quoted.slice(i, i + 5) })).content[0].text!;
+    for (const e of ds.evidence.filter((x) => quoted.slice(i, i + 5).includes(x.fund_id))) {
+      assert.ok(text.includes(`: "${e.quote.text}" (${e.quote.page_title}, ${e.quote.url}, verified ${e.quote.verified_on})`), e.fund_id);
+    }
+  }
+  const hatchery = (await call("lookup_funds", { fund_ids: ["hatchery"] })).content[0].text!.split("\n");
+  const at = hatchery.findIndex((l) => l.includes("Amount: up to $10,000."));
+  assert.ok(hatchery[at + 1].startsWith('Amount source: "We offer grants up to $10,000 per team per year.'));
+  const sga = (await call("lookup_funds", { fund_ids: ["sga_funding"] })).content[0].text!;
+  assert.match(sga, /Amount: amount not stated\./);
+  assert.ok(!sga.includes("Amount source"));
 });

@@ -15,8 +15,9 @@ export class DataError extends Error {
 }
 
 const RULE_CASES_FILE = "tests/rule_cases.json";
+const EVIDENCE_FILE = "evidence.json";
 
-const FILE: Record<keyof Dataset, string> = {
+const FILE: Record<Exclude<keyof Dataset, "evidence">, string> = {
   categories: "categories.json",
   team_facts: "team_facts.json",
   offices: "offices.json",
@@ -64,7 +65,7 @@ function crossCheck(ds: Dataset, cases: RuleCase[] | null): string[] {
       seen.add(x.id);
     });
   };
-  for (const key of Object.keys(FILE) as (keyof Dataset)[]) unique(FILE[key], ds[key]);
+  for (const key of Object.keys(FILE) as (keyof typeof FILE)[]) unique(FILE[key], ds[key]);
   if (cases) unique(RULE_CASES_FILE, cases);
 
   const fundIds = new Set(ds.funds.map((f) => f.id));
@@ -120,6 +121,10 @@ function crossCheck(ds: Dataset, cases: RuleCase[] | null): string[] {
     if (DATED_KINDS.has(e.kind) && e.date === undefined) add("calendar.json", `[${i}].date`, `required for kind "${e.kind}"`);
   });
 
+  ds.evidence.forEach((e, i) => {
+    if (!fundIds.has(e.fund_id)) add(EVIDENCE_FILE, `[${i}].fund_id`, `unknown fund id "${e.fund_id}"`);
+  });
+
   ds.discrepancies.forEach((d, i) => {
     if (d.fund_id !== undefined && !fundIds.has(d.fund_id)) add("discrepancies.json", `[${i}].fund_id`, `unknown fund id "${d.fund_id}"`);
   });
@@ -140,13 +145,15 @@ export function loadDataDir(dir: string): { dataset: Dataset; rule_cases: RuleCa
   const rules = parseFile(dir, FILE.rules, s.rule, problems);
   const calendar = parseFile(dir, FILE.calendar, s.calendarEntry, problems);
   const discrepancies = parseFile(dir, FILE.discrepancies, s.discrepancy, problems);
+  // Older data dirs and the test fixtures have no evidence file; their amounts print without a source.
+  const evidence = fs.existsSync(path.join(dir, EVIDENCE_FILE)) ? parseFile(dir, EVIDENCE_FILE, s.amountEvidence, problems) : [];
   const hasCases = fs.existsSync(path.join(dir, RULE_CASES_FILE));
   const rule_cases = hasCases ? parseFile(dir, RULE_CASES_FILE, s.ruleCase, problems) : null;
-  if (!categories || !team_facts || !offices || !funds || !rules || !calendar || !discrepancies || problems.length > 0) {
+  if (!categories || !team_facts || !offices || !funds || !rules || !calendar || !discrepancies || !evidence || problems.length > 0) {
     throw new DataError(problems);
   }
 
-  const dataset: Dataset = { categories, team_facts, offices, funds, rules, calendar, discrepancies };
+  const dataset: Dataset = { categories, team_facts, offices, funds, rules, calendar, discrepancies, evidence };
   const refProblems = crossCheck(dataset, rule_cases);
   if (refProblems.length > 0) throw new DataError(refProblems);
   return { dataset, rule_cases };

@@ -5,12 +5,19 @@ import type {
   Discrepancy,
   Fund,
   Office,
+  Quote,
   Rule,
   TeamFact,
   Verdict,
 } from "../../schema/types.ts";
 
 export type Team = Record<string, boolean | string | number>;
+
+export interface AmountEvidence {
+  fund_id: string;
+  fields: ("amount_min" | "amount_max")[];
+  quote: Quote;
+}
 
 export interface Dataset {
   categories: Category[];
@@ -20,6 +27,7 @@ export interface Dataset {
   rules: Rule[];
   calendar: CalendarEntry[];
   discrepancies: Discrepancy[];
+  evidence: AmountEvidence[];
 }
 
 export interface PlanInput {

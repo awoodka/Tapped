@@ -14,6 +14,13 @@ export const quote = z.strictObject({
   verified_on: isoDate,
 });
 
+// data/evidence.json: the quote behind a fund's amount_min, amount_max or both. Not in schema/types.ts; the server only prints it.
+export const amountEvidence = z.strictObject({
+  fund_id: z.string(),
+  fields: z.array(z.enum(["amount_min", "amount_max"])).min(1),
+  quote,
+});
+
 export const category = z.strictObject({
   id: z.string().min(1),
   label: z.string().min(1),

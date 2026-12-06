@@ -1,6 +1,6 @@
 import { z } from "zod";
 import type { CalendarEntry, Discrepancy, Fund, Level, Office, Quote, Rule } from "../../schema/types.ts";
-import type { Dataset } from "../engine/types.ts";
+import type { AmountEvidence, Dataset } from "../engine/types.ts";
 
 // The index text stays under 8,192 bytes by cutting the longest summaries.
 const INDEX_BYTE_LIMIT = 8192;
@@ -24,6 +24,7 @@ export interface FundRecord {
   calendar: CalendarEntry[];
   office: Office | null;
   discrepancies: Discrepancy[];
+  amount_sources: AmountEvidence[];
 }
 
 export type LookupData =
@@ -58,10 +59,11 @@ function cutToBytes(text: string, max: number): string {
   return `${words.join(" ")}…`;
 }
 
-const indexLine = (e: IndexEntry) => [e.id, e.name, e.level, e.kind, e.amount, e.status, e.summary].join(" | ");
+// No spaces around the bars: on 46 funds that leaves 12 more bytes per line for summaries.
+const indexLine = (e: IndexEntry) => [e.id, e.name, e.level, e.kind, e.amount, e.status, e.summary].join("|");
 
 const INDEX_HEADER =
-  "Tapped fund index. One line per fund: id | name | level | kind | amount | status | summary. 'judged by Tapped' funds have rules that plan_funding applies; 'listed only' funds have no rules; 'rules on file, not judged' funds are outside UMD, so plan_funding does not use their rules. Call lookup_funds again with fund_ids (up to 5) for full records.";
+  "Tapped fund index. One line per fund: id|name|level|kind|amount|status|summary. 'judged by Tapped' funds have rules that plan_funding applies; 'listed only' funds have no rules; 'rules on file, not judged' funds are outside UMD, so plan_funding does not use their rules. Call lookup_funds again with fund_ids (up to 5) for full records.";
 
 function buildIndex(ds: Dataset): IndexEntry[] {
   const entries = sortedFunds(ds).map((f) => ({ id: f.id, name: f.name, level: LEVEL_LABEL[f.level], kind: kindText(f), amount: amountText(f), status: statusText(f), summary: f.summary }));
@@ -82,6 +84,7 @@ function recordFor(ds: Dataset, fund: Fund): FundRecord {
     calendar: ds.calendar.filter((c) => c.fund_ids.includes(fund.id)),
     office: ds.offices.find((o) => o.id === fund.office_id) ?? null,
     discrepancies: ds.discrepancies.filter((d) => d.fund_id === fund.id),
+    amount_sources: ds.evidence.filter((e) => e.fund_id === fund.id && e.fields.some((k) => fund[k] !== undefined)),
   };
 }
 
@@ -89,11 +92,17 @@ function ruleText(r: Rule): string {
   return `- ${r.id} [${r.effect}, ${r.confidence}]: ${r.message}${r.fix ? ` Fix: ${r.fix}` : ""}\n  Source: ${source(r.quote)}`;
 }
 
-function recordText({ fund: f, rules, calendar, office, discrepancies }: FundRecord): string {
+function amountSourceText(e: AmountEvidence, split: boolean): string {
+  const which = !split || e.fields.length === 2 ? "" : e.fields[0] === "amount_min" ? " (lowest)" : " (highest)";
+  return `Amount source${which}: ${source(e.quote)}`;
+}
+
+function recordText({ fund: f, rules, calendar, office, discrepancies, amount_sources }: FundRecord): string {
   const lines = [
     `FUND ${f.id}: ${f.name}`,
     `URL: ${f.url}`,
     `Level: ${LEVEL_LABEL[f.level]}. Kind: ${kindText(f)}. Status: ${statusText(f)}. Amount: ${amountText(f)}. Takes equity: ${f.takes_equity ? "yes" : "no"}. Verified on ${f.verified_on}.`,
+    ...amount_sources.map((e) => amountSourceText(e, amount_sources.length > 1)),
     `Summary: ${f.summary}`,
   ];
   if (f.listed_reason) lines.push(`Why it is only listed: ${f.listed_reason}`);
