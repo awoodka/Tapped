@@ -14,8 +14,12 @@ import { widgetHtml } from "./widget-html.ts";
 // ChatGPT keeps a widget's HTML by address, so a new widget needs a new address. The old
 // address keeps answering, with the new HTML, for any chat whose tool list still names it.
 // tests/widget-uri.test.ts fails when the widget source no longer matches this hash.
+// The card loads map tiles for a campus service's location, and nothing else from outside.
+const MAP_TILES = "https://tile.openstreetmap.org";
+const WIDGET_UI = { prefersBorder: true, csp: { resourceDomains: [MAP_TILES] } };
+
 export const WIDGET_URI = "ui://tapped/funding-path-v18.html";
-export const WIDGET_SOURCE_HASH = "513cb2143858";
+export const WIDGET_SOURCE_HASH = "a8f08bebdebf";
 const OLD_WIDGET_URIS = ["ui://tapped/funding-path-v2.html", "ui://tapped/funding-path-v3.html", "ui://tapped/funding-path-v4.html", "ui://tapped/funding-path-v5.html", "ui://tapped/funding-path-v6.html", "ui://tapped/funding-path-v7.html", "ui://tapped/funding-path-v8.html", "ui://tapped/funding-path-v9.html", "ui://tapped/funding-path-v10.html", "ui://tapped/funding-path-v11.html", "ui://tapped/funding-path-v12.html", "ui://tapped/funding-path-v13.html", "ui://tapped/funding-path-v14.html", "ui://tapped/funding-path-v15.html", "ui://tapped/funding-path-v16.html", "ui://tapped/funding-path-v17.html"];
 
 // Which tool ran and how it ended, never what the builder typed: no items, amounts, questions or team facts.
@@ -77,7 +81,7 @@ function widgetMeta(ctx: ServerContext, teamFacts: TeamFact[], costs: CostLine[]
 function restText(p: PathContent): string {
   const rest = p.lines.filter((l) => l.verdict !== "pass" && l.free_on_campus.length === 0);
   if (!rest.length) return "";
-  return `No fund Tapped judges pays ${rest.map((l) => `[${l.cost_id}]`).join(", ")}. Tapped also lists ${p.not_encoded_count} funds it does not judge. If the user asked what else could pay, call lookup_funds now for the index. Shortlist up to five funds whose name or summary fits what the project is for, not only what it buys, and call lookup_funds again with their ids. Then name at most two whose full records fit this team and these costs. Quote each record, give its verified date and any timing in it, and say Tapped has not judged it.`;
+  return `No fund Tapped judges pays ${rest.map((l) => `[${l.cost_id}]`).join(", ")}. Tapped also lists ${p.not_encoded_count} funds it does not judge. If the user asked what else could pay, call lookup_funds now for the index. Shortlist up to five funds whose name or summary fits what the project is for or the good it does, such as sustainability, health or education, not only its technology or parts, and call lookup_funds again with their ids. Then name at most two whose full records fit this team and these costs. Quote each record, give its verified date and any timing in it, and say Tapped has not judged it.`;
 }
 
 function pathText(p: PathContent): string {
@@ -86,6 +90,7 @@ function pathText(p: PathContent): string {
     outsideText(p),
     freeText(p),
     ...p.lines.map(lineText),
+    ...(p.added.length ? [`You added ${p.added.map((id) => `[${id}]`).join(", ")} to complete the project. The widget marks them Added by ChatGPT; say in your reply which parts you added.`] : []),
     restText(p),
     ...(p.listings.length ? [...p.listings.map(listingText), "The builder sees these listings, with links, in the widget's full screen view. Do not list them again."] : []),
     ...(p.ignored.length ? [`Tapped left out: ${p.ignored.join("; ")}. Say so in one short clause.`] : []),
@@ -113,7 +118,7 @@ export function createMcpServer(ctx: ServerContext): McpServer {
     {
       title: "Plan funding for project costs",
       description:
-        "Use this whenever a UMD student has things to buy and asks whether UMD can pay or what to do before buying: a cart, a screenshot, a parts list, one item, or a budget they want to plan within. If they ask you to find or price the items first, find them, then call this with the items and prices you found, and the store listings you compared in listings, before you answer the funding question; never say which fund pays from the web. Pass each cost as the user gave it or as you found it, and only team facts the user stated. The widget shows each cost's verdict, decided by Tapped's rules with the quote, and the builder can edit any line there. Call it again whenever the user shares, repeats or changes costs. Do not use this for questions about a fund or for contacting an office; call lookup_funds. After it returns, reply in one or two sentences. Never state a verdict, total, table or next step yourself. If the user also asked what else could pay, follow the result's instruction to call lookup_funds.",
+        "Use this whenever a UMD student has things to buy and asks whether UMD can pay or what to do before buying: a cart, a screenshot, a parts list, one item, or a budget they want to plan within. If they ask you to find or price the items first, find them, then call this with the items and prices you found, and the store listings you compared in listings, before you answer the funding question; never say which fund pays from the web. Pass each cost as the user gave it or as you found it, and only team facts the user stated. When the user asks for a plan, a budget or what they need, plan the whole project: also add each part it needs that the user did not list, marked added, and price it as you would the rest. The widget shows each cost's verdict, decided by Tapped's rules with the quote, and the builder can edit any line there. Call it again whenever the user shares, repeats or changes costs. Do not use this for questions about a fund or for contacting an office; call lookup_funds. After it returns, reply in one or two sentences. Never state a verdict, total, table or next step yourself. If the user also asked what else could pay, follow the result's instruction to call lookup_funds.",
       inputSchema: planInputSchema(ds),
       outputSchema: pathOutputSchema,
       annotations: readOnly,
@@ -147,6 +152,7 @@ export function createMcpServer(ctx: ServerContext): McpServer {
       const content: PathContent = {
         ...out.result,
         listings: checkListings(ds, input, cleanListings.value),
+        added: cleanCosts.value.filter((_, i) => costs[i].added === true).map((c) => c.id),
         ignored: [...cleanCosts.ignored, ...cleanListings.ignored, ...cleanTeam.ignored],
       };
       return {
@@ -211,7 +217,7 @@ export function createMcpServer(ctx: ServerContext): McpServer {
       server,
       uri === WIDGET_URI ? "Tapped funding path" : `Tapped funding path (${uri})`,
       uri,
-      { mimeType: RESOURCE_MIME_TYPE, _meta: { ui: { prefersBorder: true } } },
+      { mimeType: RESOURCE_MIME_TYPE, _meta: { ui: WIDGET_UI } },
       async () => (trace("widget", `html served for ${uri}`), {
         contents: [
           {
@@ -219,7 +225,8 @@ export function createMcpServer(ctx: ServerContext): McpServer {
             mimeType: RESOURCE_MIME_TYPE,
             text: await widgetHtml("tapped"),
             _meta: {
-              ui: { prefersBorder: true },
+              ui: WIDGET_UI,
+              "openai/widgetCSP": { connect_domains: [], resource_domains: [MAP_TILES] },
               "openai/widgetDescription": "Shows the builder's funding path, decided by Tapped's rules. Reply in one or two sentences; the widget shows each line, its rule and its quote. Never state, add or change a verdict or total; for a grey line, point to its question or drafted office email.",
             },
           },

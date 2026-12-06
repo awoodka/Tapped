@@ -144,6 +144,12 @@ body[data-layout="wide"] #root,body[data-layout="narrow"] #root{max-width:none;p
 .litem{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .lsub{font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .freeblock{display:flex;flex-direction:column;gap:8px}
+.map{position:relative;height:200px;max-width:512px;overflow:hidden;border-radius:10px;border:1px solid var(--hair);margin-top:8px;background:var(--field)}
+.map .tiles{position:absolute;left:50%;top:50%;width:512px;height:256px;transform:translate(-50%,-50%)}
+.map img{position:absolute;width:256px;height:256px;max-width:none}
+.map .pin{position:absolute;left:256px;top:128px;width:18px;height:18px;margin:-18px 0 0 -9px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--purple-line);border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.4)}
+.lsub.ladded{color:var(--purple-ink);font-weight:600}
+.mapline{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap;margin-top:4px}
 .listings{display:flex;flex-direction:column;gap:10px;border-top:1px solid var(--hair);padding-top:12px}
 .listing{display:flex;gap:10px;align-items:flex-start}
 .listing .ltxt{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}

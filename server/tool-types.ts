@@ -4,6 +4,8 @@ import type { ListingCheck, PlanResult, QuoteRef, Team } from "./engine/types.ts
 // `ignored` names each input Tapped dropped, so nothing GPT sent disappears silently.
 export interface PathContent extends PlanResult {
   listings: ListingCheck[];
+  // Cost ids of parts ChatGPT added to complete the project, so the builder can tell them from their own.
+  added: string[];
   ignored: string[];
 }
 

@@ -31,6 +31,9 @@ export const resource = z.strictObject({
   summary: z.string(),
   facts: z.array(z.strictObject({ text: z.string(), quote })).min(1),
   url: z.url(),
+  location: z
+    .strictObject({ place: z.string().min(1), lat: z.number().min(-90).max(90), lon: z.number().min(-180).max(180), source_url: z.url() })
+    .optional(),
 });
 
 export const category = z.strictObject({

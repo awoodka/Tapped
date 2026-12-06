@@ -28,6 +28,15 @@ export interface Resource {
   summary: string;
   facts: { text: string; quote: Quote }[];
   url: string;
+  location?: Place;
+}
+
+// Where a campus service is. Coordinates come from a cited map page, so the card can draw it.
+export interface Place {
+  place: string;
+  lat: number;
+  lon: number;
+  source_url: string;
 }
 
 export interface Dataset {
@@ -101,6 +110,7 @@ export interface FreeOption {
   summary: string;
   url: string;
   quote: QuoteRef;
+  location?: Place;
 }
 
 export interface PlanNote {

@@ -1,10 +1,10 @@
 import { App } from "@modelcontextprotocol/ext-apps";
 import type { CostLine, TeamFact, Verdict } from "../schema/types.ts";
-import type { Listing, ListingCheck, PlanLine, Team } from "../server/engine/types.ts";
+import type { Listing, ListingCheck, Place, PlanLine, Team } from "../server/engine/types.ts";
 import { freeText, lineText, outsideText } from "../server/line-text.ts";
 import type { OfficeDraft, PathContent, WidgetMeta } from "../server/tool-types.ts";
 
-type Draft = { costs: CostLine[]; listings: Listing[]; team: Team; as_of: string; include_outside: boolean };
+type Draft = { costs: CostLine[]; listings: Listing[]; added: string[]; team: Team; as_of: string; include_outside: boolean };
 type OfficeAsk = { status: "loading" } | { status: "ready"; draft: OfficeDraft } | { status: "error"; message: string };
 type PathState = {
   kind: "path";
@@ -132,7 +132,7 @@ function fromResult(result: ToolResult, carry?: Carry): State {
     return { kind: "loading" };
   }
   const listings = (sc.listings ?? []).map(({ cost_id, title, seller, seller_country, price, url }): Listing => ({ cost_id, title, seller, seller_country, price, url }));
-  const draft: Draft = { costs: structuredClone(meta.costs), listings, team: { ...meta.team }, as_of: sc.as_of, include_outside: sc.include_outside === true };
+  const draft: Draft = { costs: structuredClone(meta.costs), listings, added: sc.added ?? [], team: { ...meta.team }, as_of: sc.as_of, include_outside: sc.include_outside === true };
   // A chat saved before the confirm stage was removed re-renders its old result here: show it as the edit view.
   if (!sc.lines) return { kind: "edit", draft, meta, busy: false, error: null, back: null };
   const plan = sc as PathContent;
@@ -447,6 +447,7 @@ function detail(l: PlanLine, s: PathState, owned: Primary["act"] | null = null):
   return `<div class="detail" data-line="${esc(l.cost_id)}">
     <div class="dtop"><h2>${esc(l.item)}</h2><span class="amt">${money(l.amount)}</span></div>
     <div><span class="pill ${look}">${glyph(look)}${v.label}</span></div>
+    ${(s.plan.added ?? []).includes(l.cost_id) ? `<div class="small muted">ChatGPT added this part to complete the plan. Remove it in Edit costs if you already have it.</div>` : ""}
     ${look === "free" ? freeBlock(l) : ""}
     <div class="dmsg">${esc(l.message)}</div>
     <div class="fgrid">${facts.join("")}</div>
@@ -481,13 +482,32 @@ function listingsBlock(l: PlanLine, s: PathState): string {
     <div class="small muted">ChatGPT found these listings. Tapped checked each against the funding rules, not its price or stock.</div></div>`;
 }
 
+// OpenStreetMap tiles around the place, with a pin at the center. Tile math from the slippy-map convention at zoom 17.
+const ZOOM = 17;
+function mapBlock(p: Place): string {
+  const n = 256 * 2 ** ZOOM;
+  const lat = (p.lat * Math.PI) / 180;
+  const px = ((p.lon + 180) / 360) * n;
+  const py = ((1 - Math.log(Math.tan(lat) + 1 / Math.cos(lat)) / Math.PI) / 2) * n;
+  const [w, h] = [512, 256];
+  const tiles: string[] = [];
+  for (let tx = Math.floor((px - w / 2) / 256); tx <= Math.floor((px + w / 2) / 256); tx++)
+    for (let ty = Math.floor((py - h / 2) / 256); ty <= Math.floor((py + h / 2) / 256); ty++)
+      tiles.push(
+        `<img src="https://tile.openstreetmap.org/${ZOOM}/${tx}/${ty}.png" alt="" style="left:${Math.round(tx * 256 - (px - w / 2))}px;top:${Math.round(ty * 256 - (py - h / 2))}px">`,
+      );
+  const open = `https://www.openstreetmap.org/?mlat=${p.lat}&mlon=${p.lon}#map=18/${p.lat}/${p.lon}`;
+  return `<div class="map" role="img" aria-label="Map of ${esc(p.place)}"><div class="tiles">${tiles.join("")}<span class="pin"></span></div></div>
+    <div class="mapline"><b>${esc(p.place)}</b><button class="linkbtn" data-act="open" data-url="${esc(open)}">Open map</button><button class="linkbtn small" data-act="open" data-url="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</button></div>`;
+}
+
 function freeBlock(l: PlanLine): string {
   return l.free_on_campus.length
     ? `<div class="freeblock">${l.free_on_campus
         .map(
           (o) => `<div class="freeopt"><strong>${esc(o.name)}</strong>${o.price === "free_allowance" ? ` <span class="small muted">free within an allowance</span>` : ""}
           <div class="small">${esc(o.summary)}</div><blockquote>${esc(o.quote.text)}</blockquote>
-          <button class="linkbtn" data-act="open" data-url="${esc(o.url)}">${esc(hostOf(o.url))} · verified ${esc(shortDate(o.quote.verified_on))}</button></div>`,
+          <button class="linkbtn" data-act="open" data-url="${esc(o.url)}">${esc(hostOf(o.url))} · verified ${esc(shortDate(o.quote.verified_on))}</button>${o.location ? mapBlock(o.location) : ""}</div>`,
         )
         .join("")}</div>`
     : "";
@@ -508,7 +528,7 @@ function lineRow(l: PlanLine, s: PathState, on: boolean): string {
     <span class="ico ${look}">${glyph(look)}</span>
     <span class="ltxt"><span class="sr">${LOOK[look].label}. </span><span class="litem">${esc(l.item)}</span><span class="lsub">${esc(reason)}</span>${
       look === "free" ? `<span class="lsub">${esc(l.message)}</span>` : ""
-    }${listingsFor(l, s).length ? `<span class="lsub">${plural(listingsFor(l, s).length, "listing", "listings")} to explore</span>` : ""}</span>
+    }${(s.plan.added ?? []).includes(l.cost_id) ? `<span class="lsub ladded">Added by ChatGPT</span>` : ""}${listingsFor(l, s).length ? `<span class="lsub">${plural(listingsFor(l, s).length, "listing", "listings")} to explore</span>` : ""}</span>
     <span class="amt">${money(l.amount)}</span>${CHEVRON}
   </button>`;
 }
@@ -795,7 +815,8 @@ async function runPlan(draft: Draft, assume: Record<string, string> = {}) {
   };
   set({ ...state, busy: true, error: null });
   try {
-    const result = await callTool("plan_funding", { costs: draft.costs, listings: draft.listings, team: draft.team, as_of: draft.as_of, include_outside: draft.include_outside });
+    const costs = draft.costs.map((c) => (draft.added.includes(c.id) ? { ...c, added: true } : c));
+    const result = await callTool("plan_funding", { costs, listings: draft.listings, team: draft.team, as_of: draft.as_of, include_outside: draft.include_outside });
     const next = fromResult(result, carry);
     set(next);
     if (next.kind === "path") tellModel(next);

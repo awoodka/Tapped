@@ -38,6 +38,7 @@ export function planInputSchema(ds: Dataset) {
     bought: z.boolean().nullish().describe("true if already paid for, false if not yet, null if unknown."),
     bought_on: date().nullish().describe("YYYY-MM-DD, only if already bought."),
     needed_by: date().nullish().describe("YYYY-MM-DD the builder needs it by, or null if unknown."),
+    added: z.boolean().optional().describe("true only for a part you added because the project needs it and the user did not list it."),
   });
   const listing = z.object({
     cost_id: z.string().describe("The id of the cost this listing could replace."),
@@ -51,10 +52,10 @@ export function planInputSchema(ds: Dataset) {
     costs: z.array(cost).min(1).max(20),
     listings: z
       .array(listing)
-      .max(12)
+      .max(36)
       .optional()
       .describe(
-        "Only when the user asks for a plan, asks you to find or price items, or wants to stay within a budget: for each cost, 2 or 3 listings from different stores that you found on the web and that fit the user's needs and budget, including the one you chose for the cost. Tapped checks each against the funding rules and shows them in the widget's full screen view, where the builder can swap one into the plan. Leave out otherwise.",
+        "Only when the user asks for a plan, asks you to find or price items, or wants to stay within a budget: for each part to buy, 3 listings from different stores that you found on the web and that fit the user's needs and budget, each a product page where it can be bought now, including the one you chose for the cost. Tapped checks each against the funding rules and shows them in the widget's full screen view, where the builder can swap one into the plan. Leave out otherwise.",
       ),
     team: teamSchemaFor(usedTeamFacts(ds)),
     as_of: date().optional().describe("Set only by the widget's date control. Leave out."),
@@ -169,6 +170,7 @@ export const pathOutputSchema = z.looseObject({
   takes_equity: z.boolean(),
   not_encoded_count: z.number(),
   listings: z.array(anyObject),
+  added: z.array(z.string()),
   notes: z.array(anyObject),
   ignored: z.array(z.string()),
 });

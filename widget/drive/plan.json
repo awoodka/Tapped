@@ -1,0 +1,20 @@
+[
+  {"width": 1180},
+  {"js": "window.row = t => [...document.querySelectorAll('button.line')].find(r => r.innerText.includes(t)); window.listing = t => [...document.querySelectorAll('.detail .listing')].find(r => r.innerText.includes(t))"},
+  {"expect": "document.querySelector('.total').innerText.includes('$147 of $227') && !!row('servo')"},
+  {"js": "row('servo').click()"},
+  {"expect": "!!row('Camera Module') && !!row('power supply') && !!row('microSD')"},
+  {"expect": "row('Camera Module').innerText.includes('Added by ChatGPT') && row('power supply').innerText.includes('Added by ChatGPT') && row('microSD').innerText.includes('Added by ChatGPT') && !row('servo').innerText.includes('Added by ChatGPT') && !row('Raspberry Pi 5').innerText.includes('Added by ChatGPT')"},
+  {"js": "row('Camera Module').click()"},
+  {"expect": "document.querySelector('.detail').innerText.includes('ChatGPT added this part to complete the plan') && document.querySelectorAll('.detail .listing').length === 3"},
+  {"shot": "plan-camera"},
+  {"js": "row('Raspberry Pi 5').click()"},
+  {"expect": "document.querySelectorAll('.detail .listing').length === 3 && !document.querySelector('.detail').innerText.includes('ChatGPT added this part')"},
+  {"js": "row('servo').click()"},
+  {"expect": "document.querySelectorAll('.detail .listing').length === 3"},
+  {"shot": "plan-list"},
+  {"js": "listing('SparkFun').querySelector('[data-act=use-listing]').click()"},
+  {"expect": "!!row('Servo 4-pack and servo driver kit') && row('Camera Module').innerText.includes('Added by ChatGPT') && document.querySelector('.total').innerText.includes('$212')"},
+  {"width": 390},
+  {"expect": "document.documentElement.scrollWidth <= 390"}
+]

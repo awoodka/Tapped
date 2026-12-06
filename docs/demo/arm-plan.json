@@ -1,0 +1,149 @@
+{
+ "team": {
+  "club_route": true,
+  "enrolled_umd": true,
+  "startup": false
+ },
+ "costs": [
+  {
+   "id": "c1",
+   "item": "4 servo motors and a driver board",
+   "amount": 45,
+   "category": "hardware_parts",
+   "vendor_country": "US",
+   "bought": false,
+   "needed_by": "2027-04-20"
+  },
+  {
+   "id": "c2",
+   "item": "Arm parts 3D printed at a print shop",
+   "amount": 35,
+   "category": "three_d_printing",
+   "vendor_country": "US",
+   "bought": false,
+   "needed_by": "2027-04-20"
+  },
+  {
+   "id": "c3",
+   "item": "Raspberry Pi 5 to run the camera and arm",
+   "amount": 80,
+   "category": "data_device",
+   "vendor_country": "US",
+   "bought": false,
+   "needed_by": "2027-04-20"
+  },
+  {
+   "id": "c4",
+   "item": "OpenAI API credits, $20 a month",
+   "amount": 20,
+   "category": "ai_api",
+   "vendor_country": "US",
+   "bought": false,
+   "needed_by": "2027-04-20"
+  },
+  {
+   "id": "c5",
+   "item": "Raspberry Pi Camera Module 3",
+   "amount": 25,
+   "category": "hardware_parts",
+   "vendor_country": "US",
+   "bought": false,
+   "needed_by": "2027-04-20",
+   "added": true
+  },
+  {
+   "id": "c6",
+   "item": "27W USB-C power supply for the Pi",
+   "amount": 12,
+   "category": "hardware_parts",
+   "vendor_country": "US",
+   "bought": false,
+   "needed_by": "2027-04-20",
+   "added": true
+  },
+  {
+   "id": "c7",
+   "item": "64GB microSD card",
+   "amount": 10,
+   "category": "hardware_parts",
+   "vendor_country": "US",
+   "bought": false,
+   "needed_by": "2027-04-20",
+   "added": true
+  }
+ ],
+ "listings": [
+  {
+   "cost_id": "c1",
+   "title": "16-channel PWM servo driver and 4 standard servos",
+   "seller": "Adafruit",
+   "seller_country": "US",
+   "price": 42,
+   "url": "https://www.adafruit.com/search?q=servo"
+  },
+  {
+   "cost_id": "c1",
+   "title": "MG996R servo 4-pack with PCA9685 driver board",
+   "seller": "AliExpress",
+   "seller_country": "CN",
+   "price": 19,
+   "url": "https://www.aliexpress.us/w/wholesale-mg996r-pca9685.html"
+  },
+  {
+   "cost_id": "c1",
+   "title": "Servo 4-pack and servo driver kit",
+   "seller": "SparkFun",
+   "seller_country": "US",
+   "price": 30,
+   "url": "https://www.sparkfun.com/search/?term=servo"
+  },
+  {
+   "cost_id": "c3",
+   "title": "Raspberry Pi 5, 4GB",
+   "seller": "Adafruit",
+   "seller_country": "US",
+   "price": 60,
+   "url": "https://www.adafruit.com/search?q=raspberry+pi+5"
+  },
+  {
+   "cost_id": "c3",
+   "title": "Raspberry Pi 5, 8GB",
+   "seller": "PiShop.us",
+   "seller_country": "US",
+   "price": 80,
+   "url": "https://www.pishop.us/search.php?search_query=raspberry+pi+5"
+  },
+  {
+   "cost_id": "c3",
+   "title": "Raspberry Pi 5, 4GB",
+   "seller": "SparkFun",
+   "seller_country": "US",
+   "price": 62,
+   "url": "https://www.sparkfun.com/search/?term=raspberry+pi+5"
+  },
+  {
+   "cost_id": "c5",
+   "title": "Camera Module 3",
+   "seller": "Adafruit",
+   "seller_country": "US",
+   "price": 25,
+   "url": "https://www.adafruit.com/search?q=camera+module+3"
+  },
+  {
+   "cost_id": "c5",
+   "title": "Camera Module 3",
+   "seller": "PiShop.us",
+   "seller_country": "US",
+   "price": 25,
+   "url": "https://www.pishop.us/search.php?search_query=camera+module+3"
+  },
+  {
+   "cost_id": "c5",
+   "title": "Camera Module 3",
+   "seller": "SparkFun",
+   "seller_country": "US",
+   "price": 27,
+   "url": "https://www.sparkfun.com/search/?term=camera+module+3"
+  }
+ ]
+}

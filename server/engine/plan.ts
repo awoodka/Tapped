@@ -324,7 +324,7 @@ function freeFor(ds: Dataset, cost: CostLine): FreeOption[] {
   return ds.resources
     .flatMap((r) => (r.categories.includes(category) && (r.price === "free" || r.price === "free_allowance") ? [{ ...r, price: r.price }] : []))
     .sort((a, b) => FREE_ORDER[a.price] - FREE_ORDER[b.price])
-    .map((r) => ({ id: r.id, name: r.name, price: r.price, summary: r.summary, url: r.url, quote: quoteRef(r.facts[0].quote) }));
+    .map((r) => ({ id: r.id, name: r.name, price: r.price, summary: r.summary, url: r.url, quote: quoteRef(r.facts[0].quote), ...(r.location && { location: r.location }) }));
 }
 
 const sumUsd = (costs: CostLine[]) => costs.reduce((sum, c) => sum + cents(c.amount), 0) / 100;

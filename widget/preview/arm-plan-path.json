@@ -1,0 +1,1110 @@
+{
+ "structuredContent": {
+  "as_of": "2026-12-06",
+  "lines": [
+   {
+    "cost_id": "c1",
+    "item": "4 servo motors and a driver board",
+    "amount": 45,
+    "verdict": "pass",
+    "fund_id": "sga_funding",
+    "fund_name": "SGA student group funding",
+    "message": "Club route: SGA funds electronics and tools as Miscellaneous Supplies. Buy only after approval.",
+    "fix": null,
+    "deadline": {
+     "date": "2027-02-10",
+     "label": "SGA Spring 1 funding application: last open day"
+    },
+    "prerequisites": [
+     "SGA-recognized student group",
+     "Submitter passed SGA budget training",
+     "SPEND training",
+     "Budget approved by the SGA Legislature"
+    ],
+    "rule_ids": [
+     "sga_covers_supplies"
+    ],
+    "quote": {
+     "text": "Miscellaneous Supplies Typical Expenses ● Office supplies ● Tools ● Electronics ● Sports Equipment ● Event-specific supplies",
+     "url": "https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf",
+     "verified_on": "2026-12-05"
+    },
+    "missing": [],
+    "office_id": "sga_cofa",
+    "discrepancy_ids": [],
+    "outside_umd": false,
+    "free_on_campus": [],
+    "possible": false
+   },
+   {
+    "cost_id": "c2",
+    "item": "Arm parts 3D printed at a print shop",
+    "amount": 35,
+    "verdict": "fail",
+    "fund_id": "sga_funding",
+    "fund_name": "SGA student group funding",
+    "message": "SGA doesn't pay for 3D printing services.",
+    "fix": "Pay for the printing from another source. The ban covers Student Activities Fee money only.",
+    "deadline": null,
+    "prerequisites": [],
+    "rule_ids": [
+     "sga_no_3d_printing"
+    ],
+    "quote": {
+     "text": "3D printing services are not eligible for funding from the Student Activities Fee.",
+     "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/mobilebasic",
+     "verified_on": "2026-12-05"
+    },
+    "missing": [],
+    "office_id": "sga_cofa",
+    "discrepancy_ids": [],
+    "outside_umd": false,
+    "free_on_campus": [
+     {
+      "id": "jsg_makerspace",
+      "name": "John and Stella Graves Makerspace (UMD Libraries)",
+      "price": "free",
+      "summary": "Free 3D printing, laser cutting and vinyl cutting for current UMD students, staff and faculty after an online training module. First floor of the STEM Library in Kirwan Hall.",
+      "url": "https://www.lib.umd.edu/visit/tech/makerspace",
+      "quote": {
+       "text": "The Makerspace is entirely cost-free.",
+       "url": "https://www.lib.umd.edu/visit/tech/makerspace",
+       "verified_on": "2026-12-06"
+      }
+     },
+     {
+      "id": "singh_sandbox_makerspace",
+      "name": "Jagdeep Singh Family Sandbox Makerspace",
+      "price": "free_allowance",
+      "summary": "Student makerspace with 3D printers, free within reason while you are learning a tool. For big projects, bring your own material. Open to the whole UMD community. Iribe Center 1231.",
+      "url": "https://www.sandbox.umd.edu/",
+      "quote": {
+       "text": "It’s free* while you're learning!",
+       "url": "https://www.sandbox.umd.edu/faqs",
+       "verified_on": "2026-12-06"
+      }
+     }
+    ],
+    "possible": false
+   },
+   {
+    "cost_id": "c3",
+    "item": "Raspberry Pi 5 to run the camera and arm",
+    "amount": 80,
+    "verdict": "unknown",
+    "fund_id": "sga_funding",
+    "fund_name": "SGA student group funding",
+    "message": "Subject to SORC approval. SORC's 2026-27 manual bans computers with no exceptions, and its purchase page groups any device that stores data with computers. No source says whether a device like this counts, so ask SORC Finance before you request it.",
+    "fix": null,
+    "deadline": null,
+    "prerequisites": [],
+    "rule_ids": [
+     "sga_note_data_devices"
+    ],
+    "quote": {
+     "text": "Additionally, certain types of purchases are subject to additional restrictions and may require extra time to be processed by SORC Finance if they are approved: Computers and any device that stores data",
+     "url": "https://stamp.umd.edu/get_involved/student_org_resource_center_sorc/finance_support/purchase_requests",
+     "verified_on": "2026-12-05"
+    },
+    "missing": [],
+    "office_id": "sga_cofa",
+    "discrepancy_ids": [],
+    "outside_umd": false,
+    "free_on_campus": [],
+    "possible": true
+   },
+   {
+    "cost_id": "c4",
+    "item": "OpenAI API credits, $20 a month",
+    "amount": 20,
+    "verdict": "fail",
+    "fund_id": "sga_funding",
+    "fund_name": "SGA student group funding",
+    "message": "SGA does not fund online software or subscription services that need their own account managed by SORC. Cloud hosting and API credits are online services with their own account.",
+    "fix": null,
+    "deadline": null,
+    "prerequisites": [],
+    "rule_ids": [
+     "sga_no_online_software"
+    ],
+    "quote": {
+     "text": "Online software and subscription services require a separate account and management by SORC are not funded.",
+     "url": "https://docs.google.com/document/d/1ToHqJQavHksJc5j7y50hZBx2zAByadO_bW7B-0CUCPU/mobilebasic",
+     "verified_on": "2026-12-05"
+    },
+    "missing": [],
+    "office_id": "sga_cofa",
+    "discrepancy_ids": [],
+    "outside_umd": false,
+    "free_on_campus": [
+     {
+      "id": "gemini_api_free_tier",
+      "name": "Gemini API free tier (Google AI Studio)",
+      "price": "free",
+      "summary": "A no-cost Gemini API key from Google AI Studio for learning and coding experiments, within Google's free-tier limits. It replaces paid API credits only if your code calls Gemini instead of another model.",
+      "url": "https://ai-resources.umd.edu/coding-resources.html",
+      "quote": {
+       "text": "Google AI Studio offers a no-cost tier for learning and coding experiments.",
+       "url": "https://ai-resources.umd.edu/coding-resources.html",
+       "verified_on": "2026-12-06"
+      }
+     }
+    ],
+    "possible": false
+   },
+   {
+    "cost_id": "c5",
+    "item": "Raspberry Pi Camera Module 3",
+    "amount": 25,
+    "verdict": "pass",
+    "fund_id": "sga_funding",
+    "fund_name": "SGA student group funding",
+    "message": "Club route: SGA funds electronics and tools as Miscellaneous Supplies. Buy only after approval.",
+    "fix": null,
+    "deadline": {
+     "date": "2027-02-10",
+     "label": "SGA Spring 1 funding application: last open day"
+    },
+    "prerequisites": [
+     "SGA-recognized student group",
+     "Submitter passed SGA budget training",
+     "SPEND training",
+     "Budget approved by the SGA Legislature"
+    ],
+    "rule_ids": [
+     "sga_covers_supplies"
+    ],
+    "quote": {
+     "text": "Miscellaneous Supplies Typical Expenses ● Office supplies ● Tools ● Electronics ● Sports Equipment ● Event-specific supplies",
+     "url": "https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf",
+     "verified_on": "2026-12-05"
+    },
+    "missing": [],
+    "office_id": "sga_cofa",
+    "discrepancy_ids": [],
+    "outside_umd": false,
+    "free_on_campus": [],
+    "possible": false
+   },
+   {
+    "cost_id": "c6",
+    "item": "27W USB-C power supply for the Pi",
+    "amount": 12,
+    "verdict": "pass",
+    "fund_id": "sga_funding",
+    "fund_name": "SGA student group funding",
+    "message": "Club route: SGA funds electronics and tools as Miscellaneous Supplies. Buy only after approval.",
+    "fix": null,
+    "deadline": {
+     "date": "2027-02-10",
+     "label": "SGA Spring 1 funding application: last open day"
+    },
+    "prerequisites": [
+     "SGA-recognized student group",
+     "Submitter passed SGA budget training",
+     "SPEND training",
+     "Budget approved by the SGA Legislature"
+    ],
+    "rule_ids": [
+     "sga_covers_supplies"
+    ],
+    "quote": {
+     "text": "Miscellaneous Supplies Typical Expenses ● Office supplies ● Tools ● Electronics ● Sports Equipment ● Event-specific supplies",
+     "url": "https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf",
+     "verified_on": "2026-12-05"
+    },
+    "missing": [],
+    "office_id": "sga_cofa",
+    "discrepancy_ids": [],
+    "outside_umd": false,
+    "free_on_campus": [],
+    "possible": false
+   },
+   {
+    "cost_id": "c7",
+    "item": "64GB microSD card",
+    "amount": 10,
+    "verdict": "pass",
+    "fund_id": "sga_funding",
+    "fund_name": "SGA student group funding",
+    "message": "Club route: SGA funds electronics and tools as Miscellaneous Supplies. Buy only after approval.",
+    "fix": null,
+    "deadline": {
+     "date": "2027-02-10",
+     "label": "SGA Spring 1 funding application: last open day"
+    },
+    "prerequisites": [
+     "SGA-recognized student group",
+     "Submitter passed SGA budget training",
+     "SPEND training",
+     "Budget approved by the SGA Legislature"
+    ],
+    "rule_ids": [
+     "sga_covers_supplies"
+    ],
+    "quote": {
+     "text": "Miscellaneous Supplies Typical Expenses ● Office supplies ● Tools ● Electronics ● Sports Equipment ● Event-specific supplies",
+     "url": "https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf",
+     "verified_on": "2026-12-05"
+    },
+    "missing": [],
+    "office_id": "sga_cofa",
+    "discrepancy_ids": [],
+    "outside_umd": false,
+    "free_on_campus": [],
+    "possible": false
+   }
+  ],
+  "do_this_first": {
+   "step": "Apply to SGA student group funding for 4 servo motors and a driver board",
+   "date": "2027-02-10"
+  },
+  "total": 227,
+  "total_covered": 147,
+  "free_covered": 55,
+  "include_outside": false,
+  "outside_covered": 0,
+  "takes_equity": false,
+  "not_encoded_count": 50,
+  "notes": [
+   {
+    "rule_id": "sga_note_physical_item_cap",
+    "message": "Physical items are capped at $80 per undergraduate member of the group on TerpLink.",
+    "quote": {
+     "text": "Groups buying uncapped, non-single-use (decorations, cutlery), physical items shall be capped at $80 per undergraduate member (on Terplink by the first allocation period submission deadline of the semester)",
+     "url": "https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf",
+     "verified_on": "2026-12-05"
+    }
+   },
+   {
+    "rule_id": "sga_note_purchase_request",
+    "message": "After SGA approves the money, submit a SORC purchase request at least 10 business days before you need the item.",
+    "quote": {
+     "text": "Purchase requests must be submitted no later than ten (10) business days prior to the date of need.",
+     "url": "https://docs.google.com/document/d/e/2PACX-1vTv9FzmaNa0D5cKucke6lVawqrJuO0osmyzMqVC1lZ4vTnydkbR_D6F150SmobniWHKLo3KOVxe-_sQ/pub",
+     "verified_on": "2026-12-05"
+    }
+   },
+   {
+    "rule_id": "sga_note_group_benefit",
+    "message": "The purchase has to serve the group's program. Items only for individual members are not funded.",
+    "quote": {
+     "text": "Free items, giveaways, non-uniform wearing apparel, products/services that are only for the material benefit of individuals are not funded. (2E)",
+     "url": "https://umdsgafinance.weebly.com/uploads/3/4/6/3/3463210/finance_manual_support_document.pdf",
+     "verified_on": "2026-12-05"
+    }
+   }
+  ],
+  "listings": [
+   {
+    "cost_id": "c1",
+    "title": "16-channel PWM servo driver and 4 standard servos",
+    "seller": "Adafruit",
+    "seller_country": "US",
+    "price": 42,
+    "url": "https://www.adafruit.com/search?q=servo",
+    "verdict": "pass",
+    "fund_name": "SGA student group funding",
+    "message": "Club route: SGA funds electronics and tools as Miscellaneous Supplies. Buy only after approval.",
+    "possible": false
+   },
+   {
+    "cost_id": "c1",
+    "title": "MG996R servo 4-pack with PCA9685 driver board",
+    "seller": "AliExpress",
+    "seller_country": "CN",
+    "price": 19,
+    "url": "https://www.aliexpress.us/w/wholesale-mg996r-pca9685.html",
+    "verdict": "fail",
+    "fund_name": "SGA student group funding",
+    "message": "SGA only pays U.S.-based vendors.",
+    "possible": false
+   },
+   {
+    "cost_id": "c1",
+    "title": "Servo 4-pack and servo driver kit",
+    "seller": "SparkFun",
+    "seller_country": "US",
+    "price": 30,
+    "url": "https://www.sparkfun.com/search/?term=servo",
+    "verdict": "pass",
+    "fund_name": "SGA student group funding",
+    "message": "Club route: SGA funds electronics and tools as Miscellaneous Supplies. Buy only after approval.",
+    "possible": false
+   },
+   {
+    "cost_id": "c3",
+    "title": "Raspberry Pi 5, 4GB",
+    "seller": "Adafruit",
+    "seller_country": "US",
+    "price": 60,
+    "url": "https://www.adafruit.com/search?q=raspberry+pi+5",
+    "verdict": "unknown",
+    "fund_name": "SGA student group funding",
+    "message": "Subject to SORC approval. SORC's 2026-27 manual bans computers with no exceptions, and its purchase page groups any device that stores data with computers. No source says whether a device like this counts, so ask SORC Finance before you request it.",
+    "possible": true
+   },
+   {
+    "cost_id": "c3",
+    "title": "Raspberry Pi 5, 8GB",
+    "seller": "PiShop.us",
+    "seller_country": "US",
+    "price": 80,
+    "url": "https://www.pishop.us/search.php?search_query=raspberry+pi+5",
+    "verdict": "unknown",
+    "fund_name": "SGA student group funding",
+    "message": "Subject to SORC approval. SORC's 2026-27 manual bans computers with no exceptions, and its purchase page groups any device that stores data with computers. No source says whether a device like this counts, so ask SORC Finance before you request it.",
+    "possible": true
+   },
+   {
+    "cost_id": "c3",
+    "title": "Raspberry Pi 5, 4GB",
+    "seller": "SparkFun",
+    "seller_country": "US",
+    "price": 62,
+    "url": "https://www.sparkfun.com/search/?term=raspberry+pi+5",
+    "verdict": "unknown",
+    "fund_name": "SGA student group funding",
+    "message": "Subject to SORC approval. SORC's 2026-27 manual bans computers with no exceptions, and its purchase page groups any device that stores data with computers. No source says whether a device like this counts, so ask SORC Finance before you request it.",
+    "possible": true
+   },
+   {
+    "cost_id": "c5",
+    "title": "Camera Module 3",
+    "seller": "Adafruit",
+    "seller_country": "US",
+    "price": 25,
+    "url": "https://www.adafruit.com/search?q=camera+module+3",
+    "verdict": "pass",
+    "fund_name": "SGA student group funding",
+    "message": "Club route: SGA funds electronics and tools as Miscellaneous Supplies. Buy only after approval.",
+    "possible": false
+   },
+   {
+    "cost_id": "c5",
+    "title": "Camera Module 3",
+    "seller": "PiShop.us",
+    "seller_country": "US",
+    "price": 25,
+    "url": "https://www.pishop.us/search.php?search_query=camera+module+3",
+    "verdict": "pass",
+    "fund_name": "SGA student group funding",
+    "message": "Club route: SGA funds electronics and tools as Miscellaneous Supplies. Buy only after approval.",
+    "possible": false
+   },
+   {
+    "cost_id": "c5",
+    "title": "Camera Module 3",
+    "seller": "SparkFun",
+    "seller_country": "US",
+    "price": 27,
+    "url": "https://www.sparkfun.com/search/?term=camera+module+3",
+    "verdict": "pass",
+    "fund_name": "SGA student group funding",
+    "message": "Club route: SGA funds electronics and tools as Miscellaneous Supplies. Buy only after approval.",
+    "possible": false
+   }
+  ],
+  "added": [
+   "c5",
+   "c6",
+   "c7"
+  ],
+  "ignored": []
+ },
+ "_meta": {
+  "costs": [
+   {
+    "id": "c1",
+    "item": "4 servo motors and a driver board",
+    "amount": 45,
+    "category": "hardware_parts",
+    "vendor_country": "US",
+    "bought": false,
+    "needed_by": "2027-04-20"
+   },
+   {
+    "id": "c2",
+    "item": "Arm parts 3D printed at a print shop",
+    "amount": 35,
+    "category": "three_d_printing",
+    "vendor_country": "US",
+    "bought": false,
+    "needed_by": "2027-04-20"
+   },
+   {
+    "id": "c3",
+    "item": "Raspberry Pi 5 to run the camera and arm",
+    "amount": 80,
+    "category": "data_device",
+    "vendor_country": "US",
+    "bought": false,
+    "needed_by": "2027-04-20"
+   },
+   {
+    "id": "c4",
+    "item": "OpenAI API credits, $20 a month",
+    "amount": 20,
+    "category": "ai_api",
+    "vendor_country": "US",
+    "bought": false,
+    "needed_by": "2027-04-20"
+   },
+   {
+    "id": "c5",
+    "item": "Raspberry Pi Camera Module 3",
+    "amount": 25,
+    "category": "hardware_parts",
+    "vendor_country": "US",
+    "bought": false,
+    "needed_by": "2027-04-20"
+   },
+   {
+    "id": "c6",
+    "item": "27W USB-C power supply for the Pi",
+    "amount": 12,
+    "category": "hardware_parts",
+    "vendor_country": "US",
+    "bought": false,
+    "needed_by": "2027-04-20"
+   },
+   {
+    "id": "c7",
+    "item": "64GB microSD card",
+    "amount": 10,
+    "category": "hardware_parts",
+    "vendor_country": "US",
+    "bought": false,
+    "needed_by": "2027-04-20"
+   }
+  ],
+  "team": {
+   "enrolled_umd": true,
+   "club_route": true,
+   "startup": false
+  },
+  "categories": [
+   {
+    "id": "hardware_parts",
+    "label": "Hardware parts and electronics"
+   },
+   {
+    "id": "hazardous_material",
+    "label": "Batteries, chemicals and other hazardous items"
+   },
+   {
+    "id": "equipment",
+    "label": "Equipment and tools"
+   },
+   {
+    "id": "computer_device",
+    "label": "Computers: laptops, desktops and tablets"
+   },
+   {
+    "id": "data_device",
+    "label": "Single-board computers, phones and other data devices"
+   },
+   {
+    "id": "software_subscription",
+    "label": "Software subscriptions"
+   },
+   {
+    "id": "hosting_cloud",
+    "label": "Hosting and cloud services"
+   },
+   {
+    "id": "ai_api",
+    "label": "AI model API credits"
+   },
+   {
+    "id": "domain",
+    "label": "Domain names"
+   },
+   {
+    "id": "prototyping_fabrication",
+    "label": "Prototyping and fabrication services"
+   },
+   {
+    "id": "three_d_printing",
+    "label": "3D printing"
+   },
+   {
+    "id": "incorporation_legal",
+    "label": "Incorporation and legal"
+   },
+   {
+    "id": "travel",
+    "label": "Travel"
+   },
+   {
+    "id": "lodging",
+    "label": "Lodging"
+   },
+   {
+    "id": "food",
+    "label": "Food"
+   },
+   {
+    "id": "perishable_food",
+    "label": "Perishable groceries"
+   },
+   {
+    "id": "event_costs",
+    "label": "Event costs"
+   },
+   {
+    "id": "marketing",
+    "label": "Marketing and printing"
+   },
+   {
+    "id": "living_stipend",
+    "label": "Living stipend or pay"
+   },
+   {
+    "id": "other",
+    "label": "Other"
+   }
+  ],
+  "team_facts": [
+   {
+    "id": "enrolled_umd",
+    "type": "boolean",
+    "label": "Enrolled at UMD College Park",
+    "question": "Are you currently enrolled at UMD College Park?"
+   },
+   {
+    "id": "club_route",
+    "type": "boolean",
+    "label": "An SGA-recognized student group can file for you",
+    "question": "Is there an SGA-recognized student group, with you or a teammate as an officer, that could request this for you?"
+   },
+   {
+    "id": "international_student",
+    "type": "boolean",
+    "label": "International student on the team",
+    "question": "Is anyone on the team an international student?"
+   },
+   {
+    "id": "visa_type",
+    "type": "enum",
+    "options": [
+     "F-1",
+     "J-1",
+     "none"
+    ],
+    "label": "Visa type",
+    "question": "If you are an international student, are you on an F-1 or a J-1 visa?"
+   },
+   {
+    "id": "startup",
+    "type": "boolean",
+    "label": "Building a startup",
+    "question": "Are you building a startup, meaning a company or venture you plan to launch?"
+   }
+  ],
+  "funds": {
+   "dingman_efund": {
+    "name": "Dingman E-Fund",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+    "office_id": "dingman"
+   },
+   "dogood_minigrant": {
+    "name": "Do Good Mini-Grant",
+    "url": "https://dogood.umd.edu/research-impact/projects/mini-grants",
+    "office_id": "dogood"
+   },
+   "hatchery": {
+    "name": "Mokhtarzada Hatchery",
+    "url": "https://www.hatchery.umd.edu/apply",
+    "office_id": "hatchery"
+   },
+   "meso_grants": {
+    "name": "MESO Grants",
+    "url": "https://eng.umd.edu/meso",
+    "office_id": "meso"
+   },
+   "mrc_robotics_team_sponsorship": {
+    "name": "Maryland Robotics Center Team Sponsorship",
+    "url": "https://robotics.umd.edu/opportunities/student-teams",
+    "office_id": "mrc"
+   },
+   "dingman_spark_fund": {
+    "name": "Dingman Spark Fund",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/resources-giving",
+    "office_id": "dingman"
+   },
+   "dingman_center_angels": {
+    "name": "Dingman Center Angels",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/dingman-center-angels",
+    "office_id": "dingman"
+   },
+   "stewart_dugal_fellowships": {
+    "name": "Kathryn Stewart and Dugal Impact Fellowships",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-center/initiatives-programs/stewart-dugal-fellowships",
+    "office_id": "dingman"
+   },
+   "fearless_founders_seed_funding": {
+    "name": "Fearless Founders seed funding",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/new-venture-practicum",
+    "office_id": "dingman"
+   },
+   "umd_sustainability_fund": {
+    "name": "University Sustainability Fund",
+    "url": "https://sustainability.umd.edu/sustainability-fund",
+    "office_id": "umd_sustainability"
+   },
+   "discovery_fund": {
+    "name": "Discovery Fund",
+    "url": "https://innovate.umd.edu/resources/discoveryfund",
+    "office_id": "umd_innovation"
+   },
+   "chesapeake_bay_seed_capital_fund": {
+    "name": "Chesapeake Bay Seed Capital Fund",
+    "url": "https://cbscf.umd.edu/",
+    "office_id": "cbscf"
+   },
+   "mtech_impact_seed_fund": {
+    "name": "Mtech Impact Seed Fund",
+    "url": "https://ideafactory.umd.edu/learning/impact-seed-fund",
+    "office_id": "mtech"
+   },
+   "mips": {
+    "name": "Maryland Industrial Partnerships (MIPS)",
+    "url": "https://mips.umd.edu/",
+    "office_id": "mips"
+   },
+   "dogood_challenge": {
+    "name": "Do Good Challenge",
+    "url": "https://dogood.umd.edu/research-impact/projects/do-good-challenge",
+    "office_id": "dogood"
+   },
+   "dogood_accelerator_fellows": {
+    "name": "Do Good Accelerator Fellows",
+    "url": "https://dogood.umd.edu/research-impact/projects/accelerator-fellows",
+    "office_id": "dogood"
+   },
+   "spire": {
+    "name": "SPIRE summer research award",
+    "url": "https://our.umd.edu/spire",
+    "office_id": "our"
+   },
+   "sbir_sttr": {
+    "name": "SBIR and STTR (America's Seed Fund)",
+    "url": "https://www.sbir.gov/",
+    "office_id": "sba_sbir"
+   },
+   "venturewell_eteam": {
+    "name": "VentureWell E-Team Program",
+    "url": "https://venturewell.org/e-team-program/",
+    "office_id": "venturewell"
+   },
+   "nasa_human_lander_challenge": {
+    "name": "NASA Human Lander Challenge",
+    "url": "https://hulc.nianet.org/",
+    "office_id": "nasa_hulc"
+   },
+   "dorm_room_fund": {
+    "name": "Dorm Room Fund",
+    "url": "https://www.dormroomfund.com/",
+    "office_id": "dorm_room_fund"
+   },
+   "umd_sustainability_mini_grant": {
+    "name": "UMD Sustainability Mini-Grant",
+    "url": "https://sustainability.umd.edu/sustainability-grants/umd-sustainability-mini-grant",
+    "office_id": "sga_sustainability"
+   },
+   "launch_umd": {
+    "name": "Launch UMD",
+    "url": "https://launch.umd.edu/about",
+    "office_id": "launch_umd"
+   },
+   "see_collaborations_fund": {
+    "name": "SEE Collaborations Fund",
+    "url": "https://www.see.umd.edu/funding",
+    "office_id": "see"
+   },
+   "gsg_event_funding": {
+    "name": "Graduate Student Government event funding",
+    "url": "https://www.gsgumd.org/funding/process",
+    "office_id": "gsg"
+   },
+   "bsos_experience_funds": {
+    "name": "BSOS Undergraduate Experience Funds",
+    "url": "https://bsos.umd.edu/undergraduate/bsos-undergraduate-experience-funds",
+    "office_id": "bsos_scholarships"
+   },
+   "pitch_dingman": {
+    "name": "Pitch Dingman Competition",
+    "url": "https://www.rhsmith.umd.edu/centers-initiatives/dingman-lamone-center/initiatives-programs/pitch-dingman-competition",
+    "office_id": "dingman"
+   },
+   "medici_project": {
+    "name": "1517 Medici Project",
+    "url": "https://1517fund.com/medici",
+    "office_id": "fund_1517"
+   },
+   "inflection_grants": {
+    "name": "Inflection Grants",
+    "url": "https://www.inflectiongrants.com/",
+    "office_id": "inflection_grants"
+   },
+   "awesome_foundation_dc": {
+    "name": "Awesome Foundation Washington, DC chapter",
+    "url": "https://www.awesomefoundation.org/en/chapters/dc",
+    "office_id": "awesome_foundation_dc"
+   },
+   "z_fellows": {
+    "name": "Z Fellows",
+    "url": "https://www.zfellows.com/",
+    "office_id": "z_fellows"
+   },
+   "xfoundry_xperience": {
+    "name": "xFoundry Xperience",
+    "url": "https://www.xfoundry.org/xperience",
+    "office_id": "xfoundry"
+   },
+   "xfoundry_horizons_challenge": {
+    "name": "xFoundry Horizons Challenge",
+    "url": "https://www.xfoundry.org/horizons-challenge",
+    "office_id": "xfoundry"
+   },
+   "cmns_summer_award": {
+    "name": "CMNS Alumni Network summer research, travel and enrichment award",
+    "url": "https://cmns.umd.edu/undergraduate/current-students/scholarships/undergraduate-summer-research-travel-and-educational",
+    "office_id": "cmns"
+   },
+   "honors_research_grant": {
+    "name": "Honors Research Grant",
+    "url": "https://honors.umd.edu/current-students/grants-awards/",
+    "office_id": "umd_honors"
+   },
+   "aspire": {
+    "name": "ASPIRE paid engineering research scholarship",
+    "url": "https://aspire.umd.edu/",
+    "office_id": "clark_aspire"
+   },
+   "bsos_summer_research_initiative": {
+    "name": "BSOS Summer Research Initiative",
+    "url": "https://bsos.umd.edu/diversity/summer-research-initiative",
+    "office_id": "bsos_sri"
+   },
+   "clark_lsurf_urp": {
+    "name": "LSURF Undergraduate Research Program (summer)",
+    "url": "https://eng.umd.edu/cmse/student-programs/lsamp/research",
+    "office_id": "clark_lsurf"
+   },
+   "arhu_grad_travel_award": {
+    "name": "ARHU Graduate Student Travel Award",
+    "url": "https://arhu.umd.edu/academics/graduate-studies/fellowships-grants-awards",
+    "office_id": "arhu"
+   },
+   "goldwater_scholarship": {
+    "name": "Goldwater Scholarship",
+    "url": "https://scholarships.umd.edu/goldwater-scholarship",
+    "office_id": "umd_nso"
+   },
+   "fulbright_us_student": {
+    "name": "Fulbright US Student Program",
+    "url": "https://scholarships.umd.edu/fulbright-us-student-program",
+    "office_id": "umd_nso"
+   },
+   "vital_signs_mini_grants": {
+    "name": "Vital Signs Mini-Grants: Creative Arts for Black Lives",
+    "url": "https://theclarice.umd.edu/vital-signs-mini-grants/creative-arts-for-black-lives",
+    "office_id": "vital_signs"
+   },
+   "aadhum_microgrants": {
+    "name": "AADHum Microgrants",
+    "url": "https://aadhum.umd.edu/programs/microgrants",
+    "office_id": "aadhum"
+   },
+   "artsamp_student_grants": {
+    "name": "ArtsAMP student grants",
+    "url": "https://arts.umd.edu/create/opportunities/artsamp-grants",
+    "office_id": "arts_for_all"
+   },
+   "sadat_arts_justice_peace": {
+    "name": "2027 Sadat Arts for Justice and Peace Competition",
+    "url": "https://arts.umd.edu/2027-sadat-arts-justice-and-peace-competition",
+    "office_id": "arts_for_all"
+   },
+   "gs_summer_research_fellowship": {
+    "name": "Graduate School Summer Research Fellowship",
+    "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/gs-summer-fellowships",
+    "office_id": "umd_grad_school"
+   },
+   "goldhaber_travel_grant": {
+    "name": "Goldhaber Travel Grant",
+    "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants",
+    "office_id": "umd_grad_school"
+   },
+   "icssa": {
+    "name": "International Conference Student Support Award (ICSSA)",
+    "url": "https://gradschool.umd.edu/funding/student-fellowships-awards/graduate-school-travel-grants",
+    "office_id": "umd_grad_school"
+   },
+   "nsf_grfp": {
+    "name": "NSF Graduate Research Fellowship Program (GRFP)",
+    "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program",
+    "office_id": "nsf_grfp"
+   },
+   "doe_scgsr": {
+    "name": "DOE Office of Science Graduate Student Research (SCGSR) Program",
+    "url": "https://science.osti.gov/wdts/scgsr",
+    "office_id": "doe_scgsr"
+   },
+   "sga_funding": {
+    "name": "SGA student group funding",
+    "url": "https://umdsgafinance.weebly.com/",
+    "office_id": "sga_cofa"
+   },
+   "sorc_self_generated_revenue": {
+    "name": "Self-Generated Revenue (SGR)",
+    "url": "https://stamp.umd.edu/get_involved/sorc_finance/selfgenerated_revenue",
+    "office_id": "sorc_finance"
+   },
+   "solo_grants": {
+    "name": "Solo Grant",
+    "url": "https://sologrants.com/guide/solo-grant",
+    "office_id": "solo_founders"
+   },
+   "terp_startup_accelerator": {
+    "name": "Terp Startup Accelerator",
+    "url": "https://innovate.umd.edu/resources/terpstartupaccelerator",
+    "office_id": "dingman"
+   }
+  },
+  "offices": {
+   "dingman": {
+    "name": "Dingman-Lamone Center for Entrepreneurship",
+    "email": "rhsmith-dingman@umd.edu"
+   },
+   "dogood": {
+    "name": "Do Good Institute",
+    "email": "dogood@umd.edu"
+   },
+   "hatchery": {
+    "name": "Mokhtarzada Hatchery",
+    "email": "hatchery@umd.edu"
+   },
+   "umd_sustainability": {
+    "name": "UMD Office of Sustainability",
+    "email": "sustainability@umd.edu"
+   },
+   "umd_innovation": {
+    "name": "UMD Office of Innovation (Innovation Gateway)",
+    "email": "innovate@umd.edu"
+   },
+   "cbscf": {
+    "name": "Chesapeake Bay Seed Capital Fund",
+    "email": "cbscf@umd.edu"
+   },
+   "mtech": {
+    "name": "Maryland Technology Enterprise Institute (Mtech), Idea Factory",
+    "email": "mtecheducation@umd.edu"
+   },
+   "mips": {
+    "name": "Maryland Industrial Partnerships (MIPS)",
+    "email": "mips@umd.edu"
+   },
+   "our": {
+    "name": "Office of Undergraduate Research",
+    "email": "our-office@umd.edu"
+   },
+   "sba_sbir": {
+    "name": "America's Seed Fund (SBIR and STTR), U.S. Small Business Administration",
+    "email": null
+   },
+   "venturewell": {
+    "name": "VentureWell",
+    "email": null
+   },
+   "nasa_hulc": {
+    "name": "NASA Human Lander Challenge (National Institute of Aerospace)",
+    "email": "HuLC@nianet.org"
+   },
+   "dorm_room_fund": {
+    "name": "Dorm Room Fund",
+    "email": null
+   },
+   "meso": {
+    "name": "Maryland Engineering Student Org (MESO) network, Clark School of Engineering",
+    "email": "meso@umd.edu"
+   },
+   "mrc": {
+    "name": "Maryland Robotics Center",
+    "email": "robotics@umd.edu"
+   },
+   "sga_sustainability": {
+    "name": "SGA Sustainability Committee, Mini-Grant Coordinator",
+    "email": "sustainability-mini-grant@umd.edu"
+   },
+   "launch_umd": {
+    "name": "Launch UMD, University of Maryland crowdfunding",
+    "email": "launchumd@umd.edu"
+   },
+   "see": {
+    "name": "Student Entertainment Events (SEE)",
+    "email": "seecollabs@umd.edu"
+   },
+   "gsg": {
+    "name": "Graduate Student Government (GSG)",
+    "email": "gsg-office@umd.edu"
+   },
+   "bsos_scholarships": {
+    "name": "BSOS Scholarships, College of Behavioral and Social Sciences",
+    "email": "bsos-scholarships@umd.edu"
+   },
+   "fund_1517": {
+    "name": "1517 Fund",
+    "email": "info@1517fund.com"
+   },
+   "inflection_grants": {
+    "name": "Inflection Grants",
+    "email": "grants@edgecity.live"
+   },
+   "awesome_foundation_dc": {
+    "name": "Awesome Foundation Washington, DC chapter",
+    "email": null
+   },
+   "z_fellows": {
+    "name": "Z Fellows",
+    "email": null
+   },
+   "xfoundry": {
+    "name": "xFoundry",
+    "email": "info@xfoundry.org"
+   },
+   "cmns": {
+    "name": "College of Computer, Mathematical, and Natural Sciences (CMNS)",
+    "email": null
+   },
+   "umd_honors": {
+    "name": "University of Maryland Honors College",
+    "email": "honors@umd.edu"
+   },
+   "clark_aspire": {
+    "name": "ASPIRE Program, A. James Clark School of Engineering",
+    "email": "jnaft@umd.edu"
+   },
+   "arhu": {
+    "name": "College of Arts and Humanities (ARHU)",
+    "email": "myuen@umd.edu"
+   },
+   "umd_nso": {
+    "name": "UMD National Scholarships Office",
+    "email": "scholarships@umd.edu"
+   },
+   "bsos_sri": {
+    "name": "BSOS Summer Research Initiative, College of Behavioral and Social Sciences",
+    "email": "brobins7@umd.edu"
+   },
+   "clark_lsurf": {
+    "name": "LSURF Undergraduate Research Program, A. James Clark School of Engineering",
+    "email": "lsamp@umd.edu"
+   },
+   "vital_signs": {
+    "name": "Vital Signs Mini-Grants, The Clarice Smith Performing Arts Center",
+    "email": "vitalsigns-theclarice@umd.edu"
+   },
+   "aadhum": {
+    "name": "African American Digital & Experimental Humanities (AADHum)",
+    "email": "aadhum@umd.edu"
+   },
+   "arts_for_all": {
+    "name": "Arts for All",
+    "email": "arts@umd.edu"
+   },
+   "umd_grad_school": {
+    "name": "UMD Graduate School",
+    "email": "gradschool@umd.edu"
+   },
+   "nsf_grfp": {
+    "name": "NSF Graduate Research Fellowship Program (GRFP), U.S. National Science Foundation",
+    "email": "grfp@nsf.gov"
+   },
+   "doe_scgsr": {
+    "name": "DOE Office of Science Graduate Student Research (SCGSR) Program",
+    "email": "sc.scgsr@doe.gov"
+   },
+   "sga_cofa": {
+    "name": "SGA Committee on Financial Affairs",
+    "email": "SGAfinancecommittee@umd.edu"
+   },
+   "sorc_finance": {
+    "name": "SORC Finance (Student Org Resource Center)",
+    "email": "sorcfinance@umd.edu"
+   },
+   "solo_founders": {
+    "name": "Solo Grants, a Solo Founders program",
+    "email": "kai@solofounders.com"
+   }
+  },
+  "discrepancies": {},
+  "also_checked": {
+   "c1": [
+    {
+     "fund_name": "Dingman E-Fund",
+     "verdict": "fail",
+     "label": "rules it out",
+     "message": "The E-Fund is seed money for UMD startups, not for club or class projects."
+    }
+   ],
+   "c2": [
+    {
+     "fund_name": "Dingman E-Fund",
+     "verdict": "fail",
+     "label": "rules it out",
+     "message": "The E-Fund is seed money for UMD startups, not for club or class projects."
+    }
+   ],
+   "c3": [
+    {
+     "fund_name": "Dingman E-Fund",
+     "verdict": "fail",
+     "label": "rules it out",
+     "message": "The E-Fund is seed money for UMD startups, not for club or class projects."
+    }
+   ],
+   "c4": [
+    {
+     "fund_name": "Dingman E-Fund",
+     "verdict": "fail",
+     "label": "rules it out",
+     "message": "The E-Fund is seed money for UMD startups, not for club or class projects."
+    }
+   ],
+   "c5": [
+    {
+     "fund_name": "Dingman E-Fund",
+     "verdict": "fail",
+     "label": "rules it out",
+     "message": "The E-Fund is seed money for UMD startups, not for club or class projects."
+    }
+   ],
+   "c6": [
+    {
+     "fund_name": "Dingman E-Fund",
+     "verdict": "fail",
+     "label": "rules it out",
+     "message": "The E-Fund is seed money for UMD startups, not for club or class projects."
+    }
+   ],
+   "c7": [
+    {
+     "fund_name": "Dingman E-Fund",
+     "verdict": "fail",
+     "label": "rules it out",
+     "message": "The E-Fund is seed money for UMD startups, not for club or class projects."
+    }
+   ]
+  },
+  "proof": {
+   "rules": 26,
+   "rule_cases": 71,
+   "rule_cases_passing": 71,
+   "funds_encoded": 4,
+   "funds_listed": 50
+  }
+ }
+}

@@ -403,3 +403,16 @@ test("API credits filed as ai_api go green on the free Gemini tier, with its con
   assert.match(r.content[0].text!, /\[c4\].*Free instead: Gemini API free tier \(Google AI Studio\), free\. .*only if your code calls Gemini instead of another model/);
   assert.ok(!/No fund Tapped judges pays/.test(r.content[0].text!), "a line a free option covers is not sent to lookup_funds");
 });
+
+test("parts ChatGPT added to complete the project are named in the result and the text", async () => {
+  const costs = [
+    { id: "c1", item: "4 servo motors and a driver board", amount: 45, category: "hardware_parts", vendor_country: "US", bought: false, needed_by: "2027-04-20" },
+    { id: "c5", item: "Raspberry Pi Camera Module 3", amount: 25, category: "hardware_parts", vendor_country: "US", bought: false, needed_by: "2027-04-20", added: true },
+  ];
+  const r = await call("plan_funding", { costs, team: { club_route: true, enrolled_umd: true, startup: false } });
+  assert.deepEqual((r.structuredContent as unknown as PathContent).added, ["c5"]);
+  assert.match(r.content[0].text!, /^You added \[c5\] to complete the project\./m);
+  const plain = await call("plan_funding", { costs: [costs[0]], team: { club_route: true, enrolled_umd: true, startup: false } });
+  assert.deepEqual((plain.structuredContent as unknown as PathContent).added, []);
+  assert.ok(!/You added/.test(plain.content[0].text!));
+});

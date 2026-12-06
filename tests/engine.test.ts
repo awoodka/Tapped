@@ -483,7 +483,7 @@ test("a line no fund pays offers free campus services for its category, free bef
       resource("allowance", "free_allowance", ["three_d_printing"]),
       resource("paid", "paid", ["three_d_printing"]),
       resource("unstated", "not_stated", ["three_d_printing"]),
-      resource("free", "free", ["three_d_printing", "equipment", "software_subscription"]),
+      { ...resource("free", "free", ["three_d_printing", "equipment", "software_subscription"]), location: { place: "Fixture Hall 101", lat: 38.99, lon: -76.94, source_url: "https://example.org/map" } },
     ],
   };
   const [unpaid, paid, software, broad] = run(
@@ -499,6 +499,7 @@ test("a line no fund pays offers free campus services for its category, free bef
   ).result.lines;
   assert.deepEqual(unpaid.free_on_campus.map((o) => [o.id, o.price]), [["free", "free"], ["allowance", "free_allowance"]]);
   assert.equal(unpaid.free_on_campus[0].quote.text, "FIXTURE: free.");
+  assert.deepEqual(unpaid.free_on_campus.map((o) => o.location?.place ?? null), ["Fixture Hall 101", null], "a place's location reaches the card; a service with none has none");
   assert.deepEqual(paid.free_on_campus, [], "a covered line needs no alternative");
   assert.deepEqual(software.free_on_campus, [], "a free license is not matched by category alone");
   assert.deepEqual(broad.free_on_campus, [], "equipment is too broad to match a service");
