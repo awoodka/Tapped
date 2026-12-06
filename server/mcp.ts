@@ -211,12 +211,12 @@ export function createMcpServer(ctx: ServerContext): McpServer {
     },
   );
 
-  server.registerTool(
+  registerAppTool(
+    server,
     "ask_office",
     {
       title: "Draft a question to a fund office",
-      description:
-        "Use to draft a question to the office that runs a fund when Tapped's answer is unknown, two sources conflict, or the user asks who to contact. Show the draft for the user to copy; nothing is sent.",
+      description: "Widget only. Drafts a question to a fund's office for a grey line.",
       inputSchema: z.object({
         fund_id: z.string().optional(),
         office_id: z.string().optional(),
@@ -225,6 +225,7 @@ export function createMcpServer(ctx: ServerContext): McpServer {
         context: z.string().optional().describe("The builder's plan in one or two sentences."),
       }),
       annotations: readOnly,
+      _meta: { ui: { visibility: ["app"] }, "openai/widgetAccessible": true },
     },
     async (input) => {
       try {

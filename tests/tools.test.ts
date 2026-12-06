@@ -34,3 +34,19 @@ test("the text for the model gives each line's cost id, verdict, rule and verifi
   assert.match(text, /\[c4\] Summer in SF \(\$2,400\): unknown /);
   assert.doesNotMatch(text, /after the builder confirmed/);
 });
+
+const listTools = async () => (await (await connectInMemory(ctx)).listTools()).tools;
+
+test("ask_office is for the widget only: app visibility, and the widget may call it", async () => {
+  const tool = (await listTools()).find((t) => t.name === "ask_office")!;
+  assert.deepEqual((tool._meta as any).ui.visibility, ["app"]);
+  assert.equal((tool._meta as any)["openai/widgetAccessible"], true);
+  assert.equal("openai/visibility" in (tool._meta as object), false);
+  assert.match(tool.description!, /^Widget only\./);
+});
+
+test("plan_funding stays visible to the model and the widget", async () => {
+  const tool = (await listTools()).find((t) => t.name === "plan_funding")!;
+  assert.equal((tool._meta as any).ui.visibility, undefined);
+  assert.equal((tool._meta as any)["openai/widgetAccessible"], true);
+});
