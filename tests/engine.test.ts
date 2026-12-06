@@ -447,12 +447,19 @@ test("with outside funds on, a fund from outside UMD pays only a not-yet-bought 
       ["b", "pass", "fund_solo", true],
       ["c", "fail", "fund_alpha", false],
       ["d", "fail", "fund_beta", false],
-      ["e", "fail", "fund_beta", false],
+      ["e", "unknown", "fund_alpha", false],
     ],
   );
   assert.deepEqual([off.total_covered, off.outside_covered, off.include_outside], [700, 0, false]);
   assert.deepEqual([on.total_covered, on.outside_covered, on.include_outside], [1200, 500, true]);
   for (const i of [0, 2, 3, 4]) assert.deepEqual(on.lines[i], off.lines[i], `line ${costs[i].id} keeps its UMD story`);
+});
+
+test("a line one answer from a yes asks that question before another fund's quoted stop", () => {
+  const [line] = run([cost({ vendor_country: "DE" })], AS_OF, {}).result.lines;
+  assert.deepEqual([line.verdict, line.fund_id, line.missing], ["unknown", "fund_alpha", ["enrolled_umd"]]);
+  const [answered] = run([cost({ vendor_country: "DE" })], AS_OF, { enrolled_umd: false }).result.lines;
+  assert.deepEqual([answered.verdict, answered.fund_id], ["fail", "fund_beta"], "once answered no, the quoted stop shows");
 });
 
 test("a prize or a stipend never decides a line, even with a rule that covers it", () => {

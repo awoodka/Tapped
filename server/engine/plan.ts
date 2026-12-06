@@ -75,15 +75,15 @@ function banningRule(ds: Dataset, fund_id: string, used: ReadonlySet<string>): R
   return null;
 }
 
-// Which fund's story a line tells when no fund pays: a quoted stop for this cost first,
-// then the closest thing to a yes. See docs/evidence/engine-plan.md, "One verdict per line".
+// Which fund's story a line tells when no fund pays: one answer from a yes first, since that answer could still turn
+// the line green, then a quoted stop for this cost, then the rest. See docs/evidence/engine-plan.md, "One verdict per line".
 // A question goes last when no answer could let that fund pay for this cost: the E-Fund asking about a startup on a travel cost.
 function rank(j: Judgment, fit: Fit): number {
   switch (j.reason) {
     case "rule":
-      return specOf(j.rule.condition).about === "cost" ? 0 : 6;
+      return specOf(j.rule.condition).about === "cost" ? 1 : 6;
     case "missing_input":
-      return fit === "covers" ? 1 : fit === "maybe" ? 5 : 7.5;
+      return fit === "covers" ? 0 : fit === "maybe" ? 5 : 7.5;
     case "conflicting":
       return 2;
     case "no_window":

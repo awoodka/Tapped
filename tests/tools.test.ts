@@ -6,6 +6,7 @@ import { loadDataset } from "../server/data/load.ts";
 import { connectInMemory } from "../server/in-memory.ts";
 import type { ServerContext } from "../server/mcp.ts";
 import type { PathContent } from "../server/tool-types.ts";
+import type { Discrepancy } from "../schema/types.ts";
 import { proofFor } from "../server/proof.ts";
 
 const dataDir = fileURLToPath(new URL("../data/", import.meta.url));
@@ -139,17 +140,29 @@ test("a listed fund's record says it has no rules and keeps its quoted equity an
   assert.match(text, /Our accelerator does not take equity from founding teams/);
 });
 
+// The data settles every disagreement before the server sees it, so these tests add one the way an unsettled drop would.
+const disputed: Discrepancy = {
+  id: "sga_fixture_food_cap",
+  fund_id: "sga_funding",
+  topic: "SGA's per-person food cap at a general body meeting (SGA, SORC)",
+  claims: [
+    { value: "$10 per person", quote: { text: "FIXTURE: food is capped at $10 per person.", url: "https://example.org/a", page_title: "Fixture A", verified_on: "2026-12-05" } },
+    { value: "$30 per person", quote: { text: "FIXTURE: food is capped at $30 per person.", url: "https://example.org/b", page_title: "Fixture B", verified_on: "2026-12-05" } },
+  ],
+};
+const callDisputed = async (name: string, args: Record<string, unknown>) =>
+  (await (await connectInMemory({ ...ctx, ds: { ...ds, discrepancies: [...ds.discrepancies, disputed] } })).callTool({ name, arguments: args })) as Result;
+
 test("a fund with disagreeing sources returns the discrepancy with every claim and its quote", async () => {
-  const r = await call("lookup_funds", { fund_ids: ["pitch_dingman"] });
-  const d = ds.discrepancies.find((x) => x.id === "pitch_dingman_total_prize_pool")!;
+  const r = await callDisputed("lookup_funds", { fund_ids: ["sga_funding"] });
   const text = r.content[0].text!;
-  assert.ok(text.includes(`Sources disagree: ${d.topic}\n`));
+  assert.ok(text.includes(`Sources disagree: ${disputed.topic}\n`));
   assert.ok(text.indexOf("Sources disagree:") < text.indexOf("Strings attached:"), "conflicts come before the fund's conditions");
-  for (const claim of d.claims) {
+  for (const claim of disputed.claims) {
     assert.ok(text.includes(claim.value), claim.value);
     assert.ok(text.includes(claim.quote.text), claim.quote.text);
   }
-  assert.equal(r.structuredContent?.records[0].discrepancies[0].claims.length, d.claims.length);
+  assert.equal(r.structuredContent?.records[0].discrepancies.at(-1).claims.length, disputed.claims.length);
 });
 
 test("lookup_funds rejects an unknown id and more than five ids, and returns each record once", async () => {
@@ -271,13 +284,9 @@ test("the server tells the model what Tapped is for and which tool does what", a
 });
 
 test("an office email keeps every disagreement's topic exactly as written, names and acronyms included", async () => {
-  const withOffice = ds.discrepancies.filter((d) => d.fund_id && ds.funds.find((f) => f.id === d.fund_id)?.office_id);
-  assert.ok(withOffice.length >= 10);
-  for (const d of withOffice) {
-    const r = await call("ask_office", { fund_id: d.fund_id, topic: "A cost", discrepancy_id: d.id });
-    const body = (r.structuredContent as { body: string }).body;
-    assert.ok(body.includes(`disagree about this:\n${d.topic}\n- "`), `${d.id}: ${body.split("\n").find((l) => l.includes("disagree"))}`);
-  }
+  const r = await callDisputed("ask_office", { fund_id: disputed.fund_id, topic: "A cost", discrepancy_id: disputed.id });
+  const body = (r.structuredContent as { body: string }).body;
+  assert.ok(body.includes(`disagree about this:\n${disputed.topic}\n- "`), body);
 });
 
 test("a full record gives the quote behind every amount, and an amount Tapped doesn't state gets none", async () => {
