@@ -98,11 +98,15 @@ export interface PlanLine {
   discrepancy_ids: string[];
   outside_umd: boolean;
   free_on_campus: FreeOption[];
+  // Campus services that charge, such as Terrapin Works printing by the gram. Shown with their price; they never cover a line.
+  paid_on_campus: PaidOption[];
   // No rule decides this line, but the fund's own note about this kind of cost says how it might pay, such as "subject to SORC approval".
   possible: boolean;
 }
 
 // A service that costs the student nothing, offered on a line no fund pays.
+export type PaidOption = Omit<FreeOption, "price"> & { price: "paid" };
+
 export interface FreeOption {
   id: string;
   name: string;

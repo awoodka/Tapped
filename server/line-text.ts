@@ -10,8 +10,9 @@ export function lineText(l: PlanLine): string {
   const free = l.free_on_campus.length
     ? ` Free instead: ${l.free_on_campus.map((o) => `${o.name}, ${o.price === "free" ? "free" : "free within an allowance"}. ${o.summary} ("${o.quote.text}" ${o.url})`).join("; ")}.`
     : "";
+  const paid = l.paid_on_campus.length ? ` Paid on campus: ${l.paid_on_campus.map((o) => `${o.name}. ${o.summary} (${o.url})`).join("; ")}.` : "";
   const word = l.possible ? "possible, not decided" : WORD[l.verdict];
-  return `[${l.cost_id}] ${l.item} (${dollars(l.amount)}): ${word}${fund}. ${l.message}${source ? ` ${source}` : ""}${free}`;
+  return `[${l.cost_id}] ${l.item} (${dollars(l.amount)}): ${word}${fund}. ${l.message}${source ? ` ${source}` : ""}${free}${paid}`;
 }
 
 export const listingText = (l: ListingCheck) =>

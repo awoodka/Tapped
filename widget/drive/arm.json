@@ -19,6 +19,8 @@
   {"width": 1180},
   {"js": "row('3D').click()"},
   {"expect": "!!document.querySelector('.detail .freeblock') && document.querySelector('.detail .freeblock').innerText.includes('The Makerspace is entirely cost-free.') && document.querySelector('.detail .pill').innerText.trim() === 'Free option'"},
+  {"expect": "document.querySelectorAll('.detail .map').length === 3 && document.querySelector('.detail .paidblock').innerText.includes('Terrapin Works Basic 3D Printing') && document.querySelector('.detail .paidblock .mapline').innerText.includes('Clark Hall 2123') && document.querySelector('.detail .mapline').innerText.includes('STEM Library, Kirwan Hall, first floor') && [...document.querySelectorAll('.detail .map img')].every(i => i.src.startsWith('https://tile.openstreetmap.org/17/'))"},
+  {"wait": 2500},
   {"shot": "arm-3d-detail"},
   {"js": "row('Raspberry').click()"},
   {"expect": "document.querySelector('.detail').innerText.includes('Subject to SORC approval') && !!document.querySelector('.detail [data-act=ask]') && document.querySelector('.detail .pill').innerText.trim() === 'Possible'"},

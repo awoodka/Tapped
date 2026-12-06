@@ -318,6 +318,8 @@ test("Alex's robot-arm cart: servos covered, 3D printing points to free campus p
   assert.deepEqual([servos.verdict, servos.fund_id], ["pass", "sga_funding"]);
   assert.deepEqual([printing.verdict, printing.fund_id], ["fail", "sga_funding"]);
   assert.equal(printing.free_on_campus[0]?.id, "jsg_makerspace");
+  assert.deepEqual(printing.paid_on_campus.map((o) => [o.id, o.location?.place]), [["terrapin_works_basic_3d_printing", "Clark Hall 2123"]], "a paid campus service shows with its place");
+  assert.equal(r.structuredContent!.free_covered, 35, "a paid service never counts as covered");
   assert.ok(printing.free_on_campus.every((o) => o.price === "free" || o.price === "free_allowance"));
   assert.deepEqual([pi.verdict, pi.fund_id, pi.rule_ids, pi.possible], ["unknown", "sga_funding", ["sga_note_data_devices"], true]);
   assert.deepEqual([servos.possible, printing.possible, credits.possible], [false, false, false]);

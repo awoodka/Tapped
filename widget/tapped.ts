@@ -449,6 +449,7 @@ function detail(l: PlanLine, s: PathState, owned: Primary["act"] | null = null):
     <div><span class="pill ${look}">${glyph(look)}${v.label}</span></div>
     ${(s.plan.added ?? []).includes(l.cost_id) ? `<div class="small muted">ChatGPT added this part to complete the plan. Remove it in Edit costs if you already have it.</div>` : ""}
     ${look === "free" ? freeBlock(l) : ""}
+    ${paidBlock(l)}
     <div class="dmsg">${esc(l.message)}</div>
     <div class="fgrid">${facts.join("")}</div>
     ${quote}${claims}${open}
@@ -499,6 +500,17 @@ function mapBlock(p: Place): string {
   const open = `https://www.openstreetmap.org/?mlat=${p.lat}&mlon=${p.lon}#map=18/${p.lat}/${p.lon}`;
   return `<div class="map" role="img" aria-label="Map of ${esc(p.place)}"><div class="tiles">${tiles.join("")}<span class="pin"></span></div></div>
     <div class="mapline"><b>${esc(p.place)}</b><button class="linkbtn" data-act="open" data-url="${esc(open)}">Open map</button><button class="linkbtn small" data-act="open" data-url="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</button></div>`;
+}
+
+function paidBlock(l: PlanLine): string {
+  return l.paid_on_campus.length
+    ? `<div class="freeblock paidblock"><b>Paid on campus</b>${l.paid_on_campus
+        .map(
+          (o) => `<div class="freeopt"><strong>${esc(o.name)}</strong><div class="small">${esc(o.summary)}</div><blockquote>${esc(o.quote.text)}</blockquote>
+          <button class="linkbtn" data-act="open" data-url="${esc(o.url)}">${esc(hostOf(o.url))} · verified ${esc(shortDate(o.quote.verified_on))}</button>${o.location ? mapBlock(o.location) : ""}</div>`,
+        )
+        .join("")}</div>`
+    : "";
 }
 
 function freeBlock(l: PlanLine): string {

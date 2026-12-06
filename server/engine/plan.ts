@@ -2,7 +2,7 @@ import type { CostLine, Fund, Quote, Rule } from "../../schema/types.ts";
 import { holds, missingInputs, specOf, type CostInput } from "./conditions.ts";
 import { assertIsoDate } from "./dates.ts";
 import { conditionContext, judge } from "./judge.ts";
-import type { Dataset, FreeOption, Judgment, Listing, ListingCheck, PlanInput, PlanLine, PlanNote, PlanOutput, QuoteRef, Team, Window } from "./types.ts";
+import type { Dataset, FreeOption, Judgment, PaidOption, Listing, ListingCheck, PlanInput, PlanLine, PlanNote, PlanOutput, QuoteRef, Team, Window } from "./types.ts";
 import { nextWindow } from "./windows.ts";
 
 export const NO_WINDOW_MESSAGE = "No open window before you need it.";
@@ -138,6 +138,7 @@ function lineFor(ds: Dataset, cost: CostLine, j: Judgment, deadline: Deadline): 
       j.reason === "conflicting" ? ds.discrepancies.filter((d) => d.fund_id === fund.id).map((d) => d.id) : [],
     outside_umd: fund.level !== "umd",
     free_on_campus: [],
+    paid_on_campus: [],
     possible: false,
   };
   switch (j.reason) {
@@ -192,6 +193,7 @@ function unjudgedLine(cost: CostLine): PlanLine {
     discrepancy_ids: [],
     outside_umd: false,
     free_on_campus: [],
+    paid_on_campus: [],
     possible: false,
   };
 }
@@ -268,6 +270,7 @@ export function plan(ds: Dataset, input: PlanInput): PlanOutput {
       ...line,
       ...(note && { message: note.message, rule_ids: [note.id], quote: quoteRef(note.quote), possible: true }),
       free_on_campus: freeFor(ds, cost),
+      paid_on_campus: paidFor(ds, cost),
     };
   });
   const covered = (pick: (fi: number) => boolean) => sumUsd(costs.filter((_, ci) => assigned[ci] !== null && pick(assigned[ci]!.fi)));
@@ -325,6 +328,14 @@ function freeFor(ds: Dataset, cost: CostLine): FreeOption[] {
     .flatMap((r) => (r.categories.includes(category) && (r.price === "free" || r.price === "free_allowance") ? [{ ...r, price: r.price }] : []))
     .sort((a, b) => FREE_ORDER[a.price] - FREE_ORDER[b.price])
     .map((r) => ({ id: r.id, name: r.name, price: r.price, summary: r.summary, url: r.url, quote: quoteRef(r.facts[0].quote), ...(r.location && { location: r.location }) }));
+}
+
+function paidFor(ds: Dataset, cost: CostLine): PaidOption[] {
+  const category = cost.category;
+  if (!category || !SERVICE_CATEGORIES.has(category)) return [];
+  return ds.resources
+    .filter((r) => r.categories.includes(category) && r.price === "paid" && r.location)
+    .map((r) => ({ id: r.id, name: r.name, price: "paid", summary: r.summary, url: r.url, quote: quoteRef(r.facts[0].quote), location: r.location }));
 }
 
 const sumUsd = (costs: CostLine[]) => costs.reduce((sum, c) => sum + cents(c.amount), 0) / 100;

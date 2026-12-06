@@ -54,6 +54,7 @@ test("a covered cost goes green on the fund with the soonest deadline, quoting i
       discrepancy_ids: [],
       outside_umd: false,
       free_on_campus: [],
+      paid_on_campus: [],
       possible: false,
     },
   ]);
@@ -248,6 +249,7 @@ test("not_combined_with bans a second fund across the whole plan", () => {
     discrepancy_ids: [],
     outside_umd: false,
     free_on_campus: [],
+    paid_on_campus: [],
     possible: false,
   });
 });

@@ -23,6 +23,7 @@
     "discrepancy_ids": [],
     "outside_umd": false,
     "free_on_campus": [],
+    "paid_on_campus": [],
     "possible": false
    },
    {
@@ -48,6 +49,7 @@
     "discrepancy_ids": [],
     "outside_umd": false,
     "free_on_campus": [],
+    "paid_on_campus": [],
     "possible": false
    },
    {
@@ -72,6 +74,7 @@
     "discrepancy_ids": [],
     "outside_umd": false,
     "free_on_campus": [],
+    "paid_on_campus": [],
     "possible": false
    },
    {
@@ -98,6 +101,7 @@
     "discrepancy_ids": [],
     "outside_umd": false,
     "free_on_campus": [],
+    "paid_on_campus": [],
     "possible": false
    }
   ],
@@ -113,6 +117,8 @@
   "takes_equity": false,
   "not_encoded_count": 50,
   "notes": [],
+  "listings": [],
+  "added": [],
   "ignored": []
  },
  "_meta": {
@@ -183,6 +189,10 @@
    {
     "id": "hosting_cloud",
     "label": "Hosting and cloud services"
+   },
+   {
+    "id": "ai_api",
+    "label": "AI model API credits"
    },
    {
     "id": "domain",
@@ -745,8 +755,8 @@
   },
   "proof": {
    "rules": 26,
-   "rule_cases": 70,
-   "rule_cases_passing": 70,
+   "rule_cases": 71,
+   "rule_cases_passing": 71,
    "funds_encoded": 4,
    "funds_listed": 50
   }

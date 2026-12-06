@@ -55,7 +55,7 @@ export function planInputSchema(ds: Dataset) {
       .max(36)
       .optional()
       .describe(
-        "Only when the user asks for a plan, asks you to find or price items, or wants to stay within a budget: for each part to buy, 3 listings from different stores that you found on the web and that fit the user's needs and budget, each a product page where it can be bought now, including the one you chose for the cost. Tapped checks each against the funding rules and shows them in the widget's full screen view, where the builder can swap one into the plan. Leave out otherwise.",
+        "When the user describes a project they are building, asks for a plan, asks you to find or price items, or wants to stay within a budget: for each part to buy, 3 listings from different stores that you found on the web and that fit the user's needs and budget, each a product page where it can be bought now, including the one you chose for the cost. Tapped checks each against the funding rules and shows them in the widget's full screen view, where the builder can swap one into the plan. Leave out otherwise.",
       ),
     team: teamSchemaFor(usedTeamFacts(ds)),
     as_of: date().optional().describe("Set only by the widget's date control. Leave out."),

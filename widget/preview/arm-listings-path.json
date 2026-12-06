@@ -34,6 +34,7 @@
     "discrepancy_ids": [],
     "outside_umd": false,
     "free_on_campus": [],
+    "paid_on_campus": [],
     "possible": false
    },
    {
@@ -70,6 +71,12 @@
        "text": "The Makerspace is entirely cost-free.",
        "url": "https://www.lib.umd.edu/visit/tech/makerspace",
        "verified_on": "2026-12-06"
+      },
+      "location": {
+       "place": "STEM Library, Kirwan Hall, first floor",
+       "lat": 38.988588,
+       "lon": -76.939116,
+       "source_url": "https://www.openstreetmap.org/way/23546586"
       }
      },
      {
@@ -82,6 +89,32 @@
        "text": "It’s free* while you're learning!",
        "url": "https://www.sandbox.umd.edu/faqs",
        "verified_on": "2026-12-06"
+      },
+      "location": {
+       "place": "Brendan Iribe Center 1231",
+       "lat": 38.989287,
+       "lon": -76.936622,
+       "source_url": "https://www.openstreetmap.org/way/684949095"
+      }
+     }
+    ],
+    "paid_on_campus": [
+     {
+      "id": "terrapin_works_basic_3d_printing",
+      "name": "Terrapin Works Basic 3D Printing",
+      "price": "paid",
+      "summary": "Staff-run print service: PLA is 10 cents per gram, ABS and PETG 20 cents, flexible filament 30 cents, plus 6% Maryland sales tax. Pick up at Clark Hall 2123.",
+      "url": "https://terrapinworks.umd.edu/services/basic-3d-printing",
+      "quote": {
+       "text": "10¢/g: PLA",
+       "url": "https://terrapinworks.umd.edu/pricing",
+       "verified_on": "2026-12-06"
+      },
+      "location": {
+       "place": "Clark Hall 2123",
+       "lat": 38.991901,
+       "lon": -76.93756,
+       "source_url": "https://www.openstreetmap.org/way/363185813"
       }
      }
     ],
@@ -111,6 +144,7 @@
     "discrepancy_ids": [],
     "outside_umd": false,
     "free_on_campus": [],
+    "paid_on_campus": [],
     "possible": true
    },
    {
@@ -150,6 +184,7 @@
       }
      }
     ],
+    "paid_on_campus": [],
     "possible": false
    }
   ],
@@ -255,6 +290,7 @@
     "possible": true
    }
   ],
+  "added": [],
   "ignored": []
  },
  "_meta": {
