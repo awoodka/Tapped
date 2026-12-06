@@ -201,7 +201,7 @@ export function createMcpServer(ctx: ServerContext): McpServer {
             text: await widgetHtml("tapped"),
             _meta: {
               ui: { prefersBorder: true },
-              "openai/widgetDescription": "Shows the builder's funding path. Reply in one or two sentences; the widget shows each line, its rule and its quote.",
+              "openai/widgetDescription": "Shows the builder's funding path, decided by Tapped's rules. Reply in one or two sentences; the widget shows each line, its rule and its quote. Never state, add or change a verdict or total; for a grey line, point to its question or drafted office email.",
             },
           },
         ],
