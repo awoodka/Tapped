@@ -4,7 +4,7 @@ Tapped is a ChatGPT app for UMD student builders. Paste what you plan to buy, an
 
 ## The problem
 
-UMD, Maryland and outside programs set money aside for students who build things. Tapped tracks 49 of these funds, run by 36 offices that share no calendar. Some funds never pay for a purchase already made, so a student who buys first and asks later can pay out of pocket for something a fund would have covered.
+UMD, Maryland and outside programs set money aside for students who build things. Tapped tracks 50 of these funds, run by 37 offices that share no calendar. Some funds never pay for a purchase already made, so a student who buys first and asks later can pay out of pocket for something a fund would have covered.
 
 ## Code decides, GPT explains
 
@@ -24,7 +24,7 @@ A line goes grey for one of three reasons, and each reason comes with a next ste
 
 - **A fact is missing**, such as the date the student needs the item or whether a student group can file. The card offers one button, **Answer N quick questions**, and each answer runs the rules again. One date answer can cover several items. A date filled in that way is labelled "assumed", and the student can change it.
 - **No rule covers the cost.** The card drafts a question to the fund's office.
-- **Official pages disagree.** Tapped records 20 such conflicts. The card shows the conflicting quotes with their dates and drafts an email to the office.
+- **Official pages disagree.** Tapped records 21 such conflicts. The card shows the conflicting quotes with their dates and drafts an email to the office.
 
 Tapped sends nothing. The student decides whether to send the email.
 
@@ -38,7 +38,7 @@ The red line "SGA does not reimburse" comes from one sentence on the SGA finance
 
 ## The limitation
 
-The engine has rules for 4 of the 49 funds: SGA student group funding, the Dingman E-Fund, the Pitch Dingman Competition and the Solo Grant. That is 20 rules, plus 4 tax and visa notes that aren't tied to one fund. A cost those rules don't cover comes out grey with a question to the office, never a guess. For the other 45 funds, `lookup_funds` answers from their quoted, dated records.
+The engine has rules for 4 of the 50 funds: SGA student group funding, the Dingman E-Fund, the Pitch Dingman Competition and the Solo Grant. That is 20 rules, plus 4 tax and visa notes that aren't tied to one fund. A cost those rules don't cover comes out grey with a question to the office, never a guess. For the other 46 funds, `lookup_funds` answers from their quoted, dated records.
 
 ## Privacy
 
