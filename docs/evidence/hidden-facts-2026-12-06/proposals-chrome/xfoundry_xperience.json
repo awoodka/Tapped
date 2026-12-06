@@ -1,0 +1,15 @@
+{
+  "fund_id": "xfoundry_xperience",
+  "facts": [],
+  "silent": [],
+  "pages": [
+    {
+      "url": "https://go.xfoundry.org/9zGuNNU",
+      "result": "read in Chrome; redirects to a 'Partner with xFoundry' inquiry form for partners, not the Xperience program"
+    }
+  ],
+  "notes": [
+    "The go.xfoundry.org link leads to a partner inquiry form, with no student program rules."
+  ],
+  "yearless_dates": []
+}

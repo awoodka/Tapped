@@ -47,11 +47,28 @@ const recurring = fragments.flatMap((f) => f.recurring ?? []).map((d) => {
   }
   return { ...d, resolution };
 });
-write("funds.json", funds);
 write("rules.json", fragments.flatMap((f) => f.rules ?? []));
 write("calendar.json", calendar);
 write("recurring.json", recurring);
-write("discrepancies.json", fragments.flatMap((f) => f.discrepancies ?? []));
+const resolutions = fragments.flatMap((f) => f.resolutions ?? []);
+const allDiscrepancies = fragments.flatMap((f) => f.discrepancies ?? []);
+const resolvedIds = new Set<string>();
+const resolutionLog = resolutions.map((r) => {
+  const d = allDiscrepancies.find((x) => x.id === r.discrepancy_id);
+  if (!d) throw new Error(`resolution names unknown discrepancy ${r.discrepancy_id}`);
+  if (resolvedIds.has(d.id)) throw new Error(`discrepancy ${d.id} is resolved twice`);
+  resolvedIds.add(d.id);
+  if (d.fund_id) {
+    const fund = fundById.get(d.fund_id);
+    if (!fund) throw new Error(`discrepancy ${d.id} names unknown fund ${d.fund_id}`);
+    fund.strings_attached = [...(fund.strings_attached ?? []), { text: r.truth, quote: r.quote }];
+  }
+  return { ...r, topic: d.topic, fund_id: d.fund_id };
+});
+write("discrepancies.json", allDiscrepancies.filter((d) => !resolvedIds.has(d.id)));
+write("resolutions.json", resolutionLog);
+write("resources.json", fragments.flatMap((f) => f.resources ?? []));
+write("funds.json", funds);
 write("evidence.json", fragments.flatMap((f) => f.evidence ?? []));
 write("tests/rule_cases.json", fragments.flatMap((f) => f.cases ?? []));
 

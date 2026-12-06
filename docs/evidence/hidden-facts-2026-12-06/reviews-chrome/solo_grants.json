@@ -1,0 +1,28 @@
+{
+  "fund_id": "solo_grants",
+  "decisions": [
+    {
+      "index": 0,
+      "action": "drop",
+      "reason": "Already in Tapped's record ('For one person's build' and the summary)."
+    },
+    {
+      "index": 1,
+      "action": "keep",
+      "statement": "The application is open-ended writing of up to 1,000 words.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 2,
+      "action": "rewrite",
+      "statement": "Solo Grants wants to support people who take their projects as far as they can before money becomes the main barrier to continuing.",
+      "merge_as": "condition",
+      "reason": "the original said reviewers favor such people; the quote states the program's aim, in its financial-need section"
+    },
+    {
+      "index": 3,
+      "action": "drop",
+      "reason": "The $100 to $1,000 range is already Tapped's amount, and the record already says you apply with a budget. 'Must fit' was not in the quote."
+    }
+  ]
+}

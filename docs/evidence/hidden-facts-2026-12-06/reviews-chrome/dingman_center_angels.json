@@ -1,0 +1,15 @@
+{
+  "fund_id": "dingman_center_angels",
+  "decisions": [
+    {
+      "index": 0,
+      "action": "drop",
+      "reason": "Conflicts with Tapped's record (the Center's page says under $15 million, Gust says under $5M). Another agent is resolving that conflict separately."
+    },
+    {
+      "index": 1,
+      "action": "drop",
+      "reason": "The member count describes the angel group, not the money or who can get it."
+    }
+  ]
+}

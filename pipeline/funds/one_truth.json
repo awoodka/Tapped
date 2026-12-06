@@ -1,0 +1,829 @@
+{
+  "resolutions": [],
+  "resources": [
+    {
+      "id": "jsg_makerspace",
+      "name": "John and Stella Graves Makerspace (UMD Libraries)",
+      "office": "UMD Libraries, STEM Library",
+      "categories": [
+        "three_d_printing",
+        "prototyping_fabrication",
+        "equipment"
+      ],
+      "price": "free",
+      "summary": "Free 3D printing, laser cutting and vinyl cutting for current UMD students, staff and faculty after an online training module. First floor of the STEM Library in Kirwan Hall.",
+      "facts": [
+        {
+          "text": "The makerspace has no fee for any of its services.",
+          "quote": {
+            "text": "The Makerspace is entirely cost-free.",
+            "url": "https://www.lib.umd.edu/visit/tech/makerspace",
+            "page_title": "John and Stella Graves Makerspace | University of Maryland Libraries",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "Library 3D printing is free to UMD students, staff and faculty.",
+          "quote": {
+            "text": "3D printing services are free to students, staff, and faculty at the University of Maryland.",
+            "url": "https://umd.libanswers.com/faq/66468",
+            "page_title": "What is the charge for using McKeldin's 3D printer? When is it available? - Ask Us! Home",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "Only people with an active UMD affiliation can use it; alumni cannot.",
+          "quote": {
+            "text": "The John and Stella Graves Makerspace is only open to all students, staff, and faculty with an active affiliation with the University of Maryland.",
+            "url": "https://www.lib.umd.edu/visit/tech/makerspace/makerspace-policies",
+            "page_title": "Makerspace Policies | University of Maryland Libraries",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "Training is required before using the equipment.",
+          "quote": {
+            "text": "Patrons must receive the appropriate training before making use of the Makerspace’s technology.",
+            "url": "https://www.lib.umd.edu/visit/tech/makerspace/makerspace-policies",
+            "page_title": "Makerspace Policies | University of Maryland Libraries",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "Before using it, complete the online training module on the JSG Makerspace's ELMS-Canvas page.",
+          "quote": {
+            "text": "Patrons must complete the online training module in the JSG Makerspace's ELMS-Canvas page.",
+            "url": "https://umd.libanswers.com/faq/66468",
+            "page_title": "What is the charge for using McKeldin's 3D printer? When is it available? - Ask Us! Home",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "Print time is capped at 12 hours per person per day.",
+          "quote": {
+            "text": "Each patron is allowed no more than 12 hours daily of printer use (see Pruxa XL policies for its specific guidelines).",
+            "url": "https://www.lib.umd.edu/visit/tech/makerspace/makerspace-policies",
+            "page_title": "Makerspace Policies | University of Maryland Libraries",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "Prints in filament other than PLA need staff approval first.",
+          "quote": {
+            "text": "Prints in filaments other than PLA need to be approved by Makerspace staff prior to use.",
+            "url": "https://www.lib.umd.edu/visit/tech/makerspace/makerspace-policies",
+            "page_title": "Makerspace Policies | University of Maryland Libraries",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "The makerspace does not allow prints created with the intent to sell for profit.",
+          "quote": {
+            "text": "Are created with the intent to sell for profit",
+            "url": "https://www.lib.umd.edu/visit/tech/makerspace/makerspace-policies",
+            "page_title": "Makerspace Policies | University of Maryland Libraries",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "The makerspace provides Glowforge Proofgrade and other materials for its Glowforge laser and vinyl cutter.",
+          "quote": {
+            "text": "We provide Glowforge’s Proofgrade and other materials for patrons to use on the glowforge and vinyl cutter.",
+            "url": "https://www.lib.umd.edu/visit/tech/makerspace/makerspace-policies",
+            "page_title": "Makerspace Policies | University of Maryland Libraries",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "Location: first floor of the STEM Library in Kirwan Hall.",
+          "quote": {
+            "text": "Library 3D Printing is now run out of the John and Stella Graves Makerspace located on the first floor of the STEM Library in Kirwan Hall.",
+            "url": "https://umd.libanswers.com/faq/66468",
+            "page_title": "What is the charge for using McKeldin's 3D printer? When is it available? - Ask Us! Home",
+            "verified_on": "2026-12-06"
+          }
+        }
+      ],
+      "url": "https://www.lib.umd.edu/visit/tech/makerspace"
+    },
+    {
+      "id": "singh_sandbox_makerspace",
+      "name": "Jagdeep Singh Family Sandbox Makerspace",
+      "office": "UMIACS, Brendan Iribe Center",
+      "categories": [
+        "three_d_printing",
+        "equipment"
+      ],
+      "price": "free_allowance",
+      "summary": "Student makerspace with 3D printers, free within reason while you are learning a tool. For big projects, bring your own material. Open to the whole UMD community. Iribe Center 1231.",
+      "facts": [
+        {
+          "text": "Using the Sandbox is free while you are learning a tool.",
+          "quote": {
+            "text": "It’s free* while you're learning!",
+            "url": "https://www.sandbox.umd.edu/faqs",
+            "page_title": "FAQs",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "Once proficient or for big projects, bring your own consumables.",
+          "quote": {
+            "text": "Once you're proficient, and/or if you have a project that would use up most or all of Sandbox’s supply of a consumable material, we ask that you please provide your own",
+            "url": "https://www.sandbox.umd.edu/faqs",
+            "page_title": "FAQs",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "Open to the whole UMD community, undergraduates included.",
+          "quote": {
+            "text": "We are open to the entire UMD community including faculty, staff, graduate students, and of course, undergraduates.",
+            "url": "https://www.sandbox.umd.edu/faqs",
+            "page_title": "FAQs",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "It has Ultimaker and Creality 3D printers.",
+          "quote": {
+            "text": "What is the difference between the Ultimakers and the Crealtiy 3D printers?",
+            "url": "https://www.sandbox.umd.edu/faqs",
+            "page_title": "FAQs",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "Complete the steps on the Sandbox's Getting Started page before using its tools.",
+          "quote": {
+            "text": "Once you’ve completed all the steps on our Getting Started page, you’ll be able to use any* of our tools.",
+            "url": "https://www.sandbox.umd.edu/faqs",
+            "page_title": "FAQs",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "Tools cannot leave the space.",
+          "quote": {
+            "text": "Tools may not be taken out of the Sandbox.",
+            "url": "https://www.sandbox.umd.edu/faqs",
+            "page_title": "FAQs",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "Location: room 1231, Brendan Iribe Center.",
+          "quote": {
+            "text": "1231 Brendan Iribe Center for Computer Science & Engineering",
+            "url": "https://www.sandbox.umd.edu/faqs",
+            "page_title": "FAQs",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "Free use is within reason, at the manager's discretion.",
+          "quote": {
+            "text": "*within reason, subject to the Manager’s discretion",
+            "url": "https://www.sandbox.umd.edu/faqs",
+            "page_title": "FAQs",
+            "verified_on": "2026-12-06"
+          }
+        }
+      ],
+      "url": "https://www.sandbox.umd.edu/"
+    },
+    {
+      "id": "terpware_autodesk",
+      "name": "TERPware: Autodesk Software for Students and Educators",
+      "office": "Division of IT / Engineering IT",
+      "categories": [
+        "software_subscription"
+      ],
+      "price": "free",
+      "summary": "Free Autodesk software for learning, for UMD students, faculty and staff, on university or personal computers, through TERPware.",
+      "facts": [
+        {
+          "text": "Autodesk offers free access for learning.",
+          "quote": {
+            "text": "Get free access for learning.",
+            "url": "https://terpware.umd.edu/Windows/Title/3013",
+            "page_title": "Autodesk Software for Students & Educators Installer . TERPware",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "Open to UMD students, faculty and staff, on university or personal machines.",
+          "quote": {
+            "text": "Students, Faculty and Staff of the University of Maryland College Park (UMD). This can be installed on machines that are owned by the university or the individual.",
+            "url": "https://terpware.umd.edu/Windows/Title/3013",
+            "page_title": "Autodesk Software for Students & Educators Installer . TERPware",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "On Autodesk's site, select the free software you want.",
+          "quote": {
+            "text": "Select the free software you want.",
+            "url": "https://terpware.umd.edu/Windows/Title/3013",
+            "page_title": "Autodesk Software for Students & Educators Installer . TERPware",
+            "verified_on": "2026-12-06"
+          }
+        }
+      ],
+      "url": "https://terpware.umd.edu/Windows/Title/3013"
+    },
+    {
+      "id": "terpware_matlab",
+      "name": "TERPware: MATLAB for Students",
+      "office": "Division of IT / Engineering IT",
+      "categories": [
+        "software_subscription"
+      ],
+      "price": "not_stated",
+      "summary": "UMD has a campus-wide MATLAB and Simulink license that all students can use on their personal computers. The TERPware page does not state a price.",
+      "facts": [
+        {
+          "text": "Campus-wide license; all students can use it on personal computers.",
+          "quote": {
+            "text": "The University of Maryland has a campus-wide license that provides access to MATLAB, Simulink, and a variety of add-on products. All faculty, researchers, and students can use MATLAB on their personal computers and laptops.",
+            "url": "https://terpware.umd.edu/Windows/Title/1849",
+            "page_title": "MATLAB for Students - Access for Everyone . TERPware",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "Access is verified through a university account.",
+          "quote": {
+            "text": "User will be prompted to verify university account upon license expiration.",
+            "url": "https://terpware.umd.edu/Windows/Title/1849",
+            "page_title": "MATLAB for Students - Access for Everyone . TERPware",
+            "verified_on": "2026-12-06"
+          }
+        }
+      ],
+      "url": "https://terpware.umd.edu/Windows/Title/1849"
+    },
+    {
+      "id": "terpware_solidworks",
+      "name": "TERPware: SolidWorks Student Access License",
+      "office": "Division of IT / Engineering IT",
+      "categories": [
+        "software_subscription"
+      ],
+      "price": "not_stated",
+      "summary": "SolidWorks student license for UMD engineering students only, installable on personal machines. The page does not state a price.",
+      "facts": [
+        {
+          "text": "Limited to UMD engineering students; installable on individually owned machines.",
+          "quote": {
+            "text": "Engineering students of the University of Maryland College Park (UMD) only. This can be installed on machines that are owned by the individual.",
+            "url": "https://terpware.umd.edu/Windows/Title/3560",
+            "page_title": "SolidWorks Student Access License 2026 . TERPware",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "Access is by sign-in on TERPware.",
+          "quote": {
+            "text": "Sign in for access",
+            "url": "https://terpware.umd.edu/Windows/Title/3560",
+            "page_title": "SolidWorks Student Access License 2026 . TERPware",
+            "verified_on": "2026-12-06"
+          }
+        }
+      ],
+      "url": "https://terpware.umd.edu/Windows/Title/3560"
+    },
+    {
+      "id": "terrapin_works_advanced_3d_printing",
+      "name": "Terrapin Works Advanced 3D Printing",
+      "office": "Terrapin Works, Clark School of Engineering",
+      "categories": [
+        "three_d_printing"
+      ],
+      "price": "paid",
+      "summary": "Staff-run advanced 3D printing at Terrapin Works, open to all customers. The price depends on the machine, and staff estimate each request.",
+      "facts": [
+        {
+          "text": "Price varies by machine and is estimated per order.",
+          "quote": {
+            "text": "Pricing varies depending on machine. Rough pricing examples/estimates can be found on our Pricing page.",
+            "url": "https://terrapinworks.umd.edu/about/faq",
+            "page_title": "FAQ | Terrapin Works",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "The pricing page says costs for most services depend on variables staff must evaluate.",
+          "quote": {
+            "text": "The pricing of a request is more often than not complex and reliant on a number of variables that can not be known until we have one of our staff evaluate it.",
+            "url": "https://terrapinworks.umd.edu/pricing",
+            "page_title": "Pricing | Terrapin Works",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "Open to all customers for manufacturing services.",
+          "quote": {
+            "text": "AFL manufacturing services are available to all customers, any self service tools including the computers and handtools are for UMD students, faculty and staff only.",
+            "url": "https://terrapinworks.umd.edu/facilities/advanced-fabrication-lab",
+            "page_title": "Advanced Fabrication Lab | Terrapin Works",
+            "verified_on": "2026-12-06"
+          }
+        }
+      ],
+      "url": "https://terrapinworks.umd.edu/services/advanced-3d-printing"
+    },
+    {
+      "id": "terrapin_works_alex_garage",
+      "name": "ALEx Garage (Rapid Prototyping Center)",
+      "office": "Terrapin Works, Clark School of Engineering",
+      "categories": [
+        "three_d_printing",
+        "prototyping_fabrication",
+        "equipment"
+      ],
+      "price": "not_stated",
+      "summary": "Terrapin Works makerspace in the IDEA Factory for trained UMD students, with 3D printing, laser cutting and a waterjet. Terrapin Works says trained users print free at its Rapid Prototyping Center, whose web address now leads here.",
+      "facts": [
+        {
+          "text": "Only UMD students, faculty and staff can use it.",
+          "quote": {
+            "text": "The ALEx Garage is only for use by UMD students, faculty and staff.",
+            "url": "https://terrapinworks.umd.edu/facilities/alex-garage",
+            "page_title": "ALEx Garage | Terrapin Works",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "Capabilities: 3D printing, laser cutting, 3D scanning, water jetting and basic electronics.",
+          "quote": {
+            "text": "The capabilities of this lab include 3D printing, laser cutting, 3D scanning, water jetting, and basic electronics.",
+            "url": "https://terrapinworks.umd.edu/facilities/alex-garage",
+            "page_title": "ALEx Garage | Terrapin Works",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "Trained users reserve equipment on a calendar.",
+          "quote": {
+            "text": "If you are already trained, make a reservation on our calendar to get making!",
+            "url": "https://terrapinworks.umd.edu/facilities/alex-garage",
+            "page_title": "ALEx Garage | Terrapin Works",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "Open 12 to 5 PM Tuesday, Thursday and Friday, and 1 to 5 PM Monday and Wednesday.",
+          "quote": {
+            "text": "Hours: 12:00 PM - 5:00 PM Tue, Thu, Fri; 1:00 PM - 5:00 PM Mon, Wed",
+            "url": "https://terrapinworks.umd.edu/facilities/alex-garage",
+            "page_title": "ALEx Garage | Terrapin Works",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "Terrapin Works' Basic 3D printing page says its Rapid Prototyping Center prints free, with free filament, for users who get trained and run their own prints. That center's web address now redirects to the ALEx Garage page.",
+          "quote": {
+            "text": "The Rapid Prototyping Center offers free 3D printing for users who get trained and run the prints themselves. In addition, they have a supply of filament that is free to use.",
+            "url": "https://terrapinworks.umd.edu/node/1312",
+            "page_title": "Basic 3D printing | Terrapin Works",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "Location: E.A. Fernandez IDEA Factory, room 1113.",
+          "quote": {
+            "text": "E.A. Fernandez IDEA Factory 1113",
+            "url": "https://terrapinworks.umd.edu/facilities/alex-garage",
+            "page_title": "ALEx Garage | Terrapin Works",
+            "verified_on": "2026-12-06"
+          }
+        }
+      ],
+      "url": "https://terrapinworks.umd.edu/facilities/alex-garage"
+    },
+    {
+      "id": "terrapin_works_basic_3d_printing",
+      "name": "Terrapin Works Basic 3D Printing",
+      "office": "Terrapin Works, Clark School of Engineering",
+      "categories": [
+        "three_d_printing"
+      ],
+      "price": "paid",
+      "summary": "Staff-run print service: PLA is 10 cents per gram, ABS and PETG 20 cents, flexible filament 30 cents, plus 6% Maryland sales tax. Pick up at Clark Hall 2123.",
+      "facts": [
+        {
+          "text": "PLA costs 10 cents per gram.",
+          "quote": {
+            "text": "10¢/g: PLA",
+            "url": "https://terrapinworks.umd.edu/pricing",
+            "page_title": "Pricing | Terrapin Works",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "ABS, PETG and Polysmooth cost 20 cents per gram.",
+          "quote": {
+            "text": "20¢/g: ABS, PETG, Polysmooth",
+            "url": "https://terrapinworks.umd.edu/pricing",
+            "page_title": "Pricing | Terrapin Works",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "Flexible filament costs 30 cents per gram.",
+          "quote": {
+            "text": "30¢/g: Flexible Filament (NinjaFlex, SemiFlex, Cheetah)",
+            "url": "https://terrapinworks.umd.edu/pricing",
+            "page_title": "Pricing | Terrapin Works",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "3D prints are subject to Maryland's 6% sales tax.",
+          "quote": {
+            "text": "Purchases of goods (3D prints, etc.) are subject to Maryland’s 6% sales tax.",
+            "url": "https://terrapinworks.umd.edu/pricing",
+            "page_title": "Pricing | Terrapin Works",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "UMD students get an account automatically and sign in with their UMD credentials.",
+          "quote": {
+            "text": "UMD student, faculty and staff are automatically granted an account and can sign in using their UMD SSO credentials.",
+            "url": "https://terrapinworks.umd.edu/pricing",
+            "page_title": "Pricing | Terrapin Works",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "Terrapin Works recommends Basic 3D Prints for hobby projects, prototypes, course work and people new to 3D printing.",
+          "quote": {
+            "text": "We recommend Basic 3D Prints to anyone who is working on hobby projects, prototypes, course deliverables, or new to the 3D printing scene.",
+            "url": "https://terrapinworks.umd.edu/node/1312",
+            "page_title": "Basic 3D printing | Terrapin Works",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "AFL manufacturing services are open to all customers.",
+          "quote": {
+            "text": "AFL manufacturing services are available to all customers, any self service tools including the computers and handtools are for UMD students, faculty and staff only.",
+            "url": "https://terrapinworks.umd.edu/facilities/advanced-fabrication-lab",
+            "page_title": "Advanced Fabrication Lab | Terrapin Works",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "Have a .stl file ready to order.",
+          "quote": {
+            "text": "Have a 3D file of type .stl ready. Printables and Thingiverse are good sources of files and inspiration.",
+            "url": "https://terrapinworks.umd.edu/node/1312",
+            "page_title": "Basic 3D printing | Terrapin Works",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "Pick up at the Advanced Fabrication Lab, Clark Hall room 2123.",
+          "quote": {
+            "text": "You can pick up your prints in the Advanced Fabricaion Lab (AFL) located at AJC 2123.",
+            "url": "https://terrapinworks.umd.edu/node/1312",
+            "page_title": "Basic 3D printing | Terrapin Works",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "The Basic 3D printing page says the Rapid Prototyping Center prints free for trained users who run prints themselves. It does not say this applies to the paid Basic service above.",
+          "quote": {
+            "text": "The Rapid Prototyping Center offers free 3D printing for users who get trained and run the prints themselves.",
+            "url": "https://terrapinworks.umd.edu/node/1312",
+            "page_title": "Basic 3D printing | Terrapin Works",
+            "verified_on": "2026-12-06"
+          }
+        }
+      ],
+      "url": "https://terrapinworks.umd.edu/services/basic-3d-printing"
+    },
+    {
+      "id": "terrapin_works_instructional_electronics_shop",
+      "name": "Terrapin Works Instructional Electronics Shop",
+      "office": "Terrapin Works, Clark School of Engineering",
+      "categories": [
+        "equipment"
+      ],
+      "price": "free",
+      "summary": "Free walk-in electronics benches with oscilloscopes, power supplies and soldering stations, open weekdays 2 to 7 pm after safety training. Clark Hall 1115.",
+      "facts": [
+        {
+          "text": "Free access to basic electronics tools.",
+          "quote": {
+            "text": "providing free access to basic electronics tools and equipment for completing projects.",
+            "url": "https://terrapinworks.umd.edu/facilities/instructional-electronics-shop",
+            "page_title": "Instructional Electronics Shop | Terrapin Works",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "Open to all students and researchers.",
+          "quote": {
+            "text": "The Instructional Electronics Shop (IES) is an open-access electronics shop available to all students and researchers",
+            "url": "https://terrapinworks.umd.edu/facilities/instructional-electronics-shop",
+            "page_title": "Instructional Electronics Shop | Terrapin Works",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "Join the TW Canvas course and finish safety training first.",
+          "quote": {
+            "text": "To begin using the shop, please join the TW Canvas course and complete the safety training along with the \"IES Basics\" and \"Soldering\" modules.",
+            "url": "https://terrapinworks.umd.edu/facilities/instructional-electronics-shop",
+            "page_title": "Instructional Electronics Shop | Terrapin Works",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "Walk-ins weekdays 2 pm to 7 pm.",
+          "quote": {
+            "text": "The IES is open from 2 pm-7 pm Weekdays unless we are running a workshop, walk-ins are encouraged.",
+            "url": "https://terrapinworks.umd.edu/facilities/instructional-electronics-shop",
+            "page_title": "Instructional Electronics Shop | Terrapin Works",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "The pricing page confirms electronics shop use is free.",
+          "quote": {
+            "text": "Use of our electronics equipment in the Instructional Electronics Shop is FREE!",
+            "url": "https://terrapinworks.umd.edu/pricing",
+            "page_title": "Pricing | Terrapin Works",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "Location: Clark Hall room 1115.",
+          "quote": {
+            "text": "Instructional Electronics Shop (IES) – An open-access electronics lab with oscilloscopes, power supplies, waveform generators, and soldering stations in Clark Hall Room 1115.",
+            "url": "https://innovate.umd.edu/node/91",
+            "page_title": "Terrapin Works | University of Maryland Innovation Gateway",
+            "verified_on": "2026-12-06"
+          }
+        }
+      ],
+      "url": "https://terrapinworks.umd.edu/facilities/instructional-electronics-shop"
+    },
+    {
+      "id": "terrapin_works_instructional_fabrication_lab",
+      "name": "Terrapin Works Instructional Fabrication Lab (machine shop)",
+      "office": "Terrapin Works, Clark School of Engineering",
+      "categories": [
+        "prototyping_fabrication",
+        "equipment"
+      ],
+      "price": "free",
+      "summary": "Free training and free use of manual metalworking machines for UMD students once trained, while the lab is staffed. No CNC or waterjet training. You supply the material. Clark Hall 1119.",
+      "facts": [
+        {
+          "text": "Training and machine use are free once trained.",
+          "quote": {
+            "text": "We provide training free of cost for our machines. Once trained, they may use the machines free of cost at any time the lab is open and that there is a staffer.",
+            "url": "https://terrapinworks.umd.edu/about/faq",
+            "page_title": "FAQ | Terrapin Works",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "Most machines are open to any student, faculty or staff member.",
+          "quote": {
+            "text": "The vast majority of the machines and tools in the IFL are open for any student, faculty, or staff to use.",
+            "url": "https://terrapinworks.umd.edu/about/faq",
+            "page_title": "FAQ | Terrapin Works",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "The lab does not train people on CNC machines or the waterjet.",
+          "quote": {
+            "text": "Please note that we do not train people on the CNC machines or the Waterjet.",
+            "url": "https://terrapinworks.umd.edu/about/faq",
+            "page_title": "FAQ | Terrapin Works",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "You must bring your own material.",
+          "quote": {
+            "text": "Yes. Customers are expected to provide the material for their parts.",
+            "url": "https://terrapinworks.umd.edu/about/faq",
+            "page_title": "FAQ | Terrapin Works",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "Students can run most hand-operated metalworking machines themselves after training (not CNC); reserving equipment is required.",
+          "quote": {
+            "text": "Most metalworking machines are allowed to be used by students themselves with adequate training (only appies to hand-operated machines, not CNC). Reserving equipment is required.",
+            "url": "https://terrapinworks.umd.edu/pricing",
+            "page_title": "Pricing | Terrapin Works",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "Location: Clark Hall room 1119.",
+          "quote": {
+            "text": "A. James Clark Hall (AJCH) 1119",
+            "url": "https://terrapinworks.umd.edu/facilities/instructional-fabrication-lab",
+            "page_title": "Instructional Fabrication Lab | Terrapin Works",
+            "verified_on": "2026-12-06"
+          }
+        }
+      ],
+      "url": "https://terrapinworks.umd.edu/facilities/instructional-fabrication-lab"
+    },
+    {
+      "id": "terrapin_works_keystone_woodshop",
+      "name": "Terrapin Works Keystone Woodshop",
+      "office": "Terrapin Works, Clark School of Engineering",
+      "categories": [
+        "prototyping_fabrication",
+        "equipment"
+      ],
+      "price": "free",
+      "summary": "Free woodshop, including the CNC router, for UMD students, faculty and staff after safety training. No experience needed. J.M. Patterson Building room 1210.",
+      "facts": [
+        {
+          "text": "No cost for any woodshop equipment, including the CNC router.",
+          "quote": {
+            "text": "There is no associated cost for any of our equipment, including the CNC Router.",
+            "url": "https://terrapinworks.umd.edu/pricing",
+            "page_title": "Pricing | Terrapin Works",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "Open to UMD students, faculty and staff, not external users.",
+          "quote": {
+            "text": "Note: The woodshop is open to the University Students, Faculty, and Staff but not for external users.",
+            "url": "https://terrapinworks.umd.edu/facilities/keystone-woodshop",
+            "page_title": "Keystone Woodshop | Terrapin Works",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "Safety training is required before using equipment.",
+          "quote": {
+            "text": "Attend safety training sessions before using any equipment-Reserve Trainings here",
+            "url": "https://terrapinworks.umd.edu/facilities/keystone-woodshop",
+            "page_title": "Keystone Woodshop | Terrapin Works",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "No prior experience is needed.",
+          "quote": {
+            "text": "No prior experience is necessary to start training and working in the woodshop.",
+            "url": "https://terrapinworks.umd.edu/facilities/keystone-woodshop",
+            "page_title": "Keystone Woodshop | Terrapin Works",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "Metal and plastic are not approved materials in the woodshop; ask staff if unsure.",
+          "quote": {
+            "text": "Using unapproved materials (metal, plastic, etc.) If unsure talk to staff",
+            "url": "https://terrapinworks.umd.edu/facilities/keystone-woodshop",
+            "page_title": "Keystone Woodshop | Terrapin Works",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "Location: J.M. Patterson Building room 1210.",
+          "quote": {
+            "text": "J.M. Patterson Building (JMP) Room 1210",
+            "url": "https://terrapinworks.umd.edu/facilities/keystone-woodshop",
+            "page_title": "Keystone Woodshop | Terrapin Works",
+            "verified_on": "2026-12-06"
+          }
+        }
+      ],
+      "url": "https://terrapinworks.umd.edu/facilities/keystone-woodshop"
+    },
+    {
+      "id": "terrapin_works_laser_cutting",
+      "name": "Terrapin Works Laser Cutting and Engraving",
+      "office": "Terrapin Works, Clark School of Engineering",
+      "categories": [
+        "prototyping_fabrication"
+      ],
+      "price": "paid",
+      "summary": "Students can book Terrapin Works' Epilog laser cutter at an hourly rate the page doesn't state. PaperCut gives a cost estimate before you cut.",
+      "facts": [
+        {
+          "text": "Students can book the Epilog laser at an hourly rate; the dollar amount is not stated.",
+          "quote": {
+            "text": "The computers in the front space, the Keyence, and Epilog are available for student use. The computers can be used anytime during lab hours for free and students can schedule a time to come in to use the other two machines at an hourly rate.",
+            "url": "https://terrapinworks.umd.edu/about/faq",
+            "page_title": "FAQ | Terrapin Works",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "PaperCut gives a cost estimate for the Epilog Fusion M2 from your job runtime.",
+          "quote": {
+            "text": "Cost estimates can be generated in PaperCut for 3D Printers and the Epliog Fusion M2 laser cutter only.",
+            "url": "https://terrapinworks.umd.edu/pricing",
+            "page_title": "Pricing | Terrapin Works",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "Staff orders are open to all customers.",
+          "quote": {
+            "text": "AFL manufacturing services are available to all customers, any self service tools including the computers and handtools are for UMD students, faculty and staff only.",
+            "url": "https://terrapinworks.umd.edu/facilities/advanced-fabrication-lab",
+            "page_title": "Advanced Fabrication Lab | Terrapin Works",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "Order through PaperCut with a DirectoryID sign-in.",
+          "quote": {
+            "text": "Sign in with DirectoryID and password (the beginning of your terpmail email, without @terpmail.umd.edu)",
+            "url": "https://terrapinworks.umd.edu/services/laser-cutting-and-engraving",
+            "page_title": "Laser Cutting and Engraving | Terrapin Works",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "The Epilog Laser Fusion M2 is one of the listed machines.",
+          "quote": {
+            "text": "Epilog Laser Fusion M2",
+            "url": "https://terrapinworks.umd.edu/services/laser-cutting-and-engraving",
+            "page_title": "Laser Cutting and Engraving | Terrapin Works",
+            "verified_on": "2026-12-06"
+          }
+        }
+      ],
+      "url": "https://terrapinworks.umd.edu/services/laser-cutting-and-engraving"
+    },
+    {
+      "id": "terrapin_works_pcb_prototyping",
+      "name": "Terrapin Works PCB prototyping and assembly (LPKF)",
+      "office": "Terrapin Works, Clark School of Engineering",
+      "categories": [
+        "prototyping_fabrication"
+      ],
+      "price": "not_stated",
+      "summary": "Terrapin Works makes PCBs from Gerber files and lets students book time on its pick-and-place and reflow equipment. The price for boards is not stated.",
+      "facts": [
+        {
+          "text": "Students can reserve time with the LPKF equipment, workbench, solder and reflow oven.",
+          "quote": {
+            "text": "Visit https://ter.ps/iesreserve to reserve time with our LPKF equipment, which includes access to a workbench, solder, a reflow oven and pick and place machine for easy placement of parts.",
+            "url": "https://terrapinworks.umd.edu/about/faq",
+            "page_title": "FAQ | Terrapin Works",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "The Electrical Prototyping Lab has equipment for student use.",
+          "quote": {
+            "text": "What equipment is available for student use in the Electrical Prototyping Lab?",
+            "url": "https://terrapinworks.umd.edu/about/faq",
+            "page_title": "FAQ | Terrapin Works",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "PCB orders accept Gerber files only.",
+          "quote": {
+            "text": "We take gerber files only for processing PCB requests.",
+            "url": "https://terrapinworks.umd.edu/about/faq",
+            "page_title": "FAQ | Terrapin Works",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "A solder stencil costs a fee, amount not stated; board prices are not stated.",
+          "quote": {
+            "text": "For a fee we can even produce a stencil for your board which will make applying solder paste a breeze!",
+            "url": "https://terrapinworks.umd.edu/about/faq",
+            "page_title": "FAQ | Terrapin Works",
+            "verified_on": "2026-12-06"
+          }
+        },
+        {
+          "text": "Limit: boards up to 8 layers.",
+          "quote": {
+            "text": "Up to 8 layers.",
+            "url": "https://terrapinworks.umd.edu/about/faq",
+            "page_title": "FAQ | Terrapin Works",
+            "verified_on": "2026-12-06"
+          }
+        }
+      ],
+      "url": "https://terrapinworks.umd.edu/about/faq"
+    }
+  ]
+}

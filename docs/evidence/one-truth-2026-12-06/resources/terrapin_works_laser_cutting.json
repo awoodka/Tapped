@@ -1,0 +1,66 @@
+{
+  "id": "terrapin_works_laser_cutting",
+  "name": "Terrapin Works Laser Cutting and Engraving",
+  "office": "Terrapin Works, Clark School of Engineering",
+  "categories": [
+    "prototyping_fabrication"
+  ],
+  "price": "paid",
+  "summary": "Laser cutting and engraving in wood, acrylic, metal and glass. Billed by the hour through PaperCut; the hourly rate is not published, so get an estimate first.",
+  "facts": [
+    {
+      "text": "Students can book the Epilog laser at an hourly rate; the dollar amount is not stated.",
+      "quote": {
+        "text": "The computers in the front space, the Keyence, and Epilog are available for student use. The computers can be used anytime during lab hours for free and students can schedule a time to come in to use the other two machines at an hourly rate.",
+        "url": "https://terrapinworks.umd.edu/about/faq"
+      }
+    },
+    {
+      "text": "PaperCut gives a cost estimate for the Epilog Fusion M2 from your job runtime.",
+      "quote": {
+        "text": "Cost estimates can be generated in PaperCut for 3D Printers and the Epliog Fusion M2 laser cutter only.",
+        "url": "https://terrapinworks.umd.edu/pricing"
+      }
+    },
+    {
+      "text": "Staff orders are open to all customers.",
+      "quote": {
+        "text": "AFL manufacturing services are available to all customers, any self service tools including the computers and handtools are for UMD students, faculty and staff only.",
+        "url": "https://terrapinworks.umd.edu/facilities/advanced-fabrication-lab"
+      }
+    },
+    {
+      "text": "Order through PaperCut with a DirectoryID sign-in.",
+      "quote": {
+        "text": "Sign in with DirectoryID and password (the beginning of your terpmail email, without @terpmail.umd.edu)",
+        "url": "https://terrapinworks.umd.edu/services/laser-cutting-and-engraving"
+      }
+    },
+    {
+      "text": "The Epilog Laser Fusion M2 is one of the listed machines.",
+      "quote": {
+        "text": "Epilog Laser Fusion M2",
+        "url": "https://terrapinworks.umd.edu/services/laser-cutting-and-engraving"
+      }
+    }
+  ],
+  "url": "https://terrapinworks.umd.edu/services/laser-cutting-and-engraving",
+  "pages": [
+    {
+      "url": "https://terrapinworks.umd.edu/services/laser-cutting-and-engraving",
+      "result": "read"
+    },
+    {
+      "url": "https://terrapinworks.umd.edu/about/faq",
+      "result": "read"
+    },
+    {
+      "url": "https://terrapinworks.umd.edu/pricing",
+      "result": "read"
+    },
+    {
+      "url": "https://terrapinworks.umd.edu/facilities/advanced-fabrication-lab",
+      "result": "read"
+    }
+  ]
+}

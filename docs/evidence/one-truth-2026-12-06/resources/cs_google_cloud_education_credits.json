@@ -1,0 +1,47 @@
+{
+  "id": "cs_google_cloud_education_credits",
+  "name": "Google Cloud education credits (Computer Science Department)",
+  "office": "UMD Department of Computer Science",
+  "categories": [
+    "hosting_cloud"
+  ],
+  "price": "free_allowance",
+  "summary": "Computer Science students can request Google Cloud credits worth up to $1000 for a year through a department form. Page says students; whether non-CS majors qualify is not stated.",
+  "facts": [
+    {
+      "text": "Up to $1000 in credits per student, valid for a year.",
+      "quote": {
+        "text": "This grant gives up to $1000 worth of credits per student that are valid for a year.",
+        "url": "https://helpdesk.cs.umd.edu/faq/connecting/gcloud/"
+      }
+    },
+    {
+      "text": "Free accounts for students with a fixed time allocation.",
+      "quote": {
+        "text": "Google is providing free accounts to students with fixed time allocation.",
+        "url": "https://helpdesk.cs.umd.edu/faq/connecting/gcloud/"
+      }
+    },
+    {
+      "text": "Request through a form; credits take 2-3 days.",
+      "quote": {
+        "text": "It should take 2-3 days for students to get their credits.",
+        "url": "https://helpdesk.cs.umd.edu/faq/connecting/gcloud/"
+      }
+    },
+    {
+      "text": "Extensions come in $50 steps up to $150 total, a different figure from the $1000 grant.",
+      "quote": {
+        "text": "Once the credits run out, extensions can be requested in $50 increments (until a total of $150 in credits, including the initial credits, is reached).",
+        "url": "https://helpdesk.cs.umd.edu/faq/connecting/gcloud/"
+      }
+    }
+  ],
+  "url": "https://helpdesk.cs.umd.edu/faq/connecting/gcloud/",
+  "pages": [
+    {
+      "url": "https://helpdesk.cs.umd.edu/faq/connecting/gcloud/",
+      "result": "read"
+    }
+  ]
+}

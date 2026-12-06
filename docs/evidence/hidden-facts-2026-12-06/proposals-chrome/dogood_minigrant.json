@@ -1,0 +1,83 @@
+{
+  "fund_id": "dogood_minigrant",
+  "facts": [
+    {
+      "field": "who_can_apply",
+      "statement": "The Mini-Grants program is open to currently enrolled UMD students.",
+      "quote": {
+        "text": "The Mini-Grants program is available to currently enrolled UMD students.",
+        "url": "https://forms.gle/rCs5RoiX4mA5kTy67"
+      },
+      "hidden_in": "form"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "The Do Good Institute asks you to watch its Mini-Grants Virtual Information Session before applying.",
+      "quote": {
+        "text": "Before applying, we encourage you to watch the Mini-Grants Virtual Information Session to learn more about the program, what makes a strong application, and what you’ll need to prepare.",
+        "url": "https://forms.gle/rCs5RoiX4mA5kTy67"
+      },
+      "hidden_in": "form"
+    },
+    {
+      "field": "how_money_arrives",
+      "statement": "The interest form lists three ways to receive the money: a Student Organization USource account, a state-issued check, or a Sponsoring Office USource account.",
+      "quote": {
+        "text": "Student Organization USource State-Issued Check Sponsoring Office USource",
+        "url": "https://forms.gle/rCs5RoiX4mA5kTy67"
+      },
+      "hidden_in": "form"
+    },
+    {
+      "field": "obligations",
+      "statement": "Applicants certify that they will follow all the terms and conditions if they are selected.",
+      "quote": {
+        "text": "If selected for a Mini-Grant, we certify that we will comply with all terms and conditions to receive the grant.",
+        "url": "https://go.umd.edu/minigrantapp"
+      },
+      "hidden_in": "form"
+    },
+    {
+      "field": "dates",
+      "statement": "The spring 2022 round (a past window) had applications due February 13, 2022, decisions by February 23 and orientation March 2, so there was a spring round then. The form is stale.",
+      "quote": {
+        "text": "Spring 2022 Deadlines: - Applications Open By: Monday, Jan 24 - Apply By: Sunday, February 13 - Receive Decision By: Friday, February 23 - Orientation: Wednesday, March 2",
+        "url": "https://go.umd.edu/minigrantapp"
+      },
+      "hidden_in": "form",
+      "date": "2022-02-13",
+      "date_kind": "deadline",
+      "source_dated": "Spring 2022 Deadlines"
+    },
+    {
+      "field": "contact",
+      "statement": "The old 2022 application form names Cali Moore (cacmoore@umd.edu) for questions. This is stale next to the current coordinator.",
+      "quote": {
+        "text": "If you have any questions about the application, please contact Cali Moore at cacmoore@umd.edu.",
+        "url": "https://go.umd.edu/minigrantapp"
+      },
+      "hidden_in": "form",
+      "source_dated": "Spring 2022 Deadlines"
+    }
+  ],
+  "silent": [],
+  "pages": [
+    {
+      "url": "https://forms.gle/rCs5RoiX4mA5kTy67",
+      "result": "read in Chrome; interest form, not the application"
+    },
+    {
+      "url": "https://go.umd.edu/minigrantapp",
+      "result": "read in Chrome; page 1 of 6 only; shows Spring 2022 deadlines"
+    },
+    {
+      "url": "https://canva.link/p5vg7a3pbmvisg1",
+      "result": "read in Chrome; Canva guide, 28 slides, only the title slide text rendered in innerText"
+    }
+  ],
+  "notes": [
+    "Canva Disbursement 101 guide exposes only slide 1 text, so its disbursement options are unread. Reading it needs paging through slides.",
+    "The interest form says 'Do you already have a disbursement option in place', and offers 'I'm not sure what this means'."
+  ],
+  "yearless_dates": []
+}

@@ -1,0 +1,59 @@
+{
+  "fund_id": "dorm_room_fund",
+  "facts": [
+    {
+      "field": "who_can_apply",
+      "statement": "At least one founder must be a current student, a recent graduate (within about 24 to 36 months) or on a gap year.",
+      "quote": {
+        "text": "Dorm Room Fund only invests in companies where at least one person on the founding team is a student, a recent graduate, or on a gap year.",
+        "url": "https://airtable.com/appP6NRnqNGp9XyEH/shrIkIQTZqkdcS05v"
+      },
+      "hidden_in": "form"
+    },
+    {
+      "field": "who_can_apply",
+      "statement": "The company must be incorporated in the US, or plan to be.",
+      "quote": {
+        "text": "Dorm Room Fund only invests in companies incorporated or planning on incorporating in the US.",
+        "url": "https://airtable.com/appP6NRnqNGp9XyEH/shrIkIQTZqkdcS05v"
+      },
+      "hidden_in": "form"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "The application takes about 20 minutes, and the fund typically follows up within a few weeks.",
+      "quote": {
+        "text": "The application takes about 20 minutes to complete, and our team typically follows up within a few weeks.",
+        "url": "https://airtable.com/appP6NRnqNGp9XyEH/shrIkIQTZqkdcS05v"
+      },
+      "hidden_in": "form"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "A Maryland company is assigned to the Philadelphia team for pitching.",
+      "quote": {
+        "text": "Philadelphia: Pennsylvania, New Jersey, Missouri, Kentucky, Kansas, Oklahoma, Louisiana, Mississippi, Alabama, Florida, North & South Carolina, West Virginia, Virginia, Georgia, Maryland, Tennessee, Arkansas, Delaware",
+        "url": "https://airtable.com/appP6NRnqNGp9XyEH/shrIkIQTZqkdcS05v"
+      },
+      "hidden_in": "form"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "A pitch deck is optional.",
+      "quote": {
+        "text": "A pitch deck isn't required, but it can help us figure out how to best support you.",
+        "url": "https://airtable.com/appP6NRnqNGp9XyEH/shrIkIQTZqkdcS05v"
+      },
+      "hidden_in": "form"
+    }
+  ],
+  "silent": [],
+  "pages": [
+    {
+      "url": "https://airtable.com/appP6NRnqNGp9XyEH/shrIkIQTZqkdcS05v",
+      "result": "read in Chrome"
+    }
+  ],
+  "notes": [],
+  "yearless_dates": []
+}

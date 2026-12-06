@@ -1,0 +1,52 @@
+{
+  "fund_id": "solo_grants",
+  "facts": [
+    {
+      "field": "who_can_apply",
+      "statement": "Solo Grants is for people building a project on their own.",
+      "quote": {
+        "text": "We want to support people building exciting projects solo, whether it's software, hardware, or something in between.",
+        "url": "https://airtable.com/appHaOk5VRk50CpcF/pag93ybs2R8OfxZXD/form"
+      },
+      "hidden_in": "form"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "The application is open-ended writing of up to 1,000 words.",
+      "quote": {
+        "text": "This is a fully open-ended written application. It can be short or long format (limit of 1,000 words).",
+        "url": "https://airtable.com/appHaOk5VRk50CpcF/pag93ybs2R8OfxZXD/form"
+      },
+      "hidden_in": "form"
+    },
+    {
+      "field": "selection",
+      "statement": "Reviewers favor people who have taken the project as far as possible before money becomes the main barrier.",
+      "quote": {
+        "text": "We want to make a point of supporting people who go as far as possible with their projects before money becomes a primary barrier to continuing.",
+        "url": "https://airtable.com/appHaOk5VRk50CpcF/pag93ybs2R8OfxZXD/form"
+      },
+      "hidden_in": "form"
+    },
+    {
+      "field": "how_to_apply",
+      "statement": "The form asks for a budget breakdown, and the requested amount must fit the $100 to $1,000 check range.",
+      "quote": {
+        "text": "Our check range is $100-$1,000",
+        "url": "https://airtable.com/appHaOk5VRk50CpcF/pag93ybs2R8OfxZXD/form"
+      },
+      "hidden_in": "form"
+    }
+  ],
+  "silent": [],
+  "pages": [
+    {
+      "url": "https://airtable.com/appHaOk5VRk50CpcF/pag93ybs2R8OfxZXD/form",
+      "result": "read in Chrome"
+    }
+  ],
+  "notes": [
+    "The form also asks about employment, dependents, household income count and household size."
+  ],
+  "yearless_dates": []
+}

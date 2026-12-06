@@ -1,0 +1,15 @@
+{
+  "fund_id": "terp_startup_accelerator",
+  "facts": [],
+  "silent": [],
+  "pages": [
+    {
+      "url": "https://www.rhsmith.umd.edu/centers/dingman-center/initiatives-programs/terp-startup-accelerator",
+      "result": "blocked: 'You are not authorized to access this page.' (Access denied page)"
+    }
+  ],
+  "notes": [
+    "Chrome got an Access denied page from the Smith School site."
+  ],
+  "yearless_dates": []
+}

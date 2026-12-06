@@ -1,0 +1,96 @@
+url: https://airtable.com/appHaOk5VRk50CpcF/pag93ybs2R8OfxZXD/form
+final_url: https://airtable.com/appHaOk5VRk50CpcF/pag93ybs2R8OfxZXD/form
+title: Solo Grant Application - Airtable
+read_on: 2026-12-06
+via: Chrome, document.body.innerText
+updated_signal: none
+---
+Solo Grant Application
+
+We want to support people building exciting projects solo, whether it's software, hardware, or something in between. This is where you share more information about yourself and what you're working on.
+
+First Name
+*
+Last Name
+*
+Email
+*
+
+You’ll get updates from us but we won’t share your email
+
+Phone number
+*
+City/Country
+*
+Are you building this project solo?
+*
+LinkedIn/Twitter/Website
+*
+
+Share whichever link best represents yourself and your work
+
+One-liner for the project
+*
+How much money are you requesting?
+*
+
+Our check range is $100-$1,000
+
+Format: $
+Budget Breakdown
+*
+
+
+
+
+Share what you're working on
+*
+
+This is a fully open-ended written application. It can be short or long format (limit of 1,000 words). Here are a couple examples of things you could talk about:
+
+Who you are and why you're building this.
+Details of past technical projects.
+The problem you're trying to solve and why your solution is particularly compelling.
+Current progress and next steps that this funding will unlock.
+Future ambitions and potential impacts of the project.
+Financial Need Qualification
+
+Solo Grants is supported by the generosity of the ODF community which has always aspired to get more builders off the sidelines and open up access to new possibilities. We want to make a point of supporting people who go as far as possible with their projects before money becomes a primary barrier to continuing.
+
+Current Financial Situation
+*
+1.Describe your current financial situation, any challenges or unexpected expenses you are facing, and how receiving financial aid would assist you in overcoming these difficulties.
+2.Is there anything specific about your personal or family situation that you believe is important for us to know when considering your application for this grant?
+3.For those applying still studying at school/living at home: If you were unable to secure the Solo Grant for your project, what alternative means would you explore to finance it? Would your family play a role in providing financial support, personal savings, or would you be unable to continue with your project?
+
+
+
+
+We encourage you to answer these 3 questions in whichever way allows you to share as much context or information as you like. Learn more about why we require this on our FAQ.
+
+
+
+
+What's your employment status?
+*
+Do you have any dependents?
+*
+
+Number of people who rely on your financial support, not including yourself
+
+Is your household single or dual income?
+*
+
+Parents, partners, yourself, or anyone who brings in income.
+
+How many individuals are within your home?
+*
+
+This can include parents, siblings, housemates, etc that you live with currently.
+
+Privacy
+Note: We collect this information only to review your Solo Grant application, assess scholarship eligibility and financial need, communicate with you, and administer grants if awarded. We may also use it in aggregate to understand overall program outcomes. We do not sell your information or use it for advertising.
+Clear form
+Apply
+|
+Do not submit passwords through this form. Report malicious form

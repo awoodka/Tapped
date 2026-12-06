@@ -1,0 +1,15 @@
+{
+  "fund_id": "dingman_efund",
+  "facts": [],
+  "silent": [],
+  "pages": [
+    {
+      "url": "https://dingman.umd.edu",
+      "result": "read in Chrome; the Dingman-Lamone Center member portal home page, with a login wall and no fund rules"
+    }
+  ],
+  "notes": [
+    "No fund facts on the portal home page."
+  ],
+  "yearless_dates": []
+}

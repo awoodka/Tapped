@@ -1,0 +1,64 @@
+{
+  "id": "terrapin_works_alex_garage",
+  "name": "ALEx Garage (Rapid Prototyping Center)",
+  "office": "Terrapin Works, Clark School of Engineering",
+  "categories": [
+    "three_d_printing",
+    "prototyping_fabrication",
+    "equipment"
+  ],
+  "price": "not_stated",
+  "summary": "Student makerspace with 3D printers, laser cutter, scanner and waterjet after training. Its own page states no price; another Terrapin Works page says trained users print free.",
+  "facts": [
+    {
+      "text": "Only UMD students, faculty and staff can use it.",
+      "quote": {
+        "text": "The ALEx Garage is only for use by UMD students, faculty and staff.",
+        "url": "https://terrapinworks.umd.edu/facilities/alex-garage"
+      }
+    },
+    {
+      "text": "Capabilities: 3D printing, laser cutting, 3D scanning, water jetting and basic electronics.",
+      "quote": {
+        "text": "The capabilities of this lab include 3D printing, laser cutting, 3D scanning, water jetting, and basic electronics.",
+        "url": "https://terrapinworks.umd.edu/facilities/alex-garage"
+      }
+    },
+    {
+      "text": "Trained users reserve equipment on a calendar.",
+      "quote": {
+        "text": "If you are already trained, make a reservation on our calendar to get making!",
+        "url": "https://terrapinworks.umd.edu/facilities/alex-garage"
+      }
+    },
+    {
+      "text": "Location and hours: IDEA Factory 1113.",
+      "quote": {
+        "text": "Hours: 12:00 PM - 5:00 PM Tue, Thu, Fri; 1:00 PM - 5:00 PM Mon, Wed",
+        "url": "https://terrapinworks.umd.edu/facilities/alex-garage"
+      }
+    },
+    {
+      "text": "The Basic 3D printing page says the Rapid Prototyping Center prints free for trained users. The Rapid Prototyping Center page address loads the ALEx Garage page when read, but this page never states a price, so the price is recorded as not stated.",
+      "quote": {
+        "text": "The Rapid Prototyping Center offers free 3D printing for users who get trained and run the prints themselves. In addition, they have a supply of filament that is free to use.",
+        "url": "https://terrapinworks.umd.edu/node/1312"
+      }
+    }
+  ],
+  "url": "https://terrapinworks.umd.edu/facilities/alex-garage",
+  "pages": [
+    {
+      "url": "https://terrapinworks.umd.edu/facilities/alex-garage",
+      "result": "read"
+    },
+    {
+      "url": "https://terrapinworks.umd.edu/facilities/rapid-prototyping-center",
+      "result": "read"
+    },
+    {
+      "url": "https://terrapinworks.umd.edu/node/1312",
+      "result": "read"
+    }
+  ]
+}

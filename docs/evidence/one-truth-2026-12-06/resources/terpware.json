@@ -1,0 +1,69 @@
+{
+  "id": "terpware",
+  "name": "TERPware",
+  "office": "Division of IT / Engineering IT",
+  "categories": [
+    "software_subscription"
+  ],
+  "price": "not_stated",
+  "summary": "UMD software download site with student titles such as Office 365, Adobe Creative Cloud, Mathematica, MATLAB and Autodesk. Price is stated per title, so check each one.",
+  "facts": [
+    {
+      "text": "A 2013 Engineering IT story calls TERPware free software for UMD students; no price is on the current catalog page.",
+      "quote": {
+        "text": "Various software products are available for download and use by UMD students.",
+        "url": "https://eit.umd.edu/news/story/terpware-free-software"
+      }
+    },
+    {
+      "text": "Student editions listed: Adobe Creative Cloud.",
+      "quote": {
+        "text": "Creative Cloud Apps - Student",
+        "url": "https://terpware.umd.edu/Windows"
+      }
+    },
+    {
+      "text": "Student editions listed: Office 365.",
+      "quote": {
+        "text": "Office 365 - Student",
+        "url": "https://terpware.umd.edu/Windows"
+      }
+    },
+    {
+      "text": "Student editions listed: Mathematica.",
+      "quote": {
+        "text": "Wolfram Mathematica - Students",
+        "url": "https://terpware.umd.edu/Windows"
+      }
+    },
+    {
+      "text": "Student editions listed: Autodesk.",
+      "quote": {
+        "text": "Autodesk Software for Students & Educators",
+        "url": "https://terpware.umd.edu/Windows"
+      }
+    },
+    {
+      "text": "The catalog warns many titles are legacy entries and a listing is not approval for every use.",
+      "quote": {
+        "text": "Listing on this TERPware page does not guarantee SRM approval for all use cases.",
+        "url": "https://terpware.umd.edu/Windows"
+      }
+    }
+  ],
+  "url": "https://terpware.umd.edu/",
+  "pages": [
+    {
+      "url": "https://terpware.umd.edu/Windows",
+      "result": "read"
+    },
+    {
+      "url": "https://eit.umd.edu/news/story/terpware-free-software",
+      "result": "read"
+    },
+    {
+      "url": "https://terpware.umd.edu/",
+      "result": "read"
+    }
+  ]
+}

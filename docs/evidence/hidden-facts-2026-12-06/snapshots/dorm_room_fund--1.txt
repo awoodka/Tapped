@@ -1,0 +1,107 @@
+url: https://airtable.com/appP6NRnqNGp9XyEH/shrIkIQTZqkdcS05v
+final_url: https://airtable.com/appP6NRnqNGp9XyEH/shrIkIQTZqkdcS05v
+title: Dorm Room Fund Application for Investment
+read_on: 2026-12-06
+via: Chrome, document.body.innerText
+updated_signal: none
+---
+Dorm Room Fund Application for Investment
+
+Dorm Room Fund is the best way for student founders to launch and grow their startups.
+
+If you’re a student or recent graduate building a company, you’re in the right place. Use this form to apply for investment from Dorm Room Fund.
+
+The application takes about 20 minutes to complete, and our team typically follows up within a few weeks.
+
+Prefer to prep in advance?
+You can view the questions in a Google Doc here: https://goo.gl/yzfs1F
+
+
+Is anyone on your team currently a student, a recent graduate (within the last 24-36 months), or on a gap year? *
+Dorm Room Fund only invests in companies where at least one person on the founding team is a student, a recent graduate, or on a gap year.
+Yes
+No
+Have you incorporated or are you planning on incorporating in the US? *
+Dorm Room Fund only invests in companies incorporated or planning on incorporating in the US.
+Yes
+No
+What is the name of your company? *
+Who's the founding team? *
+No bios needed, just list your names! Please separate each name with a comma.
+What are your LinkedIns? *
+Please separate each link with a comma.
+And schools? *
+Please separate each school with a comma. Only list schools which a co-founder is attending or recently graduated from (<24 months).
+What is your preferred email address? *
+What is the best mobile number for you? *
+* By providing your phone number, you are consenting to receive messages from us about your application. You can opt-out at any time by texting 'STOP'
+What is your company's website?
+ 
+Give us your tweet-length pitch. *
+Describe your business in 140 characters or less.
+What industry is your company in? *
+Select an option
+Tell us what is unique about your startup. *
+Please limit responses to 5-6 sentences.
+Upload your pitch deck 
+A pitch deck isn't required, but it can help us figure out how to best support you.
+Attach file
+Drop files here
+Where are you in your fundraising process? *
+We're just starting out and haven't raised any money yet!
+We've received a small amount of funding (<$25K)!
+We have $25K-$100K committed!
+We have $100k-249k committed!
+We have $250k-499k committed!
+We have $500k-999k committed!
+We have $1M+ committed!
+If invited to pitch, which team will you be pitching to? *
+We assign teams from where your company is based:
+
+New York City: New York, Montana, North & South Dakota, Nebraska, Minnesota, Iowa, Wisconsin, Michigan, Indiana, Ohio, Illinois 
+
+San Francisco: Washington, Oregon, California, Nevada, Utah, Arizona, New Mexico, Colorado, Wyoming, Idaho, Alaska, Hawaii
+
+Boston: Maine, New Hampshire, Vermont, Massachusetts, Rhode Island, Texas, Connecticut 
+
+Philadelphia: Pennsylvania, New Jersey, Missouri, Kentucky, Kansas, Oklahoma, Louisiana, Mississippi, Alabama, Florida, North & South Carolina, West Virginia, Virginia, Georgia, Maryland, Tennessee, Arkansas, Delaware
+New York City
+San Francisco
+Boston
+Philadelphia
+Has your company applied to DRF before? *
+Don't worry, this won't impact your fundraising decision—in fact, it only helps. A good number of Dorm Room Fund companies were accepted after reapplying!
+Yes
+No
+Were you referred by someone in the Dorm Room Fund community? 
+If so, what are their names?
+How did you hear about DRF? *
+Website
+DRF Partners
+DRF Portfolio Founders
+Medium / Written Content
+Word of Mouth
+Social Media
+DRF Workshop/Event
+First Round Capital
+Other
+What is the gender breakdown of the founders? *
+The following questions are optional, and will only be used for us to track our diversity metrics. What you enter here will not be seen by the investment team.
+100% Male
+100% Female, Non-binary, Gender non-conforming
+A mix of Male, Female, Non-binary, Gender non-conforming
+Other
+Please indicate the race/ethnic groups of the founders. *
+Choose as many as you like
+American Indian or Alaska Native
+Asian 
+Black or African American
+Hispanic or Latinx
+Two or more 
+Native Hawaiian or Other Pacific Islander
+White
+Other
+Prefer not to say
+
+Submit
+Do not submit passwords through this form. Report malicious form

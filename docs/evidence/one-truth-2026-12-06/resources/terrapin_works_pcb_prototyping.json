@@ -1,0 +1,54 @@
+{
+  "id": "terrapin_works_pcb_prototyping",
+  "name": "Terrapin Works PCB prototyping and assembly (LPKF)",
+  "office": "Terrapin Works, Clark School of Engineering",
+  "categories": [
+    "prototyping_fabrication"
+  ],
+  "price": "not_stated",
+  "summary": "Terrapin Works makes PCBs from Gerber files and lets students book time on its pick-and-place and reflow equipment. The price for boards is not stated.",
+  "facts": [
+    {
+      "text": "Students can reserve time with the LPKF equipment, workbench, solder and reflow oven.",
+      "quote": {
+        "text": "Visit https://ter.ps/iesreserve to reserve time with our LPKF equipment, which includes access to a workbench, solder, a reflow oven and pick and place machine for easy placement of parts.",
+        "url": "https://terrapinworks.umd.edu/about/faq"
+      }
+    },
+    {
+      "text": "The FAQ question on this lab is about student use, so students can use it.",
+      "quote": {
+        "text": "What equipment is available for student use in the Electrical Prototyping Lab?",
+        "url": "https://terrapinworks.umd.edu/about/faq"
+      }
+    },
+    {
+      "text": "PCB orders accept Gerber files only.",
+      "quote": {
+        "text": "We take gerber files only for processing PCB requests.",
+        "url": "https://terrapinworks.umd.edu/about/faq"
+      }
+    },
+    {
+      "text": "A solder stencil costs a fee, amount not stated; board prices are not stated.",
+      "quote": {
+        "text": "For a fee we can even produce a stencil for your board which will make applying solder paste a breeze!",
+        "url": "https://terrapinworks.umd.edu/about/faq"
+      }
+    },
+    {
+      "text": "Limit: boards up to 8 layers.",
+      "quote": {
+        "text": "Up to 8 layers.",
+        "url": "https://terrapinworks.umd.edu/about/faq"
+      }
+    }
+  ],
+  "url": "https://terrapinworks.umd.edu/about/faq",
+  "pages": [
+    {
+      "url": "https://terrapinworks.umd.edu/about/faq",
+      "result": "read"
+    }
+  ]
+}

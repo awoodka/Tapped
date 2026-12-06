@@ -1,0 +1,69 @@
+{
+  "id": "terrapin_works_advanced_3d_printing",
+  "name": "Terrapin Works Advanced 3D Printing",
+  "office": "Terrapin Works, Clark School of Engineering",
+  "categories": [
+    "three_d_printing"
+  ],
+  "price": "paid",
+  "summary": "Resin, nylon, carbon-fiber and metal printing done by staff. Price depends on the machine and is quoted per job. A small test statue costs from $13.50 to $107.88.",
+  "facts": [
+    {
+      "text": "Price varies by machine and is estimated per order.",
+      "quote": {
+        "text": "Pricing varies depending on machine. Rough pricing examples/estimates can be found on our Pricing page.",
+        "url": "https://terrapinworks.umd.edu/about/faq"
+      }
+    },
+    {
+      "text": "Example: a standard test statue in Formlabs Clear V4 resin costs $104.00.",
+      "quote": {
+        "text": "$104.00",
+        "url": "https://terrapinworks.umd.edu/pricing"
+      }
+    },
+    {
+      "text": "Example: a standard test statue in Formlabs Fuse nylon powder costs $13.50.",
+      "quote": {
+        "text": "$13.50",
+        "url": "https://terrapinworks.umd.edu/pricing"
+      }
+    },
+    {
+      "text": "Example: a standard test statue on the Stratasys Fortus costs $107.88.",
+      "quote": {
+        "text": "$107.88",
+        "url": "https://terrapinworks.umd.edu/pricing"
+      }
+    },
+    {
+      "text": "The pricing page says costs for most services depend on variables staff must evaluate.",
+      "quote": {
+        "text": "The pricing of a request is more often than not complex and reliant on a number of variables that can not be known until we have one of our staff evaluate it.",
+        "url": "https://terrapinworks.umd.edu/pricing"
+      }
+    },
+    {
+      "text": "Open to all customers for manufacturing services.",
+      "quote": {
+        "text": "AFL manufacturing services are available to all customers, any self service tools including the computers and handtools are for UMD students, faculty and staff only.",
+        "url": "https://terrapinworks.umd.edu/facilities/advanced-fabrication-lab"
+      }
+    }
+  ],
+  "url": "https://terrapinworks.umd.edu/services/advanced-3d-printing",
+  "pages": [
+    {
+      "url": "https://terrapinworks.umd.edu/pricing",
+      "result": "read"
+    },
+    {
+      "url": "https://terrapinworks.umd.edu/about/faq",
+      "result": "read"
+    },
+    {
+      "url": "https://terrapinworks.umd.edu/facilities/advanced-fabrication-lab",
+      "result": "read"
+    }
+  ]
+}

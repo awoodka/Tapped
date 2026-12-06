@@ -1,0 +1,84 @@
+{
+  "id": "terrapin_works_instructional_fabrication_lab",
+  "name": "Terrapin Works Instructional Fabrication Lab (machine shop)",
+  "office": "Terrapin Works, Clark School of Engineering",
+  "categories": [
+    "prototyping_fabrication",
+    "equipment"
+  ],
+  "price": "free",
+  "summary": "Free training and free use of manual machining tools for any UMD student once trained. No CNC or waterjet training. You supply the metal. Clark Hall 1119.",
+  "facts": [
+    {
+      "text": "Training and machine use are free once trained.",
+      "quote": {
+        "text": "We provide training free of cost for our machines. Once trained, they may use the machines free of cost at any time the lab is open and that there is a staffer.",
+        "url": "https://terrapinworks.umd.edu/about/faq"
+      }
+    },
+    {
+      "text": "Most machines are open to any student, faculty or staff member.",
+      "quote": {
+        "text": "The vast majority of the machines and tools in the IFL are open for any student, faculty, or staff to use.",
+        "url": "https://terrapinworks.umd.edu/about/faq"
+      }
+    },
+    {
+      "text": "The lab does not train people on CNC machines or the waterjet.",
+      "quote": {
+        "text": "Please note that we do not train people on the CNC machines or the Waterjet.",
+        "url": "https://terrapinworks.umd.edu/about/faq"
+      }
+    },
+    {
+      "text": "You must bring your own material.",
+      "quote": {
+        "text": "Yes. Customers are expected to provide the material for their parts.",
+        "url": "https://terrapinworks.umd.edu/about/faq"
+      }
+    },
+    {
+      "text": "Self-service metalworking on manual machines is free; reservations are required.",
+      "quote": {
+        "text": "Most metalworking machines are allowed to be used by students themselves with adequate training (only appies to hand-operated machines, not CNC). Reserving equipment is required.",
+        "url": "https://terrapinworks.umd.edu/pricing"
+      }
+    },
+    {
+      "text": "Staff-run machining is paid at $45.00/hr.",
+      "quote": {
+        "text": "$45.00/hr",
+        "url": "https://terrapinworks.umd.edu/pricing"
+      }
+    },
+    {
+      "text": "Location: Clark Hall room 1119.",
+      "quote": {
+        "text": "A. James Clark Hall (AJCH) 1119",
+        "url": "https://terrapinworks.umd.edu/facilities/instructional-fabrication-lab"
+      }
+    },
+    {
+      "text": "Training is taken through Canvas.",
+      "quote": {
+        "text": "Equipment Training",
+        "url": "https://terrapinworks.umd.edu/facilities/instructional-fabrication-lab"
+      }
+    }
+  ],
+  "url": "https://terrapinworks.umd.edu/facilities/instructional-fabrication-lab",
+  "pages": [
+    {
+      "url": "https://terrapinworks.umd.edu/about/faq",
+      "result": "read"
+    },
+    {
+      "url": "https://terrapinworks.umd.edu/pricing",
+      "result": "read"
+    },
+    {
+      "url": "https://terrapinworks.umd.edu/facilities/instructional-fabrication-lab",
+      "result": "read"
+    }
+  ]
+}

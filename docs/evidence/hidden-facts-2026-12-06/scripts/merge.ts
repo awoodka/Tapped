@@ -1,4 +1,4 @@
-import { readFileSync, readdirSync, writeFileSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import type { CalendarEntry, Discrepancy, Fund, Quote } from "../../../../schema/types.ts";
 import type { Fragment, FundExtras } from "../../../../pipeline/lib/author.ts";
@@ -26,7 +26,17 @@ const existingCalendar: CalendarEntry[] = handWritten.flatMap((f) => f.calendar 
 const norm = (s: string) => s.replace(/[‘’]/g, "'").replace(/[“”]/g, '"').replace(/\s+/g, " ").trim().toLowerCase();
 const heldQuotes = new Set(funds.flatMap((f) => (f.strings_attached ?? []).map((s) => (s.quote ? norm(s.quote.text) : ""))));
 
-const titles = new Map<string, string>();
+// Pages read in Chrome because a plain fetch gets nothing: their title and text come from the saved snapshot.
+interface Snapshot { url: string; final_url?: string; title: string; read_on: string; via: string; file: string }
+const SNAPSHOTS = join(HERE, "snapshots");
+const snapshots: Snapshot[] = existsSync(SNAPSHOTS) ? readdirSync(SNAPSHOTS).filter((f) => f.endsWith(".txt")).sort().map((file) => {
+  const head = readFileSync(join(SNAPSHOTS, file), "utf8").split("\n---\n")[0];
+  const meta = Object.fromEntries(head.split("\n").map((l) => [l.slice(0, l.indexOf(":")), l.slice(l.indexOf(":") + 1).trim()]));
+  return { url: meta.url, final_url: meta.final_url, title: meta.title, read_on: meta.read_on, via: meta.via, file };
+}) : [];
+const snapshotByUrl = new Map(snapshots.flatMap((s) => [[s.url, s], ...(s.final_url ? [[s.final_url, s] as const] : [])]));
+
+const titles = new Map<string, string>(snapshots.map((s) => [s.url, s.title || s.url]));
 async function quote(text: string, url: string): Promise<Quote> {
   if (!titles.has(url)) titles.set(url, (await fetchPage(url)).title || url);
   return { text, url, page_title: titles.get(url)!, verified_on: READ_ON };
@@ -53,8 +63,8 @@ const blocked: { fund: string; url: string; result: string }[] = [];
 const counts = { kept: 0, rewritten: 0, dropped: 0, already_held: 0, calendar: 0, dates_as_conditions: 0, moved_to_discrepancies: 0, restated: 0 };
 const discrepancies: Discrepancy[] = [];
 
-const SETS = [["proposals", "reviews"], ["proposals-gaps", "reviews-gaps"]] as const;
-const reviewed = SETS.flatMap(([p, r]) => readdirSync(join(HERE, r)).filter((f) => f.endsWith(".json")).sort().map((file) => ({ file, p, r })));
+const SETS = [["proposals", "reviews"], ["proposals-gaps", "reviews-gaps"], ["proposals-chrome", "reviews-chrome"]] as const;
+const reviewed = SETS.filter(([, r]) => existsSync(join(HERE, r))).flatMap(([p, r]) => readdirSync(join(HERE, r)).filter((f) => f.endsWith(".json")).sort().map((file) => ({ file, p, r })));
 const extrasByFund = new Map<string, FundExtras>();
 
 for (const { file, p: pdir, r: rdir } of reviewed) {
@@ -121,6 +131,11 @@ const ids = new Set<string>();
 for (const c of calendar) { if (ids.has(c.id)) throw new Error(`duplicate calendar id ${c.id}`); ids.add(c.id); }
 
 writeFileSync(`${OUT}.json`, JSON.stringify({ extras, calendar, discrepancies }, null, 2) + "\n");
+const browserPages = [...used.keys()].filter((url) => snapshotByUrl.has(url)).sort().map((url) => {
+  const s = snapshotByUrl.get(url)!;
+  return { url, read_on: s.read_on, via: s.via, snapshot: `docs/evidence/hidden-facts-2026-12-06/snapshots/${s.file}` };
+});
+writeFileSync(join(ROOT, "pipeline/browser_pages.json"), JSON.stringify(browserPages, null, 2) + "\n");
 writeFileSync(`${OUT}.ts`, `import { readFileSync } from "node:fs";
 import type { Fragment } from "../lib/author.ts";
 
@@ -130,7 +145,7 @@ export default fragment;
 `);
 
 const esc = (s: string) => s.replace(/\|/g, "\\|");
-const rows = [...used.entries()].filter(([, u]) => u.conditions + u.dates + u.claims > 0).sort((a, b) => a[1].fund.localeCompare(b[1].fund) || a[0].localeCompare(b[0])).map(([url, u]) => `| ${READ_ON} | [${esc(titles.get(url)!)}](${url}) | ${u.fund}: ${u.conditions} condition${u.conditions === 1 ? "" : "s"}${u.dates ? `, ${u.dates} date${u.dates === 1 ? "" : "s"}` : ""}${u.claims ? `, ${u.claims} conflict claim${u.claims === 1 ? "" : "s"}` : ""} | Read with \`pipeline/read\` by the hidden-facts sweep; each statement reviewed against its quote. |`);
+const rows = [...used.entries()].filter(([, u]) => u.conditions + u.dates + u.claims > 0).sort((a, b) => a[1].fund.localeCompare(b[1].fund) || a[0].localeCompare(b[0])).map(([url, u]) => `| ${READ_ON} | [${esc(titles.get(url)!)}](${url})${snapshotByUrl.has(url) ? " (read in Chrome; snapshot in the evidence folder)" : ""} | ${u.fund}: ${u.conditions} condition${u.conditions === 1 ? "" : "s"}${u.dates ? `, ${u.dates} date${u.dates === 1 ? "" : "s"}` : ""}${u.claims ? `, ${u.claims} conflict claim${u.claims === 1 ? "" : "s"}` : ""} | Read with \`pipeline/read\` by the hidden-facts sweep; each statement reviewed against its quote. |`);
 const blockedRows = blocked.map((b) => `| ${READ_ON} | ${b.url} | ${b.fund}: nothing | BLOCKED: ${esc(b.result.replace(/^blocked:?\s*/i, ""))} |`);
 writeFileSync(`${OUT}.sources.md`, `# Hidden-facts sweep, 2026-12-06
 

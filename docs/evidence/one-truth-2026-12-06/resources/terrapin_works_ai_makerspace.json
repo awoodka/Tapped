@@ -1,0 +1,40 @@
+{
+  "id": "terrapin_works_ai_makerspace",
+  "name": "Clark School AI Makerspace",
+  "office": "Terrapin Works, Clark School of Engineering",
+  "categories": [
+    "equipment"
+  ],
+  "price": "not_stated",
+  "summary": "Clark School room with workstations that run AI models locally, plus staff help and workshops. Open to students; price and training steps not stated. A.V. Williams 1112.",
+  "facts": [
+    {
+      "text": "Open to students, faculty and staff.",
+      "quote": {
+        "text": "The Clark School’s AI Makerspace in A.V. Williams 1112 is a hands-on space where students, faculty, and staff can learn, build, and experiment with artificial intelligence.",
+        "url": "https://terrapinworks.umd.edu/facilities/ai-makerspace"
+      }
+    },
+    {
+      "text": "Workstations run AI models locally.",
+      "quote": {
+        "text": "In-room workstations can run AI models locally, so you can try new tools on real data without that data leaving campus.",
+        "url": "https://terrapinworks.umd.edu/facilities/ai-makerspace"
+      }
+    },
+    {
+      "text": "Price is not stated on the page; recorded as not stated.",
+      "quote": {
+        "text": "Engineering IT staff are available to help you get started, troubleshoot when things don’t work, and decide which tools fit your needs.",
+        "url": "https://terrapinworks.umd.edu/facilities/ai-makerspace"
+      }
+    }
+  ],
+  "url": "https://terrapinworks.umd.edu/facilities/ai-makerspace",
+  "pages": [
+    {
+      "url": "https://terrapinworks.umd.edu/facilities/ai-makerspace",
+      "result": "read"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "singh_sandbox_makerspace",
+  "name": "Jagdeep Singh Family Sandbox Makerspace",
+  "office": "UMIACS, Brendan Iribe Center",
+  "categories": [
+    "three_d_printing",
+    "equipment"
+  ],
+  "price": "free_allowance",
+  "summary": "Student makerspace with 3D printers. Free while you are learning a tool, within reason; bring your own material for big projects. Open to undergraduates. Iribe Center 1231.",
+  "facts": [
+    {
+      "text": "Resources are free while learning, with limits at the manager's discretion.",
+      "quote": {
+        "text": "It’s free* while you're learning!",
+        "url": "https://www.sandbox.umd.edu/faqs"
+      }
+    },
+    {
+      "text": "Once proficient or for big projects, bring your own consumables.",
+      "quote": {
+        "text": "Once you're proficient, and/or if you have a project that would use up most or all of Sandbox’s supply of a consumable material, we ask that you please provide your own",
+        "url": "https://www.sandbox.umd.edu/faqs"
+      }
+    },
+    {
+      "text": "Undergraduates can use it; alumni and outsiders cannot.",
+      "quote": {
+        "text": "We are open to the entire UMD community including faculty, staff, graduate students, and of course, undergraduates.",
+        "url": "https://www.sandbox.umd.edu/faqs"
+      }
+    },
+    {
+      "text": "It has Ultimaker and Creality 3D printers.",
+      "quote": {
+        "text": "What is the difference between the Ultimakers and the Crealtiy 3D printers?",
+        "url": "https://www.sandbox.umd.edu/faqs"
+      }
+    },
+    {
+      "text": "Finish the Getting Started steps and tool-specific training modules.",
+      "quote": {
+        "text": "Once you’ve completed all the steps on our Getting Started page, you’ll be able to use any* of our tools.",
+        "url": "https://www.sandbox.umd.edu/faqs"
+      }
+    },
+    {
+      "text": "Tools cannot leave the space.",
+      "quote": {
+        "text": "Tools may not be taken out of the Sandbox.",
+        "url": "https://www.sandbox.umd.edu/faqs"
+      }
+    },
+    {
+      "text": "Location: room 1231, Brendan Iribe Center.",
+      "quote": {
+        "text": "1231 Brendan Iribe Center for Computer Science & Engineering",
+        "url": "https://www.sandbox.umd.edu/faqs"
+      }
+    }
+  ],
+  "url": "https://www.sandbox.umd.edu/",
+  "pages": [
+    {
+      "url": "https://www.sandbox.umd.edu/faqs",
+      "result": "read"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+url: https://go.xfoundry.org/9zGuNNU
+final_url: https://forms.xfoundry.org/t/2GuftmEGc4us
+title: Partner with xFoundry
+read_on: 2026-12-06
+via: Chrome, document.body.innerText
+updated_signal: none
+---
+Partner with us!
+
+Through xFoundry, multidisciplinary student teams solve a real social challenge and earn real-world, practical implementation experience that can support the work of our networks across industries.
+
+
+
+
+Partnership pathways range from mentorship opportunities for a few hours a year to student teams, corporate sponsorships, and joining the winning teams as a part-time CXO.
+
+First Name *
+
+First Name:
+
+Last Name *
+
+Last Name:
+
+Email *
+
+Email:
+
+Whats your affiliation?
+
+University
+Corporation
+Individual
+Whats your affiliation?:
+
+Share more about your inquiry *
+
+Share more about your inquiry:
+Submit

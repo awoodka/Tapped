@@ -1,0 +1,32 @@
+url: https://edgecity.notion.site/354d45cdfc59804480eecf3ed847633c?pvs=105
+final_url: https://edgecity.notion.site/354d45cdfc59804480eecf3ed847633c
+title: Inflection Grants Application
+read_on: 2026-12-06
+via: Chrome, document.body.innerText
+updated_signal: none
+---
+Skip to content
+Inflection Grants Application
+Get Notion free
+Inflection Grants Application
+Name
+Email
+Birthday (note that Inflection Grants are for those under 25 y/o)
+Your answer
+Location
+Website / LinkedIn / X / other relevant links
+How did you hear about Inflection Grants?
+In one sentence, what are you working on?
+Tell us something unusual about your background or the way you think
+What specifically will the $2,000 let you do that you can't do without it?
+Where is the project right now, and what does done look like in the next 4-8 weeks?
+How will the $2,000 be spent?
+Does your project specifically need compute?
+What does your current resource environment look like? Are you in school, working a day job, supported by family, funded by other grants?
+Tell us something unusual about your background or the way you think
+Tell us about a community, place, or group that has been meaningful to you
+Is there anything else you would like us to know?
+Is there anyone else you think would make a great Inflection Grantee?
+Submit
+Never submit sensitive personal information, like passwords, through Notion Forms.
+Report abuse

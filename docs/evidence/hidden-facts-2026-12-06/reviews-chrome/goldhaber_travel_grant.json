@@ -1,0 +1,26 @@
+{
+  "fund_id": "goldhaber_travel_grant",
+  "decisions": [
+    {
+      "index": 0,
+      "action": "keep",
+      "statement": "If you want both the Goldhaber and the ICSSA, submit one application and then use the form again for the other award.",
+      "merge_as": "condition"
+    },
+    {
+      "index": 1,
+      "action": "drop",
+      "reason": "Generic contact line. Tapped's record already sends Goldhaber questions to gradtravelawards@umd.edu."
+    },
+    {
+      "index": 2,
+      "action": "drop",
+      "reason": "Department-side paperwork a student never files. The record already says the department claims the money back from the Graduate School."
+    },
+    {
+      "index": 3,
+      "action": "drop",
+      "reason": "A field on the department's reimbursement form. A student never fills it or acts on it."
+    }
+  ]
+}

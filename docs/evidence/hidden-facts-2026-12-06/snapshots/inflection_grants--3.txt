@@ -1,0 +1,26 @@
+url: https://airtable.com/appci7xgbOZKP1u37/pagoGa7QCJGmmcEUz/form
+final_url: https://airtable.com/appci7xgbOZKP1u37/pagoGa7QCJGmmcEUz/form
+title: Inflection Grants Mentorship - Airtable
+read_on: 2026-12-06
+via: Chrome, document.body.innerText
+updated_signal: none
+---
+Inflection Grants Mentorship
+
+Inflection Grants is always looking for those interested in mentoring our grantees, fill out the form below and we will be in touch! 
+
+What's your full name?
+*
+What's your email address?
+*
+Your most active social media accounts. e.g. personal blog, Twitter, Instagram, LinkedIn, Farcaster, Substack? (optional)
+How would you like to get involved with Inflection Grants?
+*
+Why do you want to get involved? It can be anything - we're just curious about why this mission speaks to you.
+*
+Anything else we should know?
+*
+Clear form
+Submit
+|
+Do not submit passwords through this form. Report malicious form
