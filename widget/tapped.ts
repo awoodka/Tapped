@@ -1,6 +1,6 @@
 import { App } from "@modelcontextprotocol/ext-apps";
 import type { CostLine, Verdict } from "../schema/types.ts";
-import type { PlanLine, Team } from "../server/engine/types.ts";
+import type { OutsideOption, PlanLine, Team } from "../server/engine/types.ts";
 import type { ConfirmContent, OfficeDraft, PathContent, WidgetMeta } from "../server/tool-types.ts";
 
 type Draft = { costs: CostLine[]; team: Team; as_of: string };
@@ -256,6 +256,38 @@ function askBlock(l: PlanLine, s: PathState, owned: Primary["act"] | null): stri
     <div>${owned ? "" : `<button class="btn ghost" data-act="copy" data-line="${line}">Copy</button> `}<span class="small muted">Nothing is sent for you.</span></div></div>`;
 }
 
+// A chat saved before outside options existed re-renders its old result in this newer widget, so a line may have none.
+const outsideOf = (l: PlanLine): OutsideOption[] => l.outside ?? [];
+
+function perApplication({ amount_min: lo, amount_max: hi }: OutsideOption): string {
+  if (lo !== null && hi !== null) return `${lo === hi ? money(lo) : `${money(lo)} to ${money(hi)}`} per application`;
+  if (hi !== null) return `Up to ${money(hi)} per application`;
+  if (lo !== null) return `From ${money(lo)} per application`;
+  return "";
+}
+
+// Money from outside UMD that the builder applies for personally. It sits apart from the verdict and no total counts it.
+function outsideSection(l: PlanLine): string {
+  const options = outsideOf(l);
+  if (!options.length) return "";
+  const items = options
+    .map((o) => {
+      const range = perApplication(o);
+      const source = o.quote
+        ? `<div class="quote"><blockquote>${esc(o.quote.text)}</blockquote><div class="small muted">${esc(hostOf(o.quote.url))} · verified ${esc(shortDate(o.quote.verified_on))}</div></div>
+          <div><button class="btn ghost" data-act="open" data-url="${esc(o.quote.url)}" aria-label="Open the source page for ${esc(o.fund_name)}">Open the source page</button></div>`
+        : "";
+      return `<div class="opt" data-fund="${esc(o.fund_id)}">
+        <div class="optname">You could also apply personally to ${esc(o.fund_name)}</div>
+        <div class="small">${range ? `${esc(range)}. ` : ""}Not counted in the total.${o.deadline ? ` Apply by ${esc(fmtDate(o.deadline.date))}.` : ""}</div>
+        <div class="small">${esc(o.message)}</div>
+        ${source}
+      </div>`;
+    })
+    .join("");
+  return `<section class="outside" aria-label="Outside UMD"><h3>Outside UMD</h3>${items}</section>`;
+}
+
 const fact = (label: string, body: string) => `<div class="fact"><span class="k">${label}</span><div>${body}</div></div>`;
 
 // One detail for every layout: the inline accordion, the wide right pane, and the phone's detail view.
@@ -306,6 +338,7 @@ function detail(l: PlanLine, s: PathState, owned: Primary["act"] | null = null):
     ${quote}${claims}${open}
     <div class="who">${who.join("")}</div>
     ${askBlock(l, s, owned)}
+    ${outsideSection(l)}
     ${also ? `<details class="also"><summary>Also checked ${others.length} other funds</summary>${also}</details>` : ""}
   </div>`;
 }
@@ -470,9 +503,10 @@ async function callTool(name: string, args: Record<string, unknown>): Promise<To
 }
 
 function pathSummary(p: PathContent): string {
-  const lines = p.lines.map(
-    (l) => `- ${l.item} ($${l.amount}): ${l.verdict}${l.fund_name ? ` via ${l.fund_name}` : ""}. ${l.message}${l.rule_ids.length ? ` [rule ${l.rule_ids.join(", ")}]` : ""}`,
-  );
+  const lines = p.lines.flatMap((l) => [
+    `- ${l.item} ($${l.amount}): ${l.verdict}${l.fund_name ? ` via ${l.fund_name}` : ""}. ${l.message}${l.rule_ids.length ? ` [rule ${l.rule_ids.join(", ")}]` : ""}`,
+    ...outsideOf(l).map((o) => `  Outside UMD option, not counted: ${o.fund_name}`),
+  ]);
   return [
     `Tapped funding path as of ${p.as_of}, decided by Tapped's rules engine after the builder confirmed the costs in the widget. Explain only from this; do not change any verdict, and do not rewrite it as your own plan, table or totals. If the user sends costs again or changes any, call plan_funding again.`,
     `Covered ${p.total_covered} of ${p.total}.`,

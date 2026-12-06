@@ -13,7 +13,10 @@ writeFileSync(outFile, JSON.stringify({ structuredContent: result.structuredCont
 const sc = result.structuredContent;
 if (sc.stage === "path") {
   console.log(`as_of ${sc.as_of}: $${sc.total_covered} of $${sc.total} covered. Do this first: ${sc.do_this_first?.step ?? "none"} ${sc.do_this_first?.date ?? ""}`);
-  for (const l of sc.lines) console.log(`  ${l.verdict.padEnd(7)} ${l.item.padEnd(28)} ${String(l.fund_name ?? "").padEnd(28)} ${l.message}`);
+  for (const l of sc.lines) {
+    const outside = l.outside.map((o: { fund_id: string }) => o.fund_id).join(", ");
+    console.log(`  ${l.verdict.padEnd(7)} ${l.item.padEnd(28)} ${String(l.fund_name ?? "").padEnd(28)} outside [${outside}]  ${l.message}`);
+  }
 } else {
   console.log(`confirm stage with ${sc.costs.length} costs; missing team facts: ${sc.missing_team_facts.join(", ")}`);
 }
