@@ -1,8 +1,9 @@
 import type { CostLine, Quote, TeamFact, Verdict } from "../schema/types.ts";
-import type { PlanResult, QuoteRef, Team } from "./engine/types.ts";
+import type { ListingCheck, PlanResult, QuoteRef, Team } from "./engine/types.ts";
 
 // `ignored` names each input Tapped dropped, so nothing GPT sent disappears silently.
 export interface PathContent extends PlanResult {
+  listings: ListingCheck[];
   ignored: string[];
 }
 

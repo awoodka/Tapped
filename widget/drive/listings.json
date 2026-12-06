@@ -1,0 +1,22 @@
+[
+  {"width": 1180},
+  {"js": "window.row = t => [...document.querySelectorAll('button.line')].find(r => r.innerText.includes(t)); window.listing = t => [...document.querySelectorAll('.detail .listing')].find(r => r.innerText.includes(t))"},
+  {"expect": "row('servo').innerText.includes('3 listings to explore') && row('Raspberry').innerText.includes('2 listings to explore') && !row('3D').innerText.includes('listings')"},
+  {"js": "row('servo').click()"},
+  {"expect": "document.querySelectorAll('.detail .listing').length === 3 && document.querySelector('.detail .listings').innerText.includes('Listings to explore')"},
+  {"expect": "listing('Adafruit').querySelector('.ico.pass') && listing('Adafruit').innerText.includes('Covered by SGA student group funding') && listing('AliExpress').querySelector('.ico.fail') && listing('AliExpress').innerText.includes('U.S.-based vendors') && !!listing('SparkFun').querySelector('.ico.pass')"},
+  {"expect": "listing('AliExpress').querySelector('[data-act=open]').dataset.url.startsWith('https://www.aliexpress.us/') && listing('AliExpress').innerText.includes('Open on aliexpress.us') && listing('AliExpress').innerText.includes('$19')"},
+  {"expect": "document.querySelector('.detail .listings').innerText.includes('Tapped checked each against the funding rules, not its price or stock')"},
+  {"shot": "listings-servos"},
+  {"js": "listing('SparkFun').querySelector('[data-act=use-listing]').click()"},
+  {"expect": "document.querySelector('.total').innerText.includes('$165') && row('Servo 4-pack and servo driver kit') && row('Servo 4-pack and servo driver kit').dataset.verdict === 'pass' && row('Servo 4-pack and servo driver kit').innerText.includes('$30')"},
+  {"js": "row('Servo 4-pack').click()"},
+  {"expect": "listing('SparkFun').innerText.includes('In your plan') && !listing('SparkFun').querySelector('[data-act=use-listing]') && !!listing('Adafruit').querySelector('[data-act=use-listing]')"},
+  {"shot": "listings-used"},
+  {"js": "row('Raspberry').click()"},
+  {"expect": "document.querySelectorAll('.detail .listing').length === 2 && listing('PiShop').querySelector('.ico.possible') && listing('4GB').innerText.includes('Subject to SORC approval')"},
+  {"shot": "listings-pi"},
+  {"width": 390},
+  {"expect": "document.documentElement.scrollWidth <= 390"},
+  {"shot": "listings-phone"}
+]

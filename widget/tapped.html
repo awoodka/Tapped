@@ -144,6 +144,11 @@ body[data-layout="wide"] #root,body[data-layout="narrow"] #root{max-width:none;p
 .litem{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .lsub{font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .freeblock{display:flex;flex-direction:column;gap:8px}
+.listings{display:flex;flex-direction:column;gap:10px;border-top:1px solid var(--hair);padding-top:12px}
+.listing{display:flex;gap:10px;align-items:flex-start}
+.listing .ltxt{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.listing .ico{width:24px;height:24px}
+.lacts{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
 .freeopt{display:flex;flex-direction:column;gap:2px}
 .chev{width:16px;height:16px;fill:none;stroke:var(--muted);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .15s}
 .line[aria-expanded="true"] .chev{transform:rotate(90deg)}

@@ -1,4 +1,4 @@
-import type { PlanLine, PlanResult } from "./engine/types.ts";
+import type { ListingCheck, PlanLine, PlanResult } from "./engine/types.ts";
 
 const WORD = { pass: "covered", fail: "not covered", unknown: "unknown" } as const;
 const dollars = (n: number) => `$${n.toLocaleString("en-US", { maximumFractionDigits: 2 })}`;
@@ -13,6 +13,9 @@ export function lineText(l: PlanLine): string {
   const word = l.possible ? "possible, not decided" : WORD[l.verdict];
   return `[${l.cost_id}] ${l.item} (${dollars(l.amount)}): ${word}${fund}. ${l.message}${source ? ` ${source}` : ""}${free}`;
 }
+
+export const listingText = (l: ListingCheck) =>
+  `Listing for [${l.cost_id}]: ${l.title} from ${l.seller} (${dollars(l.price)}): ${l.possible ? "possible, not decided" : WORD[l.verdict]}${l.fund_name ? ` (${l.fund_name})` : ""}. ${l.message}`;
 
 export const freeText = (p: Pick<PlanResult, "free_covered">) =>
   p.free_covered ? `${dollars(p.free_covered)} of the covered amount is free on campus: a campus service does it for free, so no fund needs to pay.` : "";

@@ -1,6 +1,6 @@
 import { z } from "zod";
 import type { CostLine, TeamFact } from "../../schema/types.ts";
-import type { Dataset, Team } from "../engine/types.ts";
+import type { Dataset, Listing, Team } from "../engine/types.ts";
 
 const date = () => z.string().regex(/^\d{4}-\d{2}-\d{2}$/, "Use YYYY-MM-DD.");
 
@@ -39,8 +39,23 @@ export function planInputSchema(ds: Dataset) {
     bought_on: date().nullish().describe("YYYY-MM-DD, only if already bought."),
     needed_by: date().nullish().describe("YYYY-MM-DD the builder needs it by, or null if unknown."),
   });
+  const listing = z.object({
+    cost_id: z.string().describe("The id of the cost this listing could replace."),
+    title: z.string().describe("The listing's title as the store shows it."),
+    seller: z.string().describe("The store or marketplace, e.g. Adafruit, DigiKey, Amazon."),
+    seller_country: z.string().nullish().describe("ISO alpha-2 country the seller ships from, if the listing states it. Otherwise null."),
+    price: z.number().nonnegative().describe("Listed price in USD for the quantity the cost needs."),
+    url: z.string().describe("The listing's page, as you found it."),
+  });
   return z.object({
     costs: z.array(cost).min(1).max(20),
+    listings: z
+      .array(listing)
+      .max(12)
+      .optional()
+      .describe(
+        "Only when the user asks for a plan, asks you to find or price items, or wants to stay within a budget: up to 3 store listings per cost that you found on the web and that fit the user's needs and budget. Tapped checks each against the funding rules and shows them in the widget's full screen view. Leave out otherwise.",
+      ),
     team: teamSchemaFor(usedTeamFacts(ds)),
     as_of: date().optional().describe("Set only by the widget's date control. Leave out."),
     include_outside: z
@@ -84,6 +99,22 @@ export function normalizeCosts(raw: PlanInputArgs["costs"]): Normalized<CostLine
   return { value, ignored };
 }
 
+export function normalizeListings(raw: PlanInputArgs["listings"], costs: CostLine[]): Normalized<Listing[]> {
+  const ignored: string[] = [];
+  const perCost = new Map<string, number>();
+  const value = (raw ?? []).flatMap((l): Listing[] => {
+    const name = `listing "${l.title.trim()}"`;
+    if (!costs.some((c) => c.id === l.cost_id)) return ignored.push(`${name}: no cost has id ${l.cost_id}`), [];
+    if (!/^https?:\/\//.test(l.url.trim())) return ignored.push(`${name}: its url is not a web address`), [];
+    const n = (perCost.get(l.cost_id) ?? 0) + 1;
+    if (n > 3) return ignored.push(`${name}: only 3 listings per cost`), [];
+    perCost.set(l.cost_id, n);
+    const country = l.seller_country?.trim().toUpperCase();
+    return [{ cost_id: l.cost_id, title: l.title.trim(), seller: l.seller.trim(), seller_country: country && /^[A-Z]{2}$/.test(country) ? country : null, price: Math.round(l.price * 100) / 100, url: l.url.trim() }];
+  });
+  return { value, ignored };
+}
+
 export function normalizeTeam(facts: TeamFact[], raw: PlanInputArgs["team"]): Normalized<Team> {
   const known = new Set(facts.map((f) => f.id));
   const given = raw ?? {};
@@ -121,6 +152,7 @@ export const pathOutputSchema = z.looseObject({
   outside_covered: z.number(),
   takes_equity: z.boolean(),
   not_encoded_count: z.number(),
+  listings: z.array(anyObject),
   notes: z.array(anyObject),
   ignored: z.array(z.string()),
 });

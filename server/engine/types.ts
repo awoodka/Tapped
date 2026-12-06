@@ -109,6 +109,23 @@ export interface PlanNote {
   quote: QuoteRef;
 }
 
+// A marketplace listing ChatGPT found for one cost. Tapped judges it as if the student bought it instead of that cost.
+export interface Listing {
+  cost_id: string;
+  title: string;
+  seller: string;
+  seller_country: string | null;
+  price: number;
+  url: string;
+}
+
+export interface ListingCheck extends Listing {
+  verdict: Verdict;
+  fund_name: string | null;
+  message: string;
+  possible: boolean;
+}
+
 export interface PlanResult {
   as_of: string;
   lines: PlanLine[];

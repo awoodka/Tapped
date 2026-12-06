@@ -1,10 +1,10 @@
 import { App } from "@modelcontextprotocol/ext-apps";
 import type { CostLine, TeamFact, Verdict } from "../schema/types.ts";
-import type { PlanLine, Team } from "../server/engine/types.ts";
+import type { Listing, ListingCheck, PlanLine, Team } from "../server/engine/types.ts";
 import { freeText, lineText, outsideText } from "../server/line-text.ts";
 import type { OfficeDraft, PathContent, WidgetMeta } from "../server/tool-types.ts";
 
-type Draft = { costs: CostLine[]; team: Team; as_of: string; include_outside: boolean };
+type Draft = { costs: CostLine[]; listings: Listing[]; team: Team; as_of: string; include_outside: boolean };
 type OfficeAsk = { status: "loading" } | { status: "ready"; draft: OfficeDraft } | { status: "error"; message: string };
 type PathState = {
   kind: "path";
@@ -131,7 +131,8 @@ function fromResult(result: ToolResult, carry?: Carry): State {
     if (state.kind !== "loading") return { ...state, busy: false, error: text || "Tapped could not read that result." };
     return { kind: "loading" };
   }
-  const draft: Draft = { costs: structuredClone(meta.costs), team: { ...meta.team }, as_of: sc.as_of, include_outside: sc.include_outside === true };
+  const listings = (sc.listings ?? []).map(({ cost_id, title, seller, seller_country, price, url }): Listing => ({ cost_id, title, seller, seller_country, price, url }));
+  const draft: Draft = { costs: structuredClone(meta.costs), listings, team: { ...meta.team }, as_of: sc.as_of, include_outside: sc.include_outside === true };
   // A chat saved before the confirm stage was removed re-renders its old result here: show it as the edit view.
   if (!sc.lines) return { kind: "edit", draft, meta, busy: false, error: null, back: null };
   const plan = sc as PathContent;
@@ -452,8 +453,32 @@ function detail(l: PlanLine, s: PathState, owned: Primary["act"] | null = null):
     ${quote}${claims}${open}
     ${who.length ? `<div class="who">${who.join("")}</div>` : ""}
     ${askBlock(l, s, owned)}
+    ${listingsBlock(l, s)}
     ${also ? `<details class="also"><summary>Also checked ${plural(others.length, "other fund", "other funds")}</summary>${also}</details>` : ""}
   </div>`;
+}
+
+const listingsFor = (l: PlanLine, s: PathState) => (s.plan.listings ?? []).map((x, i) => ({ x, i })).filter(({ x }) => x.cost_id === l.cost_id);
+
+function listingRow(x: ListingCheck, i: number, l: PlanLine): string {
+  const look: Look = x.verdict === "unknown" && x.possible ? "possible" : x.verdict;
+  const current = x.title === l.item && x.price === l.amount;
+  return `<div class="listing" data-listing="${i}">
+    <span class="ico ${look}">${glyph(look)}</span>
+    <div class="ltxt"><span class="sr">${LOOK[look].label}. </span><span class="litem">${esc(x.title)}</span>
+      <span class="lsub">${esc(x.seller)} · ${x.verdict === "pass" ? esc(`${LOOK.pass.label} by ${x.fund_name ?? "a fund"}`) : esc(x.message)}</span>
+      <span class="lacts"><button class="linkbtn" data-act="open" data-url="${esc(x.url)}">Open on ${esc(hostOf(x.url))}</button>${
+        current ? `<span class="small muted">In your plan</span>` : `<button class="linkbtn" data-act="use-listing" data-id="${i}">Use this in the plan</button>`
+      }</span></div>
+    <span class="amt">${money(x.price)}</span>
+  </div>`;
+}
+
+function listingsBlock(l: PlanLine, s: PathState): string {
+  const mine = listingsFor(l, s);
+  if (!mine.length) return "";
+  return `<div class="listings"><b>Listings to explore</b>${mine.map(({ x, i }) => listingRow(x, i, l)).join("")}
+    <div class="small muted">ChatGPT found these listings. Tapped checked each against the funding rules, not its price or stock.</div></div>`;
 }
 
 function freeBlock(l: PlanLine): string {
@@ -483,7 +508,7 @@ function lineRow(l: PlanLine, s: PathState, on: boolean): string {
     <span class="ico ${look}">${glyph(look)}</span>
     <span class="ltxt"><span class="sr">${LOOK[look].label}. </span><span class="litem">${esc(l.item)}</span><span class="lsub">${esc(reason)}</span>${
       look === "free" ? `<span class="lsub">${esc(l.message)}</span>` : ""
-    }</span>
+    }${listingsFor(l, s).length ? `<span class="lsub">${plural(listingsFor(l, s).length, "listing", "listings")} to explore</span>` : ""}</span>
     <span class="amt">${money(l.amount)}</span>${CHEVRON}
   </button>`;
 }
@@ -770,7 +795,7 @@ async function runPlan(draft: Draft, assume: Record<string, string> = {}) {
   };
   set({ ...state, busy: true, error: null });
   try {
-    const result = await callTool("plan_funding", { costs: draft.costs, team: draft.team, as_of: draft.as_of, include_outside: draft.include_outside });
+    const result = await callTool("plan_funding", { costs: draft.costs, listings: draft.listings, team: draft.team, as_of: draft.as_of, include_outside: draft.include_outside });
     const next = fromResult(result, carry);
     set(next);
     if (next.kind === "path") tellModel(next);
@@ -964,7 +989,13 @@ root.addEventListener("click", (e) => {
     set({ ...state, qfOpen: true });
     root.querySelector<HTMLElement>(".qf .chip, [data-qf-input]")?.focus();
   } else if (act === "qf-split" && state.kind === "path") set({ ...state, splitDates: true, open: null });
-  else if (act === "open" && el.dataset.url) app.openLink({ url: el.dataset.url }).catch(() => window.open(el.dataset.url, "_blank"));
+  else if (act === "use-listing" && state.kind === "path") {
+    const x = state.plan.listings[Number(el.dataset.id)];
+    if (x) {
+      const swap = (c: CostLine): CostLine => (c.id === x.cost_id ? { ...c, item: x.title, amount: x.price, vendor: x.seller, vendor_country: x.seller_country, bought: false } : c);
+      runPlan({ ...state.draft, costs: state.draft.costs.map(swap) });
+    }
+  } else if (act === "open" && el.dataset.url) app.openLink({ url: el.dataset.url }).catch(() => window.open(el.dataset.url, "_blank"));
   else if ((act === "edit" || act === "edit-line") && state.kind === "path") {
     set({ kind: "edit", draft: { ...structuredClone(state.draft), as_of: state.plan.as_of }, meta: state.meta, busy: false, error: null, back: state });
     if (act === "edit-line") focusCost(el.dataset.line!);

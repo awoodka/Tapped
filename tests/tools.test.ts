@@ -342,3 +342,36 @@ test("a grey line never asks a question whose answer couldn't let its fund pay f
   assert.equal(hosting.fund_id, "dingman_efund");
   assert.deepEqual(hosting.missing, ["startup"]);
 });
+
+test("store listings are judged in place of their cost, and bad ones are named, not dropped silently", async () => {
+  const costs = [
+    { id: "c1", item: "4 servo motors and a driver board", amount: 45, category: "hardware_parts", vendor_country: "US", bought: false, needed_by: "2027-04-20" },
+    { id: "c3", item: "Raspberry Pi 5 to run the camera and arm", amount: 80, category: "data_device", vendor_country: "US", bought: false, needed_by: "2027-04-20" },
+  ];
+  const listing = (cost_id: string, title: string, seller: string, seller_country: string | null, price: number) => ({ cost_id, title, seller, seller_country, price, url: `https://${seller.toLowerCase()}.example/${price}` });
+  const listings = [
+    listing("c1", "MG996R servo 4-pack with PCA9685 driver", "Adafruit", "US", 42),
+    listing("c1", "MG996R servo 4-pack with PCA9685 driver", "AliExpress", "CN", 19),
+    listing("c1", "SG90 micro servo 4-pack and driver", "SparkFun", "us", 30),
+    listing("c1", "A fourth servo listing", "Amazon", "US", 40),
+    listing("c9", "Listing for a cost that isn't there", "Amazon", "US", 10),
+    listing("c3", "Raspberry Pi 5 4GB", "Adafruit", "US", 60),
+  ];
+  const r = await call("plan_funding", { costs, listings, team: { club_route: true, enrolled_umd: true, startup: false } });
+  const p = r.structuredContent as unknown as PathContent;
+  assert.deepEqual(
+    p.listings.map((l) => [l.seller, l.verdict, l.fund_name]),
+    [
+      ["Adafruit", "pass", "SGA student group funding"],
+      ["AliExpress", "fail", "SGA student group funding"],
+      ["SparkFun", "pass", "SGA student group funding"],
+      ["Adafruit", "unknown", "SGA student group funding"],
+    ],
+  );
+  assert.equal(p.listings[2].seller_country, "US");
+  assert.equal(p.listings[3].possible, true);
+  assert.deepEqual([p.total, p.lines.map((l) => l.item)], [125, [costs[0].item, costs[1].item]], "listings never change the plan itself");
+  assert.ok(p.ignored.some((i) => /A fourth servo listing.*only 3 listings per cost/.test(i)));
+  assert.ok(p.ignored.some((i) => /no cost has id c9/.test(i)));
+  assert.match(r.content[0].text!, /^Listing for \[c1\]: MG996R servo 4-pack with PCA9685 driver from AliExpress \(\$19\): not covered \(SGA student group funding\)\. SGA only pays U\.S\.-based vendors/m);
+});

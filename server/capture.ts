@@ -5,7 +5,7 @@ import { rpc } from "./probe.ts";
 const [cartFile, outFile, asOf] = process.argv.slice(2);
 const cart = JSON.parse(readFileSync(cartFile, "utf8"));
 await rpc("initialize", { protocolVersion: "2025-06-18", capabilities: {}, clientInfo: { name: "capture", version: "1" } });
-const result = await rpc("tools/call", { name: "plan_funding", arguments: { costs: cart.costs, team: cart.team, as_of: asOf ?? cart.as_of } });
+const result = await rpc("tools/call", { name: "plan_funding", arguments: { costs: cart.costs, listings: cart.listings, team: cart.team, as_of: asOf ?? cart.as_of } });
 if (result.isError) throw new Error(`plan_funding failed: ${result.content?.[0]?.text}`);
 writeFileSync(outFile, JSON.stringify({ structuredContent: result.structuredContent, _meta: result._meta }, null, 1));
 const sc = result.structuredContent;

@@ -2,7 +2,7 @@ import type { CostLine, Fund, Quote, Rule } from "../../schema/types.ts";
 import { holds, missingInputs, specOf, type CostInput } from "./conditions.ts";
 import { assertIsoDate } from "./dates.ts";
 import { conditionContext, judge } from "./judge.ts";
-import type { Dataset, FreeOption, Judgment, PlanInput, PlanLine, PlanNote, PlanOutput, QuoteRef, Team, Window } from "./types.ts";
+import type { Dataset, FreeOption, Judgment, Listing, ListingCheck, PlanInput, PlanLine, PlanNote, PlanOutput, QuoteRef, Team, Window } from "./types.ts";
 import { nextWindow } from "./windows.ts";
 
 export const NO_WINDOW_MESSAGE = "No open window before you need it.";
@@ -289,6 +289,17 @@ export function plan(ds: Dataset, input: PlanInput): PlanOutput {
     },
     judgments: Object.fromEntries(costs.map((cost, ci) => [cost.id, judgments[ci].filter((j) => j !== null)])),
   };
+}
+
+// A listing takes its cost's place in the whole cart, so caps and bans across the cart still apply to it.
+export function checkListings(ds: Dataset, input: PlanInput, listings: Listing[]): ListingCheck[] {
+  return listings.flatMap((listing) => {
+    const ci = input.costs.findIndex((c) => c.id === listing.cost_id);
+    if (ci < 0) return [];
+    const swapped = { ...input.costs[ci], item: listing.title, amount: listing.price, vendor: listing.seller, vendor_country: listing.seller_country, bought: false };
+    const line = plan(ds, { ...input, costs: input.costs.map((c, i) => (i === ci ? swapped : c)) }).result.lines[ci];
+    return [{ ...listing, verdict: line.verdict, fund_name: line.fund_name, message: line.message, possible: line.possible }];
+  });
 }
 
 // When no rule decides a line, what the fund says about this kind of cost is the most useful thing to show: SGA's "subject to SORC approval" on a Raspberry Pi.

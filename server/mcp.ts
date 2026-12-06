@@ -2,12 +2,12 @@ import { McpServer } from "@modelcontextprotocol/server";
 import { registerAppResource, registerAppTool, RESOURCE_MIME_TYPE } from "@modelcontextprotocol/ext-apps/server";
 import { z } from "zod";
 import type { CostLine, TeamFact } from "../schema/types.ts";
-import { plan } from "./engine/plan.ts";
+import { checkListings, plan } from "./engine/plan.ts";
 import type { Dataset, Judgment, Team } from "./engine/types.ts";
 import { draftOfficeQuestion } from "./tools/office.ts";
 import { fundIdEnum, lookupFunds, lookupOutputSchema } from "./tools/lookup.ts";
-import { normalizeCosts, normalizeTeam, pathOutputSchema, planInputSchema, usedTeamFacts } from "./tools/plan-funding.ts";
-import { freeText, lineText, outsideText } from "./line-text.ts";
+import { normalizeCosts, normalizeListings, normalizeTeam, pathOutputSchema, planInputSchema, usedTeamFacts } from "./tools/plan-funding.ts";
+import { freeText, lineText, listingText, outsideText } from "./line-text.ts";
 import type { AlsoChecked, PathContent, Proof, WidgetMeta } from "./tool-types.ts";
 import { widgetHtml } from "./widget-html.ts";
 
@@ -15,7 +15,7 @@ import { widgetHtml } from "./widget-html.ts";
 // address keeps answering, with the new HTML, for any chat whose tool list still names it.
 // tests/widget-uri.test.ts fails when the widget source no longer matches this hash.
 export const WIDGET_URI = "ui://tapped/funding-path-v17.html";
-export const WIDGET_SOURCE_HASH = "8ea45c12f8f5";
+export const WIDGET_SOURCE_HASH = "f20bcc31ad62";
 const OLD_WIDGET_URIS = ["ui://tapped/funding-path-v2.html", "ui://tapped/funding-path-v3.html", "ui://tapped/funding-path-v4.html", "ui://tapped/funding-path-v5.html", "ui://tapped/funding-path-v6.html", "ui://tapped/funding-path-v7.html", "ui://tapped/funding-path-v8.html", "ui://tapped/funding-path-v9.html", "ui://tapped/funding-path-v10.html", "ui://tapped/funding-path-v11.html", "ui://tapped/funding-path-v12.html", "ui://tapped/funding-path-v13.html", "ui://tapped/funding-path-v14.html", "ui://tapped/funding-path-v15.html", "ui://tapped/funding-path-v16.html"];
 
 // Which tool ran and how it ended, never what the builder typed: no items, amounts, questions or team facts.
@@ -87,6 +87,7 @@ function pathText(p: PathContent): string {
     freeText(p),
     ...p.lines.map(lineText),
     restText(p),
+    ...(p.listings.length ? [...p.listings.map(listingText), "The builder sees these listings, with links, in the widget's full screen view. Do not list them again."] : []),
     ...(p.ignored.length ? [`Tapped left out: ${p.ignored.join("; ")}. Say so in one short clause.`] : []),
     "The widget already shows this to the builder. Reply in one or two sentences, plus any funds from lookup_funds. Do not restate the verdicts, totals or a table, and never add or change a verdict. Explain a verdict only from its rule and quote.",
   ]
@@ -124,10 +125,12 @@ export function createMcpServer(ctx: ServerContext): McpServer {
         "openai/toolInvocation/invoked": "Funding path ready",
       },
     },
-    async ({ costs, team, as_of, include_outside }) => {
+    async ({ costs, listings, team, as_of, include_outside }) => {
       const cleanCosts = normalizeCosts(costs);
+      const cleanListings = normalizeListings(listings, cleanCosts.value);
       const cleanTeam = normalizeTeam(teamFacts, team);
-      const out = plan(ds, { costs: cleanCosts.value, team: cleanTeam.value, as_of: as_of ?? ctx.today(), include_outside: include_outside === true });
+      const input = { costs: cleanCosts.value, team: cleanTeam.value, as_of: as_of ?? ctx.today(), include_outside: include_outside === true };
+      const out = plan(ds, input);
       trace("plan_funding", `${cleanCosts.value.length} costs`);
       const fundName = new Map(ds.funds.map((f) => [f.id, f.name]));
       const also: Record<string, AlsoChecked[]> = {};
@@ -141,7 +144,11 @@ export function createMcpServer(ctx: ServerContext): McpServer {
             message: judgmentMessage(ds, j),
           }));
       }
-      const content: PathContent = { ...out.result, ignored: [...cleanCosts.ignored, ...cleanTeam.ignored] };
+      const content: PathContent = {
+        ...out.result,
+        listings: checkListings(ds, input, cleanListings.value),
+        ignored: [...cleanCosts.ignored, ...cleanListings.ignored, ...cleanTeam.ignored],
+      };
       return {
         content: [{ type: "text", text: pathText(content) }],
         structuredContent: { ...content },
