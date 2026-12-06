@@ -1,0 +1,62 @@
+cart 2026-12-05 [today] covered $548 of $3,160
+    fail       $212  Motor driver boards x4     sga_funding    Already purchased. SGA does not reimburse.
+    pass       $188  Sensors and enclosure      sga_funding    Club route: SGA funds electronics and tools as Miscellaneous Supplies. Buy only after approval.
+    pass       $360  Hosting, 6 months          dingman_efund  Dingman E-Fund names this use: equipment, website hosting, rapid prototyping or incorporation fees.
+    unknown  $2,400  Summer in SF               pitch_dingman  UMD pages disagree on Pitch Dingman's total prize pool, from $30,000 to over $170,000. Prize money only comes if you win.
+cart 2027-02-15 [today] covered $360 of $3,160
+    fail       $212  Motor driver boards x4     sga_funding    Already purchased. SGA does not reimburse.
+    fail       $188  Sensors and enclosure      sga_funding    Needed too soon. SGA pays only for dates at least 30 days after a budget deadline.
+    pass       $360  Hosting, 6 months          dingman_efund  Dingman E-Fund names this use: equipment, website hosting, rapid prototyping or incorporation fees.
+    unknown  $2,400  Summer in SF               pitch_dingman  UMD pages disagree on Pitch Dingman's total prize pool, from $30,000 to over $170,000. Prize money only comes if you win.
+sprout 2026-12-05 [today] covered $84 of $256
+    fail        $64  ESP32 boards and sensors   sga_funding    Already purchased. SGA does not reimburse.
+    fail        $48  20 PCBs                    sga_funding    SGA only pays U.S.-based vendors.
+    unknown     $60  3D-printed cases           sga_funding    Missing: Date you need it.
+    pass        $84  One year of app hosting    dingman_efund  Dingman E-Fund names this use: equipment, website hosting, rapid prototyping or incorporation fees.
+sprout 2027-02-15 [today] covered $84 of $256
+    fail        $64  ESP32 boards and sensors   sga_funding    Already purchased. SGA does not reimburse.
+    fail        $48  20 PCBs                    sga_funding    SGA only pays U.S.-based vendors.
+    unknown     $60  3D-printed cases           sga_funding    Missing: Date you need it.
+    pass        $84  One year of app hosting    dingman_efund  Dingman E-Fund names this use: equipment, website hosting, rapid prototyping or incorporation fees.
+
+cart 2026-12-05 [noprize] covered $548 of $3,160
+    fail       $212  Motor driver boards x4     sga_funding    Already purchased. SGA does not reimburse.
+    pass       $188  Sensors and enclosure      sga_funding    Club route: SGA funds electronics and tools as Miscellaneous Supplies. Buy only after approval.
+    pass       $360  Hosting, 6 months          dingman_efund  Dingman E-Fund names this use: equipment, website hosting, rapid prototyping or incorporation fees.
+    unknown  $2,400  Summer in SF               dingman_efund  No encoded rule covers this cost yet.
+cart 2027-02-15 [noprize] covered $360 of $3,160
+    fail       $212  Motor driver boards x4     sga_funding    Already purchased. SGA does not reimburse.
+    fail       $188  Sensors and enclosure      sga_funding    Needed too soon. SGA pays only for dates at least 30 days after a budget deadline.
+    pass       $360  Hosting, 6 months          dingman_efund  Dingman E-Fund names this use: equipment, website hosting, rapid prototyping or incorporation fees.
+    unknown  $2,400  Summer in SF               dingman_efund  No encoded rule covers this cost yet.
+sprout 2026-12-05 [noprize] covered $84 of $256
+    fail        $64  ESP32 boards and sensors   sga_funding    Already purchased. SGA does not reimburse.
+    fail        $48  20 PCBs                    sga_funding    SGA only pays U.S.-based vendors.
+    unknown     $60  3D-printed cases           sga_funding    Missing: Date you need it.
+    pass        $84  One year of app hosting    dingman_efund  Dingman E-Fund names this use: equipment, website hosting, rapid prototyping or incorporation fees.
+sprout 2027-02-15 [noprize] covered $84 of $256
+    fail        $64  ESP32 boards and sensors   sga_funding    Already purchased. SGA does not reimburse.
+    fail        $48  20 PCBs                    sga_funding    SGA only pays U.S.-based vendors.
+    unknown     $60  3D-printed cases           sga_funding    Missing: Date you need it.
+    pass        $84  One year of app hosting    dingman_efund  Dingman E-Fund names this use: equipment, website hosting, rapid prototyping or incorporation fees.
+
+cart 2026-12-05 [outside] covered $548 UMD + $0 outside = $548 of $3,160
+    fail       $212  Motor driver boards x4     sga_funding    Already purchased. SGA does not reimburse.
+    pass       $188  Sensors and enclosure      sga_funding    Club route: SGA funds electronics and tools as Miscellaneous Supplies. Buy only after approval.
+    pass       $360  Hosting, 6 months          dingman_efund  Dingman E-Fund names this use: equipment, website hosting, rapid prototyping or incorporation fees.
+    unknown  $2,400  Summer in SF               dingman_efund  No encoded rule covers this cost yet.
+cart 2027-02-15 [outside] covered $360 UMD + $188 outside = $548 of $3,160
+    fail       $212  Motor driver boards x4     sga_funding    Already purchased. SGA does not reimburse.
+    fail       $188  Sensors and enclosure      sga_funding    Needed too soon. SGA pays only for dates at least 30 days after a budget deadline. +$188 from solo_grants
+    pass       $360  Hosting, 6 months          dingman_efund  Dingman E-Fund names this use: equipment, website hosting, rapid prototyping or incorporation fees.
+    unknown  $2,400  Summer in SF               dingman_efund  No encoded rule covers this cost yet.
+sprout 2026-12-05 [outside] covered $84 UMD + $108 outside = $192 of $256
+    fail        $64  ESP32 boards and sensors   sga_funding    Already purchased. SGA does not reimburse.
+    fail        $48  20 PCBs                    sga_funding    SGA only pays U.S.-based vendors. +$48 from solo_grants
+    unknown     $60  3D-printed cases           sga_funding    Missing: Date you need it. +$60 from solo_grants
+    pass        $84  One year of app hosting    dingman_efund  Dingman E-Fund names this use: equipment, website hosting, rapid prototyping or incorporation fees.
+sprout 2027-02-15 [outside] covered $84 UMD + $108 outside = $192 of $256
+    fail        $64  ESP32 boards and sensors   sga_funding    Already purchased. SGA does not reimburse.
+    fail        $48  20 PCBs                    sga_funding    SGA only pays U.S.-based vendors. +$48 from solo_grants
+    unknown     $60  3D-printed cases           sga_funding    Missing: Date you need it. +$60 from solo_grants
+    pass        $84  One year of app hosting    dingman_efund  Dingman E-Fund names this use: equipment, website hosting, rapid prototyping or incorporation fees.
