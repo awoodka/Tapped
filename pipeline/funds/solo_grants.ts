@@ -1,7 +1,8 @@
-import { page, type Fragment } from "../lib/author.ts";
+import { costLine, page, type Fragment } from "../lib/author.ts";
 
 const ON = "2026-12-05";
 const GUIDE = page("https://sologrants.com/guide/solo-grant", "Solo Grant — $100–$1,000 | Solo Grants Guide", ON);
+const AS_OF = "2026-12-05";
 const HOME = page("https://sologrants.com/", "Solo Grants — Microgrants for solo builders", ON);
 
 export default {
@@ -15,8 +16,7 @@ export default {
       office_id: "solo_founders",
       level: "external",
       kind: "grant",
-      status: "listed",
-      listed_reason: "From outside UMD: one person applies with a budget and can get $100 to $1,000 for a build's parts, compute and materials, with no equity.",
+      status: "encoded",
       amount_min: 100,
       amount_max: 1000,
       takes_equity: false,
@@ -35,5 +35,34 @@ export default {
       ],
       verified_on: ON,
     },
+  ],
+  rules: [
+    {
+      id: "solo_covers_build_costs",
+      fund_id: "solo_grants",
+      effect: "covers",
+      condition: { type: "category_in", categories: ["hardware_parts", "hosting_cloud", "prototyping_fabrication", "equipment"] },
+      message: "Solo Grant names this use: parts, compute, PCBs, materials or the tool that finishes a prototype. You apply as yourself, outside UMD.",
+      confidence: "confirmed",
+      quote: HOME("Whatever moves the build forward. Parts, compute, PCBs, materials, reagents, or the one tool that finally finishes the prototype."),
+    },
+    {
+      id: "solo_excludes_pay",
+      fund_id: "solo_grants",
+      effect: "excludes",
+      condition: { type: "category_in", categories: ["living_stipend"] },
+      message: "Solo Grant does not pay salaries or runway: parts, not payroll.",
+      fix: "Put the parts, compute or materials for the build on your Solo Grant budget instead.",
+      confidence: "confirmed",
+      quote: GUIDE('Not salaries, runway, pitch decks, a nicer logo, conference travel, or "market research." Parts, not payroll.'),
+    },
+  ],
+  cases: [
+    { id: "solo_parts", rule_id: "solo_covers_build_costs", as_of: AS_OF, cost: costLine("c1", "Sensors and enclosure"), team: {}, expected: "pass" },
+    { id: "solo_pcb_run", rule_id: "solo_covers_build_costs", as_of: AS_OF, cost: costLine("c1", "PCB board run", { amount: 140, category: "prototyping_fabrication" }), team: {}, expected: "pass" },
+    { id: "solo_travel_not_named", rule_id: "solo_covers_build_costs", as_of: AS_OF, cost: costLine("c1", "Summer in SF", { amount: 2400, category: "travel" }), team: {}, expected: "unknown" },
+    { id: "solo_no_category", rule_id: "solo_covers_build_costs", as_of: AS_OF, cost: costLine("c1", "Something from a receipt", { category: null }), team: {}, expected: "unknown" },
+    { id: "solo_stipend", rule_id: "solo_excludes_pay", as_of: AS_OF, cost: costLine("c1", "Paying myself for the summer", { amount: 1000, category: "living_stipend" }), team: {}, expected: "fail" },
+    { id: "solo_subscription_not_named", rule_id: "solo_excludes_pay", as_of: AS_OF, cost: costLine("c1", "Figma seat", { amount: 15, category: "software_subscription" }), team: {}, expected: "unknown" },
   ],
 } satisfies Fragment;

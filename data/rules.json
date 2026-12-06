@@ -606,6 +606,48 @@
     }
   },
   {
+    "id": "solo_covers_build_costs",
+    "fund_id": "solo_grants",
+    "effect": "covers",
+    "condition": {
+      "type": "category_in",
+      "categories": [
+        "hardware_parts",
+        "hosting_cloud",
+        "prototyping_fabrication",
+        "equipment"
+      ]
+    },
+    "message": "Solo Grant names this use: parts, compute, PCBs, materials or the tool that finishes a prototype. You apply as yourself, outside UMD.",
+    "confidence": "confirmed",
+    "quote": {
+      "text": "Whatever moves the build forward. Parts, compute, PCBs, materials, reagents, or the one tool that finally finishes the prototype.",
+      "url": "https://sologrants.com/",
+      "page_title": "Solo Grants — Microgrants for solo builders",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
+    "id": "solo_excludes_pay",
+    "fund_id": "solo_grants",
+    "effect": "excludes",
+    "condition": {
+      "type": "category_in",
+      "categories": [
+        "living_stipend"
+      ]
+    },
+    "message": "Solo Grant does not pay salaries or runway: parts, not payroll.",
+    "fix": "Put the parts, compute or materials for the build on your Solo Grant budget instead.",
+    "confidence": "confirmed",
+    "quote": {
+      "text": "Not salaries, runway, pitch decks, a nicer logo, conference travel, or \"market research.\" Parts, not payroll.",
+      "url": "https://sologrants.com/guide/solo-grant",
+      "page_title": "Solo Grant — $100–$1,000 | Solo Grants Guide",
+      "verified_on": "2026-12-05"
+    }
+  },
+  {
     "id": "tsa_covers_living_stipend",
     "fund_id": "terp_startup_accelerator",
     "effect": "covers",

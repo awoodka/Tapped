@@ -1779,6 +1779,102 @@
     "expected": "pass"
   },
   {
+    "id": "solo_parts",
+    "rule_id": "solo_covers_build_costs",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Sensors and enclosure",
+      "amount": 188,
+      "category": "hardware_parts",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {},
+    "expected": "pass"
+  },
+  {
+    "id": "solo_pcb_run",
+    "rule_id": "solo_covers_build_costs",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "PCB board run",
+      "amount": 140,
+      "category": "prototyping_fabrication",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {},
+    "expected": "pass"
+  },
+  {
+    "id": "solo_travel_not_named",
+    "rule_id": "solo_covers_build_costs",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Summer in SF",
+      "amount": 2400,
+      "category": "travel",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {},
+    "expected": "unknown"
+  },
+  {
+    "id": "solo_no_category",
+    "rule_id": "solo_covers_build_costs",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Something from a receipt",
+      "amount": 188,
+      "category": null,
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {},
+    "expected": "unknown"
+  },
+  {
+    "id": "solo_stipend",
+    "rule_id": "solo_excludes_pay",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Paying myself for the summer",
+      "amount": 1000,
+      "category": "living_stipend",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {},
+    "expected": "fail"
+  },
+  {
+    "id": "solo_subscription_not_named",
+    "rule_id": "solo_excludes_pay",
+    "as_of": "2026-12-05",
+    "cost": {
+      "id": "c1",
+      "item": "Figma seat",
+      "amount": 15,
+      "category": "software_subscription",
+      "vendor_country": "US",
+      "bought": false,
+      "needed_by": "2027-04-15"
+    },
+    "team": {},
+    "expected": "unknown"
+  },
+  {
     "id": "tsa_covers_stipend",
     "rule_id": "tsa_covers_living_stipend",
     "as_of": "2026-12-05",
